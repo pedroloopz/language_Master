@@ -79,20 +79,21 @@ function badgesCard(){ S.badges=S.badges||{}; const got=BADGES.filter(b=>S.badge
 /* XP voando, combo da sessão e subida de nível */
 function xpFly(n,combo){ if(!n) return; const e=h("div",{class:"xpfly",text:"+"+n+" XP"+(combo>=5?" 🔥"+combo:"")}); document.body.append(e); setTimeout(()=>e.remove(),900); }
 let lastRank=null;
-function afterXP(){ try{ checkDuel(); }catch(e){} const r=rankOf(S.xp||0).lv; if(lastRank!=null && r>lastRank){ toast("🎉 Subiu para o nível "+r+"!",4500); confetti(100); try{ navigator.vibrate&&navigator.vibrate([80,60,80]); }catch(e){} } lastRank=r; checkBadges(); }
+function afterXP(){ const r=rankOf(S.xp||0).lv; if(lastRank!=null && r>lastRank){ toast("🎉 Subiu para o nível "+r+"!",4500); confetti(100); try{ navigator.vibrate&&navigator.vibrate([80,60,80]); }catch(e){} } lastRank=r; checkBadges(); }
 /* tutorial */
 function howToPlay(){
   const steps=[["🍅","Todo dia, um pomodoro","Às 21:00, toque em Começar pomodoro. São 5 blocos (revisão, palavras novas, escuta, gramática, fechamento) que passam sozinhos. Sem tempo? “Só tenho 10 min”."],
    ["✅","XP só com acerto","Cada resposta certa dá XP; erro dá um pouco (tentar conta). Acertos seguidos fazem combo 🔥 e dão bônus. Não há botão de “fácil”: a palavra só sobe de estágio (1→8) quando você acerta."],
    ["🗺","Jornada","Cada pomodoro concluído avança uma estação (Tóquio → Sapporo, Berlim → München). Em cada parada aparece uma frase sobre o lugar, com áudio."],
    ["👹","Chefões","Na última estação mora o chefão: o exame do nível (85% para vencer). Enquanto ele não cair, a rota não continua."],
-   ["🏆","Liga semanal","Kenji, Lena e a Sombra (você da semana passada +5%) disputam XP de segunda a domingo. Em 1º lugar você sobe de divisão (Bronze → 名人); em último, desce."],
+   ["🏆","Liga semanal (em Progresso)","Kenji, Lena e a Sombra (você da semana passada +5%) disputam XP de segunda a domingo. Em 1º lugar você sobe de divisão (Bronze → 名人); em último, desce."],
    ["🎯","Missões e conquistas","3 missões por dia e 1 por semana. As conquistas (🏅) dão +30 XP. A cada 7 dias seguidos você ganha um amuleto 🧿 que protege a sequência num dia perdido."],
    ["⚡","Catálogo Blitz","Em Praticar: deslize → sei, ↑ vago, ← não sei. Palavras falsas tiram 50 pts e quebram o combo; checagens surpresa conferem se você sabe mesmo. O que você não souber entra na sua fila."],
    ["🧠","Conhecimento vivo","Em Progresso você vê quantas palavras sabe em cada nível (N5–N2, A1–B1). Sobe sozinho quando uma palavra chega ao estágio 5. Para medir um nível novo, use o Catálogo ⚡ (amostra de 50)."],
    ["📅","Revisão na hora certa","Cada palavra volta quando a chance de você lembrar cai para 90% (FSRS, o mesmo algoritmo do Anki moderno). Errou: volta amanhã. Acertou escrevendo ou falando: demora mais para voltar."],
    ["✍️","Produção","Quanto mais você sabe uma palavra, mais o app pede para tirá-la da memória: ver o significado e escrever ou dizer a palavra. Treino extra em Praticar › Produção."],
    ["🔊","Áudio e exemplos","Cerca de 4.700 palavras têm áudio gravado; as do catálogo ganham frase de exemplo (do Tatoeba, com tradução em português; 🇬🇧 = só em inglês). Frases sem gravação usam a voz do aparelho."],
+   ["🏯","Mundo 3D","Em Praticar: 11 ambientes (casa, cozinha, estação, konbini, escola, clínica, cidade…). Gire, toque nos objetos para ouvir, e jogue Achar: ache o objeto lendo 👀 ou só ouvindo 👂. No alemão, acerte também o artigo. O que errar vai para a revisão."],
    ["🦊","Kitsu e backup","Kitsu traz a frase do dia. Uma vez por semana aparece 💾 Baixar backup: um toque e o seu progresso fica salvo em Downloads."]];
   const box=h("div",{class:"card stack",style:"position:fixed;top:3%;left:3%;right:3%;bottom:96px;z-index:80;overflow:auto"},h("div",{class:"row"},h("h2",{text:"Como jogar"}),h("span",{class:"spacer"}),h("button",{class:"btn small",text:"Fechar",onclick:()=>{ S.tutorialSeen=true; save(); box.remove(); }})),
     ...steps.map(([ic,t,d])=>h("div",{class:"row",style:"align-items:flex-start;flex-wrap:nowrap;gap:12px;border-top:1px solid var(--line);padding-top:10px"},h("span",{style:"font-size:1.6rem",text:ic}),h("div",{},h("b",{text:t}),h("p",{class:"small",text:d})))),
@@ -102,7 +103,7 @@ function howToPlay(){
 /* ===================== v2.2: eventos, duelo, álbum ===================== */
 const EVENTS=[{id:"esc",ic:"🎧",t:"Semana da Escuta",d:"XP ×2 em escuta e trechos"},{id:"voc",ic:"📚",t:"Semana do Vocabulário",d:"XP ×2 em palavras"},{id:"fala",ic:"🎙",t:"Semana da Fala",d:"XP ×2 em fala e shadowing"},{id:"gram",ic:"✍️",t:"Semana da Gramática",d:"XP ×2 em gramática"}];
 function currentEvent(){ const n=Math.floor(dayDiff("2026-11-30",weekKey())/7); return EVENTS[((n%EVENTS.length)+EVENTS.length)%EVENTS.length]; }
-const evMult=skill=>currentEvent().id===skill?2:1;
+const evMult=()=>1;   // eventos de XP ×2 retirados (v2.5)
 function eventBanner(){ const e=currentEvent(); const left=7-dayDiff(weekKey(),TODAY());
   return h("div",{class:"card",style:"border:2px dashed var(--accent);display:flex;gap:12px;align-items:center"},h("span",{style:"font-size:2rem",text:e.ic}),h("div",{},h("b",{text:e.t}),h("div",{class:"small",text:e.d+" · termina em "+left+" dia(s)"}))); }
 /* duelo do dia: um rival por dia, meta de XP no ritmo dele */

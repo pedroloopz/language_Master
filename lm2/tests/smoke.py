@@ -81,6 +81,23 @@ async def tela(br, vp, nome):
     for t in ("🎧 Maratona", "🗣 Shadowing", "🎙 Fala", "📖 Leitura", "🩹 Banco de erros", "✍️ Produção"):
         await pg.evaluate("document.body.classList.remove('bz-on'); TAB='praticar'; render()")
         await pg.locator(f'button.card:has-text("{t}")').click(); await pg.wait_for_timeout(400)
+    # Mundo 3D: abre cada ambiente e joga uma partida de "Achar" no alemão (acertando objeto e artigo)
+    await pg.evaluate("setLang('de'); TAB='praticar'; render()")
+    await pg.locator('button.card:has-text("🏯 Mundo 3D")').click(); await pg.wait_for_timeout(200)
+    n = await pg.locator(".w3d-card").count()
+    for i in range(n):
+        await pg.locator(".w3d-card").nth(i).click(); await pg.wait_for_timeout(250)
+        await pg.click('button:has-text("← Ambientes")'); await pg.wait_for_timeout(150)
+    await pg.locator(".w3d-card").first.click(); await pg.wait_for_timeout(200)
+    await pg.click('button:has-text("Achar 👀")'); await pg.wait_for_timeout(300)
+    for _ in range(12):
+        if not await pg.evaluate("G3.on"):
+            break
+        await pg.evaluate("document.querySelectorAll('.w3d-obj')[G3.q[G3.qi]].click()"); await pg.wait_for_timeout(150)
+        art = await pg.evaluate("G3.cur()[3].split(' ')[0]")
+        await pg.locator(f'.w3d-info button:text-is("{art}")').click(); await pg.wait_for_timeout(1000)
+    fim = await pg.locator(".w3d-info h3").all_inner_texts()
+    confere(n == 11 and any("pontos" in t for t in fim), f"{nome}: Mundo 3D ({n} ambientes) e partida até o fim {fim}")
     # chefão, abas
     await pg.evaluate("setLang('ja'); S.journey.ja=11; TAB='hoje'; render()"); await pg.wait_for_timeout(200)
     await pg.click('button:has-text("Enfrentar o chefão")')

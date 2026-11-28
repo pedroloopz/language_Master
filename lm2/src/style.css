@@ -274,3 +274,38 @@ body.nokana .kana{transition:filter .2s}
 .kitsu{display:block;animation:kitsuBob 3.2s ease-in-out infinite;transform-origin:50% 90%}
 @keyframes kitsuBob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-4px) rotate(2deg)}}
 @media (prefers-reduced-motion: reduce){.kitsu{animation:none}}
+/* ---- Mundo 3D ---- */
+.w3d{position:relative;height:min(58vh,480px);min-height:300px;perspective:1000px;perspective-origin:50% 30%;overflow:hidden;border-radius:18px;
+  background:radial-gradient(120% 80% at 50% 0%,color-mix(in srgb,var(--wall) 70%,#fff),color-mix(in srgb,var(--acc) 35%,#1a1530));touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+.w3d.sky{background:linear-gradient(#8fc8f0,#cfe8f7 55%,color-mix(in srgb,var(--floor) 60%,#fff))}
+.w3d:active{cursor:grabbing}
+.w3d-cam{position:absolute;left:50%;top:60%;transform-style:preserve-3d;transform:scale(var(--sc,1)) rotateX(-24deg) rotateY(var(--yaw,0deg))}
+.w3d-room{transform-style:preserve-3d}
+.w3d-floor{position:absolute;width:600px;height:600px;left:-300px;top:-300px;transform:rotateX(90deg);border-radius:6px;
+  background:repeating-linear-gradient(90deg,transparent 0 58px,rgba(0,0,0,.08) 58px 60px),repeating-linear-gradient(0deg,transparent 0 58px,rgba(0,0,0,.08) 58px 60px),var(--floor);box-shadow:0 0 0 6px color-mix(in srgb,var(--floor) 70%,#000)}
+.w3d-wall{position:absolute;width:600px;height:260px;left:-300px;top:-260px;backface-visibility:hidden;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--wall) 85%,#fff),var(--wall) 70%,color-mix(in srgb,var(--acc) 30%,var(--wall)) 70%,color-mix(in srgb,var(--acc) 30%,var(--wall)))}
+.w3d-wall .w3d-win{position:absolute;left:38%;top:16%;width:24%;height:38%;border:6px solid color-mix(in srgb,var(--acc) 60%,#fff);border-radius:4px;background:linear-gradient(#bfe3ff,#eef8ff)}
+.w3d-wall.far{height:420px;top:-420px;background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.25));}
+.w3d-obj{position:absolute;left:0;top:0;padding:0;border:0;background:none;cursor:pointer;transform-style:preserve-3d;display:flex;flex-direction:column;align-items:center;gap:2px;
+  transform:translate3d(var(--x),var(--y),var(--z)) rotateY(calc(-1 * var(--yaw,0deg))) rotateX(24deg) translate(-50%,-100%)}
+.w3d-obj .e{font-size:64px;line-height:1;filter:drop-shadow(0 6px 4px rgba(0,0,0,.35));transition:transform .2s}
+.w3d-obj.l2 .e{font-size:54px}
+.w3d-obj .lab{font:700 19px/1.3 var(--body,system-ui);color:#1b1b1b;background:rgba(255,255,255,.92);border-radius:8px;padding:1px 7px;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.w3d-obj .lab:empty{display:none}
+.w3d-obj:hover .e,.w3d-obj:focus-visible .e{transform:scale(1.12)}
+.w3d-obj.sel .e{animation:w3dHop .5s ease}
+.w3d-obj.hint .e{animation:w3dGlow 1s ease-in-out infinite}
+.w3d-obj.bad .e{animation:w3dShake .4s}
+@keyframes w3dHop{40%{transform:translateY(-18px) scale(1.25)}100%{transform:none}}
+@keyframes w3dGlow{50%{transform:scale(1.25);filter:drop-shadow(0 0 14px #ffd23f)}}
+@keyframes w3dShake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.w3d-rot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:6px 0}
+.w3d-bar{gap:6px;flex-wrap:wrap}
+.w3d-info{min-height:96px}
+.w3d-prompt{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0}
+.w3d-hud{gap:12px}
+.w3d-card{text-align:left;cursor:pointer;border-top:4px solid var(--acc)}
+.w3d-card .big{font-size:2.2rem;display:block}
+body.dex .w3d{height:min(66vh,620px)}
+@media (prefers-reduced-motion: reduce){.w3d-obj .e{animation:none!important}}

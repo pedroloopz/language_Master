@@ -4,7 +4,7 @@ function newSess(l,plan){ SESS={lang:l,plan,ok:0,no:0,xp:0,newWords:[],errs:[],s
 let COMBO=0;
 function tally(l,skill,ok,xp){
   COMBO=ok?COMBO+1:0; xp=((xp!=null?xp:(ok?5:1))+(COMBO>=5?2:0))*(typeof evMult==="function"?evMult(skill):1);
-  addDay(l,{[ok?"ok":"no"]:1, xp}); try{ xpFly(xp,COMBO); chime(ok); if(ok&&COMBO>0&&COMBO%10===0) confetti(40); }catch(e){}
+  addDay(l,{[ok?"ok":"no"]:1, xp}); try{ xpFly(xp,COMBO); chime(ok); }catch(e){}
   if(SESS&&SESS.lang===l){ SESS[ok?"ok":"no"]++; SESS.xp+=xp; SESS.skill[skill][ok?0:1]++; }
   const b=S.evalBuf[l]||(S.evalBuf[l]={esc:[0,0],voc:[0,0],gram:[0,0],fala:[0,0],notes:[]});
   b[skill][ok?0:1]++;
