@@ -9,7 +9,7 @@ Release do GitHub. Não tem bot nem Telegram. Workflow `gerar`: à mão e dia 3 
 - `montar_app.py` transforma a Release nos arquivos do app (`dados/` do Artifact: mapa de áudio, dicionários compactos, MP3).
 - `app/index.html` é o código do app (o Artifact). Ao mudar o app, salve aqui. `frases.js` tira dele as frases fixas; o `gerar` grava cada uma com voz sintética (japonês: VOICEVOX; alemão: Piper/Thorsten, CC0) em `<lingua>-frases-NNN.mp3` (o app do Claude no Android não tem voz do navegador).
 - Saída em `saida/`; `LICENCAS.md` é regravado na raiz a cada Release.
-- `lm2/`: Language Master 2, app instalável (PWA) servido pelo GitHub Pages em `/lm2/`. `lm2/index.html` é gerado por `lm2/src/build.py` (rodar dentro de `lm2/src/` e copiar `language-master.html` para `lm2/index.html`); ao mudar o app, suba também o `CACHE` em `lm2/sw.js`. `lm2/audio/` = clipes das palavras (créditos em `CREDITOS.md`); `lm2/gemini/` = arquivo antigo do Gem (o app não usa mais). Não depende do `app/` antigo nem do workflow `gerar`.
+- `lm2/`: Language Master 2, app instalável (PWA) servido pelo GitHub Pages em `/lm2/`. `lm2/index.html` é gerado por `lm2/src/build.py` (rodar dentro de `lm2/src/` e copiar `language-master.html` para `lm2/index.html`); ao mudar o app, suba também o `CACHE` em `lm2/sw.js`. `lm2/audio/` = clipes das palavras (créditos em `CREDITOS.md`); `lm2/dados/` = `audio.json` + `exemplos.json` (workflow `lm2-exemplos`, Tatoeba em português); teste: workflow `lm2-teste` (`lm2/tests/smoke.py`); `lm2/gemini/` = arquivo antigo do Gem (o app não usa mais). Não depende do `app/` antigo nem do workflow `gerar`.
 
 ## Segredos e variáveis
 - Nenhum. Usa só o `GITHUB_TOKEN` automático do Actions (Release e API do GitHub).

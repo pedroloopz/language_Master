@@ -1,5 +1,5 @@
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="2.3.0", SCHEMA=1;
+const APP_VERSION="2.4.0", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -100,12 +100,59 @@ const IV=[0,0,1,3,7,14,30,60,120];       // dias até a próxima revisão por es
 const STAGE=["novo","1","2","3","4","5 · sabida","6","7","8"];
 function item(id){ return S.items[id]; }
 function ensure(id){ return S.items[id]||(S.items[id]={st:0,due:TODAY(),ok:0,no:0,lapses:0}); }
-function introduce(v,st){ const it=ensure(v.id); if(!it.st){ it.st=st||1; it.intro=TODAY(); it.due=addDays(TODAY(),Math.max(1,IV[it.st]||1));} save(); return it; }
+function introduce(v,st){ const it=ensure(v.id); if(!it.st){ it.st=st||1; it.intro=TODAY(); it.S=0; it.due=addDays(TODAY(),1);} save(); return it; }
+/* =========================================================
+   Repetição espaçada: FSRS-6 (o mesmo do app antigo, conferido contra o ts-fsrs)
+   Cada palavra tem estabilidade S (dias até a chance de lembrar cair a 90 %) e dificuldade D (1–10).
+   Volta quando a chance de lembrar chega a 90 %. Nota automática: errou 1 · acertou 3 · acertou escrevendo/produzindo 4.
+   Os estágios 1–8 continuam só como medida de progresso (5 = sabida).
+   ========================================================= */
+const W=[0.212,1.2931,2.3065,8.2956,6.4133,0.8334,3.0194,0.001,1.8722,0.1666,0.796,1.4835,0.0614,0.2629,1.6483,0.6014,1.8729,0.5425,0.0912,0.0658,0.1542];
+const DECAY=-W[20], FACTOR=Math.pow(0.9,1/DECAY)-1, MAX_IVL=730;
+const R_TARGET=0.9;
+const clampD = d => Math.min(10, Math.max(1, d));
+const clampS = x => Math.max(0.01, Math.min(36500, x));
+function fsrsR(t, S){ return Math.pow(1 + FACTOR*t/S, DECAY); }
+function fsrsD0(r){ return W[4] - Math.exp(W[5]*(r-1)) + 1; }
+function fsrsNextD(D, r){ const d0easy=fsrsD0(4); const damp=D + (10-D)*(-W[6]*(r-3))/9; return clampD(W[7]*d0easy + (1-W[7])*damp); }
+function fsrsRecall(S, D, R, r){ return S*(1 + Math.exp(W[8])*(11-D)*Math.pow(S,-W[9])*(Math.exp((1-R)*W[10])-1)*(r===2?W[15]:1)*(r===4?W[16]:1)); }
+function fsrsForget(S, D, R){ return Math.min(W[11]*Math.pow(D,-W[12])*(Math.pow(S+1,W[13])-1)*Math.exp((1-R)*W[14]), S/Math.exp(W[17]*W[18])); }
+function fsrsShort(S, r){ let inc=Math.exp(W[17]*(r-3+W[18]))*Math.pow(S,-W[19]); if(r>=3) inc=Math.max(inc,1); return S*inc; }
+function fsrsInterval(S){ return Math.min(MAX_IVL, Math.max(1, Math.round(S/FACTOR*(Math.pow(R_TARGET,1/DECAY)-1)))); }
+const diffDays=(a,b)=>Math.round((new Date(b+"T12:00")-new Date(a+"T12:00"))/864e5);
+/* palavras do agendador por estágios continuam de onde estavam */
+function migrateItem(it){
+  if(it && !("S" in it) && it.st>0 && it.due){ const iv=Math.max(1,IV[it.st]||1); it.S=iv; it.ultRev=addDays(it.due,-iv);
+    it.D=clampD(5+Math.min(3,it.lapses||0)-((it.ok||0)>=6?1:0)); }
+  return it;
+}
+function schedule(it, rating){
+  migrateItem(it);
+  const today=typeof TODAY==="function"?TODAY():TODAY;
+  const r=Math.min(4,Math.max(1,rating|0));
+  if(!it.S || !it.ultRev){                       // primeira revisão
+    it.S=clampS(W[r-1]); it.D=clampD(fsrsD0(r));
+  } else {
+    const t=Math.max(0, diffDays(it.ultRev, today));
+    if(t<1) it.S=clampS(fsrsShort(it.S, r));
+    else {
+      const R=fsrsR(t, it.S);
+      it.S=clampS(r===1 ? fsrsForget(it.S, it.D, R) : fsrsRecall(it.S, it.D, R, r));
+    }
+    it.D=fsrsNextD(it.D, r);
+  }
+  it.S=Math.round(it.S*1e4)/1e4; it.D=Math.round(it.D*1e4)/1e4;
+  it.ultRev=today;
+  it.intervalo=fsrsInterval(it.S);
+  it.due=addDays(today, it.intervalo);
+}
+/* ===================== fim do FSRS ===================== */
 function grade(v,ok,info){
   const it=ensure(v.id);
-  if(!it.st){ it.st=1; it.intro=TODAY(); }
-  if(ok){ it.ok++; it.st=Math.min(8,it.st+1); it.due=addDays(TODAY(),Math.max(1,IV[it.st])); it.lastOk=TODAY(); }
-  else { it.no++; if(it.st>=3) it.lapses++; it.st=Math.max(1,it.st-2); it.due=addDays(TODAY(),1);
+  if(!it.st){ it.st=1; it.intro=TODAY(); it.S=0; }
+  schedule(it, !ok?1:(info&&info.easy?4:3));          // FSRS decide o dia da volta
+  if(ok){ it.ok++; it.st=Math.min(8,it.st+1); it.lastOk=TODAY(); }
+  else { it.no++; if(it.st>=3) it.lapses++; it.st=Math.max(1,it.st-2);
     if(info) logErr(v,info); }
   save(); return it;
 }

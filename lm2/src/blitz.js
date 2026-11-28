@@ -26,6 +26,7 @@ function catToQueue(k,i,a){
   const it=catItems(k)[i], l=CAT[k].lang; const st=a==="v"?"v":"u";
   let v; if(l==="ja") v={id:jaId(it.w),lang:"ja",w:it.w,r:it.r||it.w,m:it.m,mEn:true,src:st,lvl:it.lvl,ex:null};
   else { const m=it.w.match(/^(der|die|das)\s+(.*)$/); v={id:deId(m?m[2]:it.w),lang:"de",w:m?m[2]:it.w,art:m?m[1]:"",m:it.m,mEn:true,src:st,lvl:it.lvl,ex:null}; }
+  v.catKey=it.w; const e=exFor(l,it.w); if(e){ v.ex=e.ex; v.exEn=e.exEn; }
   if(!C[l].byId[v.id]){ addWord(l,Object.assign({},v)); S.extraWords=(S.extraWords||[]).concat([v]); S.order[l].push(v.id); JA_INDEX=null; }
 }
 /* ---- tela do Blitz ---- */

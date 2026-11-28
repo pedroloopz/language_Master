@@ -90,7 +90,10 @@ function howToPlay(){
    ["🎯","Missões e conquistas","3 missões por dia e 1 por semana. As conquistas (🏅) dão +30 XP. A cada 7 dias seguidos você ganha um amuleto 🧿 que protege a sequência num dia perdido."],
    ["⚡","Catálogo Blitz","Em Praticar: deslize → sei, ↑ vago, ← não sei. Palavras falsas tiram 50 pts e quebram o combo; checagens surpresa conferem se você sabe mesmo. O que você não souber entra na sua fila."],
    ["🧠","Conhecimento vivo","Em Progresso você vê quantas palavras sabe em cada nível (N5–N2, A1–B1). Sobe sozinho quando uma palavra chega ao estágio 5. Para medir um nível novo, use o Catálogo ⚡ (amostra de 50)."],
-   ["🔊","Áudio","365 palavras têm áudio gravado. Frases usam a voz do aparelho: teste em Progresso › Áudio e vozes."]];
+   ["📅","Revisão na hora certa","Cada palavra volta quando a chance de você lembrar cai para 90% (FSRS, o mesmo algoritmo do Anki moderno). Errou: volta amanhã. Acertou escrevendo ou falando: demora mais para voltar."],
+   ["✍️","Produção","Quanto mais você sabe uma palavra, mais o app pede para tirá-la da memória: ver o significado e escrever ou dizer a palavra. Treino extra em Praticar › Produção."],
+   ["🔊","Áudio e exemplos","Cerca de 4.700 palavras têm áudio gravado; as do catálogo ganham frase de exemplo (do Tatoeba, com tradução em português; 🇬🇧 = só em inglês). Frases sem gravação usam a voz do aparelho."],
+   ["🦊","Kitsu e backup","Kitsu traz a frase do dia. Uma vez por semana aparece 💾 Baixar backup: um toque e o seu progresso fica salvo em Downloads."]];
   const box=h("div",{class:"card stack",style:"position:fixed;top:3%;left:3%;right:3%;bottom:96px;z-index:80;overflow:auto"},h("div",{class:"row"},h("h2",{text:"Como jogar"}),h("span",{class:"spacer"}),h("button",{class:"btn small",text:"Fechar",onclick:()=>{ S.tutorialSeen=true; save(); box.remove(); }})),
     ...steps.map(([ic,t,d])=>h("div",{class:"row",style:"align-items:flex-start;flex-wrap:nowrap;gap:12px;border-top:1px solid var(--line);padding-top:10px"},h("span",{style:"font-size:1.6rem",text:ic}),h("div",{},h("b",{text:t}),h("p",{class:"small",text:d})))),
     h("button",{class:"btn primary",text:"Bora estudar",onclick:()=>{ S.tutorialSeen=true; save(); box.remove(); }}));

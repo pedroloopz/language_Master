@@ -1,0 +1,37 @@
+name: lm2-teste
+
+# Testa o Language Master 2 a cada mudança em lm2/ (e à mão: Actions -> lm2-teste -> Run workflow).
+# 1) o index.html é o que o lm2/src/build.py monta; 2) o FSRS bate com o ts-fsrs; 3) o app percorre todos os
+# caminhos num Chrome sem tela, em tela de celular e de DeX, sem erro de JavaScript.
+on:
+  push:
+    branches: [main]
+    paths: ["lm2/**", ".github/workflows/lm2-teste.yml"]
+  workflow_dispatch:
+
+jobs:
+  teste:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: index.html em dia com lm2/src
+        run: |
+          cd lm2/src && python build.py > /dev/null
+          cmp language-master.html ../index.html || { echo "lm2/index.html diferente do que o build.py monta: rode o build e copie"; exit 1; }
+
+      - name: FSRS igual ao ts-fsrs
+        run: |
+          npm install --no-audit --no-fund
+          node tests/fsrs_ts.js lm2/index.html
+
+      - name: Caminhos do app (Chrome sem tela)
+        run: |
+          pip install playwright==1.63.0
+          python -m playwright install --with-deps chromium
+          cd lm2 && (python -m http.server 8766 > /dev/null 2>&1 &) && sleep 2 && python tests/smoke.py

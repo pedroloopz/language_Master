@@ -52,7 +52,7 @@ function meaningLine(v){ return h("div",{},h("b",{text:v.m}), v.mEn?h("span",{cl
   v.lang==="de"&&v.pl?h("div",{class:"small muted",text:"Plural: "+v.pl}):null,
   v.lang==="de"&&v.p2?h("div",{class:"small muted",text:"Perfekt: "+v.aux+" "+v.p2}):null); }
 function exampleBox(v){ if(!v.ex) return null; const l=v.lang;
-  return h("div",{class:"line",style:"grid-template-columns:auto 1fr"}, audioBtn(v.ex[0],l), h("div",{}, h("div",{class:"jp",lang:l,text:v.ex[0]}), l==="ja"&&v.ex[1]?h("div",{class:"kana",lang:"ja",text:v.ex[1]}):null, h("div",{class:"pt small",text:v.ex[2]}))); }
+  return h("div",{class:"line",style:"grid-template-columns:auto 1fr"}, audioBtn(v.ex[0],l), h("div",{}, h("div",{class:"jp",lang:l,text:v.ex[0]}), l==="ja"&&v.ex[1]?h("div",{class:"kana",lang:"ja",text:v.ex[1]}):null, h("div",{class:"pt small",text:(v.exEn?"🇬🇧 ":"")+v.ex[2]}))); }
 function feedback(ok,title,...kids){ return h("div",{class:"feedback "+(ok?"ok":"no")},h("div",{class:"verdict",text:(ok?"✓ ":"✕ ")+title}),...kids); }
 
 /* ----- vocabulário ----- */
@@ -91,7 +91,7 @@ function vxType(v,done){ // produção: digitar
   const check=()=>{ const a=inp.value.trim(); if(!a) return; inp.disabled=true; btn.disabled=true;
     const targets=l==="ja"?[v.r,v.w]:[v.w.replace(/\s*\(sich\)/,""),(v.art?v.art+" ":"")+v.w.replace(/\s*\(sich\)/,"")];
     const best=Math.max(...targets.map(t=>simil(a,t))); const ok=best>=.9;
-    grade(v,ok,{wrong:a,right:l==="ja"?v.r:v.w,ponto:"escrever "+v.w}); if(ok) errHit(v); tally(l,"voc",ok,ok?8:1); speak(sayW(v),l);
+    grade(v,ok,{wrong:a,right:l==="ja"?v.r:v.w,ponto:"escrever "+v.w,easy:ok}); if(ok) errHit(v); tally(l,"voc",ok,ok?8:1); speak(sayW(v),l);
     card.append(feedback(ok,ok?"Certo":"Resposta: "+(l==="ja"?v.w+"（"+v.r+"）":(v.art?v.art+" ":"")+v.w),exampleBox(v)),contBtn(()=>done(ok))); };
   const btn=h("button",{class:"btn primary",text:"Conferir",onclick:check}); inp.addEventListener("keydown",e=>{ if(e.key==="Enter") check(); });
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s6",text:"Produção"}),h("span",{text:"Escreva a palavra"}),h("span",{class:"spacer"}),audioBtn(sayW(v),l)),
@@ -99,15 +99,17 @@ function vxType(v,done){ // produção: digitar
   setTimeout(()=>{ try{inp.focus();}catch(e){} },100); return card;
 }
 function vocabStep(v){ const it=S.items[v.id]||{st:1};
-  if(it.st>=6) return d=>vxType(v,d);
-  if(it.st>=4) return d=>vxListen(v,d);
-  return d=>(Math.random()<.6?vxMeaning(v,d):vxReverse(v,d));
+  const r=Math.random();                 // quanto mais sabida, mais produção (tirar da memória, não só reconhecer)
+  if(it.st>=6) return d=>(r<.5?vxType(v,d):r<.8?vxSay(v,d):vxListen(v,d));
+  if(it.st>=4) return d=>(r<.4?vxListen(v,d):r<.7?vxType(v,d):vxSay(v,d));
+  if(it.st>=3) return d=>(r<.3?vxType(v,d):r<.65?vxMeaning(v,d):vxReverse(v,d));
+  return d=>(r<.6?vxMeaning(v,d):vxReverse(v,d));
 }
 /* apresentação de palavra nova: teste rápido → cartão → recordação */
 function learnWord(v,box,onDone){
   const l=v.lang; box.innerHTML="";
   box.append(vxMeaning(v,ok=>{
-    if(ok){ introduce(v, v.src==="v"?3:2); grade(v,true); // pulou: já sabia
+    if(ok){ introduce(v, v.src==="v"?3:2); grade(v,true,{easy:true}); // pulou: já sabia
       if(SESS){ SESS.newWords.push(v); } addDay(l,{neu:1}); onDone(true); return; }
     box.innerHTML="";
     const card=h("div",{class:"card ex-card"},
@@ -150,7 +152,7 @@ function reviewStep(x){ return x.kind==="g" ? (d=>gxMC(x,pick(x.q),d,"Revisão")
 function sentencePool(l){
   const out=[]; const seen=new Set(); const add=(t,k,p)=>{ if(!t||!p||seen.has(t)) return; seen.add(t); out.push({text:t,kana:k||"",pt:p,n:l==="ja"?t.replace(/[\s。、！？「」]/g,"").length:t.split(/\s+/).length}); };
   C[l].trechos.forEach(t=>t.frases.forEach(f=>add(f[0],f[1],f[2])));
-  C[l].words.forEach(v=>{ if(v.ex && S.items[v.id] && S.items[v.id].st>0) add(v.ex[0],v.ex[1],v.ex[2]); });
+  C[l].words.forEach(v=>{ if(v.ex && S.items[v.id] && S.items[v.id].st>0) add(v.ex[0],v.ex[1],(v.exEn?"🇬🇧 ":"")+v.ex[2]); });
   C[l].gram.forEach(g=>{ if(S.items[g.id]&&S.items[g.id].st>0) (g.x||[]).forEach(x=>add(x[0],x[1],x[2])); });
   return out;
 }

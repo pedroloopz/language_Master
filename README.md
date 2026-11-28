@@ -42,5 +42,8 @@ fala, jornada com rivais e catálogo ⚡ (japonês N2 e alemão A1, A2, B1). Dad
 - `lm2/index.html` é o app pronto; `lm2/src/` tem o código separado por partes e o `build.py` que monta o `index.html`.
 - `lm2/audio/` tem os áudios das palavras (cortes da Release; créditos em `lm2/audio/CREDITOS.md`); sem clipe, o app usa a voz do aparelho.
 - Ao mudar o app, suba o `CACHE` em `lm2/sw.js` para o celular baixar a versão nova.
+- `lm2/dados/`: `audio.json` (mapa dos áudios das palavras do catálogo) e `exemplos.json` (frases de exemplo; o app carrega depois de abrir).
+  O workflow **lm2-exemplos** refaz o `exemplos.json` com frases do Tatoeba traduzidas para o português (dia 5 de cada mês e à mão).
+- O workflow **lm2-teste** roda a cada mudança em `lm2/`: confere o build, o FSRS e percorre o app no celular e no DeX.
 - `lm2/gemini/` ficou só como arquivo: o app não gera mais relatório para o Gemini.
 - O app antigo (`app/index.html`) e o workflow `gerar` continuam iguais.

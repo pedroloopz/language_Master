@@ -1,0 +1,48 @@
+name: lm2-exemplos
+
+# Frases de exemplo com tradução em português (Tatoeba) para as palavras do Language Master 2.
+# Roda à mão (Actions -> lm2-exemplos -> Run workflow), no dia 5 de cada mês e quando a lista de palavras muda.
+# Grava lm2/dados/exemplos.json e lm2/dados/CREDITOS-exemplos.md e faz commit na main.
+on:
+  schedule:
+    - cron: "17 7 5 * *"     # dia 5, 04h17 de Brasília
+  push:
+    branches: [main]
+    paths: ["lm2/src/exemplos.py", "lm2/src/alvos.json", "lm2/src/exemplos_dic.json", "lm2/src/kana.js"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lm2-exemplos
+  cancel-in-progress: false
+
+jobs:
+  exemplos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Dependências
+        run: |
+          pip install -r requirements.txt
+          npm install --omit=dev --no-audit --no-fund      # kuromoji (leitura em kana)
+
+      - name: Gerar exemplos
+        run: python lm2/src/exemplos.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add lm2/dados
+          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+          git commit -m "lm2: exemplos do Tatoeba atualizados"
+          git pull --rebase origin main
+          git push origin HEAD:main

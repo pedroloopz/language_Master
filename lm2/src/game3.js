@@ -2,7 +2,9 @@
 /* ---- áudio gravado das palavras (pasta audio/; cai na voz do aparelho se não houver) ---- */
 const AUDIO_TXT={};
 function buildAudioIndex(){
-  for(const l of ["ja","de"]) C[l].words.forEach(v=>{ const f=AUDIO_MAP[l+":"+v.w]||AUDIO_MAP[l+":"+v.w.replace(/\s*\(sich\)/,"")]; if(f) AUDIO_TXT[l+"|"+sayW(v)]=f; });
+  for(const l of ["ja","de"]) C[l].words.forEach(v=>{ const f=AUDIO_MAP[l+":"+(v.catKey||v.w)]||AUDIO_MAP[l+":"+v.w]||(v.art&&AUDIO_MAP[l+":"+v.art+" "+v.w])||AUDIO_MAP[l+":"+v.w.replace(/\s*\(sich\)/,"")]; if(f) AUDIO_TXT[l+"|"+sayW(v)]=f; });
+  (DATA.n2||[]).forEach(a=>{ const f=AUDIO_MAP["ja:"+a[0]]; if(f){ AUDIO_TXT["ja|"+a[0]]=f; if(a[1]) AUDIO_TXT["ja|"+a[1]]=f; } });
+  Object.values(DE_CAT.lists).forEach(lst=>lst.forEach(a=>{ const f=AUDIO_MAP["de:"+a[0]]; if(f){ AUDIO_TXT["de|"+a[0]]=f; AUDIO_TXT["de|"+a[0].replace(/^(der|die|das)\s+/,"")]=f; } }));
   (DE_DIAG||[]).forEach(a=>{ const w=a[0].replace(/^(der|die|das)\s+/,""); const f=AUDIO_MAP["de:"+w]; if(f){ AUDIO_TXT["de|"+a[0]]=f; AUDIO_TXT["de|"+w]=f; } });
 }
 let CLIP=null;
@@ -52,7 +54,7 @@ const MOTTO=[["ja","継続は力なり。","けいぞくは ちからなり。",
  ["ja","石の上にも三年。","いしの うえにも さんねん。","Três anos em cima da pedra (a paciência vence)."],["de","Ohne Fleiß kein Preis.","","Sem esforço, não há prêmio."]];
 const CHEER=["Mais um dia na conta. É assim que se chega no N2. 🔥","Feito! O seu eu de amanhã agradece.","Pequeno todo dia vence grande de vez em quando.","Cada acerto de hoje é uma palavra que fica.","Constância > intensidade. Você está provando isso.","Hoje você ficou um pouco mais fluente do que ontem."];
 function mottoCard(){ const m=MOTTO[dayDiff("2026-01-01",TODAY())%MOTTO.length], l=m[0];
-  return h("div",{class:"card motto"},h("div",{class:"line"},audioBtn(m[1],l),h("div",{},h("div",{class:"eyebrow",text:"Frase do dia"}),h("div",{lang:l,style:"font-family:var(--display);font-size:1.3rem;font-weight:800",text:m[1]}),m[2]?h("div",{class:"kana",text:m[2]}):null,h("div",{class:"pt small",text:m[3]})))); }
+  return h("div",{class:"card motto"},h("div",{class:"line",style:"grid-template-columns:auto 1fr auto"},audioBtn(m[1],l),h("div",{},h("div",{class:"eyebrow",text:"🦊 Kitsu · frase do dia"}),h("div",{lang:l,style:"font-family:var(--display);font-size:1.3rem;font-weight:800",text:m[1]}),m[2]?h("div",{class:"kana",text:m[2]}):null,h("div",{class:"pt small",text:m[3]})),kitsu(64))); }
 
 /* ---- efeitos: confete, som curto, pulso (sem exagero; respeita "reduzir movimento") ---- */
 const REDUCED=()=>{ try{ return matchMedia("(prefers-reduced-motion: reduce)").matches; }catch(e){ return false; } };
