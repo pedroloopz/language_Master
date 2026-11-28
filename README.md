@@ -36,7 +36,7 @@ Testes: `python -m pytest tests`.
 App novo, num arquivo só, que roda no celular e no DeX sem o Claude: pomodoro, escuta em 3 passadas, revisão espaçada,
 fala, jornada com rivais e catálogo ⚡. Dados no próprio aparelho (backup em Progresso).
 
-- Endereço (depois de ligar o GitHub Pages): `https://pedroloopz.github.io/language_master/lm2/`
+- Endereço (depois de ligar o GitHub Pages): `https://pedroloopz.github.io/language_Master/lm2/`
 - Ligar o Pages (uma vez): **Settings → Pages → Source: Deploy from a branch → main → / (root) → Save**.
 - Instalar: abrir o endereço no Chrome → ⋮ → **Instalar app**.
 - `lm2/index.html` é o app pronto; `lm2/src/` tem o código separado por partes e o `build.py` que monta o `index.html`.
