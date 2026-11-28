@@ -1,0 +1,45 @@
+name: lm2-fotos
+
+# Fotos reais (Wikimedia Commons, licença aberta) dos objetos do Mundo 3D do Language Master 2.
+# Roda à mão (Actions -> lm2-fotos -> Run workflow) e quando a lista de buscas muda.
+# Grava lm2/fotos/, lm2/fotos/CREDITOS.md e lm2/dados/fotos.json e faz commit na main.
+on:
+  push:
+    branches: [main]
+    paths: ["lm2/src/fotos.py", "lm2/src/fotos_busca.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lm2-fotos
+  cancel-in-progress: false
+
+jobs:
+  fotos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Dependências
+        run: |
+          pip install -r requirements.txt
+
+      - name: Baixar fotos
+        run: python lm2/src/fotos.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add -A lm2/fotos lm2/dados/fotos.json
+          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+          git commit -m "lm2: fotos do Mundo 3D atualizadas"
+          git pull --rebase origin main
+          git push origin HEAD:main
