@@ -6,7 +6,7 @@ Fotos do Wikimedia Commons, todas com licença aberta.
 |---|---|---|---|
 | sala:ソファ | Shixart1985 | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Cozy_living_room_with_a_gray_sofa.jpg) |
 | sala:テレビ | ProtoKiwi | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:1990s_Television_Set.jpg) |
-| sala:植木鉢 | Bff | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sagina_procumbens&Liriope_muscari20230822_22953.jpg) |
+| sala:植木鉢 | Bff | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sagina_procumbens&Liriope_muscari20230822_22958.jpg) |
 | sala:額縁 | desconhecido | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Picture_frame_Wellcome_L0051764.jpg) |
 | sala:掛け時計 | Christoph Braun | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg) |
 | sala:照明 | JimboGimmeJoe | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Inverted_pendant_light.jpg) |
@@ -27,7 +27,6 @@ Fotos do Wikimedia Commons, todas com licença aberta.
 | cozinha:急須 | D-Kuru | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kyūsu-top_oblique_PNr°1030.jpg) |
 | cozinha:お椀 | NORTLAUKAU 26088 JP | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:JP_日本_Japan_沖繩_OKINAWA_那霸_Naha_魚屋海鮮_Izakaya_居酒屋食堂_Japanese_seafood_restaurant_shell_soup_bowl_February_2026_N13P_01.jpg) |
 | cozinha:塩 | Josuiván Sierra Barrera | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Salt_and_pepper_by_Sierra.jpg) |
-| cozinha:スポンジ | Max Braun | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:洗剤とスポンジと窓_2007_(2073600436).jpg) |
 | cozinha:ごみ箱 | Averageuntitleduser | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Trash_can_on_Young_Street,_Kitchener_2026.jpg) |
 | cozinha:調味料 | Mx. Granger | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Spice_jars_at_My_Sister's_Closet.jpg) |
 | cozinha:弁当箱 | Blue Lotus | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bento_at_Hanabishi,_Koyasan.jpg) |
@@ -35,7 +34,7 @@ Fotos do Wikimedia Commons, todas com licença aberta.
 | quarto:目覚まし時計 | Santeri Viinamäki | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Classic_alarm_clock_20180513.jpg) |
 | quarto:服 | Rico Shen | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2008_Taipei_In_Style_Outdoor_Fashion_Show_Clothes_Racks.jpg) |
 | quarto:靴下 | W.carter | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Björn_Borg_socks_2.jpg) |
-| quarto:鏡 | محمد بوعلام عصامي | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Moroccan_wall_mirror_simo.boualam_issamy.jpg) |
+| quarto:鏡 | পাপৰি বৰা | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:A_vintage,_hand-carved_wooden_wall_mirror_frame.jpg) |
 | quarto:上着 | Ingolfson | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Windbreaker_Jacket,_Hood_Outside.jpg) |
 | quarto:歯ブラシ | Jonas Bergsten | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Toothbrush_x3_20050716_002.jpg) |
 | quarto:シャンプー | Ranjima np | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Dove_shampoo_bottle_in_black_background.jpg) |
@@ -50,7 +49,7 @@ Fotos do Wikimedia Commons, todas com licença aberta.
 | estacao:時刻表 | Jonashtand | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:202506_Last_train_timetable_in_Kyoto-Kawaramachi_Station.jpg) |
 | estacao:路線図 | desconhecido | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Tokyo_subway_map_black.PNG) |
 | estacao:荷物 | Berthold Werner | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Suitcase_BW_2025-08-17_14-54-11.jpg) |
-| estacao:ベンチ | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Carved_wooden_bench_furniture_and_crafts_at_Heuan_Chan_heritage_house_in_Luang_Prabang_Laos.jpg) |
+| estacao:ベンチ | Michal Klajban | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Victoria_Centennial_Fountain,_Victoria,_British_Columbia,_Canada_13.jpg) |
 | estacao:駅員 | nesnad | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hibiya_line_station_staff_uniform_-_October_2014.jpg) |
 | estacao:アナウンス | GT1976 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2018-02-22_(303)_Train_station_sign_and_Loudspeaker_at_Bahnhof_Gedersdorf,_Austria.jpg) |
 | estacao:運賃 | 運動会プロテインパワー | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kikuma_station_-_fare_table_202301.jpg) |
@@ -62,12 +61,12 @@ Fotos do Wikimedia Commons, todas com licença aberta.
 | loja:レシート | Audrius Meskauskas (Audriusa) | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:ReceiptSwiss.jpg) |
 | loja:クレジットカード | Lotus Head from Johannesburg, Gauteng, South Africa | CC BY-SA 2.5 | [Commons](https://commons.wikimedia.org/wiki/File:Credit-cards.jpg) |
 | loja:小銭 | Ranjithsiji | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:One_Rupee_East_India_Company.JPG) |
-| loja:牛乳 | unknown | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:1969_-_Freemans_Milk_Carton_Ad_-_Dorney_Park_-_Allentown_PA.jpg) |
+| loja:牛乳 | Rlsheehan at English Wikipedia | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Several_Cartons.jpg) |
 | loja:食パン | FranHogan | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Fresh_made_bread_05.jpg) |
 | loja:卵 | Biswarup Ganguly | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Chicken_Egg_without_Eggshell_5859.jpg) |
 | loja:お菓子 | Tuxyso | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sweets-Jamin-Store-2024.jpg) |
 | loja:飲み物 | SMC at English Wikipedia | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Soft_drink_shelf.JPG) |
-| loja:値札 | Maksym Kozlenko | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2021-06-28_E-ink_price_tag_in_Sydney_supermarket.jpg) |
+| loja:値札 | Dietmar Rabich | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Winterswijk_(NL),_Wochenmarkt_--_2024_--_4329.jpg) |
 | loja:レジ袋 | Phrontis | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hemdchentuete.jpg) |
 | loja:店員 | photo taken by flickr user Young in Panama | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Cashier_at_her_register.jpg) |
 | escola:先生 | Harrison Keely | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg) |
@@ -90,7 +89,7 @@ Fotos do Wikimedia Commons, todas com licença aberta.
 | parque:滑り台 | Kritzolina | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Playground_in_Freiham_03.jpg) |
 | parque:犬 | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Human–canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg) |
 | parque:鳥 | Prosthetic Head | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ploceus_velatus_beak_open.jpg) |
-| parque:落ち葉 | Galib Tufan | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Fallen_leaves,_Vasco_da_Gama_Square,_Fort_Kochi,_Ernakulam,_Kerala,_India,_2026-09-07.jpg) |
+| parque:落ち葉 | Dietmar Rabich | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Dülmen,_St.-Viktor-Kirche_--_2015_--_9906.jpg) |
 | parque:石 | Oliver Rolfe | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Pebbles_(63814349).jpeg) |
 | parque:花壇 | El Grafo | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Festspielhaus_Bayreuth_2016.jpg) |
 | parque:自転車 | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Parked_bicycle_with_graffitied_building_facade_and_doors_in_Amsterdam.jpg) |
@@ -99,8 +98,8 @@ Fotos do Wikimedia Commons, todas com licença aberta.
 | parque:風鈴 | Sago350 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:萱野神社_風鈴アップ.jpg) |
 | restaurante:メニュー | Benoît Prieur | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Menu_du_jour_d'un_restaurant_asiatique_lyonnais_en_2017.jpg) |
 | restaurante:皿 | Daria YakovlevaMinor edits made by Subsidiary account | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Piece_of_chocolate_cake_on_a_white_plate_decorated_with_chocolate_sauce.jpg) |
-| restaurante:スプーン | Smirkybec | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:EP_teaspoon_handle.jpg) |
-| restaurante:フォーク | Jean-Baptiste Debret | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:A_Brazilian_family_in_Rio_de_Janeiro_by_Jean-Baptiste_Debret_1839.jpg) |
+| restaurante:スプーン | Smirkybec | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:EP_teaspoon.jpg) |
+| restaurante:フォーク | desconhecido | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Table_Fork_-_ABDAG001397.jpg) |
 | restaurante:グラス | Itu | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Wine_glass5275.jpg) |
 | restaurante:お会計 | psubhashish | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bill_in_a_local_restaurant,_Mysore,_Karnataka.jpg) |
 | restaurante:店員 | File:Hacker-Pschorr Oktoberfest Girl.jpg by Markburger83 Derivative work: Lauro Sirgado (talk · contribs) | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hacker-Pschorr_Oktoberfest_Girl_Remix.jpg) |
@@ -126,7 +125,7 @@ Fotos do Wikimedia Commons, todas com licença aberta.
 | escritorio:パソコン | HP_Envy_X2.jpg original photo: Beau Giles from Sydenham, Sydney, Australia derivative work: Jbarta / Nagualdesign | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:HP_Envy_X2_(edit).jpg) |
 | escritorio:コピー機 | Joseph Barillari at en.wikipedia. | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Xerox_photocopier_in_GlenOak_High_School_library_2004.jpg) |
 | escritorio:クリップ | Emilio J. Rodríguez Posada | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Clips_grandes_y_pequeños_2.jpg) |
-| escritorio:書類 | User:Mattes | CC BY 2.0 de | [Commons](https://commons.wikimedia.org/wiki/File:Paperwork_to_travel_to_the_Dominican_Republic_(onboard_an_aircraft).JPG) |
+| escritorio:書類 | perpetual.fostering | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Fostering_Paperwork_-_49533805007.jpg) |
 | escritorio:締め切り | Daniele Zanni | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Deadline_(82014365).jpeg) |
 | escritorio:電話 | Daderot | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:SECTERA_desk_set,_STE_compatible_secure_telephone_-_National_Cryptologic_Museum_-_DSC07938.JPG) |
 | escritorio:ファイル | Jacek | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Compare_SpineLess_ringless_binder_with_comparable_Ring_binder_dimensions.jpg) |
@@ -137,7 +136,7 @@ Fotos do Wikimedia Commons, todas com licença aberta.
 | escritorio:印鑑 | Culture Japon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hanko,_japanese_seal.jpg) |
 | escritorio:売り上げ | Steveremax | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Chart_-_Sales_by_Quarter.png) |
 | cidade:信号 | Reddalo | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Traffic_lights_in_Turin_2021.jpg) |
-| cidade:横断歩道 | Shuets Udono | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Japanese_car_accident.jpg) |
+| cidade:横断歩道 | Stephen Craven | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Zebra_crossing_on_Freeman_Street_-_geograph.org.uk_-_8147284.jpg) |
 | cidade:ポスト | CEphoto, Uwe Aranas | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_Mailbox-01.jpg) |
 | cidade:バス停 | Лапоть | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Stomatology_bus_stop,_Vorgashor.jpg) |
 | cidade:タクシー | Mr.ちゅらさん | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Toyota_Japan_Taxi_of_National_Taxi.jpg) |
