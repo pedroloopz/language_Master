@@ -1,0 +1,389 @@
+# DADOS DE VOCABULÁRIO DO PEDRO — referência para o app LANGUAGE MASTER 2.0
+
+
+> Significados em inglês, como vêm na lista Tanos. No app, mostre sempre em **português**.
+
+## Anexo A — Japonês N3: ❌ "não sei" (231 palavras) — prioridade de estudo
+- 騒ぎ（さわぎ） — uproar, disturbance
+- 参考（さんこう） — reference, consultation
+- 賛成（さんせい） — approval, agreement
+- 酸性（さんせい） — acidity
+- 酸素（さんそ） — oxygen
+- 直に（じかに） — immediately, readily, directly
+- 時刻（じこく） — time, hour
+- 事情（じじょう） — circumstances, situation, reasons
+- 湿気（しっけ） — moisture, humidity, dampness
+- じっと — patiently, quietly
+- 支店（してん） — branch store (office)
+- 支配（しはい） — rule, control, direction
+- 週（しゅう） — week
+- 収穫（しゅうかく） — harvest, crop, ingathering
+- 宿泊（しゅくはく） — lodging
+- 需要（じゅよう） — demand
+- 障害（しょうがい） — obstacle, impediment
+- 上等（じょうとう） — first class, very good
+- 衝突（しょうとつ） — collision, conflict
+- 食卓（しょくたく） — dining table
+- 書物（しょもつ） — books
+- 女優（じょゆう） — actress
+- 真剣（しんけん） — seriousness, earnestness
+- 信仰（しんこう） — (religious) faith, belief
+- 診察（しんさつ） — medical examination (of a patient)
+- 頭痛（ずつう） — headache
+- 墨（すみ） — ink
+- 澄む（すむ） — to clear (e.g., weather), to become transparent
+- 清む（すむ） — to clear (e.g., weather), to become transparent
+- 所為（せい） — cause, reason, fault
+- 請求（せいきゅう） — claim, demand, request
+- 咳（せき） — cough
+- 石炭（せきたん） — coal
+- 石油（せきゆ） — oil, petroleum, kerosene
+- セット — set
+- 合図（あいず） — sign, signal
+- 握手（あくしゅ） — handshake
+- 揚げる（あげる） — to lift, to fry
+- 慌てる（あわてる） — to become confused、to panic
+- 従兄弟（いとこ） — cousin (male)
+- うがい — gargling
+- 映す（うつす） — to project, to reflect, to cast (shadow)
+- 衛星（えいせい） — satellite
+- 覆う（おおう） — to cover, to hide, to conceal
+- 収める（おさめる） — to store to pay, to supply
+- 納める（おさめる） — to store to pay, to supply
+- 劣る（おとる） — to fall behind, to be inferior to
+- 帯（おび） — band, sash
+- 卸す（おろす） — to sell wholesale, grated (vegetables)
+- カード — card, curd
+- 開始（かいし） — start, commencement, beginning
+- 解釈（かいしゃく） — explanation, interpretation
+- 飼う（かう） — to keep; to own (a pet); to raise; to feed
+- 替える（かえる） — to exchange, to interchange, to substitute
+- 罹る（かかる） — to suffer from
+- 拡大（かくだい） — magnification, enlargement
+- 籠（かご） — basket, cage
+- 囲む（かこむ） — to surround, to encircle
+- 貸し（かし） — loan, lending
+- 過程（かてい） — process
+- 可能（かのう） — possible, practicable, feasible
+- 歓迎（かんげい） — welcome, reception
+- 感じ（かんじ） — feeling, sense, impression
+- 勘定（かんじょう） — calculation, counting, consideration
+- 機嫌（きげん） — humor, temper, mood
+- きちんと — precisely, accurately
+- 疑問（ぎもん） — question, problem, doubt
+- 競技（きょうぎ） — game, match, contest
+- 緊張（きんちょう） — tension, mental strain, nervousness
+- 金融（きんゆう） — finance, money and banking
+- 管（くだ） — pipe, tube
+- ぐっすり — sound asleep, fast asleep
+- 区別（くべつ） — distinction, differentiation, classification
+- 軍隊（ぐんたい） — army, troops
+- 敬意（けいい） — respect, honor
+- 掲示（けいじ） — notice, bulletin
+- 経由（けいゆ） — go by the way, via
+- けち — stinginess, miser
+- 血液（けつえき） — blood
+- 検討（けんとう） — consideration, examination, investigation
+- 航空（こうくう） — aviation, flying
+- 合計（ごうけい） — sum total, total amount
+- 校舎（こうしゃ） — school building
+- 高速（こうそく） — high speed, high gear
+- 強盗（ごうとう） — robbery, burglary
+- 候補（こうほ） — candidacy
+- 克服（こくふく） — conquest, overcome
+- 穀物（こくもつ） — grain, cereal, corn
+- 胡椒（こしょう） — pepper
+- 小包（こづつみ） — parcel, package
+- 諺（ことわざ） — proverb, saying
+- 粉（こな） — flour, powder
+- 塵（ごみ） — garbage, litter
+- 最高（さいこう） — highest, supreme, the most
+- 最低（さいてい） — least, lowest, worst
+- 裂く（さく） — to tear, to split
+- 作物（さくもつ） — produce (e.g., agricultural), crops
+- 支える（ささえる） — support, hold, sustain
+- 刺す（さす） — to sting, to bite (e.g., bug), to prick, to stab
+- 注す（さす） — to pour (drink), to serve (drinks)
+- 診る（みる） — to examine (a patient)
+- 胸（むね） — breast, chest
+- 尤も（もっとも） — quite right, plausible, natural
+- 物音（ものおと） — sounds
+- 唯一（ゆいいつ） — only, sole, unique
+- 友好（ゆうこう） — friendship
+- 有効（ゆうこう） — valid, effectual
+- 陽気（ようき） — season, weather, cheerfulness
+- 予期（よき） — expectation, forecast
+- 因る（よる） — to come from
+- 老人（ろうじん） — the aged, old person
+- 論じる（ろんじる） — to argue, to discuss
+- 湧く（わく） — to boil, to grow hot
+- 湾（わん） — bay, gulf, inlet
+- 椀（わん） — bowl
+- 粋（いき） — chic, style, purity
+- 傷める（いためる） — to damage, to impair, to spoil
+- 炒める（いためる） — to stir-fry
+- 異動（いどう） — a change, transfer
+- 産む（うむ） — to give birth (v.t.), to deliver, to produce
+- 織る（おる） — to weave
+- 駆ける（かける） — to run
+- 賭ける（かける） — to bet, to risk, to gamble
+- 刊行（かんこう） — publication, issue
+- 器官（きかん） — organ (of body, instrument)
+- 起源（きげん） — origin, beginning, rise
+- 丘陵（きゅうりょう） — hill
+- 享受（きょうじゅ） — enjoyment, being given
+- 菌（きん） — germ, bacterium
+- 経緯（けいい） — sequence of events, course
+- 契機（けいき） — opportunity, chance
+- 決行（けっこう） — doing (with resolve), carrying out (e.g., a plan)
+- 荒廃（こうはい） — ruin
+- 興奮（こうふん） — excitement, stimulation
+- 採集（さいしゅう） — collecting, gathering
+- 設備（せつび） — equipment, device, facilities
+- 節約（せつやく） — economizing, saving
+- 宣伝（せんでん） — advertisement, publicity
+- 騒音（そうおん） — noise
+- 具える（そなえる） — to be furnished with
+- 粗末（そまつ） — humble, miserable, crude
+- 揃う（そろう） — to become complete, to be equal
+- 体重（たいじゅう） — (body) weight
+- 逮捕（たいほ） — arrest, apprehension, capture
+- 題名（だいめい） — title
+- 倒す（たおす） — to throw down, to beat
+- 焚く（たく） — to burn, to kindle, to build a fire
+- 足袋（たび） — Japanese socks (with split toe)
+- 騙す（だます） — to trick, to cheat, to deceive
+- 試し（ためし） — trial, test
+- 誕生（たんじょう） — birth
+- ダンス — dance
+- 近頃（ちかごろ） — lately, recently, nowadays
+- 長期（ちょうき） — long time period
+- 通訳（つうやく） — interpretation; interpreter
+- 梅雨（つゆ） — rainy season
+- 抵抗（ていこう） — resistance, opposition
+- 手間（てま） — time, labor
+- 道徳（どうとく） — morals
+- 東洋（とうよう） — Orient
+- 童謡（どうよう） — children's song, nursery rhyme
+- 通す（とおす） — to let pass, to overlook, to continue
+- 殴る（なぐる） — to strike; to hit; to punch
+- 怠ける（なまける） — to be idle, to neglect
+- 馴れる（なれる） — to become domesticated, to become tame
+- 握る（にぎる） — to grasp, to seize, to mold sushi
+- にっこり — smile sweetly, smile, grin
+- 望み（のぞみ） — wish, desire, (a) hope
+- 昇る（のぼる） — to arise, to ascend, to go up
+- 配達（はいたつ） — delivery, distribution
+- 生える（はえる） — to grow, to spring up; to cut (teeth)
+- 馬鹿（ばか） — fool, idiot
+- 掃く（はく） — to sweep, to brush, to gather up
+- 始まり（はじまり） — origin, beginning
+- 旗（はた） — flag
+- ばったり — (to meet) by chance
+- 放す（はなす） — to separate, to set free
+- 羽（はね） — wing
+- 反抗（はんこう） — opposition, resistance
+- 被害（ひがい） — damage
+- 袋（ふくろ） — bag, sack
+- 婦人（ふじん） — woman (same as 女性 (じょせい)、女の人 (おんなのひと))
+- 不通（ふつう） — blockade, interruption, stoppage
+- 物理（ぶつり） — physics
+- 殖やす（ふやす） — to increase, to add to
+- 塀（へい） — wall, fence
+- 平均（へいきん） — equilibrium, balance, average
+- 棒（ぼう） — pole, rod, stick
+- 豊富（ほうふ） — abundance, plenty
+- 保存（ほぞん） — preservation, conservation
+- 歩道（ほどう） — walkway
+- 頬（ほほ） — cheek (of face)
+- 堀（ほり） — moat, canal
+- 濠（ほり） — moat
+- 本人（ほんにん） — the person himself
+- 蒔く（まく） — to sow (seeds)
+- 真似（まね） — mimicry, imitation, behavior
+- 柵（さく） — fence, paling
+- 裂ける（さける） — to split, to tear, to burst
+- 裁く（さばく） — to judge
+- 磁気（じき） — magnetism
+- 磁器（じき） — porcelain, china
+- 辞退（じたい） — refusal
+- 衆（しゅう） — masses, people
+- 水洗（すいせん） — flushing
+- 精算（せいさん） — exact calculation, adjustment
+- 声明（せいめい） — declaration, statement, proclamation
+- 僧（そう） — monk, priest
+- 操縦（そうじゅう） — management, control, manipulation
+- 接ぐ（つぐ） — to join; to piece together; to set (bones); to graft (trees)
+- 棟（とう） — ridge (of roof
+- 動揺（どうよう） — disturbance, flutter shock
+- 説く（とく） — to explain, to advocate
+- 綴じる（とじる） — to bind, to file
+- 臨む（のぞむ） — to look out on, to face, to attend (function)
+- 肺（はい） — lung
+- ～敗（はい） — counter for loss, defeat
+- 図る（はかる） — to plot, to attempt, to devise, to design, to refer A to B
+- 班（はん） — group, party, section (mil)
+- 碑（ひ） — stone monument bearing an inscription
+- 非行（ひこう） — delinquency, misconduct
+- 票（ひょう） — label, ballot, sign
+- 深める（ふかめる） — to deepen, to heighten, to intensify
+- 補償（ほしょう） — compensation, reparation
+- 膜（まく） — membrane, film
+- 股（また） — thigh, crotch
+- 捲る（めくる） — to turn over, to turn pages of a book
+- 野党（やとう） — opposition party
+- 優（ゆう） — superiority, high grade
+- 有機（ゆうき） — organic
+- 弱める（よわめる） — to weaken
+
+## Anexo B — Japonês N3: 🟡 "vago" (140 palavras) — reconhece, mas não lembra
+- 作法（さほう） — manners, etiquette, propriety
+- 支給（しきゅう） — payment, allowance
+- 資本（しほん） — funds, capital
+- 占める（しめる） — to take up; to account for
+- 霜（しも） — frost
+- 宗教（しゅうきょう） — religion
+- 順調（じゅんちょう） — doing well
+- 順番（じゅんばん） — turn (in line), order of things
+- 生じる（しょうじる） — to occur, to arise, to be generated
+- 知合い（しりあい） — acquaintance
+- 身体（しんたい） — the body
+- すなわち — that is, namely, e.g.
+- 積極的（せっきょくてき） — positive, active, proactive
+- 明かり（あかり） — lamplight, light (in general)
+- 与える（あたえる） — to give
+- 粗（あら） — defect, flaw, fault
+- 争う（あらそう） — to dispute, to argue, to fight
+- 或（ある） — a certain..., some...
+- 案（あん） — plan, scheme, proposal
+- 胃（い） — stomach
+- 維持（いじ） — maintenance, preservation
+- 泉（いずみ） — spring, fountain
+- 訴える（うったえる） — to complain, to appeal, to sue (a person)
+- 有無（うむ） — yes or no, presence or absence
+- 羨ましい（うらやましい） — envious, enviable
+- 大家（おおや） — landlord
+- 丘（おか） — hill, height
+- 沖（おき） — open sea
+- お目に掛かる（おめにかかる） — meet ~, see ~
+- 解決（かいけつ） — settlement, solution, resolution
+- 掻く（かく） — to scratch
+- 学問（がくもん） — scholarship, study, learning
+- 家事（かじ） — household matters; housework (same as 家の仕事 (いえのしごと))
+- 殻（から） — shell, husk, hull
+- 可愛らしい（かわいらしい） — lovely, sweet
+- 渇く（かわく） — to be thirsty
+- 議員（ぎいん） — member of the Diet, congress, or parliament
+- 機械（きかい） — machine, machinery
+- 器械（きかい） — instrument
+- きつい — tight, close, intense
+- 気味（きみ） — -like, -looking, -looked
+- 吸収（きゅうしゅう） — absorption, suction
+- 強調（きょうちょう） — emphasis, stress, stressed point
+- 協力（きょうりょく） — cooperation, collaboration
+- 霧（きり） — fog, mist
+- 切れる（きれる） — to cut well, to be sharp; to break (off)
+- 金属（きんぞく） — metal
+- 偶然（ぐうぜん） — (by) chance, unexpectedly
+- 暮らす（くらす） — to live, to get along
+- グランド — gland, grand, (electrical) ground
+- 現象（げんしょう） — phenomenon
+- 建設（けんせつ） — construction, foundation
+- 憲法（けんぽう） — constitution
+- 交換（こうかん） — exchange, swap
+- 貢献（こうけん） — contribution, services
+- 後輩（こうはい） — junior members of a group
+- 公平（こうへい） — fairness, impartial, justice
+- 極（ごく） — quite, very
+- 黒板（こくばん） — blackboard
+- 差（さ） — difference, variation
+- 裁判（さいばん） — trial, judgment
+- 境（さかい） — border, boundary, mental state
+- 盛り（さかり） — helping, serving
+- 万一（まんいち） — by some chance, if by any chance
+- 土産（みやげ） — souvenir
+- 寧ろ（むしろ） — rather, better, instead
+- 夢中（むちゅう） — crush, crazy, be hooked on
+- 芽（め） — sprout
+- 毛布（もうふ） — blanket
+- 素（もと） — prime
+- 模様（もよう） — pattern, figure, design
+- 宿（やど） — inn, lodging
+- 雇う（やとう） — to employ, to hire
+- 要するに（ようするに） — in a word, after all, in short …
+- 余裕（よゆう） — excess; surplus
+- 離婚（りこん） — divorce
+- 率（りつ） — rate, ratio, percentage
+- 論争（ろんそう） — controversy, dispute
+- 脇（わき） — side
+- 医院（いいん） — doctor's office (surgery), clinic
+- 歓声（かんせい） — cheer, shout of joy
+- 季刊（きかん） — quarterly (e.g., magazine)
+- 形態（けいたい） — form, shape, figure
+- 血管（けっかん） — blood vessel
+- 降伏（こうふく） — capitulation, surrender, submission
+- 相続（そうぞく） — succession, inheritance
+- 装置（そうち） — equipment, installation, apparatus
+- 袖（そで） — sleeve
+- そのうち — before long, eventually, sooner or later
+- 蕎麦（そば） — soba (buckwheat noodles)
+- それと — and
+- 揃える（そろえる） — to put things in order, to arrange
+- 対（たい） — pair, couple, set
+- 対照（たいしょう） — contrast, antithesis, comparison
+- 只（ただ） — free of charge, mere, only
+- 谷（たに） — valley
+- 便り（たより） — news, correspondence, letter
+- 団体（だんたい） — organization, association
+- 中古（ちゅうこ） — used, second-hand
+- ちょうだい — -- colloquial form of ください; typically used by children or women --
+- 遂に（ついに） — finally, at last
+- 掴む（つかむ） — to seize, to catch, to grasp
+- デート — date (in the sense of 'social engagement' only)
+- 出来事（できごと） — incident happening, event
+- 同時（どうじ） — simultaneous(ly), same time
+- 通り過ぎる（とおりすぎる） — to pass, to pass through
+- ところが — however, while, even if
+- 登山（とざん） — mountain-climbing
+- 図書（としょ） — books
+- ドライブ — drive, driving
+- 半ば（なかば） — middle, halfway
+- 濡らす（ぬらす） — to wet, to soak
+- 軒（のき） — eaves
+- 覗く（のぞく） — to peek in, to look in
+- 俳優（はいゆう） — actor, actress, performer
+- 墓（はか） — grave, tomb
+- 肌（はだ） — skin
+- 畑（はたけ） — field, patch
+- 離す（はなす） — to part, to separate
+- 範囲（はんい） — extent, scope, range
+- 灯（ひ） — light
+- 平等（びょうどう） — equality, impartiality, evenness
+- 含む（ふくむ） — to contain, to include
+- 物質（ぶっしつ） — material, substance
+- 包装（ほうそう） — packing, wrapping
+- 訪問（ほうもん） — call, visit
+- 撒く（まく） — to scatter, to sprinkle, to sow
+- まぶしい — dazzling, radiant
+- 酸化（さんか） — oxidation
+- 指揮（しき） — command, direction
+- 振興（しんこう） — promotion, encouragement
+- 申告（しんこく） — report, statement
+- 精巧（せいこう） — elaborate, delicate, exquisite
+- 膳（ぜん） — (small) table, tray, meal
+- 退学（たいがく） — dropping out of school
+- 摘む（つむ） — to pluck, to pick, to trim
+- 露（つゆ） — dew
+- 諮る（はかる） — to consult with, to confer
+- 生やす（はやす） — to grow, to cultivate, to wear beard
+- 世（よ） — world, society, generation
+
+## Anexo C — Japonês N3: ✅ palavras que ele já sabe (1.707)
+Use para montar frases i+1 e calcular cobertura. N5 (~710) e N4 (~650) também contam como sabidas (listas padrão do Tanos).
+
+様々、冷ます、覚ます、冷める、覚める、左右、皿、更に、去る、猿、参加、氏、詩、幸せ、ジーンズ、ジェット機、四角、しかも、四季、直、時期、至急、しきりに、刺激、資源、事件、自殺、事実、支出、詩人、自身、沈む、自然、思想、舌、次第、従う、したがって、親しい、質、失業、実験、実現、実行、実際、実施、湿度、実に、実は、失望、実力、指導、自動、児童、品、芝居、しばしば、芝生、支払、支払う、死亡、姉妹、しまった (かん)、自慢、地味、示す、湿る、借金、しゃべる、州、銃、周囲、重視、就職、ジュース、修正、重体、渋滞、重大、住宅、集団、集中、収入、住民、重要、修理、主義、手術、首相、手段、主張、出場、出身、出版、首都、主婦、主要、種類、順、瞬間、使用、小、章、賞、奨学金、乗客、上京、状況、条件、正午、正直、常識、少女、少々、症状、状態、上達、冗談、商人、承認、少年、商売、消費、商品、賞品、消防、情報、証明、省略、女王、職、職業、食品、植物、食物、食欲、食料、食糧、書斎、女子、助手、徐々に、署名、処理、書類、知らせ、尻、印、城、進学、神経、信号、人工、深刻、人種、信じる、人生、親戚、新鮮、心臓、身長、慎重、審判、人物、進歩、親友、信用、信頼、心理、人類、巣、酢、図、水準、推薦、スイッチ、睡眠、数、数字、スープ、末、姿、スキー、救う、すくなくとも、優れる、スケート、スケジュール、少しも、過ごす、筋、進める、勧める、スター、スタイル、スタンド、ずっと、すっぱい、すてき、既に、スピーチ、全て、済ませる、すみません (かん)、刷る、為る、鋭い、すれ違う、ずれる、正、生、性、姓、税、性格、正確、世紀、税金、清潔、制限、成功、正式、性質、精神、成人、精々、成績、製造、贅沢、成長、生長、制度、青年、生年月日、製品、政府、生物、生命、整理、責任、世間、説、設計、絶対、愛、相変わらず、愛情、アイスクリーム、愛する、相手、あいにく、遭う、アウト、空き、明らか、諦める、飽きる、悪魔、明ける、挙げる、預かる、預ける、汗、温かい、暖まる、温まる、暖める、温める、辺り、当たり前、当たる、あちこち、扱う、集まり、当てる、跡、穴、油、脂、誤り、嵐、新た、あらゆる、表す、現す、著す、現れ、現れる、ありがとう、在る; 有る、あるいは、アルバム、泡、合わせる、哀れ、案外、暗記、安定、あんなに、あんまり、委員、意外、行き、息、勢い、生き物、いけない、医師、意思、意志、意識、異常、意地悪、いずれ、以前、板、偉大、抱く、いたずら、いただきます、痛み、至る、位置、一時、一度に、市場、いつか、一家、一種、一瞬、一生、一層、一体、一致、いつでも、いつのまにか、一般、一方、いつまでも、移動、従姉妹、稲、居眠り、命、違反、衣服、居間、今に、今にも、イメージ、否、以来、依頼、いらいら、いらっしゃい、医療、岩、祝い、祝う、言わば、いわゆる、インク、印刷、印象、引退、インタビュー、引用、ウイスキー、受け取る、動かす、兎、牛、失う、疑う、宇宙、討つ、撃つ、うっかり、写る、映る、うなる、奪う、馬、生まれ、梅、埋める、裏切る、売れる、噂、運、柄、永遠、永久、影響、営業、栄養、笑顔、描く、餌、エネルギー、得る、円、延期、演技、援助、エンジン、演説、演奏、老い、追い付く、王、追う、応援、王様、王子、応じる、横断、終える、大いに、奥、贈る、起こる、押える、幼い、治める、お辞儀、お洒落、お喋り、汚染、恐らく、恐れる、恐ろしい、教わる、お互い、穏やか、男の人、大人しい、鬼、お昼、オフィス、溺れる、お前、おめでとう、思い付く、思い出、主に、思わず、泳ぎ、およそ、及ぼす、下す、降ろす、恩、温暖、温度、可、蚊、課、カー、貝、害、会員、絵画、海外、会計、会合、外交、外出、改善、快適、回復、帰す、代える、換える、反る、香り、画家、抱える、価格、化学、輝く、係、限る、嗅ぐ、家具、学、額、覚悟、確実、学者、学習、隠す、確認、隠れる、影、陰、欠ける、加減、過去、火災、重なる、重ねる、飾り、菓子、賢い、歌手、稼ぐ、数える、型、肩、堅い、硬い、方々、片付く、刀、語る、勝ち、価値、がっかり、活気、楽器、学期、活動、活躍、活用、仮定、課程、悲しむ、必ずしも、かなり、金、鐘、株、被る、我慢、神、雷、髪の毛、科目、かもしれない、かゆい、歌謡、刈る、河、皮、革、可愛そう、乾かす、代る、缶、勘、考え、感覚、間隔、観客、環境、観光、観察、感謝、患者、感情、感じる、感心、関心、関する、完成、完全、乾燥、感想、感動、監督、管理、完了、関連、記憶、気温、議会、期間、機関、企業、効く、期限、気候、岸、生地、記事、技師、記者、傷、期待、気体、帰宅、貴重、議長、気付く、気に入る、記入、記念、機能、気の毒、寄付、希望、基本、決まり、奇妙、義務、逆、キャプテン、キャンプ、旧、級、球、休暇、休憩、急激、救助、急速、休息、急に、給料、器用、教科書、行儀、供給、教授、共通、共同、恐怖、強力、許可、局、巨大、嫌う、切れ、記録、議論、銀、禁煙、金額、金庫、禁止、金銭、近代、筋肉、句、食う、臭い、鎖、腐る、癖、具体、下り、苦痛、組、組合、組む、汲む、酌む、悔しい、位、暮らし、クラシック、グラス、クリーム、繰り返す、クリスマス、狂う、グループ、苦しい、苦しむ、暮れ、苦労、加える、咥える、詳しい、加わる、訓、軍、郡、訓練、計、経営、景気、傾向、警告、計算、刑事、芸術、契約、ケース、ゲーム、劇、劇場、化粧、結果、欠陥、結局、決心、欠席、決定、欠点、結論、煙、蹴る、券、県、見解、限界、現金、言語、健康、検査、現在、現実、現状、現代、建築、見当、現場、権利、碁、恋、濃い、恋人、幸運、講演、効果、硬貨、高価、豪華、合格、光景、攻撃、広告、交際、後者、公正、構成、行動、幸福、考慮、越える、超える、コーチ、コード、氷、凍る、ゴール、誤解、語学、呼吸、故郷、国語、国籍、国民、腰、個人、越す、超す、国家、国会、国境、骨折、琴、異なる、断る、好み、好む、こぼす、こぼれる、小麦、ごめんなさい、小屋、これら、殺す、転ぶ、今回、今後、混雑、こんなに、困難、こんにちは、婚約、混乱、サービス、際、財産、最終、最中、才能、材料、幸い、サイン、逆らう、作業、昨、作品、桜、酒、叫ぶ、避ける、刺さる、指す、挿す、射す、座席、誘う、札、作家、作曲、ざっと、さっぱり、さて、砂漠、差別、ママ、豆、守る、迷う、丸、まるで、満足、身、実、見送り、味方、見事、ミス、満ちる、密、認める、見舞い、妙、未来、魅力、ミルク、無、向かい、迎え、向く、剥く、向ける、無視、蒸し暑い、虫歯、蒸す、結ぶ、無駄、無料、明確、名刺、名詞、命じる、名人、命令、迷惑、目上、飯、滅多に、メモ、面、綿、免許、面接、面倒、メンバー、申し込む、申し訳、燃える、目的、目標、文字、もしかすると、もしも、持ち上げる、用いる、もったいない、元、基、戻す、基づく、求める、者、物語、物事、燃やす、文句、やがて、役、約、訳す、役割、家賃、厄介、屋根、破る、破れる、辞める、やや、勇気、優秀、優勝、友情、友人、有能、郵便、ユーモア、有利、床、愉快、譲る、豊か、茹でる、許す、夜明け、酔う、容易、容器、要求、用心、様子、要素、要点、曜日、ヨーロッパ、横切る、汚す、予算、止す、寄せる、予測、ヨット、夜中、世の中、余分、予報、予防、読み、嫁、より、喜び、よろしく (かん)、来、ライター、楽、ラケット、利益、理解、陸、利口、理想、留学、流行、量、寮、両替、料金、例、礼、例外、礼儀、冷静、列、列車、レベル、連想、連続、労働、ロケット、論文、輪、ワイン、わがまま、別れ、分かれる、分ける、わざと、僅か、話題、笑い、割る、悪口、我々、碗、悪、当り、アップ、宛てる、アンケート、異、意、怒り、意地、依然、一帯、衣料、渦、埋まる、縁、尾、負う、遅れ、教え、驚き、欠く、核、格、学歴、課題、片付け、加味、借り、狩り、～観、癌、慣行、官僚、機構、築く、規制、協議、協調、切り、近視、苦、群、刑、計器、携帯、件、減少、公演、後悔、航海、拘束、語句、個々、故人、小銭、ことによると、コンテスト、作、策、絶滅、攻める、責める、善、全、全員、専攻、全国、洗剤、先日、前者、選手、全身、前進、センター、全体、選択、象、増加、操作、想像、相当、速度、底、そこで、組織、そして、注ぐ、育つ、そっくり、そっと、備える、そのうえ、そのまま、ソファー、それぞれ、それでも、それとも、損、損害、尊敬、存在、尊重、田、他、大、題、体育、体温、大会、大気、代金、退屈、滞在、大使、大した、対象、大臣、対する、大戦、態度、大統領、大半、代表、大部分、タイプライター、ダイヤ、太陽、平ら、代理、大陸、タオル、だが、互い、高める、宝、宅、炊く、だけど、たしか、確かめる、多少、助かる、助ける、ただ、唯、戦い、戦う、叩く、直ちに、畳む、立ち上がる、立場、建つ、経つ、達する、だって、たっぷり、たとえ、他人、種、束、度、旅、たびたび、玉、弾、偶、偶々、たまらない、溜まる、黙る、試す、溜める、頼る、段、単位、単語、男子、単純、担当、単なる、単に、地、地位、地域、チーズ、チーム、知恵、地下、違い、違いない、地球、地区、遅刻、知事、知識、父親、知能、地平線、地方、茶、チャンス、ちゃんと、注、中央、中学、中止、駐車、昼食、中心、注目、注文、調査、調子、頂上、貯金、直接、著者、散らす、散る、通過、通貨、通学、通勤、通行、通じる、通信、捕まる、疲れ、付き合い、付合う、次々、付く、就く、突く、次ぐ、付ける、着ける、伝わる、土、続き、包み、勤め、務め、繋がる、繋ぐ、繋げる、常に、翼、つまり、罪、積む、詰める、積もる、釣、連れ、出、出会い、出合い、出会う、提案、定期、提出、停電、程度、停留所、敵、適する、適切、適度、適用、できれば、手品、ですから、鉄、哲学、手伝い、徹底、鉄道、徹夜、デモ、典型、天候、電子、テント、伝統、天然、問い、党、塔、答案、同一、銅貨、当時、動詞、どうしても、どうぞよろしく、到着、投票、同様、同僚、道路、都会、溶く、解く、退く、毒、得意、読書、独身、特徴、特長、独特、独立、溶ける、解ける、どこか、ところで、都市、年月、年寄、閉じる、途端、土地、突然、トップ、届く、とにかく、飛ばす、飛び出す、留める、泊める、友、共に、虎、トラック、ドラマ、トランプ、取り上げる、努力、トレーニング、ドレス、取れる、泥、トン、とんでもない、どんなに、トンネル、名、内容、なお、仲、流す、仲間、中身、中味、眺め、眺める、流れ、流れる、亡くす、無し、なぜなら、謎、納得、何か、なにも、鍋、波、涙、悩む、鳴らす、生る、縄、何で、何でも、何とか、似合う、煮える、苦手、日常、日光、日中、日本、入場、煮る、人気、人間、抜く、抜ける、布、根、値、願い、願う、鼠、熱帯、熱中、年間、年中、年代、年齢、野、能、農家、農業、農民、能力、ノー、残す、残り、乗せる、載せる、除く、望む、ノック、伸ばす、延ばす、伸びる、延びる、述べる、上る、載る、のんびり、場、はあ (かん)、パーセント、灰、バイオリン、ハイキング、パイプ、パイロット、博士、計る、量る、測る、吐く、拍手、莫大、爆発、博物館、激しい、はさみ、破産、端、パス、外す、パスポート、外れる、裸、働き、バッグ、発見、発行、発車、発射、罰する、発達、発展、発表、発明、派手、話し合う、離れる、放れる、羽根、幅、母親、省く、場面、流行る、腹、原、バランス、針、犯罪、ハンサム、反省、判断、犯人、販売、ビール、比較、ピクニック、悲劇、飛行、膝、非常、美人、日付、引越し、必死、ぴったり、引っ張る、否定、ビデオ、一言、人込み、等しい、独り、一人一人、批判、批評、秘密、微妙、紐、冷やす、費用、秒、評価、表現、表情、評判、表面、広がる、広げる、広める、瓶、便、ピン、不、分、不安、風景、夫婦、笛、不可、深まる、武器、拭く、服装、含める、不幸、節、無事、不思議、不自由、夫人、不正、防ぐ、不足、舞台、双子、再び、普段、物価、ぶつかる、ぶつける、筆、ふと、部分、不平、不満、増やす、プラス、プラスチック、プラン、不利、振る、震える、ブレーキ、触れる、プロ、文、雰囲気、分析、文明、分野、平和、別に、減らす、減る、ベルト、変化、ペンキ、変更、ベンチ、弁当、法、冒険、方向、報告、宝石、方法、吠える、ボーイ、ボート、ホーム、ボール、誇り、埃、保証、仏、骨、炎、ほぼ、微笑む、本物、ぼんやり、まあ、マーケット、マイク、迷子、マイナス、任せる、巻く、幕、負け、孫、まさか、まさに、混ざる、交ざる、混じる、交じる、増す、貧しい、マスター、ますます、混ぜる、交ぜる、街、間違い、松、真っ赤、全く、祭、まとまる、まとめる、学ぶ、招く、死、資格、視覚、自己、字体、視点、脂肪、志望、住、修飾、私用、仕様、情、生涯、上司、正体、照明、女史、助詞、ショック、進行、新興、真理、ストレス、擦る、正規、成年、姓名、生理、禅、選挙、先行、選考、相、沿う、添う、像、捜査、創造、隊、タイトル、ダウン、高まる、断つ、盾、例え、チャイム、挑戦、治療、継ぐ、強まる、強める、データ、デザイン、デザート、転校、伝言、と、問う、倒産、同士、同志、当然、供、並、慣らす、馴らす、難、年鑑、脳、映える、判、版、広まる、福、振り、経る、保護、保障、ほっと、前もって、マスコミ、マッサージ、見掛ける、メッセージ、良い、予想、弱まる、ラベル、ルール、枠、表示
+
+## Anexo D — Japonês N2 (lista Tanos, 1790 palavras ainda não catalogadas) — para o Catálogo ⚡
+Formato: palavra（leitura） primeiro significado em inglês. Separador: ` | `.
+
+〜 (まる) ごと whole ~ | (かさを～) さす to open | 〜(日本) 式（～(にほん) しき） custom | ～位（～い） ~th place | ～いち (にほんいち) No. 1 ~ (in) | ～園（～えん） ~ garden (especially man made) | ～おしまい (おわり) end up ~ | ～下（～か） under ~ | ～化（～か） action of making something | ～科（～か） family | ～歌（～か） song of ~ | ～画（～が） picture | ～外（～がい） out of ~ | ～難い（～がたい） hard (difficult) to do ~ | ～がち tend to do ~ | ～刊（～かん） ~ issued (magazine | ～間（～かん） between | ～巻（～かん） volume | ～館（～かん） ~ hall | ～感（～かん） feeling | ～期（～き） ~age | ～器（～き） device | ～機（～き） machine | ～気味（～ぎみ） slightly ~ | ～教（～きょう） religion | ～行（～ぎょう） line | ～業（～ぎょう） type of business | ～きる nevertheless | ～切れ（～きれ） out of ~ | ～口（～くち） ~ opening | ～形（～けい） shape of ~ | ～系（～けい） ~ system | ～圏（～けん） bloc | ～校（～こう） counter for school | ～港（～こう） ~ port | ～号（～ごう） counter for magazine | ～国（～こく） nation of ~ | ～毎（～ごと） every ~ | ～山（～さん） the name of mountain | ～産（～さん） made in ~ | ～史（～し） history of ~ | ～紙（～し） newspaper | ～寺（～じ） the name of temple | ～時間目（～じかんめ） ~th hour | ～室（～しつ） counter for room | ～車（～しゃ） ~ car | ～者（～しゃ） person | ～社（～しゃ） counter for company | ～手（～しゅ） ~ player | ～酒（～しゅ） kind of alcohol | ～集（～しゅう） collection of ~ | ～所（～しょ） place | ～女（～じょ） count for sisters | ～省（～しょう） kind of ministry | ～商（～しょう） merchant | ～勝（～しょう） count for victory | ～条（～じょう） counter for article | ～場（～じょう） kind of field | ～畳（～じょう） count for tatami | ～色（～しょく） kind of color | ～過ぎる（～すぎる） too much ~ | ～済（～ずみ） finished | ～席（～せき） counter for seats | ～船（～せん） counter for ships | ～戦（～せん） counter for games | ～沿い（～そい） along | ～艘（～そう） counter for ships | ～足（～そく） counter for shoes | ～だらけ be full of ~ | ～団（～だん） group | ～着（～ちゃく） counter for clothes | ～庁（～ちょう） office | ～兆（～ちょう） trillion | ～長（～ちょう） leader | ～帳（～ちょう） ~ book | ～丁目（～ちょうめ） ~ district (of a town | ～通（～つう） counter for letters | ～遣い（～づかい） use of ~ | ～付（～つき） with ~ | ～続く（～つづく） follow | ～辛い（～づらい） hard to do ~ | ～滴（～てき） drop | ～点（～てん） counter for scores | ～頭（～とう） counter for animals | ～等（～とう） level | ～島（～とう） kind of islands | ～道（～どう） kind of path | ～通り（～とおり） in accordance with ~ | ～ところ about to do ~ | ～内（～ない） inside ~ | ～年生（～ねんせい） counter for school year | ～泊（～はく） counter for staying (e.g. | ～発（～はつ） counter for bullets | ～番目（～ばんめ） ~th | ～費（～ひ） cost of ~ | ～病（～びょう） kind of disease | ～部（～ぶ） ~ part | ～風（～ふう） ~ style | ～振り（～ぶり） after an interval of ~ | ～遍（～へん） time | ～弁（～べん） speech | ～歩（～ほ） step | ～ぽい ~ish | ～ほう (ひかく) (in comparison) | ～みたい looks like ~ | ～向け（～むけ） for ~ | ～名（～めい） counter for people | ～もち person who has ~ | ～問（～もん） counter for questions | ～夜（～や） counter for nights | ～流（～りゅう） fashion | ～料（～りょう） fare | ～領（～りょう） territory | ～力（～りょく） power of ~ | ～論（～ろん） theory | ～羽（～わ） counter for rabbits | アイデア; アイディア idea | あいまい vague | 扇ぐ（あおぐ） to fan | 青白い（あおじろい） pale | 呆れる（あきれる） to be shocked | アクセント accent | あくび yawn | 飽くまで（あくまで） to the end | 明くる～（あくる～） next | 明け方（あけがた） dawn | 憧れる（あこがれる） to long for | 朝寝坊（あさねぼう） oversleeping | 足跡（あしあと） footprint | 足元（あしもと） at one's feet | 味わう（あじわう） to taste | あちらこちら here and there | 厚かましい（あつかましい） impudent | 圧縮（あっしゅく） compression | 宛名（あてな） address | 当てはまる（あてはまる） to be applicable | 当てはめる（あてはめる） to apply | 暴れる（あばれる） to act violently | あぶる to scorch | あふれる to flood | 雨戸（あまど） sliding storm door | 甘やかす（あまやかす） to pamper | 余る（あまる） to be left over | 編み物（あみもの） knitting | あみもの knitting | 編む（あむ） to knit | 危うい（あやうい） dangerous | 怪しい（あやしい） suspicious | 荒い（あらい） rough | 粗い（あらい） coarse | 粗筋（あらすじ） outline | 改めて（あらためて） another time | 改める（あらためる） to change | あらわす to write | 有難い（ありがたい） grateful | あれこれ one thing or another | 荒れる（あれる） to be stormy | 慌ただしい（あわただしい） busy | 安易（あんい） easy-going | アンテナ antenna | 言い出す（いいだす） to start talking | 言い付ける（いいつける） to tell | 意義（いぎ） meaning | 生き生き（いきいき） vividly | いきなり all of a sudden | 幾～（いく～） several ~ | 育児（いくじ） childcare | 幾分（いくぶん） somewhat | 生け花（いけばな） flower arrangement | 以後（いご） after this | イコール equal | 以降（いこう） on and after | 勇ましい（いさましい） brave | 衣食住（いしょくじゅう） food | いちいち one by one | 一応（いちおう） tentatively | 一段と（いちだんと） by far | 一流（いちりゅう） first class | 一昨年（いっさくねん） year before last | 一斉（いっせい） simultaneous | 一旦（いったん） once | 一定（いってい） fixed | 行っていらっしゃい（いっていらっしゃい） have a nice day | いってきます (Lit.) I'll go and come back | いってまいります (Lit.) I'll go and come back | 行ってらっしゃい（いってらっしゃい） have a nice day | 移転（いてん） moving | 井戸（いど） water well | 緯度（いど） latitude (navigation) | 威張る（いばる） to be proud | 嫌がる（いやがる） reluctant | いよいよ more and more | 煎る（いる） to roast | 炒る（いる） to parch | 入れ物（いれもの） container | インキ ink | 引力（いんりょく） gravity | ウーマン woman | ウール wool | ウエートレス waitress | 植木（うえき） garden shrubs | 飢える（うえる） to starve | 浮ぶ（うかぶ） to float | 浮かべる（うかべる） to float | 浮く（うく） to float | 承る（うけたまわる） (humble) to hear | 受取（うけとり） receipt | 受け持つ（うけもつ） to take (be in) charge of | 薄暗い（うすぐらい） dim | 薄める（うすめる） to dilute | 打合せ（うちあわせ） business meeting | 打ち消す（うちけす） to deny | うどん udon noodles (Japanese traditional noodl | うなずく to nod | 敬う（うやまう） to show respect | 裏返す（うらがえす） to turn inside out | 裏口（うらぐち） backdoor | 占う（うらなう） to predict | 恨み（うらみ） resentment | 恨む（うらむ） to curse | 羨む（うらやむ） to envy | 売上（うりあげ） amount sold | 売り上げ（うりあげ） amount sold | 売り切れ（うりきれ） sold-out | 売り切れる（うりきれる） to be sold out | 売行き（うれゆき） sales | 売れ行き（うれゆき） sales | うろうろ loitering | 上～（うわ～） upper ~ | 運河（うんが） canal | うんと a great deal | 英文（えいぶん） sentence in English | 英和（えいわ） English-Japanese (e.g. | ええと let me see | 液体（えきたい） liquid | エチケット etiquette | 絵の具（えのぐ） colors | エプロン apron | 偉い（えらい） great | 宴会（えんかい） party | 園芸（えんげい） horticulture | 演劇（えんげき） play (theatrical) | 円周（えんしゅう） circumference | 遠足（えんそく） trip | 延長（えんちょう） extension | 煙突（えんとつ） chimney | オーケストラ orchestra | オートメーション automation | 追いかける（おいかける） to chase or run after someone | 追い越す（おいこす） to pass (e.g. | オイル oil | 王女（おうじょ） princess | 応ずる（おうずる） to respond | 応接（おうせつ） reception | 応対（おうたい） receiving | 往復（おうふく） (col) round trip | 欧米（おうべい） Europe and America | 応用（おうよう） application | おおざっぱ rough (not precise) | 大通り（おおどおり） main street | 大凡（おおよそ） about | お帰り（おかえり） return | おかけください please sit down | おかげさまで Thanks to god | おかず side dish | おかまいなく please don't fuss over me | 拝む（おがむ） to worship | お代わり（おかわり） second helping | 補う（おぎなう） to compensate for | お気の毒に（おきのどくに） I'm sorry to hear that… | 屋外（おくがい） outdoors | 送り仮名（おくりがな） part of word written in kana | お元気で（おげんきで） Take care' | 怠る（おこたる） to neglect | 押さえる（おさえる） to pin down | お先に（おさきに） before | 伯父（おじ） (humble) uncle (older than one's parent) | 叔父（おじ） uncle (younger than one's parent) | 惜しい（おしい） regrettable | 伯父さん（おじさん） (hon.) middle-aged gentleman | 小父さん（おじさん） (hon.) middle-aged gentleman | 叔父さん（おじさん） (hon.) middle-aged gentleman | お邪魔します（おじゃまします） Excuse me for disturbing you | お世話になりました（おせわになりました） I've been in your care | お大事に（おだいじに） Take care of yourself | 落着く（おちつく） to calm down | お出掛け（おでかけ） outing | お手伝いさん（おてつだいさん） maid | 脅かす（おどかす） to threaten | 落し物（おとしもの） lost property | 驚かす（おどろかす） to surprise | お願いします（おねがいします） Please (lit. | 各々（おのおの） each | 伯母（おば） (humble) aunt (older than one's parent) | 叔母（おば） aunt (younger than one's parent) | 小母さん（おばさん） lady | おはよう (abbr.) Good morning | お参り（おまいり） worship | お待たせしました（おまたせしました） Sorry to have kept you waiting | お待ちください（おまちください） Please wait a moment | おまちどおさま Sorry to have kept you waiting | おめでたい happy event | 思い掛けない（おもいがけない） unexpected | 思い切り（おもいきり） with all one's strength (heart) | 思い込む（おもいこむ） to be under impression that | 思いっ切り（おもいっきり） very | 思いっきり（おもいっきり） to the best of one's ability | 重たい（おもたい） heavy | お休み（おやすみ） holiday | おやつ between meal snack | 親指（おやゆび） thumb | オルガン organ | 恩恵（おんけい） blessing | 温室（おんしつ） greenhouse | 温泉（おんせん） spa | 温帯（おんたい） temperate zone | 御中（おんちゅう） Messrs. | 女の人（おんなのひと） woman | カーブ curve | 外～（がい～） foreign ~ | 開会（かいかい） opening of a meeting | 会館（かいかん） meeting hall | 改札（かいさつ） examination of tickets | 解散（かいさん） breakup | 海水浴（かいすいよく） sea bathing | 回数（かいすう） number of times | 回数券（かいすうけん） book of tickets | 改正（かいせい） revision | 快晴（かいせい） good weather | 解説（かいせつ） explanation | 改造（かいぞう） remodeling | 開通（かいつう） opening | 回転（かいてん） rotation | 解答（かいとう） answer | 回答（かいとう） reply | 外部（がいぶ） the outside | 解放（かいほう） release | 開放（かいほう） open | 海洋（かいよう） ocean | 概論（がいろん） introduction | 却って（かえって） on the contrary | 家屋（かおく） house | 係わる（かかわる） to concern oneself in | 書留（かきとめ） registered mail | 書取（かきとり） dictation | 垣根（かきね） hedge | 限り（かぎり） limit(s) | 各～（かく～） every ~ | 架空（かくう） imaginary | 各自（かくじ） individual | 拡充（かくじゅう） expansion | 学術（がくじゅつ） science | 各地（かくち） various parts of the country | 拡張（かくちょう） expansion | 角度（かくど） angle | 学年（がくねん） year in school | 学部（がくぶ） department of a university undergraduate | 格別（かくべつ） exceptional | 確率（かくりつ） probability | 学力（がくりょく） scholarship | 掛け算（かけざん） multiplication | かけざん multiplication | 可決（かけつ） approval | 火口（かこう） crater (of a volcano) | 下降（かこう） decline | 火山（かざん） volcano | かしこまりました Certainly | 貸し出し（かしだし） lending | 過失（かしつ） error | 果実（かじつ） fruit | 貸間（かしま） room to let | 貸家（かしや） house for rent | 箇所（かしょ） place | かしょ passage | 過剰（かじょう） excess | かじる to chew | 課税（かぜい） taxation | カセット cassette (tape) | 下線（かせん） underline | 加速（かそく） acceleration | 加速度（かそくど） acceleration | かたかな katakana | かたづく to put in order | 塊（かたまり） lump | 固まる（かたまる） to harden | 片道（かたみち） one-way (trip) | 傾く（かたむく） to incline toward | 片寄る（かたよる） to be one-sided | 学科（がっか） study subject | 学会（がっかい） academic conference | 学級（がっきゅう） class | 担ぐ（かつぐ） to shoulder | 括弧（かっこ） parenthesis | 活字（かつじ） printing type | 勝手に（かってに） arbitrarily | 活力（かつりょく） vitality | 仮名（かな） kana | 仮名遣い（かなづかい） kana orthography | 加熱（かねつ） heating | 兼ねる（かねる） to simultaneously serve two or more func | カバー cover (e.g. | 過半数（かはんすう） majority | かび (～がはえる) mold | 被せる（かぶせる） to cover (with something) | 釜（かま） iron pot | 構いません（かまいません） it's all right | 紙屑（かみくず） wastepaper | 神様（かみさま） god | 剃刀（かみそり） razor | ガム chewing gum | 貨物（かもつ） cargo | カラー collar | からかう to ridicule | 空っぽ（からっぽ） empty | かるた playing cards (POR: carta) | 枯れる（かれる） to wither | カロリー calorie | 可愛がる（かわいがる） to love | 為替（かわせ） money order | 瓦（かわら） roof tile | 換気（かんき） ventilation | 感激（かんげき） deep emotion | 関西（かんさい） south-western half of Japan | 元日（がんじつ） New Year's Day | 鑑賞（かんしょう） appreciation | 感ずる（かんずる） to feel | 間接（かんせつ） indirect | 観測（かんそく） observation | 寒帯（かんたい） frigid zone | 勘違い（かんちがい） misunderstanding | 官庁（かんちょう） government office | 缶詰（かんづめ） canning | 乾電池（かんでんち） dry cell | 関東（かんとう） eastern half of Japan | 観念（かんねん） idea | 乾杯（かんぱい） Cheers! (a toast) | 看板（かんばん） sign | 看病（かんびょう） nursing (a patient) | 冠（かんむり） crown | 漢和（かんわ） Chinese Character-Japanese (e.g. | 気圧（きあつ） atmospheric pressure | 着替え（きがえ） changing clothes | 着替える（きがえる） to change (one's) clothes | 機関車（きかんしゃ） locomotive | 飢饉（ききん） famine | 器具（きぐ） instrument | 記号（きごう） symbol | 刻む（きざむ） to mince | 儀式（ぎしき） ceremony | 基準（きじゅん） standard | 規準（きじゅん） standard | 起床（きしょう） rising | 着せる（きせる） to put on clothes | 基礎（きそ） foundation | 基地（きち） base | きっかけ prompt | 切っ掛け（きっかけ） chance | ぎっしり tightly | 基盤（きばん） foundation | 客席（きゃくせき） guest seating | 客間（きゃくま） parlor | ギャング gang | キャンパス campus | 休業（きゅうぎょう） closure | 休講（きゅうこう） lecture canceled | 給与（きゅうよ） salary | 休養（きゅうよう） rest | 清い（きよい） clear | 強化（きょうか） strengthen | 境界（きょうかい） boundary | 共産～（きょうさん～） communist ~ | 行事（ぎょうじ） event | 恐縮（きょうしゅく） sorry to trouble | 教養（きょうよう） culture | 行列（ぎょうれつ） line | 漁業（ぎょぎょう） fishing (industry) | 曲線（きょくせん） curve | 規律（きりつ） order | 斬る（きる） to behead | 気を付ける（きをつける） to be careful | 金魚（きんぎょ） goldfish | クーラー air conditioner | 区域（くいき） zone | 空～（くう～） empty ~ | 偶数（ぐうすう） even number | 空想（くうそう） daydream | 空中（くうちゅう） sky | 釘（くぎ） nail | 区切る（くぎる） to punctuate | 櫛（くし） comb | くしゃみ sneeze | 苦情（くじょう） complaint | 苦心（くしん） pain | 屑（くず） waste | 崩す（くずす） to destroy | 薬指（くすりゆび） ring finger | 崩れる（くずれる） to collapse | 砕く（くだく） to break | 砕ける（くだける） to break | くたびれる to get tired | くだらない good-for-nothing | 唇（くちびる） lip | 口紅（くちべに） lipstick | くっつく to adhere to | くっつける to attach | くどい verbose | 句読点（くとうてん） punctuation marks | 配る（くばる） to distribute | 工夫（くふう） device | 区分（くぶん） division | 組合せ（くみあわせ） combination | 組み立てる（くみたてる） to assemble | 悔やむ（くやむ） to regret | クリーニング cleaning | くるむ to be enveloped by | くれぐれも repeatedly | 稽古（けいこ） practice | 敬語（けいご） honorific language (lit. | 蛍光灯（けいこうとう） fluorescent lamp | 形式（けいしき） form | 継続（けいぞく） continuation | 毛糸（けいと） knitting wool | 経度（けいど） longitude | 系統（けいとう） system | 芸能（げいのう） public entertainment | 競馬（けいば） horse racing | 警備（けいび） defense | 形容詞（けいようし） adjective | 形容動詞（けいようどうし） adjectival noun | 外科（げか） surgical department | 毛皮（けがわ） fur | 激増（げきぞう） sudden increase | 下車（げしゃ） alighting | 下旬（げじゅん） month (last third of) | 下水（げすい） drainage | 削る（けずる） to cut down little by little | 桁（けた） column | 下駄（げた） (Japanese footwear) | 血圧（けつあつ） blood pressure | 月給（げっきゅう） monthly salary | 傑作（けっさく） masterpiece | 月末（げつまつ） end of the month | 気配（けはい） indication | 下品（げひん） vulgar | 下品(な)（げひん(な)） vulgar | 煙い（けむい） smoky | 険しい（けわしい） steep | 現～（げん～） present | 見学（けんがく） tour | 謙虚（けんきょ） modesty | 原稿（げんこう） manuscript | 原産（げんさん） place of origin | 原始（げんし） origin | 研修（けんしゅう） training | 厳重（げんじゅう） strict | 謙遜（けんそん） humble | 県庁（けんちょう） prefectural office | 限度（げんど） limit | 現に（げんに） actually | 顕微鏡（けんびきょう） microscope | 懸命（けんめい） eagerness | 原理（げんり） principle | 原料（げんりょう） raw materials | 小～（こ～） small ~ | コース course | コーラス chorus | 恋しい（こいしい） dear | 高～（こう～） high (level) ~ | 工員（こういん） factory worker | 強引（ごういん） forcible | 公害（こうがい） public nuisance | 高級（こうきゅう） high class | 公共（こうきょう） public | 工芸（こうげい） industrial arts | 孝行（こうこう） filial piety | 交差（こうさ） cross | 講師（こうし） lecturer | 工事（こうじ） construction work | 公式（こうしき） formula | 口実（こうじつ） excuse | こうして like this | 公衆（こうしゅう） the public | 香水（こうすい） perfume | 功績（こうせき） achievements | 光線（こうせん） beam | 高層（こうそう） tall | 構造（こうぞう） structure | 交替（こうたい） change | 交代（こうたい） alternation | 耕地（こうち） arable land | 交通機関（こうつうきかん） transportation facilities | 校庭（こうてい） school yard | 肯定（こうてい） positive | 高度（こうど） altitude | 高等（こうとう） high class | 合同（ごうどう） combination | 高等学校（こうとうがっこう） senior high school | 公表（こうひょう） official announcement | 鉱物（こうぶつ） mineral | 公務（こうむ） official business | 項目（こうもく） item | 紅葉（こうよう） fall colors (of leaves) | こうよう もみじ (Japanese) maple | 合理（ごうり） rational | 交流（こうりゅう） exchange | 合流（ごうりゅう） confluence | 効力（こうりょく） effect | 焦がす（こがす） to burn | 国王（こくおう） king | こくせき nationality | 国立（こくりつ） national | ご苦労様（ごくろうさま） Thank you for your hard work | 焦げる（こげる） to burn | 凍える（こごえる） to freeze | 心当たり（こころあたり） having some knowledge of | 心得る（こころえる） to understand | 腰掛け（こしかけ） seat | 腰掛（こしかけ） seat | 腰掛ける（こしかける） to sit (down) | 五十音（ごじゅうおん） the Japanese syllabary | こしらえる to make | 個体（こたい） an individual | ごちそうさま Thank you for the meal | こちらこそ it is I who should say so | 小遣い（こづかい） pocket money | コック cook | こっそり stealthily | 古典（こてん） classics | 言付ける（ことづける） to leave a message | 言葉遣い（ことばづかい） speech | こないだ the other day | 御無沙汰（ごぶさた） not writing or contacting for a while | ゴム gum | 御免（ごめん） declining (something) | ごめんください May I come in | 小指（こゆび） little finger | 堪える（こらえる） to bear | 娯楽（ごらく） pleasure | 御覧（ごらん） (hon.) look | コレクション collection | 転がす（ころがす） to roll | 転がる（ころがる） to roll | 紺（こん） navy blue | 今～（こん～） this | コンクール contest (FRE: concours) | コンクリート concrete | 混合（こんごう） mixing | コンセント consent | 献立（こんだて） menu | こんばんは good evening | サークル circle | 再～（さい～） re ~ | 最～（さい～） the most ~ | 在学（ざいがく） (enrolled) in school | 再三（さいさん） again and again | 祭日（さいじつ） national holiday | 催促（さいそく） demand | 採点（さいてん） marking | 災難（さいなん） calamity | 裁縫（さいほう） sewing | 材木（ざいもく） lumber | サイレン siren | 逆さ（さかさ） reverse | 逆様（さかさま） reverse | 捜す（さがす） to search | 遡る（さかのぼる） to go back | 酒場（さかば） bar | 一昨昨日（さきおととい） two days before yesterday | 先程（さきほど） a little while ago | 索引（さくいん） index | 作者（さくしゃ） author | 削除（さくじょ） elimination | 作成（さくせい） creation | 作製（さくせい） manufacture | 探る（さぐる） to search | 囁く（ささやく） to whisper | 匙（さじ） spoon | 座敷（ざしき） tatami room | 差し支え（さしつかえ） hindrance | 差し引き（さしひき） deduction | 刺身（さしみ） sliced raw fish | 流石（さすが） indeed | 撮影（さつえい） photographing | 雑音（ざつおん） noise (jarring | さっさと quickly | 早速（さっそく） at once | 錆（さび） rust (color) | 錆びる（さびる） to rust | 座布団（ざぶとん） cushion (Japanese) | 妨げる（さまたげる） to disturb | さようなら good-bye | サラリーマン salaryman | 騒がしい（さわがしい） noisy | さわやか fresh | 三角（さんかく） triangle | 算数（さんすう） arithmetic | 産地（さんち） producing area | サンプル sample | 山林（さんりん） mountain forest | シーズン season (sporting) | シーツ sheet | 仕上がる（しあがる） to be finished | 明明後日（しあさって） two days after tomorrow | 寺院（じいん） temple | しいんと (する) silent (as the grave) | 自衛（じえい） self-defense | 塩辛（しおから） salty (taste) | 塩辛い（しおからい） salty (taste) | 司会（しかい） host | しかく しかくい square | 四角い（しかくい） square | 仕方がない（しかたがない） it can't be helped | 時間割（じかんわり） timetable | 敷地（しきち） site | 敷く（しく） to spread out | 茂る（しげる） to grow thick | 持参（じさん） bringing | 磁石（じしゃく） magnet | 四捨五入（ししゃごにゅう） rounding up (fractions) | 始終（しじゅう） continuously | 自習（じしゅう） self-study | 静まる（しずまる） to quieten down | 姿勢（しせい） attitude | 自然科学（しぜんかがく） natural science | 時速（じそく） speed (per hour) | 子孫（しそん） descendant | 死体（したい） corpse | 下書き（したがき） rough copy | 自宅（じたく） one's own home (same as 自分の家 (じぶんのいえ)) | 下町（したまち） old parts of town | 自治（じち） self-government | 室～（しつ～） room | 実感（じっかん） feelings | しつこい insistent | 実習（じっしゅう） practice | 実績（じっせき） achievements | 執筆（しっぴつ） writing | 実物（じつぶつ） an actual thing | しっぽ tail (animal) | 実用（じつよう） practical use | 実例（じつれい） example | しつれいしました (かん) Excuse me. | 失恋（しつれん） broken heart | 指定（してい） designation | 私鉄（してつ） private railway | 縛る（しばる） to tie | 地盤（じばん） (the) ground | しびれる to become numb | 紙幣（しへい） paper money | しぼむ to wither | 萎む（しぼむ） to wither (of flowers | 絞る（しぼる） to press | 縞（しま） stripe | しみじみ keenly | 氏名（しめい） full name | 締切（しめきり） deadline | 締め切り（しめきり） deadline | 締め切る（しめきる） to close | しめた (かん) I've got it | しめる to be wet | 地面（じめん） ground | ジャーナリスト journalist | 社会科学（しゃかいかがく） social science | しゃがむ to squat | 蛇口（じゃぐち） faucet | 弱点（じゃくてん） weak point | 車庫（しゃこ） garage | 車掌（しゃしょう） (train) conductor | 写生（しゃせい） sketching | 社説（しゃせつ） editorial | しゃっくり hiccough | シャッター shutter | しゃぶる to suck | 車輪（しゃりん） (car) wheel | 洒落（しゃれ） joke | じゃんけん rock-scissors-paper game | 重～（じゅう～） heavy ~ | 集会（しゅうかい） meeting | 住居（じゅうきょ） dwelling | 集金（しゅうきん） money collection | 集合（しゅうごう） gathering | 習字（しゅうじ） penmanship | 修繕（しゅうぜん） repair | じゅうたん (カーペット) carpet | 終点（しゅうてん） terminus | 重点（じゅうてん） important point | 就任（しゅうにん） inauguration | 周辺（しゅうへん） circumference | 重役（じゅうやく） director | 終了（しゅうりょう） end | 重量（じゅうりょう） heavyweight | 重力（じゅうりょく） gravity | 熟語（じゅくご） idiom | 祝日（しゅくじつ） national holiday | 縮小（しゅくしょう） reduction | 受験（じゅけん） taking an examination | 主語（しゅご） (gram) subject | 主人（しゅじん） (one's own) husband | 出勤（しゅっきん） going to work | 述語（じゅつご） predicate | 出張（しゅっちょう） official tour | 寿命（じゅみょう） life span | 主役（しゅやく） leading part | 受話器（じゅわき） (telephone) receiver | 循環（じゅんかん） circulation | 巡査（じゅんさ） policeman | 順々（じゅんじゅん） in order | 順序（じゅんじょ） order | 純情（じゅんじょう） pure heart | 純粋（じゅんすい） pure | 初～（しょ～） first ~ | 諸～（しょ～） various ~ | 女～（じょ～） things done by women | 省～（しょう～） economizing ~ | 消化（しょうか） digestion | 小学生（しょうがくせい） elementary school pupil | しょうがない It is not worth ~ | 将棋（しょうぎ） Japanese chess | 蒸気（じょうき） steam | 定規（じょうぎ） (measuring) ruler | 上級（じょうきゅう） advanced level | 商業（しょうぎょう） commerce | 消極的（しょうきょくてき） passive | 賞金（しょうきん） prize | 上下（じょうげ） high and low | 障子（しょうじ） paper sliding door | 商社（しょうしゃ） trading company | 乗車（じょうしゃ） taking a train | 上旬（じょうじゅん） first 10 days of month | 小数（しょうすう） fraction (part of) | 生ずる（しょうずる） to cause | 商店（しょうてん） shop | 焦点（しょうてん） focus | 消毒（しょうどく） disinfection | 勝敗（しょうはい） victory or defeat | 蒸発（じょうはつ） evaporation | 上品（じょうひん） refined | 勝負（しょうぶ） victory or defeat | 小便（しょうべん） (col) urine | 消防署（しょうぼうしょ） fire station | 正味（しょうみ） net (weight) | 正面（しょうめん） front | 消耗（しょうもう） exhaustion | 初級（しょきゅう） elementary level | 助教授（じょきょうじゅ） assistant professor | 食塩（しょくえん） table salt | 職人（しょくにん） artisan | 職場（しょくば） workplace | 初旬（しょじゅん） first 10 days of the month | 書籍（しょせき） book | 食器（しょっき） tableware | ショップ a shop | 書店（しょてん） bookshop | 書道（しょどう） calligraphy | 初歩（しょほ） elements | 白髪（しらが） white or grey hair | シリーズ series | 知り合い（しりあい） acquaintance | 私立（しりつ） private (establishment) | 資料（しりょう） materials | 汁（しる） juice | 素人（しろうと） layman | しわ (かおの～) wrinkles | 芯（しん） core | 新幹線（しんかんせん） Shinkansen | 真空（しんくう） vacuum | 人事（じんじ） human resources | 心身（しんしん） mind and body | 信ずる（しんずる） to believe | 申請（しんせい） application | 人造（じんぞう） man-made | 寝台（しんだい） bed | 診断（しんだん） diagnosis | 侵入（しんにゅう） invasion | 人文科学（じんぶんかがく） social sciences | 人命（じんめい） (human) life | 深夜（しんや） late at night | 森林（しんりん） forest | 親類（しんるい） relative(s) (same as 親戚 (しんせき)) | 針路（しんろ） course | 神話（しんわ） myth | 水産（すいさん） marine products | 炊事（すいじ） cooking | 水蒸気（すいじょうき） water vapor | 水素（すいそ） hydrogen | 垂直（すいちょく） vertical | 推定（すいてい） presumption | 水滴（すいてき） drop of water | 水筒（すいとう） canteen | 随筆（ずいひつ） essays | 水分（すいぶん） moisture | 水平（すいへい） level | 水平線（すいへいせん） horizon | 水面（すいめん） water's surface | 水曜（すいよう） Wednesday | 図々しい（ずうずうしい） impudent | ずうっと all the time | 末っ子（すえっこ） youngest child | スカーフ scarf | 図鑑（ずかん） picture book | 隙（すき） unguarded moment | 杉（すぎ） Japanese cedar | 好き嫌い（すききらい） likes and dislikes | 好き好き（すきずき） matter of taste | 透き通る（すきとおる） to be(come) transparent | 隙間（すきま） crack | スクール school | 少なくとも（すくなくとも） at least | 図形（ずけい） figure | 鈴（すず） bell | 涼む（すずむ） to cool oneself | スタート start | スチュワーデス stewardess | すっきり shapely | ステージ stage | ストッキング stockings | ストップ stop | 素直（すなお） obedient | 頭脳（ずのう） head | スピーカー speaker | 図表（ずひょう） chart | スマート smart | 住まい（すまい） dwelling | すまない sorry (phrase) | 相撲（すもう） sumo wrestling | スライド slide | ずらす to put off | ずらり in a line | スリッパ slippers | 狡い（ずるい） sly | 寸法（すんぽう） measurement | 税関（ぜいかん） customs | 製作（せいさく） manufacture | 制作（せいさく） work (e.g. | 清書（せいしょ） clean copy | 青少年（せいしょうねん） youth | 整数（せいすう） integer | 清掃（せいそう） cleaning | 生存（せいぞん） existence | 政党（せいとう） (member of) political party | 性能（せいのう） ability | 整備（せいび） maintenance | 成分（せいぶん） ingredient | 性別（せいべつ） sex | 正方形（せいほうけい） square | 正門（せいもん） main gate | 成立（せいりつ） formation | 西暦（せいれき） Christian Era | 背負う（せおう） to be burdened with | 赤道（せきどう） equator | 折角（せっかく） with trouble | 接近（せっきん） getting closer | 接する（せっする） to attend to (someone) | せっせと busily | 接続（せつぞく） connection | 瀬戸物（せともの） earthenware | ぜひとも by all means (with sense of not taking ' | 迫る（せまる） to draw near | ゼミ seminar | せめて at least | セメント cement | 台詞（せりふ） speech | 栓（せん） stopper | 前～（ぜん～） former | 前後（ぜんご） front and back | 全集（ぜんしゅう） complete works | 扇子（せんす） folding fan | 専制（せんせい） despotism | 先々月（せんせんげつ） month before last | 先々週（せんせんしゅう） 2 weeks before | 先祖（せんぞ） ancestor | 先端（せんたん） pointed end | センチ centimeter | 先頭（せんとう） head | 全般（ぜんぱん） (the) whole | 扇風機（せんぷうき） electric fan | 洗面（せんめん） wash up (one's face) | 全力（ぜんりょく） all one's power | 線路（せんろ） line | 総～（そう～） gross | 相違（そうい） difference | そういえば which reminds me .. | 雑巾（ぞうきん） house-cloth | 増減（ぞうげん） increase and decrease | 倉庫（そうこ） storehouse | 相互（そうご） mutual | 創作（そうさく） production | 葬式（そうしき） funeral | 造船（ぞうせん） shipbuilding | 騒々しい（そうぞうしい） noisy | 増大（ぞうだい） increase | そうっと softly | 送別（そうべつ） farewell | 草履（ぞうり） Japanese sandals (footwear) | 総理大臣（そうりだいじん） Prime Minister | 送料（そうりょう） postage | 属する（ぞくする） to belong to | 続々（ぞくぞく） successively | 速達（そくたつ） express | 測定（そくてい） measurement | 測量（そくりょう） measurement | 速力（そくりょく） speed | 素質（そしつ） talent | 祖先（そせん） ancestor(s) | そそっかしい careless | 卒直（そっちょく） frank | 率直（そっちょく） frank | そのころ in those days | そのため hence | その他（そのほか） besides | 剃る（そる） to shave | それなのに though | それなら If that's the case... | それはいけませんね (かん) that's not good | 逸れる（それる） to stray (turn) from subject | 算盤（そろばん） abacus | 存じる（ぞんじる） (humble) to know | 存ずる（ぞんずる） (humble) to know | 損得（そんとく） loss and gain | 第～（だい～） ~th | タイア tire | だいいち (とりわけ) first | 大学院（だいがくいん） graduate school | 大工（だいく） carpenter | 体系（たいけい） system | 太鼓（たいこ） drum | 対策（たいさく） counter-plan | 大して（たいして） (not so) much | 大小（だいしょう） size | 体制（たいせい） order | 体積（たいせき） capacity | 大層（たいそう） very much | 体操（たいそう） gymnastics | 大木（たいぼく） large tree | 代名詞（だいめいし） pronoun | ダイヤグラム diagram | ダイヤモンド diamond | ダイヤル dial | 対立（たいりつ） confrontation | 田植え（たうえ） rice planting | 絶えず（たえず） constantly | 楕円（だえん） ellipse | 耕す（たがやす） to till | 滝（たき） waterfall | 蓄える（たくわえる） to save | 竹（たけ） bamboo | ただいま Here I am | 但し（ただし） but | 立ち止まる（たちどまる） to stop | たちまち instantly | 脱線（だっせん） derailment | 妥当（だとう） proper | 例える（たとえる） to compare | 頼もしい（たのもしい） reliable | ダブル double | ダム dam | 溜息（ためいき） a sigh | ためらう to be hesitant | だらしない slovenly | 足る（たる） to be sufficient | 短～（たん～） short ~ | 段階（だんかい） gradation | 短期（たんき） short term | 炭鉱（たんこう） coal mine | 短所（たんしょ） defect | たんす chest of drawers | 淡水（たんすい） fresh water | 断水（だんすい） water outage | 単数（たんすう） singular (number) | 団地（だんち） housing complex | 断定（だんてい） conclusion | 短編（たんぺん） short (e.g. | 田ぼ（たんぼ） paddy field | 誓う（ちかう） to swear | 地下水（ちかすい） underground water | 近々（ちかぢか） soon | 近付ける（ちかづける） to bring near | 近寄る（ちかよる） to approach | 力強い（ちからづよい） powerful | ちぎる to cut up fine | 地質（ちしつ） geological features | 知人（ちじん） friend | 地帯（ちたい） area | 縮む（ちぢむ） to shrink | 縮める（ちぢめる） to shorten | 縮れる（ちぢれる） to be wavy | チップ gratuity | 地点（ちてん） site | 地名（ちめい） place name | 茶色い（ちゃいろい） brown | 着々（ちゃくちゃく） steadily | 中間（ちゅうかん） middle | 中旬（ちゅうじゅん） second third of a month | 抽象（ちゅうしょう） abstract | 中世（ちゅうせい） Middle Ages | 中性（ちゅうせい） neuter gender | 中途（ちゅうと） in the middle | 中年（ちゅうねん） middle-aged | チョーク chalk | 長～（ちょう～） long ~ | 超過（ちょうか） excess | 彫刻（ちょうこく） carving | 長所（ちょうしょ） strong point | 長女（ちょうじょ） eldest daughter | 調整（ちょうせい） regulation | 調節（ちょうせつ） regulation | 長短（ちょうたん） length | 頂点（ちょうてん） top | 長男（ちょうなん） eldest son | 長方形（ちょうほうけい） rectangle | 調味料（ちょうみりょう） condiment | 直後（ちょくご） immediately following | 直線（ちょくせん） straight line | 直前（ちょくぜん） just before | 直通（ちょくつう） direct connection | 直流（ちょくりゅう） direct current | 貯蔵（ちょぞう） storage | 直角（ちょっかく） right angle | 直径（ちょっけい） diameter | 散らかす（ちらかす） to scatter around | 散らかる（ちらかる） to be in disorder | 塵紙（ちりがみ） tissue paper | 追加（ついか） addition | ついで opportunity | つうか currency | 通ずる（つうずる） to lead | 通知（つうち） notice | 通帳（つうちょう） bankbook | 通用（つうよう） popular use | 通路（つうろ） passage | 突き当たり（つきあたり） end (e.g. | 突き当たる（つきあたる） to run into | 月日（つきひ） time | 突っ込む（つっこむ） to plunge into | 務める（つとめる） to serve | 努める（つとめる） to try | 綱（つな） rope | 繋がり（つながり） connection | 粒（つぶ） grain | 潰す（つぶす） to smash | 潰れる（つぶれる） to be smashed | つまずく to stumble | 躓く（つまずく） to trip (over) | 詰まる（つまる） to be blocked | 爪（つめ） fingernail or toenail | 艶（つや） gloss | 強気（つよき） firm | 釣り合う（つりあう） to balance | 吊る（つる） to hang | 吊す（つるす） to hang | テーマ theme | 手洗い（てあらい） restroom | 低～（てい～） low ~ | 定員（ていいん） fixed number of regular personnel | 定価（ていか） established price | 低下（ていか） fall | 定期券（ていきけん） commuter pass | 定休日（ていきゅうび） regular holiday | 停止（ていし） suspension | 停車（ていしゃ） stopping (e.g. | 出入り（でいり） in and out | 出入口（でいりぐち） exit and entrance | 出入り口（でいりぐち） exit and entrance | 手入れ（ていれ） repairs | 出来上がり（できあがり） be finished | 出来上がる（できあがる） to be finished | 的確（てきかく） precise | 適確（てきかく） precise | 手首（てくび） wrist | 凸凹（でこぼこ） unevenness | 手頃（てごろ） moderate | 手ごろ（てごろ） handy | 弟子（でし） pupil | でたらめ irresponsible utterance | 手帳（てちょう） notebook | 鉄橋（てっきょう） iron bridge | 手続き（てつづき） procedure | 鉄砲（てっぽう） gun | テニスコート tennis court | 手拭い（てぬぐい） (hand) towel | 手前（てまえ） before | 出迎え（でむかえ） meeting | 出迎える（でむかえる） to meet | 照らす（てらす） to shine on | 照る（てる） to shine | 展開（てんかい） develop | 伝記（でんき） biography | 電球（でんきゅう） light bulb | 点数（てんすう） marks | 伝染（でんせん） contagion | 電池（でんち） battery | 電柱（でんちゅう） telephone pole | 点々（てんてん） here and there | 転々（てんてん） from one to another | 天皇（てんのう） Emperor of Japan | 電波（でんぱ） electro-magnetic wave | テンポ tempo | 電流（でんりゅう） electric current | 電力（でんりょく） electric power | 問い合わせ（といあわせ） inquiry | 銅（どう） copper | 同～（どう～） same ~ | どういたしまして (かん) you are welcome | 統一（とういつ） unity | 同格（どうかく） the same rank | 峠（とうげ） ridge | 統計（とうけい） statistics | 動作（どうさ） action | 東西（とうざい） East and West | 当日（とうじつ） appointed day | 投書（とうしょ） letter to the editor | 登場（とうじょう） entry (on stage) | どうせ anyhow | 灯台（とうだい） lighthouse | 盗難（とうなん） theft | 当番（とうばん） being on duty | 等分（とうぶん） division into equal parts | 透明（とうめい） transparency | 灯油（とうゆ） lamp oil | 童話（どうわ） fairy tale | 通り掛かる（とおりかかる） to happen to pass by | 溶かす（とかす） to melt | 尖る（とがる） to taper to a point | どきどき throb | 特殊（とくしゅ） special | 特色（とくしょく） characteristic | 特定（とくてい） specific | 特売（とくばい） special sale | 溶け込む（とけこむ） to melt into | 退ける（どける） to dislodge | 床の間（とこのま） alcove | 所々（ところどころ） here and there | 都心（としん） heart (of city) | 戸棚（とだな） cupboard | とっくに long ago | どっと suddenly | 整う（ととのう） to be prepared | 留まる（とどまる） to be fixed | 怒鳴る（どなる） to shout | 殿（どの） Mister (mostly in addressing someone on  | 飛び込む（とびこむ） to jump in | ともかく anyhow | 捕える（とらえる） to seize | 取り入れる（とりいれる） to harvest | 取り消す（とりけす） to cancel | 取り出す（とりだす） to take out | 採る（とる） to adopt (measure | 捕る（とる） to take | 丼（どんぶり） porcelain bowl | 内科（ないか） internist clinic | 内線（ないせん） phone extension | ナイロン nylon | 仲直り（なかなおり） reconciliation | 長引く（ながびく） to be prolonged | 中指（なかゆび） middle finger | 仲良し（なかよし） intimate friend | 慰める（なぐさめる） to comfort | 為す（なす） to accomplish | 謎謎（なぞなぞ） riddle | 傾らか（なだらか） gradual | 懐かしい（なつかしい） dear | 撫でる（なでる） to brush gently | 斜め（ななめ） diagonal | なにしろ at any rate | 何しろ（なにしろ） in any case | 何々（なになに） such and such | 何分（なにぶん） by all means | 生意気（なまいき） impertinent | 生意気な（なまいきな） impertinent | 並木（なみき） roadside tree | 倣う（ならう） to imitate | 南極（なんきょく） south pole | なんとなく somehow or other | なんとも nothing (with neg. verb) | 何とも（なんとも） really | ナンバー number | 南米（なんべい） South America | 南北（なんぼく） south and north | 匂う（におう） to be fragrant | 逃がす（にがす） to let loose | 憎い（にくい） hateful | 憎む（にくむ） to hate | 憎らしい（にくらしい） odious | にこにこ smile sweetly | 濁る（にごる） to become muddy | 虹（にじ） rainbow | 日時（にちじ） date and time | 日用品（にちようひん） daily necessities | 日課（にっか） daily work | 日程（にってい） schedule | 鈍い（にぶい） dull (e.g. | 入社（にゅうしゃ） entry to a company | 女房（にょうぼう） wife | 睨む（にらむ） to glare at | 俄（にわか） sudden | 縫う（ぬう） to sew | ねじ (a) screw | 捩る（ねじる） to twist | ネックレス necklace | 熱する（ねっする） to heat | 寝間着（ねまき） sleep-wear | 寝巻（ねまき） sleep-wear | 狙い（ねらい） aim | 狙う（ねらう） to aim at | 年度（ねんど） year | 農産物（のうさんぶつ） agricultural produce | 農村（のうそん） agricultural community | 濃度（のうど） concentration | 農薬（のうやく） agricultural chemicals | 能率（のうりつ） efficiency | のこぎり saw | 残らず（のこらず） completely | 上り（のぼり） up-train (going to Tokyo) | 糊（のり） glue | 乗換（のりかえ） a transfer (e.g. | 乗り換え（のりかえ） (n) transfer (trains | 乗り越し（のりこし） riding past (one's station) | のろのろ slowly | 呑気（のんき） carefree | はい (かん) yes | 灰色（はいいろ） grey | 俳句（はいく） haiku poetry | 売店（ばいてん） shop | バイバイ bye bye | 売買（ばいばい） trade | 這う（はう） to creep | 剥す（はがす） to tear off | 剥がす（はがす） to tear off | ばからしい absurd | 秤（はかり） scales | 吐き気（はきけ） nausea | はきはき clearly | 歯車（はぐるま） gear | バケツ bucket | 挟まる（はさまる） to get between | 挟む（はさむ） to pinch | 梯子（はしご） ladder | 始めに（はじめに） to begin with | 初めに（はじめに） to begin with | はじめまして How do you do | 斜（はす） diagonal | パターン pattern | 肌着（はだぎ） underwear | 果して（はたして） as was expected | 果たして（はたして） as was expected | 鉢（はち） a bowl | 発（はつ） to depart (e.g. | ×（ばつ） cross | 発揮（はっき） exhibition | バック back | 発想（はっそう） idea | 発電（はつでん） generation (e.g. | 発売（はつばい） sale | 話合い（はなしあい） discussion | 話し合い（はなしあい） discussion | 話し掛ける（はなしかける） to accost a person | 話中（はなしちゅう） while talking | 甚だしい（はなはだしい） extreme | 花火（はなび） fireworks | 花嫁（はなよめ） bride | ばね spring (e.g. | 跳ねる（はねる） to jump | 破片（はへん） fragment | 歯磨き（はみがき） toothbrushing | はめる (col) to get in | 早口（はやくち） fast-talking | 払い込む（はらいこむ） to deposit | 払い戻す（はらいもどす） to repay | 針金（はりがね） wire | 張り切る（はりきる） to be in high spirits | 反～（はん～） anti ~ | 反映（はんえい） reflection | 半径（はんけい） radius | 判子（はんこ） seal (used for signature) | 万歳（ばんざい） banzai | 判事（はんじ） judge | 番地（ばんち） house number | パンツ underpants | バンド band | 半島（はんとう） peninsula | ハンドル handle | 非～（ひ～） anti~ | 日当たり（ひあたり） exposure to the sun | 日帰り（ひがえり） day trip | 比較的（ひかくてき） comparatively | 日陰（ひかげ） shadow | ぴかぴか glitter | 引受る（ひきうける） to undertake | 引き返す（ひきかえす） to turn back | 引算（ひきざん） subtraction | 引き出す（ひきだす） to pull out | 引き止める（ひきとめる） to keep back | 卑怯（ひきょう） cowardice | 引分け（ひきわけ） a draw (in competition) | 引き分け（ひきわけ） draw (in competition) | 陽射（ひざし） sunlight | 日差し（ひざし） sunlight | 肘（ひじ） elbow | ピストル pistol | ビタミン vitamin | ぴたり exactly | 引っ掛かる（ひっかかる） to be caught in | 筆記（ひっき） note taking | 引っ繰り返す（ひっくりかえす） to turn over | 引っ繰り返る（ひっくりかえる） to be overturned | 引っ越し（ひっこし） moving (dwelling | 引っ込む（ひっこむ） to draw back | 筆者（ひっしゃ） writer | 必需品（ひつじゅひん） necessities | 一～（ひと～） one ~ | 人差指（ひとさしゆび） index finger | 一通り（ひととおり） general | 人通り（ひとどおり） pedestrian traffic | ひとまず for the present | 瞳（ひとみ） pupil (of eye) | 一休み（ひとやすみ） a rest | 独り言（ひとりごと） a soliloquy | ひとりでに by itself | ビニール vinyl | 皮肉（ひにく） cynicism | 日日（ひにち） date | 日にち（ひにち） date (of a planned event | 捻る（ひねる） to twist | 日の入り（ひのいり） sunset | 日の出（ひので） sunrise | 響き（ひびき） echo | 響く（ひびく） to resound | 皮膚（ひふ） skin | ひゃっかじてん encyclopedia | 百科事典（ひゃっかじてん） encyclopedia | 美容（びよう） beauty of figure or form | 表紙（ひょうし） front cover | 標識（ひょうしき） sign | 標準（ひょうじゅん） standard | 標本（ひょうほん） example | 評論（ひょうろん） criticism | ビルディング building | 昼寝（ひるね） nap (at home) | 広さ（ひろさ） extent | 広場（ひろば） plaza | 広々（ひろびろ） extensive | ピンク pink | 便箋（びんせん） writing paper | 瓶詰（びんづめ） bottling | ファスナー fastener | 風船（ふうせん） balloon | 不運（ふうん） unlucky | 不規則（ふきそく） irregularity | 普及（ふきゅう） diffusion | 付近（ふきん） neighborhood | 副～（ふく～） vice ~ | 副詞（ふくし） adverb | 複写（ふくしゃ） copy | 複数（ふくすう） plural | ふくめる to include | 膨らます（ふくらます） to swell | 膨らむ（ふくらむ） to expand | 不潔（ふけつ） unclean | 更ける（ふける） to get late | 符号（ふごう） sign | 夫妻（ふさい） man and wife | 塞がる（ふさがる） to be plugged up | 塞ぐ（ふさぐ） to stuff | ふざける to romp | 無沙汰（ぶさた） neglecting to stay in contact | 武士（ぶし） warrior | 部首（ぶしゅ） radical (of a kanji character) | 襖（ふすま） sliding screen | 附属（ふぞく） attached | 付属（ふぞく） being attached (to) | 蓋（ふた） cover | 物騒（ぶっそう） dangerous | ぶつぶつ grumbling | 船便（ふなびん） surface mail (ship) | 部品（ぶひん） parts | 吹雪（ふぶき） snow storm | 父母（ふぼ） father and mother | 踏切（ふみきり） railway crossing | 麓（ふもと） the foot | フライパン fry pan | ブラウス blouse | ぶらさげる to hang | ブラシ brush | プラットホーム platform | フリー free | 振り仮名（ふりがな） pronunciation key | 振り向く（ふりむく） to turn one's face | プリント print | 古～（ふる～） old ~ | 古里（ふるさと） home town | 振舞う（ふるまう） to behave | ブローチ brooch | プログラム program | 風呂敷（ふろしき） wrapping cloth | ふわふわ light | 噴火（ふんか） eruption | 分解（ぶんかい） analysis | 文芸（ぶんげい） literature | 文献（ぶんけん） literature | 噴水（ふんすい） water fountain | 分数（ぶんすう） fraction (in math) | 文体（ぶんたい） literary style | 分布（ぶんぷ） distribution | 文房具（ぶんぼうぐ） stationery | 文脈（ぶんみゃく） context | 分量（ぶんりょう） amount | 分類（ぶんるい） classification | 閉会（へいかい） closure | 平気（へいき） coolness | 並行（へいこう） (going) side by side | 平日（へいじつ） weekday | 兵隊（へいたい） soldier | 平凡（へいぼん） common | 平野（へいや） plain | 凹む（へこむ） to be dented | へそ navel | 隔てる（へだてる） to be shut out | 別荘（べっそう） villa | 別々（べつべつ） separately | ベテラン veteran | ヘリコプター helicopter | 編集（へんしゅう） editing | 便所（べんじょ） toilet | ペンチ pliers (lit: pinchers) | ボーナス bonus | 防～（ぼう～） ~ prevention | 望遠鏡（ぼうえんきょう） telescope | 方角（ほうがく） direction | 箒（ほうき） broom | 方言（ほうげん） dialect | 坊さん（ぼうさん） Buddhist priest | 防止（ぼうし） prevention | 方針（ほうしん） objective | 法則（ほうそく） law | 包帯（ほうたい） bandage | 膨大（ぼうだい） enormous | 包丁（ほうちょう） kitchen knife | 方程式（ほうていしき） equation | 防犯（ぼうはん） prevention of crime | 方面（ほうめん） direction | 坊や（ぼうや） boy | 放る（ほうる） to let go | 朗らか（ほがらか） bright | 朗らか(な)（ほがらか(な)） cheerful | 牧場（ぼくじょう） farm (livestock) | 牧畜（ぼくちく） stock-farming | 保健（ほけん） health preservation | 募集（ぼしゅう） recruitment | 干す（ほす） to air | ポスター poster | 北極（ほっきょく） North Pole | 坊っちゃん（ぼっちゃん） son (of others) | 掘る（ほる） to dig | 彫る（ほる） to carve | ぼろ rag | 盆（ぼん） Festival of the Dead | 盆地（ぼんち） basin (e.g. | ほんの～ mere | 本部（ほんぶ） headquarters | 本来（ほんらい） essentially | まあまあ okay | 毎～（まい～） every ~ | 枚数（まいすう） the number of flat things | 毎度（まいど） each time | まく to wind | 枕（まくら） pillow | 曲げる（まげる） to bend | まごまご confused | 摩擦（まさつ） friction | まざる to be mixed | まじる to be mixed | マスク mask | まぜる to mix | またぐ to straddle | 跨ぐ（またぐ） to step over/across | 待合室（まちあいしつ） waiting room | 待ち合わせる（まちあわせる） to rendezvous | 街角（まちかど） street corner | 真っ暗（まっくら） total darkness | 真っ黒（まっくろ） pitch black | 真っ青（まっさお） deep blue | 真っ先（まっさき） foremost | 真っ白（まっしろ） pure white | 祭る（まつる） to deify | 窓口（まどぐち） (ticket) window | 真似る（まねる） to mimic | まぶた eyelids | マフラー a winter scarf | 間も無く（まもなく） soon | 間もなく（まもなく） soon | マラソン marathon | 稀（まれ） rare | 回り道（まわりみち） detour | 満員（まんいん） full house | マンション multistory apartment house | 満点（まんてん） perfect score | 未～（み～） not yet ~ | 見上げる（みあげる） to look up at | 見送る（みおくる） to see off | 見下ろす（みおろす） to overlook | 見掛け（みかけ） outward appearance | 三日月（みかづき） crescent moon | 岬（みさき） cape (on coast) | みじめ sad | 惨めな（みじめな） miserable | ミシン sewing machine | 自ら（みずから） for one's self | 水着（みずぎ） bathing suit (woman's) | 店屋（みせや） store | 見出し（みだし） heading | 道順（みちじゅん） itinerary | みっともない shameful | 見詰める（みつめる） to stare at | 見直す（みなおす） to look over again | 見慣れる（みなれる） to become used to seeing | 醜い（みにくい） ugly | 実る（みのる） to bear fruit | 身分（みぶん） position | 見本（みほん） sample | 見舞う（みまう） to ask after (health) | 未満（みまん） less than | 名字（みょうじ） surname | ミリ (メートル) milli- | 民間（みんかん） private | 民主～（みんしゅ～） democratic | 民謡（みんよう） folk song | 無限（むげん） infinite | 無地（むじ） plain | 矛盾（むじゅん） contradiction | 無数（むすう） countless number | 紫（むらさき） purple color | 群れ（むれ） crowd | 姪（めい） niece | 名～（めい～） famous ~ | 名作（めいさく） masterpiece | 名所（めいしょ） famous place | 迷信（めいしん） superstition | 命ずる（めいずる） to command | 名物（めいぶつ） famous product | 銘々（めいめい） each | 恵まれる（めぐまれる） to be blessed with | 巡る（めぐる） to go around | 目指す（めざす） to aim at | 目覚し（めざまし） alarm-clock | 目下（めした） at present | 目印（めじるし） mark | 目立つ（めだつ） to be conspicuous | めちゃくちゃ absurd | めっきり remarkably | めでたい happy | メニュー menu | めまい dizziness | 目安（めやす） criterion | 免税（めんぜい） tax exemption | 面積（めんせき） area | 面倒臭い（めんどうくさい） bother to do | モーター motor | 儲かる（もうかる） to be profitable | 儲ける（もうける） to earn | 申し訳ない（もうしわけない） inexcusable | 木材（もくざい） lumber | 目次（もくじ） table of contents | 潜る（もぐる） to dive | もしかしたら perhaps | もたれる to lean against | 凭れる（もたれる） to lean against | モダン modern | 餅（もち） sticky rice cake | モデル a fashion model | 元々（もともと） originally | 物置（ものおき） storage room | 物語る（ものがたる） to tell | 物差し（ものさし） ruler | 物凄い（ものすごい） earth-shattering | モノレール monorail | 揉む（もむ） to rub | もやす to burn | 催し（もよおし） event | 盛る（もる） to serve (food) | 問答（もんどう） questions and answers | やかましい to be fussy | 喧しい（やかましい） noisy | 夜間（やかん） at night | やかん kettle | 役者（やくしゃ） actor | 役所（やくしょ） government office | 役人（やくにん） government official | 薬品（やくひん） medicine(s) | 役目（やくめ） duty | 火傷（やけど） burn | 夜行（やこう） night train | 矢印（やじるし） directing arrow | やたらに randomly | 薬局（やっきょく） pharmacy | やっつける to attack (an enemy) | やっぱり after all | 家主（やぬし） landlord | 破く（やぶく） to tear | やむをえない cannot be helped | 軟らかい（やわらかい） soft | 遊園地（ゆうえんち） amusement park | 夕刊（ゆうかん） evening paper | 郵送（ゆうそう） mailing | 夕立（ゆうだち） (sudden) evening shower (rain) | 夕日（ゆうひ） (in) the evening sun | 悠々（ゆうゆう） quiet | 有料（ゆうりょう） admission-paid | 浴衣（ゆかた） bathrobe | 行方（ゆくえ） one's whereabouts | 湯気（ゆげ） steam | 輸血（ゆけつ） blood transfusion | 輸送（ゆそう） transport | 油断（ゆだん） negligence | 湯飲み（ゆのみ） teacup | 湯飲（ゆのみ） teacup | 緩い（ゆるい） loose | 溶岩（ようがん） lava | 用語（ようご） term | 要旨（ようし） gist | 幼児（ようじ） infant | 容積（ようせき） capacity | 幼稚（ようち） infancy | 幼稚園（ようちえん） kindergarten | 用途（ようと） use | 洋品店（ようひんてん） clothes store | 養分（ようぶん） nourishment | 羊毛（ようもう） wool | 漸く（ようやく） at last | 要領（ようりょう） gist | 翌～（よく～） next ~ | 欲張り（よくばり） greedy | 余計（よけい） too much | よこす to send | よごす (1) to disgrace | 余所（よそ） another place | 四つ角（よつかど） four corners | 酔っ払い（よっぱらい） drunkard | 予備（よび） preparation | 呼び掛ける（よびかける） to call out to | 呼び出す（よびだす） to summon | 蘇る（よみがえる） to be resurrected | 慶ぶ（よろこぶ） to be delighted | 来日（らいにち） coming to Japan | 落第（らくだい） failure | ラッシュアワー rush hour | 欄（らん） column of text (e.g. | ランチ lunch | ランニング running | 乱暴（らんぼう） rude | 理科（りか） science | 利害（りがい） advantages and disadvantages | リズム rhythm | リットル liter | リポート report | リボン ribbon | 略す（りゃくす） to abbreviate | 流域（りゅういき） (river) basin | 両～（りょう～） both ~ | 両側（りょうがわ） both sides | 漁師（りょうし） fisherman | 領事（りょうじ） consul | 領収（りょうしゅう） receipt | 臨時（りんじ） temporary | 留守番（るすばん） care-taking | 零点（れいてん） zero | 冷凍（れいとう） freezing | レインコート raincoat | レクリェーション recreation | レジャー leisure | 列島（れっとう） chain of islands | 煉瓦（れんが） brick | 連合（れんごう） union | レンズ lens | ローマ字（ローマじ） romanization | ろうそく candle | 録音（ろくおん） (audio) recording | ロッカー locker | ロビー lobby | 論ずる（ろんずる） to argue | 和～（わ～） Japanese style | 和英（わえい） Japanese-English | 我～（わが～） our ~ | 若々しい（わかわかしい） youthful | 詫びる（わびる） to apologize | 和服（わふく） Japanese clothes | 割合に（わりあいに） relatively | 割算（わりざん） division (math) | 割と（わりと） relatively | 割引（わりびき） discount | ワンピース one-piece dress

@@ -31,3 +31,14 @@ Artifact, na pasta `dados/`.
 Celular: **Actions → gerar → Run workflow**. Leva de 1 a 3 horas (o áudio sintético é a parte lenta).
 Local: `pip install -r requirements.txt && python gerar.py` (precisa de ffmpeg e do VOICEVOX em `localhost:50021`).
 Testes: `python -m pytest tests`.
+
+## Language Master 2 (app instalável) — pasta `lm2/`
+App novo, num arquivo só, que roda no celular e no DeX sem o Claude: pomodoro, escuta em 3 passadas, revisão espaçada,
+fala, jornada com rivais e catálogo ⚡. Dados no próprio aparelho (backup em Progresso).
+
+- Endereço (depois de ligar o GitHub Pages): `https://pedroloopz.github.io/language_master/lm2/`
+- Ligar o Pages (uma vez): **Settings → Pages → Source: Deploy from a branch → main → / (root) → Save**.
+- Instalar: abrir o endereço no Chrome → ⋮ → **Instalar app**.
+- `lm2/index.html` é o app pronto; `lm2/src/` tem o código separado por partes e o `build.py` que monta o `index.html`.
+- `lm2/gemini/` tem as instruções e os arquivos de conhecimento do Gem "Professor Language Master".
+- O app antigo (`app/index.html`) e o workflow `gerar` continuam iguais.

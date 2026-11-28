@@ -1,0 +1,78 @@
+LANGUAGE MASTER 2.2 — REFERÊNCIA TÉCNICA (para o Gemini)
+
+1. O QUE É
+App de estudo de japonês e alemão num único arquivo HTML (language-master.html), sem servidor. Dados no localStorage do navegador (chave "lm2"), com backup exportável em JSON e cópia automática das 3 últimas sessões ("lm2_bak_1..3"). Áudio pela voz do aparelho (speechSynthesis: ja-JP / de-DE). Fala pelo reconhecimento de voz do Chrome, quando existe.
+
+2. ABAS
+- Hoje (今): pomodoro em ensō, metas do dia, sugestão do professor, jornada (mapa 2.5D), missões, liga semanal, botão "Como jogar".
+- Trilha (道): Palavras (fila com estágio 1–8), Gramática (por nível, com "Exame do nível" = chefão, 85%), Kanji (kanji das palavras da fila).
+- Praticar (練): Maratona de escuta, Shadowing, Fala, Leitura, Banco de erros, Catálogo ⚡ (amostra + Blitz para N2 e diagnóstico do alemão).
+- Revisar (復): revisões vencidas, sanguessugas (3+ esquecimentos) com gancho de memória.
+- Progresso (進): números, habilidades 1–10, nível por JLPT, mapa de calor 14 semanas, previsão 7 dias, conquistas, Relatório para o Gemini, Pedir próximo pacote, Importar pacote, Backup, Configurações.
+- Samsung DeX: tela ≥ 980 px + mouse = 3 colunas. Atalhos: 1–4 opção, Espaço/R repete áudio, S devagar, Enter avança, setas no Blitz.
+
+3. POMODORO (25 min; curto = 10 min)
+Revisão 3' → Palavras novas 6' → Escuta ativa 8' → Gramática em uso 5' → Fechamento 3'. Curto: revisão 3', 4 palavras 3', escuta 4'. Máx. 3 pomodoros/dia. Cada pomodoro concluído (≥ 8 min) avança 1 estação na jornada, dá 15 XP e conta para a sequência.
+- Palavra nova: teste rápido de 6 s (acertou → pula etapas: 🟡 vai ao estágio 3, ❌ ao 2) → cartão com áudio, significado e frase → recordação.
+- Escuta: 3 frases longas (ouvir → escolher tradução) + trecho em 3 passadas: só áudio (nota: quase tudo/uma parte/pouco) → legenda (kana opcional, tradução escondida, chips de palavras desconhecidas) → só áudio → checagem → shadowing ×3.
+- Gramática: chute antes da aula (efeito do pré-teste), aula curta, 3 exercícios. Prioriza o ponto com mais erros.
+
+4. REVISÃO ESPAÇADA
+Estágios 1–8, intervalos em dias: 1:1, 2:1, 3:3, 4:7, 5:14, 6:30, 7:60, 8:120. Acerto sobe 1; erro desce 2 e volta amanhã (e mais uma vez na mesma sessão). Estágios 1–3: reconhecimento; 4–5: só áudio; 6–8: produção (digitar). "Sabida" = estágio 5+. Sem botão "fácil".
+
+5. DIFICULDADE (1–10 por habilidade: esc, voc, gram, fala)
+Início: japonês esc 4, voc 5, gram 5, fala 2; alemão definido pelo diagnóstico. Reavaliação a cada 3 sessões do idioma: sobe com ≥ 85% de acerto (na escuta, também "quase tudo" na 3ª passada em ≥ 2/3 dos trechos); desce com < 60% duas vezes seguidas.
+Escuta por nível: 1–2 = 0,8×, 4 frases, cobertura 98%, kana; 3–4 = 0,9×, 5, 97%, kana; 5–6 = 1,0×, 6, 96%, kana; 7–8 = 1,0–1,15×, 8, 95%, sem kana; 9–10 = 1,15–1,3×, 10, 95%, sem kana.
+Palavras novas por dia = 4 + nível de vocabulário (máx. 15); zero se houver > 60 revisões vencidas.
+
+6. JOGO
+- XP só por acerto objetivo (5; produção 8; trecho com checagem certa 10; erro 1). Combo: a partir de 5 acertos seguidos, +2 XP por acerto.
+- Níveis por XP (selo hanko). Conquistas 🏅 (+30 XP). Amuleto 🧿: 1 a cada 7 dias seguidos (máx. 3), protege 1 dia perdido.
+- Jornada: Japão (東京→札幌, 12 estações), Alemanha (Berlin→München, 10). Cada estação mostra uma frase com áudio. Na última estação, o chefão (exame do nível: japonês N3 → N2; alemão A2 → B1) bloqueia a rota até ser vencido com 85%.
+- Liga semanal (seg–dom): Kenji (fator 1,12), Lena (0,98) e Sombra (você da semana passada +5%). A base dos rivais é a média de XP dos 14 dias antes da semana começar (fica fixa a semana toda). No fechamento, compara-se o seu XP com o placar FINAL dos rivais; 1º lugar sobe de divisão (Bronze, Prata, Ouro, Platina, 名人), último desce. Histórico das últimas semanas guardado.
+- Duelo diário: um rival por dia (alterna Kenji/Lena), meta = ritmo diário dele; bater a meta só com XP de acertos dá +20 XP.
+- Eventos semanais (rodízio a partir de 30/11/2026): Semana da Escuta (XP ×2 em escuta), do Vocabulário (×2 palavras), da Fala (×2 fala e shadowing), da Gramática (×2 gramática).
+- Chefão com 3 vidas: até 20 perguntas do nível (gramática + palavras); cada acerto é um golpe na barra de vida; o 4º erro encerra a luta. Vencer libera a rota e dá +100 XP.
+- Álbum da jornada: cartões das estações visitadas, com frase e áudio.
+- Catálogo ⚡/Blitz: deslizar → sei, ↑ vago, ← não sei; rodada de 60 s; combo ×1–×5; palavra falsa marcada "sei" = −50 e zera o combo; 1 em cada 3 "sei" vira checagem de 4 s. Palavras vago/não sei entram na fila do idioma.
+
+7. PACOTE (o que você gera para o Pedro importar)
+Um único objeto JSON:
+{
+  "tipo": "pacote-lm2",
+  "id": "ja-002",                 // único; "ja-00N" ou "de-00N"
+  "idioma": "ja",                 // "ja" ou "de"
+  "palavras": [
+    {"id":"ja-w-騒ぎ","w":"騒ぎ","r":"さわぎ","m":"tumulto, alvoroço","lvl":"N3",
+     "ex":["隣の部屋の騒ぎで、夜中に目が覚めた。","となりの へやの さわぎで、よなかに めが さめた。","Acordei de madrugada com o tumulto no quarto ao lado."]}
+  ],
+  "gramatica": [
+    {"id":"ja-g-noni","lvl":"N3","t":"〜のに","m":"apesar de; mas (com frustração)","f":"forma simples (な/S + な) + のに",
+     "e":"explicação curta","c":"contraste com o ponto parecido",
+     "x":[["frase","kana","tradução"],["frase","kana","tradução"]],
+     "q":[["frase com ＿＿＿",["certa","errada","errada","errada"],"kana da frase completa","tradução","por que a certa está certa"]]}
+  ],
+  "trechos": [
+    {"id":"ja-t-021","lvl":"N3","titulo":"título no idioma",
+     "frases":[["frase","kana","tradução"]],
+     "perguntas":[["pergunta em PT","resposta certa","errada","errada","errada"]]}
+  ],
+  "fala": [
+    {"id":"ja-f-011","pergunta":["frase","kana","tradução"],"modelo":["resposta modelo","kana","tradução"]}
+  ],
+  "config": {                     // opcional: seus ajustes
+    "nivel": {"esc":4,"voc":5,"gram":5,"fala":3},   // 1–10
+    "novasPorDia": 8,                               // 0–20
+    "velocidade": 0.9,                              // 0,6–1,5 (sobrescreve a do nível)
+    "diasAlemao": [2,4,6],                          // 0=dom … 6=sáb
+    "mensagem": "texto curto que aparece como sugestão do professor por 7 dias"
+  }
+}
+Regras: no alemão, "r" e o kana ficam "" e cada palavra leva também "art" (der/die/das; vazio para não substantivos), "pl" (plural), "p2" (Partizip II) e "aux" (haben/sein) nos verbos; ids "de-w-<palavra sem artigo>". Na gramática, a lacuna é ＿＿＿ (japonês) ou ___ (alemão), e a opção certa vem SEMPRE primeiro (o app embaralha). Palavras com id já existente são atualizadas (é assim que a tradução PT e a frase chegam para as 287 palavras da fila que ainda estão com significado em inglês). Trechos/pontos/fala com id repetido são ignorados.
+
+8. RELATÓRIO (o que o Pedro cola para você)
+Texto que começa com "RELATÓRIO LANGUAGE MASTER <versão> — dd/mm a dd/mm", com, por idioma: dias, pomodoros, minutos, XP; acertos/erros e %; níveis 1–10; escuta (1ª → 3ª passada, ✓/✗ da checagem, velocidade); shadowing e fala; palavras novas, revisões vencidas, fila restante (e quantas com frase); sanguessugas; itens com mais erros. No fim: liga, sequência, XP total e "O que achei da semana".
+
+9. CONTEÚDO QUE JÁ ESTÁ NO APP (não repita ids)
+Japonês: 84 palavras da fila com frase (ids "ja-w-<palavra>"); 287 da fila ainda com significado em inglês e sem frase; 10 pontos N3 (ja-g-yonisuru, ja-g-yoninaru, ja-g-kotonisuru, ja-g-soda, ja-g-rashii, ja-g-hazu, ja-g-tameni, ja-g-okage, ja-g-tokoro, ja-g-uchini); 8 trechos (ja-t-01…08); 6 itens de fala (ja-f-01…06); catálogo N2 com 1.790 palavras.
+Alemão: 55 palavras A2 (de-w-…), 6 pontos (de-g-perfekt, de-g-nebensatz, de-g-wechsel, de-g-adjektiv, de-g-zuinf, de-g-relativ), 5 trechos (de-t-01…05), 5 falas (de-f-01…05), diagnóstico com 60 palavras A1–B1.
