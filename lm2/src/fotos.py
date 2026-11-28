@@ -8,7 +8,10 @@ A busca pode ser:
 Saída: lm2/fotos/<n>.jpg (360 px de largura), lm2/dados/fotos.json {"ambiente:palavra": [arquivo, autor, licença, página]}
        e lm2/fotos/CREDITOS.md. Só baixa de novo o que mudou.
 Uso: python lm2/src/fotos.py   (da raiz do repositório)
+Para escolher fotos: CANDIDATOS="ambiente:palavra,..." (ou "todos") grava em cand/ as 6 primeiras opções de cada busca
+(cand/<n>-<k>.jpg + cand/indice.json) sem mexer no app; o workflow manda isso para o ramo fotos-candidatos.
 """
+import os
 import hashlib
 import json
 import pathlib
@@ -59,8 +62,26 @@ def candidatos(busca):
     return info(j.get("query", {}).get("pages", []))
 
 
+def candidatos_para_escolher(busca, lista):
+    pasta = RAIZ / "cand"
+    pasta.mkdir(exist_ok=True)
+    chaves = list(busca) if lista == "todos" else [c.strip() for c in lista.split(",") if c.strip()]
+    indice = {}
+    for n, chave in enumerate(chaves):
+        termo = busca[chave].partition("#")[0]
+        indice[n] = [chave, termo]
+        for k, c in enumerate(candidatos(termo)[:6]):
+            r = requests.get(c["thumb"], headers=comum.UA, timeout=60)
+            if r.ok:
+                (pasta / f"{n}-{k}.jpg").write_bytes(r.content)
+            time.sleep(0.2)
+    (pasta / "indice.json").write_text(json.dumps(indice, ensure_ascii=False), encoding="utf-8")
+
+
 def main():
     busca = json.loads((SRC / "fotos_busca.json").read_text(encoding="utf-8"))
+    if os.environ.get("CANDIDATOS"):
+        return candidatos_para_escolher(busca, os.environ["CANDIDATOS"])
     arq_json = DADOS / "fotos.json"
     antigo = json.loads(arq_json.read_text(encoding="utf-8")) if arq_json.exists() else {}
     FOTOS.mkdir(parents=True, exist_ok=True)

@@ -8,6 +8,11 @@ on:
     branches: [main]
     paths: ["lm2/src/fotos.py", "lm2/src/fotos_busca.json"]
   workflow_dispatch:
+    inputs:
+      candidatos:
+        description: "Só mostrar opções (ambiente:palavra,... ou todos); vazio = baixar as fotos"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -32,9 +37,23 @@ jobs:
           pip install -r requirements.txt
 
       - name: Baixar fotos
+        env:
+          CANDIDATOS: ${{ inputs.candidatos }}
         run: python lm2/src/fotos.py
 
+      - name: Opções para escolher (ramo fotos-candidatos)
+        if: inputs.candidatos != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan fotos-candidatos
+          git rm -rf -q --cached .
+          git add cand
+          git commit -q -m "opções de fotos"
+          git push -f origin fotos-candidatos
+
       - name: Commit
+        if: inputs.candidatos == ''
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
