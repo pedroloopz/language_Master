@@ -65,7 +65,7 @@ def candidatos(busca):
 def candidatos_para_escolher(busca, lista):
     pasta = RAIZ / "cand"
     pasta.mkdir(exist_ok=True)
-    chaves = list(busca) if lista == "todos" else [c.strip() for c in lista.split(",") if c.strip()]
+    chaves = [c for c in busca if busca[c]] if lista == "todos" else [c.strip() for c in lista.split(",") if c.strip()]
     indice = {}
     for n, chave in enumerate(chaves):
         termo = busca[chave].partition("#")[0]
@@ -87,6 +87,8 @@ def main():
     FOTOS.mkdir(parents=True, exist_ok=True)
     novo, falta = {}, []
     for chave, b in busca.items():
+        if not b:                                   # sem foto (palavra abstrata demais)
+            continue
         termo, _, n = b.partition("#")
         n = int(n or 0)
         cands = candidatos(termo)
