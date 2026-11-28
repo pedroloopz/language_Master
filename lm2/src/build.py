@@ -1,6 +1,6 @@
 import os
 css=open('style.css',encoding='utf-8').read()
-js=''.join(open(f,encoding='utf-8').read()+'\n' for f in ['data.js','c_ja.js','c_de.js','core.js','ex.js','blitz.js','app.js','game.js'])
+js=''.join(open(f,encoding='utf-8').read()+'\n' for f in ['data.js','decat.js','audiomap.js','c_ja.js','c_de.js','core.js','ex.js','blitz.js','app.js','game.js','game3.js'])
 html=f'''<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">

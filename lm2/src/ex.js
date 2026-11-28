@@ -4,7 +4,7 @@ function newSess(l,plan){ SESS={lang:l,plan,ok:0,no:0,xp:0,newWords:[],errs:[],s
 let COMBO=0;
 function tally(l,skill,ok,xp){
   COMBO=ok?COMBO+1:0; xp=((xp!=null?xp:(ok?5:1))+(COMBO>=5?2:0))*(typeof evMult==="function"?evMult(skill):1);
-  addDay(l,{[ok?"ok":"no"]:1, xp}); try{ xpFly(xp,COMBO); }catch(e){}
+  addDay(l,{[ok?"ok":"no"]:1, xp}); try{ xpFly(xp,COMBO); chime(ok); if(ok&&COMBO>0&&COMBO%10===0) confetti(40); }catch(e){}
   if(SESS&&SESS.lang===l){ SESS[ok?"ok":"no"]++; SESS.xp+=xp; SESS.skill[skill][ok?0:1]++; }
   const b=S.evalBuf[l]||(S.evalBuf[l]={esc:[0,0],voc:[0,0],gram:[0,0],fala:[0,0],notes:[]});
   b[skill][ok?0:1]++;
@@ -194,7 +194,7 @@ function passageView(l,cand,onDone){
     go.onclick=()=>{ go.disabled=true; go.textContent="Tocando…"; play({onend:back}); };
     body.append(h("p",{class:"small muted",text:n===1?"Passada 1: só o áudio. Pegue a ideia geral.":"Passada 3: só o áudio de novo, agora que você viu o texto."}),
       h("div",{class:"row"},go,h("button",{class:"btn ghost",text:"Parar",onclick:()=>{ halt(); back(); }})),rateCtl(()=>rate,v=>rate=v),ask);
-    setTimeout(()=>go.click(),300);
+    const s0=step; setTimeout(()=>{ if(step===s0&&!go.disabled) go.click(); },300);
   }
   function p1(){ step=0; draw(); audioOnly(1,k=>{ notas[0]=k; p2(); }); }
   function p2(){ step=1; draw(); body.innerHTML="";
@@ -209,7 +209,7 @@ function passageView(l,cand,onDone){
     if(unk.length){ const chips=h("div",{class:"row"}); unk.forEach(v=>{ const b=h("button",{class:"wordchip",lang:l,"aria-pressed":"false",text:v.w+" · "+v.m}); b.onclick=()=>{ if(b.getAttribute("aria-pressed")==="true") return; introduce(v,1); b.setAttribute("aria-pressed","true"); b.textContent="✓ "+v.w+" → revisão"; }; chips.append(b); });
       body.append(h("p",{class:"small",text:"Palavras do trecho que você ainda não sabe. Toque para mandar para a revisão:"}),chips); }
     body.append(h("button",{class:"btn",text:"Passada 3 →",onclick:()=>{ halt(); p3(); }}));
-    setTimeout(()=>play({online:mark,onend:()=>mark(-1)}),300);
+    setTimeout(()=>{ if(step===1) play({online:mark,onend:()=>mark(-1)}); },300);
   }
   function p3(){ step=2; draw(); audioOnly(3,k=>{ notas[2]=k; p4(); }); }
   function p4(){ step=3; draw(); body.innerHTML=""; const f=pick(fr);

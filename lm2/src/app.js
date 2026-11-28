@@ -129,7 +129,8 @@ function endPomo(early){
 }
 function summaryCard(s,counted){
   const l=s.lang, tomorrow=Object.values(S.items).filter(it=>it.due===addDays(TODAY(),1)).length;
-  return h("div",{class:"card stack"},h("h2",{text:counted?"Pomodoro concluído 🎉":"Sessão encerrada"}),
+  if(counted) setTimeout(()=>confetti(90),200);
+  return h("div",{class:"card stack"},h("h2",{text:counted?"Pomodoro concluído 🎉":"Sessão encerrada"}),counted?h("p",{style:"font-weight:700;color:var(--accent)",text:pick(CHEER)}):null,
     h("div",{class:"stats"},h("div",{class:"stat"},h("b",{text:s.ok}),h("span",{text:"acertos"})),h("div",{class:"stat"},h("b",{text:s.no}),h("span",{text:"erros"})),h("div",{class:"stat"},h("b",{text:s.newWords.length}),h("span",{text:"palavras novas"})),h("div",{class:"stat"},h("b",{text:s.sh}),h("span",{text:"shadowing"}))),
     s.newWords.length?h("p",{lang:l},"Novas: ",s.newWords.map(v=>v.w).join(l==="ja"?"、":", ")):null,
     counted?h("p",{class:"small",text:"🗺 Jornada atualizada (veja a estação abaixo)."}):h("p",{class:"small muted",text:"Sessões com menos de 8 minutos não contam para a jornada."}),
@@ -151,7 +152,6 @@ const SKN={esc:"Escuta",voc:"Vocabulário",gram:"Gramática",fala:"Fala"};
 
 /* ---------------- professor (regras) ---------------- */
 function professor(l){
-  if(S.profMsg&&S.profMsg.l===l&&dayDiff(S.profMsg.d,TODAY())<=7) return "(Gemini) "+S.profMsg.txt;
   const due=dueList(l).length, ll=S.listenLog.filter(x=>x.lang===l).slice(0,3);
   const lee=leeches(l).filter(v=>!(S.items[v.id]||{}).mnemo);
   const other=l==="ja"?"de":"ja"; const lastOther=Object.keys(S.hist).filter(d=>S.hist[d][other]&&S.hist[d][other].pomo).sort().pop();
@@ -165,7 +165,8 @@ function professor(l){
   if(!lastOther||dayDiff(lastOther,TODAY())>4) return "O "+LANGNAME[other]+" está esperando: amanhã é dia de "+(other==="ja"?"日本語":"Deutsch")+".";
   if(ll.length>=3&&ll.every(x=>x.p3==="tudo"&&x.check)&&S.skills[l].esc<10) return "Escuta muito boa! Teste 1,15× nas passadas e trechos mais longos.";
   if(!lastFala||dayDiff(lastFala,TODAY())>7) return "Faz tempo sem exercício de fala. Que tal 2 minutos em Praticar → Fala?";
-  if(newQueue(l).filter(v=>v.ex).length<20) return "Restam poucas palavras com frase de exemplo. Peça o próximo pacote ao Gemini.";
+  if(l==="de"&&!S.deDiagDone) return "Meça o seu alemão: Praticar › Catálogo ⚡ › Alemão A1 (amostra de 50). O app ajusta o nível sozinho.";
+  if(!(S.catalog.n2&&S.catalog.n2.sampDone)&&l==="ja") return "Quando quiser, faça a amostra do N2 no Catálogo ⚡: o app passa a medir o seu N2 também.";
   return "Siga o ritmo: o pomodoro diário às 21:00 é o que mais faz diferença.";
 }
 
@@ -181,9 +182,10 @@ function renderHoje(m){
   const cd=diff>0?"Faltam "+Math.floor(diff/3600000)+"h"+pad(Math.floor(diff%3600000/60000))+" para as 21:00":"Hora do pomodoro 🍅";
   m.append(h("div",{class:"stack hide-running"},h("span",{class:"eyebrow",text:new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"long"})}),
     h("div",{class:"row"},h("h1",{style:"font-size:1.9rem",text:"Olá, Pedro"}),h("span",{class:"spacer"}),h("button",{class:"btn small",text:"❓ Como jogar",onclick:howToPlay})),h("div",{class:"small muted",text:cd}),
+    mottoCard(),
     dl!==l?h("div",{class:"tip small"},"Hoje é dia de "+(dl==="ja"?"日本語":"Deutsch")+". ",h("button",{class:"linkbtn",text:"Trocar",onclick:()=>setLang(dl)})):null));
   if(!STORAGE_OK) m.append(h("div",{class:"warnbox",text:"Este ambiente não está guardando o seu progresso. Exporte o backup no fim de cada sessão (aba Progresso)."}));
-  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Novo: ⚔️ duelo diário contra um rival, 🎧 eventos semanais com XP ×2, 👹 chefão com 3 vidas e barra de vida, 📖 álbum das estações, liga com placar final justo e histórico, +25 palavras de alemão."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
+  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Novo: 🔊 365 palavras com áudio gravado (nativo/VOICEVOX), teste de vozes, catálogo do alemão A1/A2/B1 (igual ao do japonês), conhecimento que atualiza sozinho nos dois idiomas, frase do dia, confete e sons curtos de acerto. O relatório do Gemini saiu."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
   const pw=h("div",{class:"pomo-wrap"},pomoCard()); m.append(pw);
   const stage=h("div",{id:"stage",class:"stack"}); m.append(stage);
   if(!P.running){
@@ -191,11 +193,10 @@ function renderHoje(m){
     stage.append(h("div",{class:"card stack"},h("span",{class:"eyebrow",text:P.short?"Sessão curta":"Seu pomodoro de hoje"}),
       h("div",{class:"row small"},h("span",{class:"chip"+(due?" s2":""),text:due?due+" revisões":"sem revisões vencidas"}),h("span",{class:"chip",text:Math.min(nq.length,newPerDay(l))+" palavras novas"}),h("span",{class:"chip",text:"escuta nível "+S.skills[l].esc})),
       (()=>{ const g=weakGram(l)||nextGram(l); return g?h("div",{},h("div",{class:"small muted",text:"Gramática de hoje"}),h("div",{lang:l,style:"font-family:var(--display);font-size:1.4rem;font-weight:800",text:g.t}),h("div",{class:"small",text:g.m})):null; })()));
-    if(nq.filter(v=>v.ex).length<7*newPerDay(l)/2 && nq.length) stage.append(h("div",{class:"tip small"},"Menos de uma semana de palavras com frase de exemplo. ",h("button",{class:"linkbtn",text:"Pedir próximo pacote",onclick:()=>copyText(packRequest(l))})));
   }
   m.append(h("div",{class:"hide-running stack"},eventBanner()));
   m.append(h("div",{class:"hide-running stack"},h("div",{class:"card"},h("span",{class:"eyebrow",text:"Sugestão do professor"}),h("p",{style:"margin-top:6px",text:professor(l)}))));
-  if(!document.body.classList.contains("dex")) m.append(h("div",{class:"hide-running stack"},goalsCard(),journeyCard(),rivalsCard()));
+  if(!document.body.classList.contains("dex")) m.append(h("div",{class:"hide-running stack"},goalsCard(),knowledgeCard(true),journeyCard(),rivalsCard()));
   if(P.running) showBlock();
 }
 
@@ -266,7 +267,7 @@ function rivalsCard(){
 function renderRail(){
   const r=$("#rail"); if(!r) return; r.innerHTML="";
   if(!document.body.classList.contains("dex")) return;
-  r.append(goalsCard(),journeyCard(),rivalsCard());
+  r.append(goalsCard(),knowledgeCard(true),journeyCard(),rivalsCard());
 }
 function placePomo(){}
 
@@ -315,7 +316,7 @@ function bossExam(m,l,lvl){
   const box=h("div",{class:"stack"}); m.append(h("button",{class:"btn ghost",text:"← Desistir",onclick:render}),head,box); draw();
   const end=win=>{ box.innerHTML=""; const pct=Math.round(100*ok/Math.max(1,i)); const prev=S.bosses[l+"-"+lvl]||{};
     S.bosses[l+"-"+lvl]={passou:win||prev.passou,nota:pct,d:TODAY(),lap:Math.floor((S.journey[l]||0)/ROUTE[l].length),tent:(prev.tent||0)+1};
-    if(win) addDay(l,{xp:100}); save(); try{ navigator.vibrate&&navigator.vibrate(win?[60,40,60,40,120]:200); }catch(e){}
+    if(win){ addDay(l,{xp:100}); setTimeout(()=>confetti(120),200); } save(); try{ navigator.vibrate&&navigator.vibrate(win?[60,40,60,40,120]:200); }catch(e){}
     box.append(h("div",{class:"card stack",style:"text-align:center"},h("div",{style:"font-size:3rem",text:win?"🏯":"💀"}),h("h2",{text:win?"合格! Chefão "+lvl+" vencido":"O chefão venceu desta vez"}),
       h("p",{text:win?"+100 XP. A rota da jornada está liberada.":"Você chegou a "+hits+" de "+steps.length+" golpes. Os erros foram para a revisão; tente de novo em alguns dias."}),h("button",{class:"btn primary",text:"Voltar",onclick:render}))); };
   const next=()=>{ if(lives<0) return end(false); if(i>=steps.length) return end(true); box.innerHTML="";
@@ -364,7 +365,7 @@ function renderRevisar(m){
   m.append(h("div",{class:"card stack"},h("h3",{text:"Sanguessugas ("+lee.length+")"}),h("p",{class:"small muted",text:"Itens esquecidos 3 vezes ou mais. Repetir não resolve; um gancho resolve: uma palavra em português com som parecido + uma cena absurda com o significado (método da palavra-chave)."}),
     ...lee.map(v=>{ const it=S.items[v.id]; const ta=h("textarea",{rows:"2",placeholder:"Seu gancho…",value:it.mnemo||""});
       return h("div",{class:"stack",style:"gap:6px;border-top:1px solid var(--line);padding-top:8px"},h("div",{class:"row"},h("b",{lang:l,style:"font-size:1.2rem",text:v.w}),v.r?h("span",{class:"kana",text:v.r}):null,h("span",{text:"= "+v.m}),h("span",{class:"spacer"}),audioBtn(sayW(v),l)),ta,
-        h("div",{class:"row"},h("button",{class:"btn small",text:"Salvar gancho",onclick:()=>{ it.mnemo=ta.value.trim(); save(); toast("Gancho salvo"); }}),h("button",{class:"btn small ghost",text:"Pedir gancho ao Gemini",onclick:()=>copyText(`Crie um gancho de memória pelo método da palavra-chave para um brasileiro: ${v.w}${v.r?" ("+v.r+")":""} = ${v.m}. Dê uma palavra em português com som parecido e uma cena visual curta e absurda que junte o som ao significado.${l==="ja"?" Inclua as partes do kanji.":""}`)}))); })));
+        h("div",{class:"row"},h("button",{class:"btn small",text:"Salvar gancho",onclick:()=>{ it.mnemo=ta.value.trim(); save(); toast("Gancho salvo"); }}),null)); })));
 }
 
 /* ---------------- PROGRESSO ---------------- */
@@ -389,14 +390,10 @@ function renderProgresso(m){
   const fc=h("div",{class:"fcast"}); const counts=[...Array(7)].map((_,i)=>{ const d=addDays(TODAY(),i); return Object.entries(S.items).filter(([id,it])=>it.st>0&&C[l].byId[id]&&(i===0?it.due<=d:it.due===d)).length; }); const mx=Math.max(1,...counts);
   counts.forEach((c,i)=>fc.append(h("div",{class:"fc"},h("b",{class:"tiny",text:c}),h("i",{style:`height:${70*c/mx}%`}),h("span",{text:i===0?"hoje":brDate(addDays(TODAY(),i))}))));
   m.append(h("div",{class:"card stack"},h("h3",{text:"14 semanas"}),heat,h("div",{class:"tiny muted",text:"vermelho = japonês · dourado = alemão · as duas cores = os dois idiomas no dia"})),h("div",{class:"card stack"},h("h3",{text:"Revisões dos próximos 7 dias"}),fc));
-  // Gemini e dados
-  const note=h("textarea",{rows:"3",placeholder:"O que achei da semana (vai no relatório)",value:S.note||""}); note.oninput=()=>{ S.note=note.value; save(); };
-  m.append(h("div",{class:"card stack"},h("h3",{text:"Gemini: relatório e pacotes"}),note,
-    h("div",{class:"row"},h("button",{class:"btn primary",text:"📋 Relatório para o Gemini",onclick:()=>copyText(report())}),h("button",{class:"btn",text:"📦 Pedir próximo pacote",onclick:()=>copyText(packRequest(l))}),h("button",{class:"btn",text:"⬆ Importar pacote",onclick:()=>importBox("pacote")})),
-    h("p",{class:"tiny muted",text:"Toda semana: copie o relatório, cole no chat do Gemini e peça diagnóstico, até 3 ajustes e o próximo pacote."})));
+  m.append(knowledgeCard());
   m.append(h("div",{class:"card stack"},h("h3",{text:"Backup"}),h("div",{class:"row"},h("button",{class:"btn",text:"⬇ Exportar backup",onclick:exportBackup}),h("button",{class:"btn",text:"⬆ Importar backup",onclick:()=>importBox("backup")})),
     h("p",{class:"tiny muted",text:"Backup automático das últimas 3 sessões guardado no aparelho. "+(STORAGE_OK?"O armazenamento está funcionando.":"⚠️ O armazenamento NÃO está funcionando aqui.")})));
-  m.append(badgesCard(),settingsCard());
+  m.append(badgesCard(),voiceCard(),settingsCard());
 }
 function catMeter(key,label){ const c=S.catalog[key]; if(!c||!c.est) return h("div",{class:"meter"},h("span",{text:label}),h("div",{class:"bar"}),h("span",{class:"v",text:"—"}));
   return h("div",{class:"meter"},h("span",{text:label}),h("div",{class:"bar"},h("i",{style:`width:${c.est*100}%;background:var(--accent)`})),h("span",{class:"v",text:"~"+Math.round(c.est*100)+"%"})); }
@@ -409,39 +406,6 @@ function settingsCard(){
     sel("Dias de alemão",S.settings.dayRule.de.join(","),[["2,4,6","ter/qui/sáb (padrão)"],["1,3,5","seg/qua/sex"],["6,0","fim de semana"],["","nenhum (só japonês)"]],v=>{ const de=v?v.split(",").map(Number):[]; S.settings.dayRule={de,ja:[0,1,2,3,4,5,6].filter(d=>!de.includes(d))}; save(); render(); }),
     h("label",{class:"row small"},h("input",{type:"checkbox",checked:S.settings.blitzTheme,onchange:e=>{ S.settings.blitzTheme=e.target.checked; save(); }}),"Tema anime no Blitz"),
     vs("ja"),vs("de"), h("div",{class:"tiny muted",text:"Language Master "+APP_VERSION+" · dados v"+SCHEMA}));
-}
-function report(){
-  const since=addDays(TODAY(),-7), lines=[];
-  lines.push("RELATÓRIO LANGUAGE MASTER "+APP_VERSION+" — "+brDate(since)+" a "+brDate(TODAY()));
-  ["ja","de"].forEach(l=>{ const ds=Object.keys(S.hist).filter(d=>d>=since&&S.hist[d][l]); const t=ds.reduce((a,d)=>{ const r=S.hist[d][l]; for(const k in r) a[k]=(a[k]||0)+r[k]; return a; },{});
-    const ll=S.listenLog.filter(x=>x.lang===l&&x.d>=since);
-    lines.push("","## "+(l==="ja"?"Japonês":"Alemão"),"Dias: "+ds.length+" · pomodoros: "+(t.pomo||0)+" · minutos: "+(t.min||0)+" · XP: "+(t.xp||0),
-      "Acertos/erros: "+(t.ok||0)+"/"+(t.no||0)+" ("+((t.ok||0)+(t.no||0)?Math.round(100*(t.ok||0)/((t.ok||0)+(t.no||0))):0)+"%)",
-      "Níveis 1–10: escuta "+S.skills[l].esc+", vocabulário "+S.skills[l].voc+", gramática "+S.skills[l].gram+", fala "+S.skills[l].fala,
-      "Escuta (1ª → 3ª passada): "+(ll.map(x=>(x.p1||"?")+"→"+(x.p3||"?")+(x.check?"✓":"✗")+" @"+x.rate+"×").join("; ")||"nenhum trecho"),
-      "Shadowing: "+(t.sh||0)+" repetições · fala: "+(t.fala||0)+" exercícios",
-      "Palavras novas: "+(t.neu||0)+" · revisões vencidas agora: "+dueList(l).length+" · fila restante: "+newQueue(l).length+" ("+newQueue(l).filter(v=>v.ex).length+" com frase)",
-      "Sanguessugas: "+(leeches(l).map(v=>v.w).join(", ")||"nenhuma"));
-    const ec={}; S.errs.filter(e=>e.lang===l&&e.d>=since).forEach(e=>{ const k=C[l].byId[e.id]; if(k) ec[k.kind==="g"?k.t:k.w]=(ec[k.kind==="g"?k.t:k.w]||0)+1; });
-    lines.push("Mais erros: "+(Object.entries(ec).sort((a,b)=>b[1]-a[1]).slice(0,15).map(([k,n])=>k+" ("+n+")").join(", ")||"nenhum"));
-  });
-  lines.push("","Liga: "+DIVS[S.league.div||0]+" · sequência: "+streak()+" dia(s) · XP total "+fmt(S.xp||0));
-  lines.push("O que achei da semana: "+(S.note||"(vazio)"));
-  lines.push("","Pedido: dê um diagnóstico curto, até 3 sugestões concretas e, se faltar conteúdo, o próximo pacote no formato da seção 13 da especificação.");
-  return lines.join("\n");
-}
-function packRequest(l){
-  const next=newQueue(l).filter(v=>!v.ex||v.mEn).slice(0,60);
-  const gramSeen=C[l].gram.filter(g=>S.items[g.id]).map(g=>g.t);
-  return `Gere o próximo pacote de conteúdo do LANGUAGE MASTER 2.0 (formato JSON "pacote-lm2", seção 13 da especificação).
-Idioma: ${l}. ID sugerido: ${l}-${pad((S.packs||[]).filter(p=>p.idioma===l).length+2)}.
-Níveis atuais: escuta ${S.skills[l].esc}, vocabulário ${S.skills[l].voc}, gramática ${S.skills[l].gram}, fala ${S.skills[l].fala}.
-1) "palavras": para cada palavra abaixo, mantenha "id", traduza "m" para português e crie "ex" [frase i+1 natural, ${l==="ja"?"leitura completa em hiragana com espaços":"\"\""}, tradução PT-BR].
-${next.map(v=>`- id ${v.id} | ${v.w}${v.r?" ("+v.r+")":""} | ${v.m}`).join("\n")||"(fila sem pendências: crie 40 palavras novas do próximo nível)"}
-2) "trechos": 8 trechos novos de ${l==="ja"?"N3/N2":"A2/B1"}, ${Math.max(5,escParams(S.skills[l].esc).frases)} frases longas cada, usando palavras acima e cobertura ≥ 95% de palavras conhecidas.
-3) "gramatica": 4 pontos novos (já vistos: ${gramSeen.join(", ")||"nenhum"}).
-4) "fala": 5 itens.
-Responda só com o JSON.`;
 }
 function exportBackup(){ const txt=JSON.stringify(S); try{ const a=h("a",{href:URL.createObjectURL(new Blob([txt],{type:"application/json"})),download:"language-master-backup-"+TODAY()+".json"}); document.body.append(a); a.click(); a.remove(); }catch(e){} copyText(txt); }
 function importBox(kind){
@@ -468,7 +432,7 @@ document.addEventListener("keydown",e=>{
 
 /* ---------------- início ---------------- */
 function boot(){
-  loadState(); buildContent(); applyTheme(); applyDex();
+  loadState(); buildContent(); buildAudioIndex(); applyTheme(); applyDex();
   try{ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",applyTheme); matchMedia("(min-width: 980px) and (pointer: fine)").addEventListener("change",()=>{ applyDex(); render(); }); }catch(e){}
   const navs=$$("[data-tabs]"); navs.forEach(nv=>TABS.forEach(([k,ic,t])=>nv.append(h("button",{role:"tab","data-tab":k,"aria-selected":String(k===TAB),onclick:()=>selectTab(k)},h("span",{class:"ic",text:ic}),h("span",{text:t}),k==="revisar"?h("span",{class:"badge dueBadge",hidden:true,text:"0"}):null))));
   $$(".switch").forEach(sw=>["ja","de"].forEach(l=>sw.append(h("button",{type:"button","data-lang":l,"aria-pressed":"false",text:l==="ja"?"日本語":"Deutsch",onclick:()=>{ if(P.running){ toast("Termine ou encerre o pomodoro antes de trocar o idioma."); return; } setLang(l); }}))));

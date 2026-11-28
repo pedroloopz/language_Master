@@ -1,5 +1,5 @@
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="2.2.0", SCHEMA=1;
+const APP_VERSION="2.3.0", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -33,7 +33,7 @@ function showCopyBox(txt){
 const LS="lm2";
 let STORAGE_OK=true;
 function blankState(){return {schemaVersion:SCHEMA,appVersion:APP_VERSION,created:TODAY(),loads:0,
-  settings:{theme:"auto",dex:"auto",dayRule:{ja:[0,1,3,5],de:[2,4,6]},autoAudio:false,blitzTheme:true,voice:{}},
+  settings:{theme:"auto",dex:"auto",dayRule:{ja:[0,1,3,5],de:[2,4,6]},autoAudio:false,blitzTheme:true,voice:{},sounds:true},
   lang:"ja",items:{},order:{ja:[],de:[]},
   skills:{ja:{esc:4,voc:5,gram:5,fala:2},de:{esc:3,voc:3,gram:3,fala:2}},
   skillHist:{ja:[],de:[]}, evalBuf:{ja:null,de:null}, lowStreak:{ja:{},de:{}}, sessionsN:{ja:0,de:0},
@@ -130,8 +130,13 @@ function voiceFor(l){
 }
 const hasVoice=l=>("speechSynthesis" in window) && (!VOICES.length || !!voiceFor(l));
 let SPEAK_ID=0, LAST_AUDIO=null;
-function stopAudio(){ SPEAK_ID++; if(typeof SEQ!=="undefined") SEQ++; try{ speechSynthesis.cancel(); }catch(e){} }
+function stopAudio(){ if(typeof stopClip==="function") stopClip(); SPEAK_ID++; if(typeof SEQ!=="undefined") SEQ++; try{ speechSynthesis.cancel(); }catch(e){} }
 function speak(text,l,o){
+  o=o||{}; const f=(typeof clipFor==="function")?clipFor(text,l):null;
+  if(f){ SPEAK_ID++; try{ speechSynthesis.cancel(); }catch(e){} LAST_AUDIO=()=>speak(text,l,o); playClip(f,o,()=>ttsSpeak(text,l,o)); return; }
+  ttsSpeak(text,l,o);
+}
+function ttsSpeak(text,l,o){
   o=o||{}; const my=++SPEAK_ID; let n=0; const times=o.times||1;
   LAST_AUDIO=()=>speak(text,l,o);
   const one=()=>{ if(my!==SPEAK_ID) return;

@@ -34,11 +34,13 @@ Testes: `python -m pytest tests`.
 
 ## Language Master 2 (app instalável) — pasta `lm2/`
 App novo, num arquivo só, que roda no celular e no DeX sem o Claude: pomodoro, escuta em 3 passadas, revisão espaçada,
-fala, jornada com rivais e catálogo ⚡. Dados no próprio aparelho (backup em Progresso).
+fala, jornada com rivais e catálogo ⚡ (japonês N2 e alemão A1, A2, B1). Dados no próprio aparelho (backup em Progresso).
 
 - Endereço (depois de ligar o GitHub Pages): `https://pedroloopz.github.io/language_Master/lm2/`
 - Ligar o Pages (uma vez): **Settings → Pages → Source: Deploy from a branch → main → / (root) → Save**.
 - Instalar: abrir o endereço no Chrome → ⋮ → **Instalar app**.
 - `lm2/index.html` é o app pronto; `lm2/src/` tem o código separado por partes e o `build.py` que monta o `index.html`.
-- `lm2/gemini/` tem as instruções e os arquivos de conhecimento do Gem "Professor Language Master".
+- `lm2/audio/` tem os áudios das palavras (cortes da Release; créditos em `lm2/audio/CREDITOS.md`); sem clipe, o app usa a voz do aparelho.
+- Ao mudar o app, suba o `CACHE` em `lm2/sw.js` para o celular baixar a versão nova.
+- `lm2/gemini/` ficou só como arquivo: o app não gera mais relatório para o Gemini.
 - O app antigo (`app/index.html`) e o workflow `gerar` continuam iguais.

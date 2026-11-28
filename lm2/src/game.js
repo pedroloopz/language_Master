@@ -71,7 +71,7 @@ const BADGES=[
 ["meijin","🏆","Chegou à liga 名人",()=>(S.league.div||0)>=4],
 ["gancho5","🩹","Criou 5 ganchos de memória",()=>Object.values(S.items).filter(i=>i.mnemo).length>=5]];
 let badgeT=null;
-function checkBadges(){ clearTimeout(badgeT); badgeT=setTimeout(()=>{ S.badges=S.badges||{}; BADGES.forEach(([id,ic,t,fn])=>{ try{ if(!S.badges[id]&&fn()){ S.badges[id]=TODAY(); S.xp=(S.xp||0)+30; toast("🏅 Conquista: "+ic+" "+t+" (+30 XP)",4500); save(); } }catch(e){} }); },500); }
+function checkBadges(){ clearTimeout(badgeT); badgeT=setTimeout(()=>{ S.badges=S.badges||{}; BADGES.forEach(([id,ic,t,fn])=>{ try{ if(!S.badges[id]&&fn()){ S.badges[id]=TODAY(); S.xp=(S.xp||0)+30; toast("🏅 Conquista: "+ic+" "+t+" (+30 XP)",4500); confetti(60); save(); } }catch(e){} }); },500); }
 function badgesCard(){ S.badges=S.badges||{}; const got=BADGES.filter(b=>S.badges[b[0]]).length;
   return h("div",{class:"card stack"},h("h3",{text:"Conquistas ("+got+"/"+BADGES.length+")"}),
     h("div",{class:"stats",style:"grid-template-columns:repeat(auto-fill,minmax(110px,1fr))"},...BADGES.map(([id,ic,t])=>h("div",{class:"stat",style:S.badges[id]?"":"opacity:.4;filter:grayscale(1)"},h("b",{style:"font-size:1.6rem",text:ic}),h("span",{text:t+(S.badges[id]?" · "+brDate(S.badges[id]):"")})))),
@@ -79,7 +79,7 @@ function badgesCard(){ S.badges=S.badges||{}; const got=BADGES.filter(b=>S.badge
 /* XP voando, combo da sessão e subida de nível */
 function xpFly(n,combo){ if(!n) return; const e=h("div",{class:"xpfly",text:"+"+n+" XP"+(combo>=5?" 🔥"+combo:"")}); document.body.append(e); setTimeout(()=>e.remove(),900); }
 let lastRank=null;
-function afterXP(){ try{ checkDuel(); }catch(e){} const r=rankOf(S.xp||0).lv; if(lastRank!=null && r>lastRank){ toast("🎉 Subiu para o nível "+r+"!",4500); try{ navigator.vibrate&&navigator.vibrate([80,60,80]); }catch(e){} } lastRank=r; checkBadges(); }
+function afterXP(){ try{ checkDuel(); }catch(e){} const r=rankOf(S.xp||0).lv; if(lastRank!=null && r>lastRank){ toast("🎉 Subiu para o nível "+r+"!",4500); confetti(100); try{ navigator.vibrate&&navigator.vibrate([80,60,80]); }catch(e){} } lastRank=r; checkBadges(); }
 /* tutorial */
 function howToPlay(){
   const steps=[["🍅","Todo dia, um pomodoro","Às 21:00, toque em Começar pomodoro. São 5 blocos (revisão, palavras novas, escuta, gramática, fechamento) que passam sozinhos. Sem tempo? “Só tenho 10 min”."],
@@ -89,7 +89,8 @@ function howToPlay(){
    ["🏆","Liga semanal","Kenji, Lena e a Sombra (você da semana passada +5%) disputam XP de segunda a domingo. Em 1º lugar você sobe de divisão (Bronze → 名人); em último, desce."],
    ["🎯","Missões e conquistas","3 missões por dia e 1 por semana. As conquistas (🏅) dão +30 XP. A cada 7 dias seguidos você ganha um amuleto 🧿 que protege a sequência num dia perdido."],
    ["⚡","Catálogo Blitz","Em Praticar: deslize → sei, ↑ vago, ← não sei. Palavras falsas tiram 50 pts e quebram o combo; checagens surpresa conferem se você sabe mesmo. O que você não souber entra na sua fila."],
-   ["📋","Gemini","Toda semana: Progresso › Relatório para o Gemini. Cole no seu Gem do Language Master e importe o pacote que ele devolver."]];
+   ["🧠","Conhecimento vivo","Em Progresso você vê quantas palavras sabe em cada nível (N5–N2, A1–B1). Sobe sozinho quando uma palavra chega ao estágio 5. Para medir um nível novo, use o Catálogo ⚡ (amostra de 50)."],
+   ["🔊","Áudio","365 palavras têm áudio gravado. Frases usam a voz do aparelho: teste em Progresso › Áudio e vozes."]];
   const box=h("div",{class:"card stack",style:"position:fixed;top:3%;left:3%;right:3%;bottom:96px;z-index:80;overflow:auto"},h("div",{class:"row"},h("h2",{text:"Como jogar"}),h("span",{class:"spacer"}),h("button",{class:"btn small",text:"Fechar",onclick:()=>{ S.tutorialSeen=true; save(); box.remove(); }})),
     ...steps.map(([ic,t,d])=>h("div",{class:"row",style:"align-items:flex-start;flex-wrap:nowrap;gap:12px;border-top:1px solid var(--line);padding-top:10px"},h("span",{style:"font-size:1.6rem",text:ic}),h("div",{},h("b",{text:t}),h("p",{class:"small",text:d})))),
     h("button",{class:"btn primary",text:"Bora estudar",onclick:()=>{ S.tutorialSeen=true; save(); box.remove(); }}));
@@ -104,7 +105,7 @@ function eventBanner(){ const e=currentEvent(); const left=7-dayDiff(weekKey(),T
 /* duelo do dia: um rival por dia, meta de XP no ritmo dele */
 function duelToday(){ const d=TODAY(), n=Number(d.replace(/-/g,"")), r=RIVALS[n%RIVALS.length]; const base=rivalBase(weekKey());
   return {r,target:Math.max(30,Math.round(base*r.f*(.9+.2*seeded(n+7)))),mine:xpOf(d),won:!!(S.duels||{})[d]}; }
-function checkDuel(){ const du=duelToday(); if(!du.won && du.mine>=du.target){ S.duels=S.duels||{}; S.duels[TODAY()]=du.r.n; S.xp=(S.xp||0)+20; save(); toast("⚔️ Você venceu o duelo contra "+du.r.n+"! +20 XP",4500); } }
+function checkDuel(){ const du=duelToday(); if(!du.won && du.mine>=du.target){ S.duels=S.duels||{}; S.duels[TODAY()]=du.r.n; S.xp=(S.xp||0)+20; save(); toast("⚔️ Você venceu o duelo contra "+du.r.n+"! +20 XP",4500); confetti(60); } }
 function duelBox(){ const du=duelToday(), pct=Math.min(1,du.mine/du.target);
   return h("div",{class:"stack",style:"gap:6px;border-top:1px solid var(--line);padding-top:10px"},h("div",{class:"row"},h("b",{text:"⚔️ Duelo de hoje: você × "+du.r.n}),h("span",{class:"spacer"}),h("span",{class:"chip"+(du.won?" ok":""),text:du.won?"vencido +20 XP":du.mine+"/"+du.target+" XP"})),
     h("div",{class:"bar"},h("i",{style:`width:${pct*100}%;background:${du.won?"var(--ok)":"var(--accent)"}`})),h("div",{class:"tiny muted",text:"Faça "+du.target+" XP hoje (só acertos contam) para vencer."})); }
