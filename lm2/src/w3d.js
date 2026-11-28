@@ -142,7 +142,8 @@ function w3dShow(l,env,o,el,info){ const st=w3dState(env.id); st.seen[l+":"+o[1]
   info.innerHTML="";
   info.append(h("div",{class:"line",style:"grid-template-columns:auto 1fr auto"},h("span",{style:"font-size:2.6rem",text:o[0]}),
     h("div",{},h("div",{class:"jp",lang:l,style:"font-size:1.6rem;font-weight:800",text:w3dLabel(l,o)}),l==="ja"?h("div",{class:"kana",text:o[2]}):null,h("div",{class:"pt",text:o[4]})),
-    h("div",{class:"stack"},audioBtn(w3dSay(l,o),l),h("button",{class:"btn small",disabled:inRev,text:inRev?"✓ revisão":"＋ revisão",onclick:e=>{ w3dToReview(l,o); e.target.disabled=true; e.target.textContent="✓ revisão"; toast("Vai aparecer nas revisões."); }}))));
+    h("div",{class:"stack"},audioBtn(w3dSay(l,o),l),h("button",{class:"btn small",disabled:inRev,text:inRev?"✓ revisão":"＋ revisão",onclick:e=>{ w3dToReview(l,o); e.target.disabled=true; e.target.textContent="✓ revisão"; toast("Vai aparecer nas revisões."); }}))),
+    fotoDoObjeto(env,o));
   pulse(info);
 }
 /* ---- jogo "Achar" ---- */
@@ -186,3 +187,12 @@ const G3={t:null,
       h("button",{class:"btn primary",text:"Jogar de novo",onclick:()=>this.start(l,this.env,this.mode,this.scene,this.info)})));
   }
 };
+
+/* ---- fotos reais dos objetos (Wikimedia Commons, licença aberta; dados/fotos.json) ---- */
+let FOTOS={}; let FOTO_IDX=null;
+function fotoKey(l,w){ if(!FOTO_IDX){ FOTO_IDX={}; W3D.forEach(env=>env.objs.forEach(o=>{ const k=env.id+":"+o[1]; FOTO_IDX["ja|"+o[1]]=FOTO_IDX["ja|"+o[1]]||k; FOTO_IDX["de|"+o[3].replace(/^(der|die|das)\s+/,"")]=FOTO_IDX["de|"+o[3].replace(/^(der|die|das)\s+/,"")]||k; })); } return FOTO_IDX[l+"|"+w]; }
+function fotoBox(f,alt){ if(!f) return null;
+  return h("figure",{class:"foto"},h("img",{src:f[0],alt:alt||"",loading:"lazy",onerror:e=>e.target.closest("figure").remove()}),
+    h("figcaption",{class:"tiny muted"},"Foto: "+f[1]+" · "+f[2]+" · ",h("a",{href:f[3],target:"_blank",rel:"noopener",text:"Commons"}))); }
+function fotoDoObjeto(env,o){ return fotoBox(FOTOS[env.id+":"+o[1]],o[4]); }
+function fotoDaPalavra(v){ const k=fotoKey(v.lang,v.w); return k?fotoBox(FOTOS[k],v.m):null; }

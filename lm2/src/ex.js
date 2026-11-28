@@ -51,8 +51,9 @@ const sayW=v=>v.lang==="ja"?(v.r||v.w):((v.art?v.art+" ":"")+v.w.replace(/\s*\(s
 function meaningLine(v){ return h("div",{},h("b",{text:v.m}), v.mEn?h("span",{class:"chip",style:"margin-left:6px",title:"Significado em inglês: peça o pacote com a tradução",text:"EN"}):null,
   v.lang==="de"&&v.pl?h("div",{class:"small muted",text:"Plural: "+v.pl}):null,
   v.lang==="de"&&v.p2?h("div",{class:"small muted",text:"Perfekt: "+v.aux+" "+v.p2}):null); }
-function exampleBox(v){ if(!v.ex) return null; const l=v.lang;
-  return h("div",{class:"line",style:"grid-template-columns:auto 1fr"}, audioBtn(v.ex[0],l), h("div",{}, h("div",{class:"jp",lang:l,text:v.ex[0]}), l==="ja"&&v.ex[1]?h("div",{class:"kana",lang:"ja",text:v.ex[1]}):null, h("div",{class:"pt small",text:(v.exEn?"🇬🇧 ":"")+v.ex[2]}))); }
+function exampleBox(v){ const ft=(typeof fotoDaPalavra==="function")?fotoDaPalavra(v):null; if(!v.ex) return ft; const l=v.lang;
+  const ln=h("div",{class:"line",style:"grid-template-columns:auto 1fr"}, audioBtn(v.ex[0],l), h("div",{}, h("div",{class:"jp",lang:l,text:v.ex[0]}), l==="ja"&&v.ex[1]?h("div",{class:"kana",lang:"ja",text:v.ex[1]}):null, h("div",{class:"pt small",text:(v.exEn?"🇬🇧 ":"")+v.ex[2]})));
+  return ft?h("div",{class:"stack"},ft,ln):ln; }
 function feedback(ok,title,...kids){ return h("div",{class:"feedback "+(ok?"ok":"no")},h("div",{class:"verdict",text:(ok?"✓ ":"✕ ")+title}),...kids); }
 
 /* ----- vocabulário ----- */

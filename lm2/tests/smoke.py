@@ -89,6 +89,9 @@ async def tela(br, vp, nome):
         await pg.locator(".w3d-card").nth(i).click(); await pg.wait_for_timeout(250)
         await pg.click('button:has-text("← Ambientes")'); await pg.wait_for_timeout(150)
     await pg.locator(".w3d-card").first.click(); await pg.wait_for_timeout(200)
+    await pg.evaluate("document.querySelectorAll('.w3d-obj')[0].click()"); await pg.wait_for_timeout(600)
+    foto = await pg.evaluate("(()=>{ const i=document.querySelector('.w3d-info .foto img'); return i ? i.complete && i.naturalWidth : 0 })()")
+    confere(foto > 0, f"{nome}: foto real do objeto aparece no cartão ({foto}px)")
     await pg.click('button:has-text("Achar 👀")'); await pg.wait_for_timeout(300)
     for _ in range(12):
         if not await pg.evaluate("G3.on"):

@@ -319,6 +319,10 @@ body.nokana .kana{transition:filter .2s}
 .w3d-card .big{font-size:2.2rem;display:block}
 body.dex .w3d{height:min(66vh,620px)}
 @media (prefers-reduced-motion: reduce){.w3d-obj .e{animation:none!important}}
+.foto{margin:8px 0 0;display:flex;flex-direction:column;gap:4px}
+.foto img{width:100%;max-height:200px;object-fit:contain;border-radius:12px;background:#fff}
+.foto figcaption{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body.dex .foto img{max-height:240px}
 </style></head>
 <body class="lang-ja">
 <canvas id="bzSky"></canvas>
@@ -731,7 +735,7 @@ const DE_FALA = [
 ];
 
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="2.5.0", SCHEMA=1;
+const APP_VERSION="2.5.1", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -1051,8 +1055,9 @@ const sayW=v=>v.lang==="ja"?(v.r||v.w):((v.art?v.art+" ":"")+v.w.replace(/\s*\(s
 function meaningLine(v){ return h("div",{},h("b",{text:v.m}), v.mEn?h("span",{class:"chip",style:"margin-left:6px",title:"Significado em inglês: peça o pacote com a tradução",text:"EN"}):null,
   v.lang==="de"&&v.pl?h("div",{class:"small muted",text:"Plural: "+v.pl}):null,
   v.lang==="de"&&v.p2?h("div",{class:"small muted",text:"Perfekt: "+v.aux+" "+v.p2}):null); }
-function exampleBox(v){ if(!v.ex) return null; const l=v.lang;
-  return h("div",{class:"line",style:"grid-template-columns:auto 1fr"}, audioBtn(v.ex[0],l), h("div",{}, h("div",{class:"jp",lang:l,text:v.ex[0]}), l==="ja"&&v.ex[1]?h("div",{class:"kana",lang:"ja",text:v.ex[1]}):null, h("div",{class:"pt small",text:(v.exEn?"🇬🇧 ":"")+v.ex[2]}))); }
+function exampleBox(v){ const ft=(typeof fotoDaPalavra==="function")?fotoDaPalavra(v):null; if(!v.ex) return ft; const l=v.lang;
+  const ln=h("div",{class:"line",style:"grid-template-columns:auto 1fr"}, audioBtn(v.ex[0],l), h("div",{}, h("div",{class:"jp",lang:l,text:v.ex[0]}), l==="ja"&&v.ex[1]?h("div",{class:"kana",lang:"ja",text:v.ex[1]}):null, h("div",{class:"pt small",text:(v.exEn?"🇬🇧 ":"")+v.ex[2]})));
+  return ft?h("div",{class:"stack"},ft,ln):ln; }
 function feedback(ok,title,...kids){ return h("div",{class:"feedback "+(ok?"ok":"no")},h("div",{class:"verdict",text:(ok?"✓ ":"✕ ")+title}),...kids); }
 
 /* ----- vocabulário ----- */
@@ -1583,7 +1588,7 @@ function renderHoje(m){
     mottoCard(),
     dl!==l?h("div",{class:"tip small"},"Hoje é dia de "+(dl==="ja"?"日本語":"Deutsch")+". ",h("button",{class:"linkbtn",text:"Trocar",onclick:()=>setLang(dl)})):null));
   if(!STORAGE_OK) m.append(h("div",{class:"warnbox",text:"Este ambiente não está guardando o seu progresso. Exporte o backup no fim de cada sessão (aba Progresso)."}));
-  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Novo: 🏯 Mundo 3D (Praticar) com 11 ambientes para explorar e achar objetos; 📅 revisões pelo FSRS; ✍️🎙 produção; 🔊 ~4.700 palavras com áudio; exemplos nas palavras do catálogo; 💾 lembrete de backup; 🦊 Kitsu; kana opcional; escuro à noite. Saíram: duelo diário, semanas de XP ×2 e confete a cada combo; a liga foi para Progresso."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
+  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Novo: 🏯 Mundo 3D (Praticar) com 11 ambientes para explorar e achar objetos, com 📷 foto real de cada objeto; 📅 revisões pelo FSRS; ✍️🎙 produção; 🔊 ~4.700 palavras com áudio; exemplos nas palavras do catálogo; 💾 lembrete de backup; 🦊 Kitsu; kana opcional; escuro à noite. Saíram: duelo diário, semanas de XP ×2 e confete a cada combo; a liga foi para Progresso."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
   const pw=h("div",{class:"pomo-wrap"},pomoCard()); m.append(pw);
   const stage=h("div",{id:"stage",class:"stack"}); m.append(stage);
   if(!P.running){
@@ -1936,7 +1941,7 @@ function howToPlay(){
    ["📅","Revisão na hora certa","Cada palavra volta quando a chance de você lembrar cai para 90% (FSRS, o mesmo algoritmo do Anki moderno). Errou: volta amanhã. Acertou escrevendo ou falando: demora mais para voltar."],
    ["✍️","Produção","Quanto mais você sabe uma palavra, mais o app pede para tirá-la da memória: ver o significado e escrever ou dizer a palavra. Treino extra em Praticar › Produção."],
    ["🔊","Áudio e exemplos","Cerca de 4.700 palavras têm áudio gravado; as do catálogo ganham frase de exemplo (do Tatoeba, com tradução em português; 🇬🇧 = só em inglês). Frases sem gravação usam a voz do aparelho."],
-   ["🏯","Mundo 3D","Em Praticar: 11 ambientes (casa, cozinha, estação, konbini, escola, clínica, cidade…). Gire, toque nos objetos para ouvir, e jogue Achar: ache o objeto lendo 👀 ou só ouvindo 👂. No alemão, acerte também o artigo. O que errar vai para a revisão."],
+   ["🏯","Mundo 3D","Em Praticar: 11 ambientes (casa, cozinha, estação, konbini, escola, clínica, cidade…). Gire, toque nos objetos para ouvir e ver a foto real, e jogue Achar: ache o objeto lendo 👀 ou só ouvindo 👂. No alemão, acerte também o artigo. O que errar vai para a revisão."],
    ["🦊","Kitsu e backup","Kitsu traz a frase do dia. Uma vez por semana aparece 💾 Baixar backup: um toque e o seu progresso fica salvo em Downloads."]];
   const box=h("div",{class:"card stack",style:"position:fixed;top:3%;left:3%;right:3%;bottom:96px;z-index:80;overflow:auto"},h("div",{class:"row"},h("h2",{text:"Como jogar"}),h("span",{class:"spacer"}),h("button",{class:"btn small",text:"Fechar",onclick:()=>{ S.tutorialSeen=true; save(); box.remove(); }})),
     ...steps.map(([ic,t,d])=>h("div",{class:"row",style:"align-items:flex-start;flex-wrap:nowrap;gap:12px;border-top:1px solid var(--line);padding-top:10px"},h("span",{style:"font-size:1.6rem",text:ic}),h("div",{},h("b",{text:t}),h("p",{class:"small",text:d})))),
@@ -2062,7 +2067,7 @@ function applyExtra(){ let n=0;
 function loadExtra(){
   if(!/^https?:$/.test(location.protocol)) return;
   const get=f=>fetch("dados/"+f).then(r=>r.ok?r.json():null).catch(()=>null);
-  Promise.all([get("exemplos.json"),get("audio.json")]).then(([ex,au])=>{ if(ex&&ex.ja) EXTRA=ex; if(au) Object.assign(AUDIO_MAP,au); applyExtra(); buildAudioIndex(); });
+  Promise.all([get("exemplos.json"),get("audio.json"),get("fotos.json")]).then(([ex,au,fo])=>{ if(ex&&ex.ja) EXTRA=ex; if(au) Object.assign(AUDIO_MAP,au); if(fo) FOTOS=fo; applyExtra(); buildAudioIndex(); });
 }
 
 /* ---- produção: dizer a palavra a partir do significado (reconhecimento de voz; sem microfone → escrever) ---- */
@@ -2267,7 +2272,8 @@ function w3dShow(l,env,o,el,info){ const st=w3dState(env.id); st.seen[l+":"+o[1]
   info.innerHTML="";
   info.append(h("div",{class:"line",style:"grid-template-columns:auto 1fr auto"},h("span",{style:"font-size:2.6rem",text:o[0]}),
     h("div",{},h("div",{class:"jp",lang:l,style:"font-size:1.6rem;font-weight:800",text:w3dLabel(l,o)}),l==="ja"?h("div",{class:"kana",text:o[2]}):null,h("div",{class:"pt",text:o[4]})),
-    h("div",{class:"stack"},audioBtn(w3dSay(l,o),l),h("button",{class:"btn small",disabled:inRev,text:inRev?"✓ revisão":"＋ revisão",onclick:e=>{ w3dToReview(l,o); e.target.disabled=true; e.target.textContent="✓ revisão"; toast("Vai aparecer nas revisões."); }}))));
+    h("div",{class:"stack"},audioBtn(w3dSay(l,o),l),h("button",{class:"btn small",disabled:inRev,text:inRev?"✓ revisão":"＋ revisão",onclick:e=>{ w3dToReview(l,o); e.target.disabled=true; e.target.textContent="✓ revisão"; toast("Vai aparecer nas revisões."); }}))),
+    fotoDoObjeto(env,o));
   pulse(info);
 }
 /* ---- jogo "Achar" ---- */
@@ -2311,6 +2317,15 @@ const G3={t:null,
       h("button",{class:"btn primary",text:"Jogar de novo",onclick:()=>this.start(l,this.env,this.mode,this.scene,this.info)})));
   }
 };
+
+/* ---- fotos reais dos objetos (Wikimedia Commons, licença aberta; dados/fotos.json) ---- */
+let FOTOS={}; let FOTO_IDX=null;
+function fotoKey(l,w){ if(!FOTO_IDX){ FOTO_IDX={}; W3D.forEach(env=>env.objs.forEach(o=>{ const k=env.id+":"+o[1]; FOTO_IDX["ja|"+o[1]]=FOTO_IDX["ja|"+o[1]]||k; FOTO_IDX["de|"+o[3].replace(/^(der|die|das)\s+/,"")]=FOTO_IDX["de|"+o[3].replace(/^(der|die|das)\s+/,"")]||k; })); } return FOTO_IDX[l+"|"+w]; }
+function fotoBox(f,alt){ if(!f) return null;
+  return h("figure",{class:"foto"},h("img",{src:f[0],alt:alt||"",loading:"lazy",onerror:e=>e.target.closest("figure").remove()}),
+    h("figcaption",{class:"tiny muted"},"Foto: "+f[1]+" · "+f[2]+" · ",h("a",{href:f[3],target:"_blank",rel:"noopener",text:"Commons"}))); }
+function fotoDoObjeto(env,o){ return fotoBox(FOTOS[env.id+":"+o[1]],o[4]); }
+function fotoDaPalavra(v){ const k=fotoKey(v.lang,v.w); return k?fotoBox(FOTOS[k],v.m):null; }
 
 
 </script>
