@@ -45,6 +45,7 @@ fala, jornada com rivais e catálogo ⚡ (japonês N2 e alemão A1, A2, B1). Dad
 - `lm2/dados/`: `audio.json` (mapa dos áudios das palavras do catálogo) e `exemplos.json` (frases de exemplo; o app carrega depois de abrir).
   O workflow **lm2-exemplos** refaz o `exemplos.json` com frases do Tatoeba traduzidas para o português (dia 5 de cada mês e à mão).
 - `lm2/fotos/`: foto real de cada objeto do Mundo 3D (Wikimedia Commons, licença aberta; créditos em `lm2/fotos/CREDITOS.md`). O workflow **lm2-fotos** baixa; as buscas ficam em `lm2/src/fotos_busca.json` ("busca#2" troca pela 3ª opção; "" = sem foto).
+- Workflows de áudio: **lm2-audio-palavras** (corta os clipes das palavras da Release nova; roda sozinho depois do `gerar`) e **lm2-audio-frases** (grava as frases do app com VOICEVOX/Piper, todo sintético; `lm2/audio/f/`, `lm2/dados/audio-frases.json`).
 - O workflow **lm2-teste** roda a cada mudança em `lm2/`: confere o build, o FSRS e percorre o app no celular e no DeX.
 - `lm2/gemini/` ficou só como arquivo: o app não gera mais relatório para o Gemini.
 - O app antigo (`app/index.html`) e o workflow `gerar` continuam iguais.

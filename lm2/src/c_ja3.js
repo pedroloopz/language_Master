@@ -1,0 +1,87 @@
+/* ===== Conteúdo v2.6 — JAPONÊS: trechos novos (N3/N2) ===== */
+JA_TRECHOS.push(
+{id:"ja-t-09",lvl:"N3",titulo:"コンビニの夜勤",frases:[
+["大学のとき、学費のためにコンビニで夜勤のアルバイトをしていました。","だいがくの とき、がくひの ために コンビニで やきんの アルバイトを して いました。","Na faculdade, eu trabalhava no turno da noite numa loja de conveniência para pagar a mensalidade."],
+["夜中はお客さんが少ないので、主に商品を並べたり、掃除をしたりしていました。","よなかは おきゃくさんが すくないので、おもに しょうひんを ならべたり、そうじを したり して いました。","De madrugada vinham poucos clientes, então eu mais arrumava produtos e limpava."],
+["でも、たまに酔っ払ったお客さんが来て、困ることもありました。","でも、たまに よっぱらった おきゃくさんが きて、こまる ことも ありました。","Mas às vezes vinha um cliente bêbado e eu ficava sem saber o que fazer."],
+["一番大変だったのは、朝になると急に眠くなることでした。","いちばん たいへん だったのは、あさに なると きゅうに ねむく なる こと でした。","O mais difícil era o sono que batia de repente quando amanhecia."],
+["それでも、あの経験のおかげで、時間を大切にするようになりました。","それでも、あの けいけんの おかげで、じかんを たいせつに する ように なりました。","Mesmo assim, graças àquela experiência, passei a dar valor ao tempo."]],
+perguntas:[["O que era mais difícil no trabalho?","O sono de manhã","Os clientes bêbados","Arrumar os produtos","O salário baixo"]]},
+{id:"ja-t-10",lvl:"N3",titulo:"図書館で勉強する理由",frases:[
+["家だとつい携帯を見てしまうので、週末は図書館で勉強することにしています。","いえだと つい けいたいを みて しまうので、しゅうまつは としょかんで べんきょう する ことに して います。","Em casa acabo olhando o celular, então decidi estudar na biblioteca nos fins de semana."],
+["図書館は静かで、周りの人もみんな真剣に勉強しています。","としょかんは しずかで、まわりの ひとも みんな しんけんに べんきょう して います。","A biblioteca é silenciosa e todos ao redor estudam a sério."],
+["そういう雰囲気の中にいると、自然に集中できるのです。","そういう ふんいきの なかに いると、しぜんに しゅうちゅう できるの です。","Num ambiente assim, eu me concentro naturalmente."],
+["ただ、人気があるので、朝早く行かないと席がなくなってしまいます。","ただ、にんきが あるので、あさ はやく いかないと せきが なくなって しまいます。","Só que é concorrida: se não for cedo, os lugares acabam."],
+["だから土曜日も、平日と同じ時間に起きるようにしています。","だから どようびも、へいじつと おなじ じかんに おきる ように して います。","Por isso, no sábado também procuro acordar no mesmo horário dos dias úteis."]],
+perguntas:[["Por que ele estuda na biblioteca?","Em casa se distrai com o celular","A internet de casa é ruim","A biblioteca é perto","Os amigos estão lá"]]},
+{id:"ja-t-11",lvl:"N3",titulo:"祖母の料理",frases:[
+["祖母は料理が上手で、レシピを見ないで何でも作ってしまいます。","そぼは りょうりが じょうずで、レシピを みないで なんでも つくって しまいます。","Minha avó cozinha muito bem e faz qualquer coisa sem olhar receita."],
+["子どものころ、私は祖母の作る煮物が大好きでした。","こどもの ころ、わたしは そぼの つくる にものが だいすき でした。","Quando criança, eu adorava o cozido que ela fazia."],
+["去年、作り方を教えてもらおうとしたら、「量は適当でいいのよ」と言われました。","きょねん、つくりかたを おしえて もらおうと したら、「りょうは てきとうで いいのよ」と いわれました。","No ano passado, quando pedi para me ensinar, ela disse: 'A quantidade é a olho mesmo'."],
+["言われたとおりに作ってみましたが、同じ味にはなりませんでした。","いわれた とおりに つくって みましたが、おなじ あじには なりませんでした。","Fiz do jeito que ela disse, mas não ficou com o mesmo gosto."],
+["料理の「適当」は、長い経験があって初めてできることなのだと思います。","りょうりの 「てきとう」は、ながい けいけんが あって はじめて できる ことなのだと おもいます。","Acho que o 'a olho' na cozinha só é possível depois de muita experiência."]],
+perguntas:[["Por que o prato não ficou igual?","Falta experiência para medir 'a olho'","Faltou um ingrediente","Ela mentiu na receita","O fogão era diferente"]]},
+{id:"ja-t-12",lvl:"N3",titulo:"自転車通勤",frases:[
+["会社まで電車で四十分かかるので、先月から自転車で通うことにしました。","かいしゃまで でんしゃで よんじゅっぷん かかるので、せんげつから じてんしゃで かよう ことに しました。","Como de trem levo 40 minutos até a empresa, desde o mês passado decidi ir de bicicleta."],
+["自転車だと三十分ぐらいなので、実は電車より早いのです。","じてんしゃだと さんじゅっぷん ぐらい なので、じつは でんしゃより はやいの です。","De bicicleta são uns 30 minutos, ou seja, é mais rápido que o trem."],
+["満員電車に乗らなくていいし、運動にもなるので一石二鳥です。","まんいん でんしゃに のらなくて いいし、うんどうにも なるので いっせき にちょう です。","Não preciso pegar trem lotado e ainda me exercito: dois coelhos com uma cajadada."],
+["ただ、雨の日は濡れてしまうので、結局電車を使うしかありません。","ただ、あめの ひは ぬれて しまうので、けっきょく でんしゃを つかう しか ありません。","Só que em dia de chuva eu me molho, então não tem jeito senão usar o trem."],
+["最近は天気予報を見るのが毎朝の習慣になりました。","さいきんは てんき よほうを みるのが まいあさの しゅうかんに なりました。","Ultimamente ver a previsão do tempo virou hábito toda manhã."]],
+perguntas:[["O que ele faz quando chove?","Vai de trem","Vai de bicicleta com capa","Trabalha de casa","Pega táxi"]]},
+{id:"ja-t-13",lvl:"N3",titulo:"日本語の発表",frases:[
+["来週、日本語のクラスで五分間の発表をしなければなりません。","らいしゅう、にほんごの クラスで ごふんかんの はっぴょうを しなければ なりません。","Semana que vem tenho de fazer uma apresentação de cinco minutos na aula de japonês."],
+["テーマは自由なので、私の国の祭りについて話すつもりです。","テーマは じゆう なので、わたしの くにの まつりに ついて はなす つもり です。","O tema é livre, então pretendo falar sobre as festas do meu país."],
+["原稿はもう書いたのですが、覚えようとするとなかなか頭に入りません。","げんこうは もう かいたの ですが、おぼえようと すると なかなか あたまに はいりません。","Já escrevi o texto, mas quando tento decorar, não entra na cabeça."],
+["先生によると、全部覚えるより、言いたいことを短くまとめたほうがいいそうです。","せんせいに よると、ぜんぶ おぼえる より、いいたい ことを みじかく まとめた ほうが いい そうです。","Segundo o professor, é melhor resumir o que quero dizer do que decorar tudo."],
+["今夜は鏡の前で、何度も練習してみようと思います。","こんやは かがみの まえで、なんども れんしゅう して みようと おもいます。","Hoje à noite vou tentar treinar várias vezes na frente do espelho."]],
+perguntas:[["Qual foi o conselho do professor?","Resumir as ideias em vez de decorar tudo","Escolher outro tema","Ler o texto em voz alta","Falar mais devagar"]]},
+{id:"ja-t-14",lvl:"N3",titulo:"迷子の犬",frases:[
+["昨日の夕方、公園の前で首輪をつけた小さい犬を見つけました。","きのうの ゆうがた、こうえんの まえで くびわを つけた ちいさい いぬを みつけました。","Ontem à tarde, achei um cachorrinho de coleira na frente do parque."],
+["周りに飼い主らしい人はいなくて、犬はずっと震えていました。","まわりに かいぬし らしい ひとは いなくて、いぬは ずっと ふるえて いました。","Não havia ninguém que parecesse o dono por perto, e o cachorro tremia o tempo todo."],
+["首輪に電話番号が書いてあったので、すぐに電話をかけてみました。","くびわに でんわ ばんごうが かいて あったので、すぐに でんわを かけて みました。","Tinha um telefone escrito na coleira, então liguei na hora."],
+["三十分ほどして、泣きそうな顔をした女の子とお母さんが走ってきました。","さんじゅっぷん ほど して、なきそうな かおを した おんなのこと おかあさんが はしって きました。","Uns trinta minutos depois, uma menina com cara de choro e a mãe vieram correndo."],
+["犬が女の子に飛びついたのを見て、私もうれしくなりました。","いぬが おんなのこに とびついたのを みて、わたしも うれしく なりました。","Vendo o cachorro pular na menina, fiquei feliz também."]],
+perguntas:[["Como ele encontrou a dona?","Pelo telefone na coleira","Pelo cartaz do parque","Perguntando aos vizinhos","Pela polícia"]]},
+{id:"ja-t-15",lvl:"N2",titulo:"在宅勤務の悩み",frases:[
+["在宅勤務になって一年が経ち、通勤のストレスはすっかりなくなった。","ざいたく きんむに なって いちねんが たち、つうきんの ストレスは すっかり なくなった。","Faz um ano que trabalho de casa, e o estresse do deslocamento sumiu por completo."],
+["その一方で、仕事とプライベートの境目があいまいになりがちだ。","その いっぽうで、しごとと プライベートの さかいめが あいまいに なりがちだ。","Por outro lado, a fronteira entre trabalho e vida pessoal tende a ficar difusa."],
+["夜遅くまでメールに返事をしてしまうことも少なくない。","よる おそくまで メールに へんじを して しまう ことも すくなくない。","Não é raro eu acabar respondendo e-mails até tarde da noite."],
+["そこで、六時になったらパソコンを閉じるというルールを作った。","そこで、ろくじに なったら パソコンを とじる という ルールを つくった。","Então criei a regra de fechar o computador às seis."],
+["最初は不安だったが、意外にも仕事の効率は上がったのである。","さいしょは ふあん だったが、いがいにも しごとの こうりつは あがったの である。","No começo fiquei inseguro, mas, para minha surpresa, a eficiência no trabalho aumentou."]],
+perguntas:[["Qual foi o resultado da regra das seis horas?","A eficiência aumentou","Ele foi advertido","Trabalhou mais à noite","Voltou ao escritório"]]},
+{id:"ja-t-16",lvl:"N2",titulo:"地方の空き家",frases:[
+["地方では、住む人のいない空き家が年々増えている。","ちほうでは、すむ ひとの いない あきやが ねんねん ふえて いる。","No interior, as casas vazias aumentam a cada ano."],
+["若者が都市に出ていく一方、高齢者の数は増え続けているからだ。","わかものが としに でて いく いっぽう、こうれいしゃの かずは ふえ つづけて いる から だ。","É que os jovens vão para as cidades, enquanto o número de idosos não para de crescer."],
+["空き家をそのままにしておくと、防犯や景観の面で問題になりかねない。","あきやを そのままに して おくと、ぼうはんや けいかんの めんで もんだいに なりかねない。","Deixar as casas como estão pode virar problema de segurança e de paisagem."],
+["最近では、空き家を改装してカフェや宿にする取り組みも見られる。","さいきんでは、あきやを かいそう して カフェや やどに する とりくみも みられる。","Recentemente também se veem iniciativas de reformar casas vazias e transformá-las em cafés ou pousadas."],
+["古い家に新しい価値を与えることが、町の再生につながるに違いない。","ふるい いえに あたらしい かちを あたえる ことが、まちの さいせいに つながるに ちがいない。","Dar novo valor às casas antigas com certeza leva à revitalização da cidade."]],
+perguntas:[["Por que as casas vazias aumentam?","Jovens vão para as cidades e a população envelhece","As casas são caras demais","Houve um terremoto","A prefeitura proibiu morar lá"]]},
+{id:"ja-t-17",lvl:"N2",titulo:"読書離れ",frases:[
+["本を読まない人が増えていると言われて久しい。","ほんを よまない ひとが ふえて いると いわれて ひさしい。","Faz tempo que se diz que cada vez mais gente não lê livros."],
+["確かに、電車の中で本を開いている人はあまり見かけなくなった。","たしかに、でんしゃの なかで ほんを ひらいて いる ひとは あまり みかけなく なった。","De fato, quase não se vê mais gente com livro aberto no trem."],
+["しかし、スマホで小説や記事を読む人はむしろ増えているという調査もある。","しかし、スマホで しょうせつや きじを よむ ひとは むしろ ふえて いる という ちょうさも ある。","Porém, há pesquisas dizendo que quem lê romances e artigos no celular até aumentou."],
+["つまり、読まなくなったわけではなく、読み方が変わったのだ。","つまり、よまなく なった わけでは なく、よみかたが かわったのだ。","Ou seja, não é que pararam de ler: mudou o jeito de ler."],
+["大切なのは、紙か画面かではなく、何をどう読むかだろう。","たいせつなのは、かみか がめんか ではなく、なにを どう よむか だろう。","O importante não é papel ou tela, e sim o que se lê e como."]],
+perguntas:[["Qual é a conclusão do texto?","O jeito de ler mudou, não a leitura em si","Ninguém lê mais","Livro de papel é melhor","Celular atrapalha a leitura"]]},
+{id:"ja-t-18",lvl:"N2",titulo:"失敗から学ぶ",frases:[
+["新入社員のころ、取引先に送るべき資料を別の会社に送ってしまったことがある。","しんにゅう しゃいんの ころ、とりひきさきに おくるべき しりょうを べつの かいしゃに おくって しまった ことが ある。","Quando eu era novato, mandei para outra empresa um material que devia ir para um cliente."],
+["気づいたときには、もう取り返しがつかなかった。","きづいた ときには、もう とりかえしが つかなかった。","Quando percebi, já não tinha mais volta."],
+["上司に報告せざるを得ず、怒られるのを覚悟して部屋に入った。","じょうしに ほうこく せざるを えず、おこられるのを かくご して へやに はいった。","Não tive escolha senão contar ao chefe, e entrei na sala preparado para levar bronca."],
+["ところが上司は、すぐに謝罪の電話をかけ、対応の仕方を一つ一つ教えてくれた。","ところが じょうしは、すぐに しゃざいの でんわを かけ、たいおうの しかたを ひとつ ひとつ おしえて くれた。","Mas o chefe ligou na hora para pedir desculpas e me ensinou passo a passo como lidar com aquilo."],
+["あの日以来、ミスをしたら隠さずにすぐ報告するようにしている。","あの ひ いらい、ミスを したら かくさずに すぐ ほうこく する ように して いる。","Desde aquele dia, quando erro, faço questão de avisar na hora, sem esconder."]],
+perguntas:[["O que o autor aprendeu?","Avisar os erros na hora, sem esconder","Nunca mandar e-mails","Trocar de empresa","Pedir desculpas por escrito"]]},
+{id:"ja-t-19",lvl:"N2",titulo:"外国語と年齢",frases:[
+["大人になってから外国語を学ぶのは遅すぎる、と考える人は多い。","おとなに なってから がいこくごを まなぶのは おそすぎる、と かんがえる ひとは おおい。","Muita gente acha que aprender uma língua estrangeira depois de adulto é tarde demais."],
+["確かに、発音に関しては子どものほうが有利だと言われている。","たしかに、はつおんに かんしては こどもの ほうが ゆうりだと いわれて いる。","De fato, dizem que na pronúncia as crianças levam vantagem."],
+["一方で、大人には文法を理解したり、効率よく計画を立てたりする力がある。","いっぽうで、おとなには ぶんぽうを りかい したり、こうりつ よく けいかくを たてたり する ちからが ある。","Por outro lado, os adultos conseguem entender gramática e planejar de forma eficiente."],
+["毎日少しずつでも続ければ、何歳からでも上達することは可能だ。","まいにち すこしずつ でも つづければ、なんさい から でも じょうたつ する ことは かのうだ。","Se continuar todo dia, mesmo que pouco, dá para progredir em qualquer idade."],
+["結局、年齢よりも、続ける力のほうが大切なのではないだろうか。","けっきょく、ねんれい よりも、つづける ちからの ほうが たいせつなの では ないだろうか。","No fim das contas, não seria a persistência mais importante do que a idade?"]],
+perguntas:[["Segundo o texto, o que mais importa?","Continuar estudando","Começar criança","Morar no exterior","Ter bom ouvido"]]},
+{id:"ja-t-20",lvl:"N2",titulo:"雨の日の駅",frases:[
+["朝から大雨で、駅は傘を持った人でいっぱいだった。","あさから おおあめで、えきは かさを もった ひとで いっぱい だった。","Chovia forte desde cedo, e a estação estava lotada de gente com guarda-chuva."],
+["しかも事故の影響で、電車が三十分以上遅れているというアナウンスが流れた。","しかも じこの えいきょうで、でんしゃが さんじゅっぷん いじょう おくれて いる という アナウンスが ながれた。","E ainda tocou um anúncio dizendo que, por causa de um acidente, os trens estavam mais de 30 minutos atrasados."],
+["会議に間に合わないと思い、私はすぐに上司にメールを送った。","かいぎに まにあわないと おもい、わたしは すぐに じょうしに メールを おくった。","Achando que não chegaria a tempo para a reunião, mandei logo um e-mail ao chefe."],
+["周りを見ると、誰も文句を言わずに静かに電車を待っていた。","まわりを みると、だれも もんくを いわずに しずかに でんしゃを まって いた。","Olhando em volta, ninguém reclamava; todos esperavam o trem em silêncio."],
+["こういうところに、日本の社会の特徴が表れているのかもしれない。","こういう ところに、にほんの しゃかいの とくちょうが あらわれて いるの かも しれない。","Talvez seja em coisas assim que aparece uma característica da sociedade japonesa."]],
+perguntas:[["O que o autor fez ao saber do atraso?","Mandou e-mail ao chefe","Pegou um táxi","Voltou para casa","Reclamou com o funcionário"]]}
+);

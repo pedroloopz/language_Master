@@ -1,5 +1,5 @@
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="2.5.1", SCHEMA=1;
+const APP_VERSION="2.6.0", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -150,6 +150,7 @@ function schedule(it, rating){
 function grade(v,ok,info){
   const it=ensure(v.id);
   if(!it.st){ it.st=1; it.intro=TODAY(); it.S=0; }
+  if(it.S>0 && it.due<=TODAY() && it.ultRev!==TODAY() && typeof logRet==="function") logRet(v,ok);   // revisão de verdade (vencida)
   schedule(it, !ok?1:(info&&info.easy?4:3));          // FSRS decide o dia da volta
   if(ok){ it.ok++; it.st=Math.min(8,it.st+1); it.lastOk=TODAY(); }
   else { it.no++; if(it.st>=3) it.lapses++; it.st=Math.max(1,it.st-2);
@@ -180,7 +181,7 @@ let SPEAK_ID=0, LAST_AUDIO=null;
 function stopAudio(){ if(typeof stopClip==="function") stopClip(); SPEAK_ID++; if(typeof SEQ!=="undefined") SEQ++; try{ speechSynthesis.cancel(); }catch(e){} }
 function speak(text,l,o){
   o=o||{}; const f=(typeof clipFor==="function")?clipFor(text,l):null;
-  if(f){ SPEAK_ID++; try{ speechSynthesis.cancel(); }catch(e){} LAST_AUDIO=()=>speak(text,l,o); playClip(f,o,()=>ttsSpeak(text,l,o)); return; }
+  if(f){ SPEAK_ID++; try{ speechSynthesis.cancel(); }catch(e){} LAST_AUDIO=()=>speak(text,l,o); playClip(f,o,()=>ttsSpeak(text,l,o),l); return; }
   ttsSpeak(text,l,o);
 }
 function ttsSpeak(text,l,o){

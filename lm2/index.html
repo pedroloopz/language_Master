@@ -323,6 +323,14 @@ body.dex .w3d{height:min(66vh,620px)}
 .foto img{width:100%;max-height:200px;object-fit:contain;border-radius:12px;background:#fff}
 .foto figcaption{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 body.dex .foto img{max-height:240px}
+.dt-diff{font-size:1.15rem;line-height:1.8;word-break:break-word}
+.dt-ok{color:var(--ok)}
+.dt-no{color:#d23b3b;text-decoration:underline wavy;text-underline-offset:4px}
+textarea[lang]{width:100%;font-size:1.05rem;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--card,#fff);color:inherit}
+.kbars{display:flex;gap:6px;align-items:flex-end;height:90px;margin-top:4px}
+.kbar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.kbar i{display:block;width:100%;background:var(--accent);border-radius:6px 6px 2px 2px;min-height:4px}
+.kbar span{margin-top:2px;opacity:.7}
 </style></head>
 <body class="lang-ja">
 <canvas id="bzSky"></canvas>
@@ -734,8 +742,408 @@ const DE_FALA = [
 {id:"de-f-05",pergunta:["Was möchtest du nächstes Jahr machen?","","O que você quer fazer no ano que vem?"],modelo:["Nächstes Jahr möchte ich mein Deutsch verbessern und ins Ausland reisen.","","Ano que vem quero melhorar meu alemão e viajar ao exterior."]}
 ];
 
+/* ===== Conteúdo v2.6 — JAPONÊS: mais gramática (N3 → N2) ===== */
+JA_GRAM.push(
+{id:"ja-g-bahodo",lvl:"N3",t:"〜ば〜ほど",m:"quanto mais…, mais…",f:"V-ば + V dicionário + ほど · い-adj ければ + い-adj + ほど",
+e:"Proporção: uma coisa cresce junto com a outra. Repete o mesmo verbo/adjetivo: 練習すればするほど.",c:"Só 〜ほど também funciona: 練習するほど上手になる.",
+x:[["日本語は勉強すればするほど面白くなる。","にほんごは べんきょう すれば するほど おもしろく なる。","Quanto mais estudo japonês, mais interessante fica."],["部屋は広ければ広いほどいいです。","へやは ひろければ ひろいほど いいです。","Quanto maior o quarto, melhor."]],
+q:[["考えれば＿＿＿わからなくなる。",["考えるほど","考えたほど","考えてほど","考えほど"],"かんがえれば かんがえるほど わからなく なる。","Quanto mais penso, menos entendo.","Repete o verbo na forma dicionário + ほど."],
+["値段は安ければ＿＿＿いい。",["安いほど","安くほど","安かったほど","安さほど"],"ねだんは やすければ やすいほど いい。","Quanto mais barato, melhor.","い-adjetivo: 安ければ安いほど."],
+["練習＿＿＿するほど上手になる。",["すれば","したら","するなら","して"],"れんしゅう すれば するほど じょうずに なる。","Quanto mais pratica, melhor fica.","A primeira parte é a forma ば."]]},
+{id:"ja-g-wakeda",lvl:"N3",t:"〜わけだ / 〜わけではない",m:"então é por isso que… / não quer dizer que…",f:"forma simples + わけだ · わけではない",
+e:"わけだ tira uma conclusão lógica do que se sabe (por isso!). わけではない nega uma conclusão que o outro poderia tirar (não é que…).",c:"わけがない = é impossível (mais forte). わけではない = não necessariamente.",
+x:[["十年も住んでいたのか。日本語が上手なわけだ。","じゅうねんも すんで いたのか。にほんごが じょうずな わけだ。","Morou dez anos lá? Então é por isso que fala japonês tão bem."],["肉が嫌いなわけではないが、あまり食べない。","にくが きらいな わけでは ないが、あまり たべない。","Não é que eu não goste de carne, mas como pouco."]],
+q:[["毎日走っているから、元気な＿＿＿。",["わけだ","わけではない","わけがない","はずがない"],"まいにち はしって いるから、げんきな わけだ。","Corre todo dia, por isso tem tanta energia.","Conclusão lógica: わけだ."],
+["お金があれば幸せになれる＿＿＿。",["わけではない","わけだ","ことだ","ものだ"],"おかねが あれば しあわせに なれる わけでは ない。","Ter dinheiro não quer dizer que você será feliz.","Nega a conclusão óbvia: わけではない."],
+["彼がそんなことを言う＿＿＿。優しい人だから。",["わけがない","わけだ","わけではない","ことにする"],"かれが そんな ことを いう わけが ない。やさしい ひと だから。","Impossível ele dizer isso. Ele é gentil.","Impossível: わけがない."]]},
+{id:"ja-g-temo",lvl:"N3",t:"〜ても / たとえ〜ても",m:"mesmo que…",f:"V-て + も · い-adj くても · な-adj/subst でも · たとえ〜ても (ênfase)",
+e:"Concessão: o resultado não muda, aconteça o que acontecer. たとえ reforça (ainda que).",c:"〜のに = mesmo tendo acontecido (fato, com frustração). 〜ても = hipótese ou regra geral.",
+x:[["雨が降っても、試合は行われます。","あめが ふっても、しあいは おこなわれます。","Mesmo que chova, o jogo acontece."],["たとえ失敗しても、もう一度やってみたい。","たとえ しっぱい しても、もう いちど やって みたい。","Mesmo que eu falhe, quero tentar de novo."]],
+q:[["いくら＿＿＿、この問題はわからない。",["考えても","考えると","考えれば","考えたら"],"いくら かんがえても、この もんだいは わからない。","Por mais que eu pense, não entendo este problema.","いくら〜ても = por mais que."],
+["高く＿＿＿、このかばんを買いたい。",["ても","でも","たら","ば"],"たかくても、この かばんを かいたい。","Mesmo cara, quero comprar esta bolsa.","い-adjetivo: 高くても."],
+["たとえ＿＿＿でも、毎日勉強します。",["日曜日","日曜日なら","日曜日で","日曜日に"],"たとえ にちようび でも、まいにち べんきょう します。","Mesmo que seja domingo, estudo todo dia.","Substantivo + でも."]]},
+{id:"ja-g-ukemi",lvl:"N3",t:"受身: 〜られる (incl. passivo de incômodo)",m:"ser (feito) / sofrer algo",f:"Grupo 1: 書く→書かれる · Grupo 2: 食べる→食べられる · する→される · くる→こられる",
+e:"Além do passivo normal, o japonês usa o passivo para dizer que algo aconteceu e te prejudicou: 雨に降られた (peguei chuva).",c:"Quem faz a ação é marcado com に: 先生に褒められた.",
+x:[["子どもの時、よく母に叱られました。","こどもの とき、よく ははに しかられました。","Quando criança, eu levava muita bronca da minha mãe."],["帰り道で雨に降られて、びしょびしょになった。","かえりみちで あめに ふられて、びしょびしょに なった。","Peguei chuva na volta e fiquei encharcado."]],
+q:[["電車で足を＿＿＿。",["踏まれた","踏んだ","踏ませた","踏めた"],"でんしゃで あしを ふまれた。","Pisaram no meu pé no trem.","Algo feito a você: passivo 踏まれた."],
+["この本は多くの人に＿＿＿います。",["読まれて","読んで","読ませて","読めて"],"この ほんは おおくの ひとに よまれて います。","Este livro é lido por muita gente.","Passivo do grupo 1: 読む→読まれる."],
+["夜中に赤ちゃんに＿＿＿、寝られなかった。",["泣かれて","泣いて","泣かせて","泣けて"],"よなかに あかちゃんに なかれて、ねられなかった。","O bebê chorou de madrugada e não consegui dormir.","Passivo de incômodo: 泣かれる."]]},
+{id:"ja-g-shieki",lvl:"N3",t:"使役 〜させる / 使役受身 〜させられる",m:"fazer/deixar alguém fazer · ser obrigado a fazer",f:"書く→書かせる→書かされる · 食べる→食べさせる→食べさせられる · する→させる→させられる",
+e:"させる: mandar ou deixar alguém fazer. させられる: ser obrigado a fazer (contra a vontade).",c:"〜させてください = me deixe fazer (pedido educado).",
+x:[["先生は学生に作文を書かせた。","せんせいは がくせいに さくぶんを かかせた。","O professor mandou os alunos escreverem uma redação."],["子どもの時、嫌いな野菜を食べさせられた。","こどもの とき、きらいな やさいを たべさせられた。","Quando criança, eu era obrigado a comer os legumes que odiava."]],
+q:[["今日は早く帰ら＿＿＿ください。",["せて","れて","されて","られて"],"きょうは はやく かえらせて ください。","Me deixe ir embora cedo hoje.","Pedido de permissão: 〜させてください."],
+["部長に夜遅くまで＿＿＿。",["働かされた","働かせた","働かれた","働けた"],"ぶちょうに よる おそくまで はたらかされた。","O chefe me fez trabalhar até tarde.","Obrigado a fazer: 使役受身."],
+["母は弟に部屋を＿＿＿。",["掃除させた","掃除された","掃除させられた","掃除できた"],"ははは おとうとに へやを そうじ させた。","Minha mãe mandou meu irmão limpar o quarto.","Mandar alguém fazer: させる."]]},
+{id:"ja-g-teoku",lvl:"N3",t:"〜ておく",m:"deixar feito (preparar com antecedência / deixar como está)",f:"V-て + おく · coloquial: 〜とく",
+e:"Fazer algo antes, pensando no futuro, ou deixar algo do jeito que está.",c:"〜てある = o estado resultante (alguém deixou feito).",
+x:[["旅行の前にホテルを予約しておきます。","りょこうの まえに ホテルを よやく して おきます。","Antes da viagem, deixo o hotel reservado."],["窓は開けておいてください。","まどは あけて おいて ください。","Deixe a janela aberta, por favor."]],
+q:[["会議の前に資料を読んで＿＿＿。",["おきます","しまいます","みます","あります"],"かいぎの まえに しりょうを よんで おきます。","Leio o material antes da reunião.","Preparação: 〜ておく."],
+["ビールを冷蔵庫に入れ＿＿＿ね。",["とく","ちゃう","てる","とる"],"ビールを れいぞうこに いれとく ね。","Vou deixar a cerveja na geladeira, tá?","Coloquial de ておく: とく."],
+["使ったはさみは、そこに置いて＿＿＿いいよ。",["おいて","しまって","あって","いて"],"つかった はさみは、そこに おいて おいて いいよ。","Pode deixar a tesoura que usou aí.","Deixar como está: 〜ておく."]]},
+{id:"ja-g-teshimau",lvl:"N3",t:"〜てしまう / 〜ちゃう",m:"acabar fazendo (sem querer / com pesar) · fazer por completo",f:"V-て + しまう · coloquial: 〜ちゃう / 〜じゃう",
+e:"Dois sentidos: terminar algo por completo, ou algo que aconteceu e você lamenta.",c:"飲んじゃった (飲む), 忘れちゃった (忘れる).",
+x:[["大事な書類をなくしてしまいました。","だいじな しょるいを なくして しまいました。","Acabei perdendo um documento importante."],["この本、一日で読んじゃった。","この ほん、いちにちで よんじゃった。","Li este livro inteiro num dia."]],
+q:[["電車に傘を忘れて＿＿＿。",["しまった","おいた","みた","あった"],"でんしゃに かさを わすれて しまった。","Esqueci o guarda-chuva no trem (que pena).","Arrependimento: てしまった."],
+["ケーキを全部食べ＿＿＿。",["ちゃった","とった","てた","てあった"],"ケーキを ぜんぶ たべちゃった。","Comi o bolo inteiro.","Coloquial de てしまった: ちゃった."],
+["お酒を飲みすぎて、寝＿＿＿。",["ちゃった","じゃった","とった","てた"],"おさけを のみすぎて、ねちゃった。","Bebi demais e acabei dormindo.","寝る → 寝ちゃう (る-verbo: ちゃう)."]]},
+{id:"ja-g-kawarini",lvl:"N3",t:"〜かわりに",m:"em vez de · em troca de",f:"V dicionário / subst + の + かわりに",
+e:"Substituição (outra pessoa/coisa no lugar) ou troca (faço isso, você faz aquilo).",c:"〜代わりに também se escreve com kanji: 代わりに.",
+x:[["部長のかわりに、私が会議に出ます。","ぶちょうの かわりに、わたしが かいぎに でます。","Vou à reunião no lugar do chefe."],["料理を作るかわりに、皿洗いをお願い。","りょうりを つくる かわりに、さらあらいを おねがい。","Eu cozinho, e em troca você lava a louça."]],
+q:[["今日は米の＿＿＿パンを食べた。",["かわりに","ために","うちに","せいで"],"きょうは こめの かわりに パンを たべた。","Hoje comi pão em vez de arroz.","Substituição: の代わりに."],
+["日本語を教える＿＿＿、英語を教えてもらう。",["かわりに","ように","おかげで","ばかりで"],"にほんごを おしえる かわりに、えいごを おしえて もらう。","Ensino japonês e em troca aprendo inglês.","Troca: かわりに."],
+["山田さんの＿＿＿、私が来ました。",["かわりに","かわりで","ほかに","ことに"],"やまださんの かわりに、わたしが きました。","Vim no lugar do Yamada.","Pessoa no lugar de outra."]]},
+{id:"ja-g-niyotte",lvl:"N3",t:"〜によって / 〜によると",m:"depende de; por (agente) · segundo (fonte)",f:"subst + によって / による · subst + によると / によれば",
+e:"によって: varia conforme algo, ou indica o autor em passivos formais. によると: a fonte de uma informação (com そうだ / らしい).",c:"人によって違う = varia de pessoa para pessoa.",
+x:[["考え方は人によって違います。","かんがえかたは ひとに よって ちがいます。","O modo de pensar varia de pessoa para pessoa."],["ニュースによると、明日は台風が来るそうです。","ニュースに よると、あしたは たいふうが くる そうです。","Segundo o noticiário, amanhã vem um tufão."]],
+q:[["天気予報＿＿＿、午後は晴れるそうだ。",["によると","によって","にとって","について"],"てんき よほうに よると、ごごは はれる そうだ。","Segundo a previsão, vai abrir o sol à tarde.","Fonte da informação: によると."],
+["この建物は有名な建築家に＿＿＿建てられた。",["よって","よると","とって","ついて"],"この たてものは ゆうめいな けんちくかに よって たてられた。","Este prédio foi construído por um arquiteto famoso.","Autor no passivo formal: によって."],
+["国＿＿＿文化が違う。",["によって","によると","にとって","として"],"くにに よって ぶんかが ちがう。","A cultura varia de país para país.","Variação: によって."]]},
+{id:"ja-g-kotowanai",lvl:"N3",t:"〜ことはない",m:"não é preciso…",f:"V dicionário + ことはない",
+e:"Tranquiliza ou aconselha: não há necessidade de fazer algo.",c:"〜必要はない tem o mesmo sentido, mais neutro.",
+x:[["心配することはないよ。きっと大丈夫。","しんぱい する ことは ないよ。きっと だいじょうぶ。","Não precisa se preocupar. Com certeza vai dar certo."],["わざわざ来ることはなかったのに。","わざわざ くる ことは なかったのに。","Não precisava ter vindo só para isso."]],
+q:[["簡単な試験だから、そんなに緊張する＿＿＿。",["ことはない","ことがある","ことにする","ことだ"],"かんたんな しけん だから、そんなに きんちょう する ことは ない。","A prova é fácil, não precisa ficar tão nervoso.","Não é preciso: ことはない."],
+["電話で話せるから、会いに行く＿＿＿。",["ことはない","わけだ","はずだ","ものだ"],"でんわで はなせるから、あいに いく ことは ない。","Dá para falar por telefone, não precisa ir lá.","Desnecessário: ことはない."],
+["泣く＿＿＿よ。誰でも失敗するんだから。",["ことはない","ことになる","ようにする","わけがない"],"なく ことは ないよ。だれでも しっぱい するん だから。","Não precisa chorar. Todo mundo erra.","Consolo: ことはない."]]},
+{id:"ja-g-youniiu",lvl:"N3",t:"〜ように言う / 頼む (pedido indireto)",m:"dizer/pedir para (alguém) fazer",f:"V dicionário / V ない + ように + 言う・頼む・伝える",
+e:"Relata uma ordem ou pedido sem citar as palavras exatas.",c:"Citação direta: 「早く来て」と言った. Indireta: 早く来るように言った.",
+x:[["医者に酒を飲まないように言われた。","いしゃに さけを のまない ように いわれた。","O médico me disse para não beber."],["田中さんに、明日電話するように伝えてください。","たなかさんに、あした でんわ する ように つたえて ください。","Diga ao Tanaka para ligar amanhã."]],
+q:[["先生は学生に静かにする＿＿＿言った。",["ように","ために","ことに","そうに"],"せんせいは がくせいに しずかに する ように いった。","O professor disse aos alunos para ficarem quietos.","Pedido indireto: ように言う."],
+["部長に、遅れない＿＿＿注意された。",["ように","ために","ことは","より"],"ぶちょうに、おくれない ように ちゅうい された。","O chefe me advertiu para não me atrasar.","Negativo: ないように."],
+["母に、早く帰る＿＿＿頼まれた。",["ように","ようで","ことで","ほどに"],"ははに、はやく かえる ように たのまれた。","Minha mãe me pediu para voltar cedo.","頼む também usa ように."]]},
+{id:"ja-g-dakedenaku",lvl:"N3",t:"〜だけでなく / 〜ばかりでなく",m:"não só…, mas também…",f:"forma simples / subst + だけでなく・ばかりでなく + 〜も",
+e:"Acrescenta: além de A, também B. Costuma vir com も na segunda parte.",c:"Mais formal/escrito: 〜のみならず (N1/N2).",
+x:[["この店は安いだけでなく、おいしい。","この みせは やすい だけで なく、おいしい。","Esta loja não é só barata, é gostosa também."],["彼は英語だけでなく、中国語も話せる。","かれは えいご だけで なく、ちゅうごくごも はなせる。","Ele fala não só inglês, mas também chinês."]],
+q:[["彼女は歌＿＿＿、ダンスも上手だ。",["だけでなく","しかなく","までなく","ほどなく"],"かのじょは うた だけで なく、ダンスも じょうずだ。","Ela canta bem e também dança bem.","Não só A, mas B: だけでなく."],
+["この薬は頭痛＿＿＿、熱にも効く。",["ばかりでなく","ばかりに","ばかりか","ばかりで"],"この くすりは ずつう ばかりで なく、ねつにも きく。","Este remédio serve não só para dor de cabeça, mas também para febre.","ばかりでなく = だけでなく."],
+["子どもだけでなく、大人＿＿＿楽しめる映画だ。",["も","は","が","を"],"こども だけで なく、おとなも たのしめる えいがだ。","É um filme que adultos também curtem, não só crianças.","A segunda parte leva も."]]},
+{id:"ja-g-nichigainai",lvl:"N2",t:"〜に違いない",m:"com certeza…; só pode ser…",f:"forma simples (な-adj/subst sem だ) + に違いない",
+e:"Certeza forte baseada em evidência ou intuição. Mais escrito que きっと〜だろう.",c:"〜はずだ é dedução lógica; に違いない é convicção.",
+x:[["電気が消えている。もう寝たに違いない。","でんきが きえて いる。もう ねたに ちがいない。","A luz está apagada. Com certeza já dormiu."],["あの人が犯人に違いない。","あの ひとが はんにんに ちがいない。","Aquela pessoa só pode ser o culpado."]],
+q:[["こんなに練習したのだから、合格する＿＿＿。",["に違いない","わけがない","ことはない","ようにする"],"こんなに れんしゅう したの だから、ごうかく するに ちがいない。","Treinou tanto, com certeza vai passar.","Convicção: に違いない."],
+["彼の顔を見れば、嘘を言っている＿＿＿。",["に違いない","はずがない","ものか","ことか"],"かれの かおを みれば、うそを いって いるに ちがいない。","Pela cara dele, com certeza está mentindo.","Evidência → に違いない."],
+["あの店は人気＿＿＿違いない。いつも行列だ。",["に","な","だ","の"],"あの みせは にんきに ちがいない。いつも ぎょうれつだ。","Aquela loja deve ser muito popular. Sempre tem fila.","Substantivo + に違いない (sem だ)."]]},
+{id:"ja-g-zaruwoenai",lvl:"N2",t:"〜ざるを得ない",m:"não ter escolha senão…",f:"V-ない sem ない + ざるを得ない · する → せざるを得ない",
+e:"Obrigação por circunstância: a contragosto, não há alternativa.",c:"Coloquial: 〜しかない / 〜なきゃいけない.",
+x:[["台風で、旅行を中止せざるを得なかった。","たいふうで、りょこうを ちゅうし せざるを えなかった。","Por causa do tufão, não tivemos escolha senão cancelar a viagem."],["社長の命令なら、従わざるを得ない。","しゃちょうの めいれい なら、したがわざるを えない。","Se é ordem do presidente, não há como não obedecer."]],
+q:[["体調が悪いので、今日の仕事は休ま＿＿＿。",["ざるを得ない","ないわけだ","なくてもいい","ずにはいる"],"たいちょうが わるいので、きょうの しごとは やすまざるを えない。","Estou mal, não tenho escolha senão faltar hoje.","Sem alternativa: ざるを得ない."],
+["予算がないので、計画を変更＿＿＿。",["せざるを得ない","しざるを得ない","さざるを得ない","するざるを得ない"],"よさんが ないので、けいかくを へんこう せざるを えない。","Sem verba, temos de mudar o plano.","する → せざるを得ない."],
+["約束したのだから、行か＿＿＿。",["ざるを得ない","ざるを得る","ないを得ない","ずを得ない"],"やくそく したの だから、いかざるを えない。","Prometi, então tenho de ir.","行く → 行かざるを得ない."]]},
+{id:"ja-g-wakenihaikanai",lvl:"N2",t:"〜わけにはいかない",m:"não posso (por dever/moral/situação)",f:"V dicionário + わけにはいかない · V ない + わけにはいかない (= tenho de)",
+e:"Não é falta de capacidade, é que não fica bem / não é aceitável.",c:"〜ないわけにはいかない = não dá para não fazer → tenho de fazer.",
+x:[["明日は試験だから、遊びに行くわけにはいかない。","あしたは しけん だから、あそびに いく わけには いかない。","Amanhã tem prova, então não posso sair para me divertir."],["上司の頼みだから、断るわけにはいかない。","じょうしの たのみ だから、ことわる わけには いかない。","É pedido do chefe, não dá para recusar."]],
+q:[["車で来たので、お酒を飲む＿＿＿。",["わけにはいかない","わけがない","ことはない","はずがない"],"くるまで きたので、おさけを のむ わけには いかない。","Vim de carro, não posso beber.","Não fica bem/não é aceitável: わけにはいかない."],
+["友達の結婚式だから、行かない＿＿＿。",["わけにはいかない","ことにする","ようになる","わけだ"],"ともだちの けっこんしき だから、いかない わけには いかない。","É o casamento de um amigo, tenho de ir.","ないわけにはいかない = obrigação."],
+["みんなが頑張っているのに、私だけ休む＿＿＿。",["わけにはいかない","しかない","にちがいない","ざるを得ない"],"みんなが がんばって いるのに、わたし だけ やすむ わけには いかない。","Todos se esforçando, não posso ser o único a descansar.","Questão moral: わけにはいかない."]]},
+{id:"ja-g-tabini",lvl:"N2",t:"〜たびに",m:"toda vez que…",f:"V dicionário / subst + の + たびに",
+e:"Sempre que A acontece, B acontece também.",c:"〜と (sempre que) é mais neutro; たびに enfatiza a repetição.",
+x:[["この歌を聞くたびに、学生時代を思い出す。","この うたを きく たびに、がくせい じだいを おもいだす。","Toda vez que ouço esta música, lembro da época de estudante."],["出張のたびに、お土産を買ってくる。","しゅっちょうの たびに、おみやげを かって くる。","Toda viagem a trabalho, ele traz um presente."]],
+q:[["彼は会う＿＿＿、違う話をする。",["たびに","うちに","ために","ように"],"かれは あう たびに、ちがう はなしを する。","Toda vez que nos encontramos, ele conta uma história diferente.","Repetição: たびに."],
+["国に帰る＿＿＿、家族と温泉に行く。",["たびに","うちに","ために","ように"],"くにに かえる たびに、かぞくと おんせんに いく。","Toda vez que volto à minha terra, vou a uma fonte termal com a família.","Toda vez que: たびに."],
+["引っ越す＿＿＿、物が増えていく。",["たびに","ほどに","うちに","ばかりに"],"ひっこす たびに、ものが ふえて いく。","A cada mudança, as coisas aumentam.","Toda vez que: たびに."]]},
+{id:"ja-g-uede",lvl:"N2",t:"〜上で",m:"depois de / ao (fazer algo, é preciso…)",f:"V-た / subst + の + 上で (depois de) · V dicionário + 上で (no processo de)",
+e:"Com passado: fazer A primeiro e só então B. Com forma dicionário: ao fazer A, algo é importante.",c:"〜てから é mais coloquial para depois de.",
+x:[["よく考えた上で、返事をします。","よく かんがえた うえで、へんじを します。","Responderei depois de pensar bem."],["外国語を学ぶ上で、一番大切なのは続けることだ。","がいこくごを まなぶ うえで、いちばん たいせつなのは つづける ことだ。","Ao aprender uma língua, o mais importante é continuar."]],
+q:[["契約書を読んだ＿＿＿、サインしてください。",["上で","上に","上は","うちに"],"けいやくしょを よんだ うえで、サインして ください。","Assine depois de ler o contrato.","Depois de: V-た上で."],
+["仕事をする＿＿＿、信頼が一番大事だ。",["上で","上に","たびに","ために"],"しごとを する うえで、しんらいが いちばん だいじだ。","No trabalho, a confiança é o mais importante.","No processo de: V dicionário + 上で."],
+["相談の＿＿＿決めましょう。",["上で","上に","うちで","ために"],"そうだんの うえで きめましょう。","Vamos decidir depois de conversar.","Subst + の上で."]]},
+{id:"ja-g-nimokakawarazu",lvl:"N2",t:"〜にもかかわらず",m:"apesar de…",f:"forma simples / subst + にもかかわらず",
+e:"Contraste formal: o resultado é o contrário do esperado. Mais escrito que のに.",c:"のに carrega frustração do falante; にもかかわらず é objetivo.",
+x:[["雨にもかかわらず、たくさんの人が集まった。","あめにも かかわらず、たくさんの ひとが あつまった。","Apesar da chuva, muita gente veio."],["一生懸命勉強したにもかかわらず、不合格だった。","いっしょうけんめい べんきょう したにも かかわらず、ふごうかく だった。","Apesar de ter estudado muito, não passou."]],
+q:[["平日＿＿＿、店は混んでいた。",["にもかかわらず","にとって","によって","について"],"へいじつにも かかわらず、みせは こんで いた。","Apesar de ser dia útil, a loja estava cheia.","Apesar de: にもかかわらず."],
+["何度も注意した＿＿＿、彼は遅刻した。",["にもかかわらず","おかげで","ために","うえで"],"なんども ちゅうい したにも かかわらず、かれは ちこく した。","Apesar de avisado várias vezes, ele se atrasou.","Resultado contrário: にもかかわらず."],
+["高い＿＿＿、その商品はよく売れている。",["にもかかわらず","からこそ","ばかりに","ように"],"たかいにも かかわらず、その しょうひんは よく うれて いる。","Apesar de caro, o produto vende bem.","Adjetivo + にもかかわらず."]]},
+{id:"ja-g-gachi",lvl:"N2",t:"〜がち / 〜気味",m:"tender a (algo ruim) · um pouco…",f:"V-ます sem ます / subst + がち · V-ます sem ます / subst + 気味(ぎみ)",
+e:"がち: costuma acontecer (geralmente negativo). 気味: um leve sinal de algo (cansado, gripado).",c:"風邪気味 = meio gripado; 忘れがち = esquecido, tende a esquecer.",
+x:[["冬は運動不足になりがちだ。","ふゆは うんどう ぶそくに なりがちだ。","No inverno, a gente tende a se exercitar pouco."],["今日はちょっと風邪気味です。","きょうは ちょっと かぜぎみ です。","Hoje estou meio gripado."]],
+q:[["忙しいと、食事が不規則に＿＿＿だ。",["なりがち","なり気味","なるがち","なった気味"],"いそがしいと、しょくじが ふきそくに なりがち だ。","Quando estou ocupado, as refeições tendem a ficar irregulares.","Tendência negativa: V-ます + がち."],
+["最近、疲れ＿＿＿で、すぐ眠くなる。",["気味","がち","っぽさ","すぎ"],"さいきん、つかれぎみで、すぐ ねむく なる。","Ando meio cansado e fico com sono rápido.","Leve sinal: 気味."],
+["彼は約束を忘れ＿＿＿だ。",["がち","気味","っぽい","らしい"],"かれは やくそくを わすれがち だ。","Ele tende a esquecer compromissos.","忘れがち."]]},
+{id:"ja-g-tsutsu",lvl:"N2",t:"〜つつ(も)",m:"enquanto… / embora…",f:"V-ます sem ます + つつ · つつも (concessão)",
+e:"つつ: duas ações ao mesmo tempo (escrito, como ながら). つつも: embora saiba/faça A, faz B.",c:"悪いと知りつつ = mesmo sabendo que é errado.",
+x:[["体に悪いと知りつつ、たばこをやめられない。","からだに わるいと しりつつ、たばこを やめられない。","Mesmo sabendo que faz mal, não consigo largar o cigarro."],["景色を楽しみつつ、山道を歩いた。","けしきを たのしみつつ、やまみちを あるいた。","Caminhei pela trilha curtindo a paisagem."]],
+q:[["早く寝なければと思い＿＿＿、つい夜更かしする。",["つつも","ながらに","たびに","うちに"],"はやく ねなければと おもいつつも、つい よふかし する。","Embora pense que preciso dormir cedo, acabo ficando acordado.","Concessão: つつも."],
+["音楽を聞き＿＿＿勉強する。",["つつ","つつも","がち","気味"],"おんがくを ききつつ べんきょう する。","Estudo ouvindo música.","Simultâneo (escrito): つつ."],
+["悪いと分かり＿＿＿、嘘をついてしまった。",["つつも","つつ","ながらで","ばかりに"],"わるいと わかりつつも、うそを ついて しまった。","Mesmo sabendo que era errado, menti.","Embora: つつも."]]}
+);
+
+/* ===== Conteúdo v2.6 — JAPONÊS: trechos novos (N3/N2) ===== */
+JA_TRECHOS.push(
+{id:"ja-t-09",lvl:"N3",titulo:"コンビニの夜勤",frases:[
+["大学のとき、学費のためにコンビニで夜勤のアルバイトをしていました。","だいがくの とき、がくひの ために コンビニで やきんの アルバイトを して いました。","Na faculdade, eu trabalhava no turno da noite numa loja de conveniência para pagar a mensalidade."],
+["夜中はお客さんが少ないので、主に商品を並べたり、掃除をしたりしていました。","よなかは おきゃくさんが すくないので、おもに しょうひんを ならべたり、そうじを したり して いました。","De madrugada vinham poucos clientes, então eu mais arrumava produtos e limpava."],
+["でも、たまに酔っ払ったお客さんが来て、困ることもありました。","でも、たまに よっぱらった おきゃくさんが きて、こまる ことも ありました。","Mas às vezes vinha um cliente bêbado e eu ficava sem saber o que fazer."],
+["一番大変だったのは、朝になると急に眠くなることでした。","いちばん たいへん だったのは、あさに なると きゅうに ねむく なる こと でした。","O mais difícil era o sono que batia de repente quando amanhecia."],
+["それでも、あの経験のおかげで、時間を大切にするようになりました。","それでも、あの けいけんの おかげで、じかんを たいせつに する ように なりました。","Mesmo assim, graças àquela experiência, passei a dar valor ao tempo."]],
+perguntas:[["O que era mais difícil no trabalho?","O sono de manhã","Os clientes bêbados","Arrumar os produtos","O salário baixo"]]},
+{id:"ja-t-10",lvl:"N3",titulo:"図書館で勉強する理由",frases:[
+["家だとつい携帯を見てしまうので、週末は図書館で勉強することにしています。","いえだと つい けいたいを みて しまうので、しゅうまつは としょかんで べんきょう する ことに して います。","Em casa acabo olhando o celular, então decidi estudar na biblioteca nos fins de semana."],
+["図書館は静かで、周りの人もみんな真剣に勉強しています。","としょかんは しずかで、まわりの ひとも みんな しんけんに べんきょう して います。","A biblioteca é silenciosa e todos ao redor estudam a sério."],
+["そういう雰囲気の中にいると、自然に集中できるのです。","そういう ふんいきの なかに いると、しぜんに しゅうちゅう できるの です。","Num ambiente assim, eu me concentro naturalmente."],
+["ただ、人気があるので、朝早く行かないと席がなくなってしまいます。","ただ、にんきが あるので、あさ はやく いかないと せきが なくなって しまいます。","Só que é concorrida: se não for cedo, os lugares acabam."],
+["だから土曜日も、平日と同じ時間に起きるようにしています。","だから どようびも、へいじつと おなじ じかんに おきる ように して います。","Por isso, no sábado também procuro acordar no mesmo horário dos dias úteis."]],
+perguntas:[["Por que ele estuda na biblioteca?","Em casa se distrai com o celular","A internet de casa é ruim","A biblioteca é perto","Os amigos estão lá"]]},
+{id:"ja-t-11",lvl:"N3",titulo:"祖母の料理",frases:[
+["祖母は料理が上手で、レシピを見ないで何でも作ってしまいます。","そぼは りょうりが じょうずで、レシピを みないで なんでも つくって しまいます。","Minha avó cozinha muito bem e faz qualquer coisa sem olhar receita."],
+["子どものころ、私は祖母の作る煮物が大好きでした。","こどもの ころ、わたしは そぼの つくる にものが だいすき でした。","Quando criança, eu adorava o cozido que ela fazia."],
+["去年、作り方を教えてもらおうとしたら、「量は適当でいいのよ」と言われました。","きょねん、つくりかたを おしえて もらおうと したら、「りょうは てきとうで いいのよ」と いわれました。","No ano passado, quando pedi para me ensinar, ela disse: 'A quantidade é a olho mesmo'."],
+["言われたとおりに作ってみましたが、同じ味にはなりませんでした。","いわれた とおりに つくって みましたが、おなじ あじには なりませんでした。","Fiz do jeito que ela disse, mas não ficou com o mesmo gosto."],
+["料理の「適当」は、長い経験があって初めてできることなのだと思います。","りょうりの 「てきとう」は、ながい けいけんが あって はじめて できる ことなのだと おもいます。","Acho que o 'a olho' na cozinha só é possível depois de muita experiência."]],
+perguntas:[["Por que o prato não ficou igual?","Falta experiência para medir 'a olho'","Faltou um ingrediente","Ela mentiu na receita","O fogão era diferente"]]},
+{id:"ja-t-12",lvl:"N3",titulo:"自転車通勤",frases:[
+["会社まで電車で四十分かかるので、先月から自転車で通うことにしました。","かいしゃまで でんしゃで よんじゅっぷん かかるので、せんげつから じてんしゃで かよう ことに しました。","Como de trem levo 40 minutos até a empresa, desde o mês passado decidi ir de bicicleta."],
+["自転車だと三十分ぐらいなので、実は電車より早いのです。","じてんしゃだと さんじゅっぷん ぐらい なので、じつは でんしゃより はやいの です。","De bicicleta são uns 30 minutos, ou seja, é mais rápido que o trem."],
+["満員電車に乗らなくていいし、運動にもなるので一石二鳥です。","まんいん でんしゃに のらなくて いいし、うんどうにも なるので いっせき にちょう です。","Não preciso pegar trem lotado e ainda me exercito: dois coelhos com uma cajadada."],
+["ただ、雨の日は濡れてしまうので、結局電車を使うしかありません。","ただ、あめの ひは ぬれて しまうので、けっきょく でんしゃを つかう しか ありません。","Só que em dia de chuva eu me molho, então não tem jeito senão usar o trem."],
+["最近は天気予報を見るのが毎朝の習慣になりました。","さいきんは てんき よほうを みるのが まいあさの しゅうかんに なりました。","Ultimamente ver a previsão do tempo virou hábito toda manhã."]],
+perguntas:[["O que ele faz quando chove?","Vai de trem","Vai de bicicleta com capa","Trabalha de casa","Pega táxi"]]},
+{id:"ja-t-13",lvl:"N3",titulo:"日本語の発表",frases:[
+["来週、日本語のクラスで五分間の発表をしなければなりません。","らいしゅう、にほんごの クラスで ごふんかんの はっぴょうを しなければ なりません。","Semana que vem tenho de fazer uma apresentação de cinco minutos na aula de japonês."],
+["テーマは自由なので、私の国の祭りについて話すつもりです。","テーマは じゆう なので、わたしの くにの まつりに ついて はなす つもり です。","O tema é livre, então pretendo falar sobre as festas do meu país."],
+["原稿はもう書いたのですが、覚えようとするとなかなか頭に入りません。","げんこうは もう かいたの ですが、おぼえようと すると なかなか あたまに はいりません。","Já escrevi o texto, mas quando tento decorar, não entra na cabeça."],
+["先生によると、全部覚えるより、言いたいことを短くまとめたほうがいいそうです。","せんせいに よると、ぜんぶ おぼえる より、いいたい ことを みじかく まとめた ほうが いい そうです。","Segundo o professor, é melhor resumir o que quero dizer do que decorar tudo."],
+["今夜は鏡の前で、何度も練習してみようと思います。","こんやは かがみの まえで、なんども れんしゅう して みようと おもいます。","Hoje à noite vou tentar treinar várias vezes na frente do espelho."]],
+perguntas:[["Qual foi o conselho do professor?","Resumir as ideias em vez de decorar tudo","Escolher outro tema","Ler o texto em voz alta","Falar mais devagar"]]},
+{id:"ja-t-14",lvl:"N3",titulo:"迷子の犬",frases:[
+["昨日の夕方、公園の前で首輪をつけた小さい犬を見つけました。","きのうの ゆうがた、こうえんの まえで くびわを つけた ちいさい いぬを みつけました。","Ontem à tarde, achei um cachorrinho de coleira na frente do parque."],
+["周りに飼い主らしい人はいなくて、犬はずっと震えていました。","まわりに かいぬし らしい ひとは いなくて、いぬは ずっと ふるえて いました。","Não havia ninguém que parecesse o dono por perto, e o cachorro tremia o tempo todo."],
+["首輪に電話番号が書いてあったので、すぐに電話をかけてみました。","くびわに でんわ ばんごうが かいて あったので、すぐに でんわを かけて みました。","Tinha um telefone escrito na coleira, então liguei na hora."],
+["三十分ほどして、泣きそうな顔をした女の子とお母さんが走ってきました。","さんじゅっぷん ほど して、なきそうな かおを した おんなのこと おかあさんが はしって きました。","Uns trinta minutos depois, uma menina com cara de choro e a mãe vieram correndo."],
+["犬が女の子に飛びついたのを見て、私もうれしくなりました。","いぬが おんなのこに とびついたのを みて、わたしも うれしく なりました。","Vendo o cachorro pular na menina, fiquei feliz também."]],
+perguntas:[["Como ele encontrou a dona?","Pelo telefone na coleira","Pelo cartaz do parque","Perguntando aos vizinhos","Pela polícia"]]},
+{id:"ja-t-15",lvl:"N2",titulo:"在宅勤務の悩み",frases:[
+["在宅勤務になって一年が経ち、通勤のストレスはすっかりなくなった。","ざいたく きんむに なって いちねんが たち、つうきんの ストレスは すっかり なくなった。","Faz um ano que trabalho de casa, e o estresse do deslocamento sumiu por completo."],
+["その一方で、仕事とプライベートの境目があいまいになりがちだ。","その いっぽうで、しごとと プライベートの さかいめが あいまいに なりがちだ。","Por outro lado, a fronteira entre trabalho e vida pessoal tende a ficar difusa."],
+["夜遅くまでメールに返事をしてしまうことも少なくない。","よる おそくまで メールに へんじを して しまう ことも すくなくない。","Não é raro eu acabar respondendo e-mails até tarde da noite."],
+["そこで、六時になったらパソコンを閉じるというルールを作った。","そこで、ろくじに なったら パソコンを とじる という ルールを つくった。","Então criei a regra de fechar o computador às seis."],
+["最初は不安だったが、意外にも仕事の効率は上がったのである。","さいしょは ふあん だったが、いがいにも しごとの こうりつは あがったの である。","No começo fiquei inseguro, mas, para minha surpresa, a eficiência no trabalho aumentou."]],
+perguntas:[["Qual foi o resultado da regra das seis horas?","A eficiência aumentou","Ele foi advertido","Trabalhou mais à noite","Voltou ao escritório"]]},
+{id:"ja-t-16",lvl:"N2",titulo:"地方の空き家",frases:[
+["地方では、住む人のいない空き家が年々増えている。","ちほうでは、すむ ひとの いない あきやが ねんねん ふえて いる。","No interior, as casas vazias aumentam a cada ano."],
+["若者が都市に出ていく一方、高齢者の数は増え続けているからだ。","わかものが としに でて いく いっぽう、こうれいしゃの かずは ふえ つづけて いる から だ。","É que os jovens vão para as cidades, enquanto o número de idosos não para de crescer."],
+["空き家をそのままにしておくと、防犯や景観の面で問題になりかねない。","あきやを そのままに して おくと、ぼうはんや けいかんの めんで もんだいに なりかねない。","Deixar as casas como estão pode virar problema de segurança e de paisagem."],
+["最近では、空き家を改装してカフェや宿にする取り組みも見られる。","さいきんでは、あきやを かいそう して カフェや やどに する とりくみも みられる。","Recentemente também se veem iniciativas de reformar casas vazias e transformá-las em cafés ou pousadas."],
+["古い家に新しい価値を与えることが、町の再生につながるに違いない。","ふるい いえに あたらしい かちを あたえる ことが、まちの さいせいに つながるに ちがいない。","Dar novo valor às casas antigas com certeza leva à revitalização da cidade."]],
+perguntas:[["Por que as casas vazias aumentam?","Jovens vão para as cidades e a população envelhece","As casas são caras demais","Houve um terremoto","A prefeitura proibiu morar lá"]]},
+{id:"ja-t-17",lvl:"N2",titulo:"読書離れ",frases:[
+["本を読まない人が増えていると言われて久しい。","ほんを よまない ひとが ふえて いると いわれて ひさしい。","Faz tempo que se diz que cada vez mais gente não lê livros."],
+["確かに、電車の中で本を開いている人はあまり見かけなくなった。","たしかに、でんしゃの なかで ほんを ひらいて いる ひとは あまり みかけなく なった。","De fato, quase não se vê mais gente com livro aberto no trem."],
+["しかし、スマホで小説や記事を読む人はむしろ増えているという調査もある。","しかし、スマホで しょうせつや きじを よむ ひとは むしろ ふえて いる という ちょうさも ある。","Porém, há pesquisas dizendo que quem lê romances e artigos no celular até aumentou."],
+["つまり、読まなくなったわけではなく、読み方が変わったのだ。","つまり、よまなく なった わけでは なく、よみかたが かわったのだ。","Ou seja, não é que pararam de ler: mudou o jeito de ler."],
+["大切なのは、紙か画面かではなく、何をどう読むかだろう。","たいせつなのは、かみか がめんか ではなく、なにを どう よむか だろう。","O importante não é papel ou tela, e sim o que se lê e como."]],
+perguntas:[["Qual é a conclusão do texto?","O jeito de ler mudou, não a leitura em si","Ninguém lê mais","Livro de papel é melhor","Celular atrapalha a leitura"]]},
+{id:"ja-t-18",lvl:"N2",titulo:"失敗から学ぶ",frases:[
+["新入社員のころ、取引先に送るべき資料を別の会社に送ってしまったことがある。","しんにゅう しゃいんの ころ、とりひきさきに おくるべき しりょうを べつの かいしゃに おくって しまった ことが ある。","Quando eu era novato, mandei para outra empresa um material que devia ir para um cliente."],
+["気づいたときには、もう取り返しがつかなかった。","きづいた ときには、もう とりかえしが つかなかった。","Quando percebi, já não tinha mais volta."],
+["上司に報告せざるを得ず、怒られるのを覚悟して部屋に入った。","じょうしに ほうこく せざるを えず、おこられるのを かくご して へやに はいった。","Não tive escolha senão contar ao chefe, e entrei na sala preparado para levar bronca."],
+["ところが上司は、すぐに謝罪の電話をかけ、対応の仕方を一つ一つ教えてくれた。","ところが じょうしは、すぐに しゃざいの でんわを かけ、たいおうの しかたを ひとつ ひとつ おしえて くれた。","Mas o chefe ligou na hora para pedir desculpas e me ensinou passo a passo como lidar com aquilo."],
+["あの日以来、ミスをしたら隠さずにすぐ報告するようにしている。","あの ひ いらい、ミスを したら かくさずに すぐ ほうこく する ように して いる。","Desde aquele dia, quando erro, faço questão de avisar na hora, sem esconder."]],
+perguntas:[["O que o autor aprendeu?","Avisar os erros na hora, sem esconder","Nunca mandar e-mails","Trocar de empresa","Pedir desculpas por escrito"]]},
+{id:"ja-t-19",lvl:"N2",titulo:"外国語と年齢",frases:[
+["大人になってから外国語を学ぶのは遅すぎる、と考える人は多い。","おとなに なってから がいこくごを まなぶのは おそすぎる、と かんがえる ひとは おおい。","Muita gente acha que aprender uma língua estrangeira depois de adulto é tarde demais."],
+["確かに、発音に関しては子どものほうが有利だと言われている。","たしかに、はつおんに かんしては こどもの ほうが ゆうりだと いわれて いる。","De fato, dizem que na pronúncia as crianças levam vantagem."],
+["一方で、大人には文法を理解したり、効率よく計画を立てたりする力がある。","いっぽうで、おとなには ぶんぽうを りかい したり、こうりつ よく けいかくを たてたり する ちからが ある。","Por outro lado, os adultos conseguem entender gramática e planejar de forma eficiente."],
+["毎日少しずつでも続ければ、何歳からでも上達することは可能だ。","まいにち すこしずつ でも つづければ、なんさい から でも じょうたつ する ことは かのうだ。","Se continuar todo dia, mesmo que pouco, dá para progredir em qualquer idade."],
+["結局、年齢よりも、続ける力のほうが大切なのではないだろうか。","けっきょく、ねんれい よりも、つづける ちからの ほうが たいせつなの では ないだろうか。","No fim das contas, não seria a persistência mais importante do que a idade?"]],
+perguntas:[["Segundo o texto, o que mais importa?","Continuar estudando","Começar criança","Morar no exterior","Ter bom ouvido"]]},
+{id:"ja-t-20",lvl:"N2",titulo:"雨の日の駅",frases:[
+["朝から大雨で、駅は傘を持った人でいっぱいだった。","あさから おおあめで、えきは かさを もった ひとで いっぱい だった。","Chovia forte desde cedo, e a estação estava lotada de gente com guarda-chuva."],
+["しかも事故の影響で、電車が三十分以上遅れているというアナウンスが流れた。","しかも じこの えいきょうで、でんしゃが さんじゅっぷん いじょう おくれて いる という アナウンスが ながれた。","E ainda tocou um anúncio dizendo que, por causa de um acidente, os trens estavam mais de 30 minutos atrasados."],
+["会議に間に合わないと思い、私はすぐに上司にメールを送った。","かいぎに まにあわないと おもい、わたしは すぐに じょうしに メールを おくった。","Achando que não chegaria a tempo para a reunião, mandei logo um e-mail ao chefe."],
+["周りを見ると、誰も文句を言わずに静かに電車を待っていた。","まわりを みると、だれも もんくを いわずに しずかに でんしゃを まって いた。","Olhando em volta, ninguém reclamava; todos esperavam o trem em silêncio."],
+["こういうところに、日本の社会の特徴が表れているのかもしれない。","こういう ところに、にほんの しゃかいの とくちょうが あらわれて いるの かも しれない。","Talvez seja em coisas assim que aparece uma característica da sociedade japonesa."]],
+perguntas:[["O que o autor fez ao saber do atraso?","Mandou e-mail ao chefe","Pegou um táxi","Voltou para casa","Reclamou com o funcionário"]]}
+);
+
+/* ===== Conteúdo v2.6 — ALEMÃO: mais gramática (A2 → B1) ===== */
+DE_GRAM.push(
+{id:"de-g-dativ",lvl:"A2",t:"Dativ: dem / der / einem",m:"objeto indireto (a quem?)",f:"der/das → dem · die → der · Plural → den …-n · ein → einem / eine → einer",
+e:"O dativo marca a quem algo é dado, dito, mostrado. Alguns verbos pedem sempre dativo: helfen, danken, gefallen, gehören, antworten.",c:"Ich gebe dem Kind (Dat.) das Buch (Akk.).",
+x:[["Ich schenke meiner Mutter Blumen.","","Dou flores para a minha mãe."],["Kannst du mir helfen?","","Você pode me ajudar?"]],
+q:[["Das Buch gehört ___ Lehrer.",["dem","den","der","des"],"","O livro é do professor.","gehören + dativo; der Lehrer → dem Lehrer."],
+["Ich danke ___ für die Hilfe.",["dir","dich","du","dein"],"","Obrigado pela ajuda.","danken + dativo: dir."],
+["Er zeigt ___ Frau den Weg.",["der","die","dem","den"],"","Ele mostra o caminho à mulher.","Feminino no dativo: der."]]},
+{id:"de-g-praeteritum",lvl:"A2",t:"Präteritum: war, hatte, konnte…",m:"passado (escrito; e sempre com sein/haben/modais)",f:"sein → war · haben → hatte · können → konnte · müssen → musste · wollen → wollte",
+e:"Na fala, o passado é o Perfekt, mas sein, haben e os modais quase sempre vão no Präteritum.",c:"Ich bin gewesen soa pesado; Ich war é o natural.",
+x:[["Gestern war ich müde und hatte keine Zeit.","","Ontem eu estava cansado e não tinha tempo."],["Als Kind wollte ich Pilot werden.","","Quando criança, eu queria ser piloto."]],
+q:[["Letztes Jahr ___ wir in Berlin.",["waren","sind","wart","wären"],"","No ano passado estivemos em Berlim.","sein no passado: wir waren."],
+["Ich ___ gestern nicht kommen, weil ich krank war.",["konnte","kann","könnte","gekonnt"],"","Ontem não pude vir porque estava doente.","können no Präteritum: konnte."],
+["Sie ___ keinen Hunger.",["hatte","hat","hätte","habte"],"","Ela não estava com fome.","haben no Präteritum: hatte."]]},
+{id:"de-g-komparativ",lvl:"A2",t:"Komparativ und Superlativ",m:"mais … que · o mais …",f:"schnell → schneller → am schnellsten · gut → besser → am besten · viel → mehr → am meisten · gern → lieber → am liebsten",
+e:"Comparativo + als; igualdade com so … wie. Adjetivos curtos costumam ganhar trema: alt → älter, groß → größer.",c:"so groß wie (tão grande quanto) × größer als (maior que).",
+x:[["Berlin ist größer als München.","","Berlim é maior que Munique."],["Am liebsten trinke ich Kaffee.","","O que eu mais gosto de beber é café."]],
+q:[["Mein Bruder ist zwei Jahre ___ als ich.",["älter","alter","am ältesten","mehr alt"],"","Meu irmão é dois anos mais velho que eu.","alt → älter."],
+["Das ist das ___ Restaurant der Stadt.",["beste","besser","gutste","am besten"],"","É o melhor restaurante da cidade.","gut → das beste (com artigo)."],
+["Sie spricht so gut Deutsch ___ ihr Mann.",["wie","als","dann","denn"],"","Ela fala alemão tão bem quanto o marido.","Igualdade: so … wie."]]},
+{id:"de-g-reflexiv",lvl:"A2",t:"Reflexive Verben",m:"verbos com sich",f:"ich mich · du dich · er/sie/es sich · wir uns · ihr euch · sie/Sie sich",
+e:"Muitos verbos do dia a dia vêm com sich: sich freuen, sich beeilen, sich erinnern, sich interessieren, sich anziehen.",c:"Com objeto direto, o pronome vai para o dativo: Ich putze mir die Zähne.",
+x:[["Ich freue mich auf das Wochenende.","","Estou animado com o fim de semana."],["Beeil dich, der Zug fährt gleich!","","Anda logo, o trem já vai sair!"]],
+q:[["Wir interessieren ___ für Musik.",["uns","sich","euch","unser"],"","Nós nos interessamos por música.","wir → uns."],
+["Erinnerst du ___ an unseren Urlaub?",["dich","dir","sich","mich"],"","Você se lembra das nossas férias?","du → dich (acusativo)."],
+["Ich wasche ___ die Hände.",["mir","mich","sich","mein"],"","Lavo as mãos.","Com objeto direto (die Hände), o reflexivo vai ao dativo: mir."]]},
+{id:"de-g-trennbar",lvl:"A2",t:"Trennbare Verben",m:"verbos separáveis",f:"aufstehen → Ich stehe um 6 Uhr auf. · Perfekt: aufgestanden · zu: aufzustehen",
+e:"O prefixo (an, auf, aus, ein, mit, zurück…) vai para o fim da frase no presente. No Perfekt, o ge fica no meio.",c:"Prefixos be-, ver-, er-, ent- não separam: verstehen, bezahlen.",
+x:[["Der Film fängt um acht Uhr an.","","O filme começa às oito."],["Ich habe dich gestern angerufen.","","Te liguei ontem."]],
+q:[["Wann stehst du morgen ___?",["auf","an","aus","ab"],"","A que horas você levanta amanhã?","aufstehen: o prefixo auf vai para o fim."],
+["Ich habe die Tür ___.",["zugemacht","gezumacht","zumachen","zumachte"],"","Fechei a porta.","Particípio do separável: zu-ge-macht."],
+["Bitte steigen Sie hier ___.",["aus","ein","um","an"],"","Por favor, desça aqui.","aussteigen = descer do veículo; o prefixo aus vai para o fim."]]},
+{id:"de-g-imperativ",lvl:"A2",t:"Imperativ",m:"ordens e pedidos",f:"du: Komm! / Nimm! · ihr: Kommt! · Sie: Kommen Sie! · sein: Sei! Seid! Seien Sie!",
+e:"Na forma du, cai o -st (e verbos com e→i mantêm a troca: nimm, gib, sprich). Com bitte fica educado.",c:"Verbos com a→ä não trocam no imperativo: fahren → Fahr!",
+x:[["Komm bitte nicht zu spät!","","Por favor, não chegue tarde!"],["Seien Sie bitte leise.","","Fiquem em silêncio, por favor."]],
+q:[["___ mir bitte das Salz! (du, geben)",["Gib","Gibst","Gebe","Gibt"],"","Me passa o sal, por favor.","geben → du gibst → Gib!"],
+["___ nicht so laut, Kinder! (sein)",["Seid","Sei","Sind","Seien"],"","Não façam tanto barulho, crianças!","ihr: Seid!"],
+["___ Sie bitte Platz! (nehmen)",["Nehmen","Nimm","Nehmt","Nimmt"],"","Sente-se, por favor.","Sie: Nehmen Sie!"]]},
+{id:"de-g-possessiv",lvl:"A2",t:"Possessivartikel: mein, dein, sein, ihr, unser…",m:"meu, teu, dele, dela, nosso…",f:"ich mein · du dein · er/es sein · sie ihr · wir unser · ihr euer · sie/Sie ihr/Ihr — terminam como ein",
+e:"sein = dele; ihr = dela ou deles. A terminação segue o caso, como ein/eine: meinen Bruder, meiner Mutter.",c:"Ihr (maiúsculo) = do senhor/da senhora.",
+x:[["Das ist meine Frau und das ist ihr Bruder.","","Esta é minha esposa e este é o irmão dela."],["Wir besuchen unsere Eltern am Sonntag.","","Visitamos nossos pais no domingo."]],
+q:[["Peter sucht ___ Schlüssel.",["seinen","ihren","sein","seine"],"","Peter procura a chave dele.","Dele = sein; der Schlüssel no acusativo → seinen."],
+["Anna ruft ___ Mutter an.",["ihre","seine","ihr","ihrer"],"","Anna liga para a mãe dela.","Dela = ihr; die Mutter no acusativo → ihre."],
+["Ist das ___ Handy, Herr Müller?",["Ihr","ihr","dein","sein"],"","Este celular é seu, senhor Müller?","Tratamento formal: Ihr."]]},
+{id:"de-g-zeit",lvl:"A2",t:"Präpositionen der Zeit: am, im, um, seit, vor, für",m:"quando? há quanto tempo?",f:"am Montag/Abend · im Mai/Sommer · um 8 Uhr · seit 3 Jahren · vor 2 Tagen · für eine Woche",
+e:"seit: começou no passado e continua (com presente!). vor: há (tempo atrás). für: duração planejada.",c:"Ich lerne seit zwei Jahren Deutsch (presente) — não use Perfekt aqui.",
+x:[["Ich wohne seit 2020 in Brasília.","","Moro em Brasília desde 2020."],["Vor einer Woche war ich beim Arzt.","","Há uma semana fui ao médico."]],
+q:[["Der Kurs beginnt am Montag ___ 9 Uhr.",["um","am","im","seit"],"","O curso começa na segunda às 9.","Hora exata: um."],
+["Ich lerne ___ drei Jahren Japanisch.",["seit","vor","für","ab"],"","Estudo japonês há três anos.","Continua até agora: seit + presente."],
+["Wir fahren ___ zwei Wochen nach Portugal.",["für","seit","vor","am"],"","Vamos a Portugal por duas semanas.","Duração planejada: für."]]},
+{id:"de-g-passiv",lvl:"B1",t:"Passiv: werden + Partizip II",m:"voz passiva (o que é feito)",f:"Präsens: wird gebaut · Präteritum: wurde gebaut · Perfekt: ist gebaut worden · Modal: muss gemacht werden",
+e:"Usado quando a ação importa mais que quem faz. O agente, quando aparece, vem com von + dativo.",c:"Zustandspassiv (estado): Die Tür ist geschlossen.",
+x:[["Hier wird ein neues Krankenhaus gebaut.","","Aqui está sendo construído um hospital novo."],["Das Paket wurde gestern geliefert.","","O pacote foi entregue ontem."]],
+q:[["In Brasilien ___ Portugiesisch gesprochen.",["wird","ist","hat","werden"],"","No Brasil se fala português.","Passivo presente: wird + Partizip."],
+["Die Brücke ___ 1990 gebaut.",["wurde","wird","war","würde"],"","A ponte foi construída em 1990.","Passado: wurde."],
+["Die Rechnung muss bis Freitag bezahlt ___.",["werden","wird","worden","sein"],"","A conta tem de ser paga até sexta.","Com modal: Partizip + werden."]]},
+{id:"de-g-konj2",lvl:"B1",t:"Konjunktiv II: würde, hätte, wäre, könnte",m:"hipótese, desejo, pedido educado",f:"würde + Infinitiv · hätte · wäre · könnte · müsste · sollte",
+e:"Para o que não é real (se eu tivesse…) e para pedir com educação (Könnten Sie…?). Com a maioria dos verbos: würde + infinitivo.",c:"Wenn ich Zeit hätte, würde ich mehr reisen.",
+x:[["Wenn ich mehr Geld hätte, würde ich nach Japan fliegen.","","Se eu tivesse mais dinheiro, voaria para o Japão."],["Könnten Sie das bitte wiederholen?","","O senhor poderia repetir, por favor?"]],
+q:[["Wenn ich du ___, würde ich das nicht machen.",["wäre","war","bin","würde"],"","Se eu fosse você, não faria isso.","sein no Konjunktiv II: wäre."],
+["___ Sie mir bitte helfen?",["Könnten","Können","Konnten","Gekonnt"],"","O senhor poderia me ajudar?","Pedido educado: Könnten."],
+["Ich ___ gern einen Kaffee.",["hätte","habe","hatte","würde"],"","Eu queria um café.","Pedido no café: Ich hätte gern…"]]},
+{id:"de-g-plusquam",lvl:"B1",t:"Plusquamperfekt + nachdem",m:"passado do passado (tinha feito)",f:"hatte/war + Partizip II · nachdem + Plusquamperfekt, Hauptsatz no Präteritum/Perfekt",
+e:"Mostra o que aconteceu antes de outra ação passada. Com nachdem, a ação anterior vai no Plusquamperfekt.",c:"Bevor (antes de) usa o mesmo tempo nas duas partes.",
+x:[["Nachdem ich gegessen hatte, ging ich spazieren.","","Depois de ter comido, fui passear."],["Als wir ankamen, war der Zug schon abgefahren.","","Quando chegamos, o trem já tinha partido."]],
+q:[["Nachdem er die Arbeit beendet ___, fuhr er nach Hause.",["hatte","hat","wurde","war"],"","Depois de terminar o trabalho, foi para casa.","beenden + haben → hatte beendet."],
+["Ich war müde, weil ich schlecht geschlafen ___.",["hatte","habe","war","wäre"],"","Estava cansado porque tinha dormido mal.","Anterior ao cansaço: hatte geschlafen."],
+["Als ich ankam, ___ alle schon gegangen.",["waren","hatten","sind","wurden"],"","Quando cheguei, todos já tinham ido embora.","gehen + sein → waren gegangen."]]},
+{id:"de-g-genitiv",lvl:"B1",t:"Genitiv + wegen / trotz / während",m:"de (posse) · por causa de · apesar de · durante",f:"des Mannes / des Kindes · der Frau · der Kinder — wegen/trotz/während + Genitiv",
+e:"Na escrita, o genitivo indica posse e aparece depois de wegen, trotz, während. Na fala, muitos usam von + dativo.",c:"das Auto meines Vaters = o carro do meu pai.",
+x:[["Wegen des Regens bleiben wir zu Hause.","","Por causa da chuva, ficamos em casa."],["Trotz der Kälte gehen wir joggen.","","Apesar do frio, vamos correr."]],
+q:[["Das ist das Haus ___ Lehrers.",["des","dem","der","den"],"","Esta é a casa do professor.","Masculino genitivo: des …-s."],
+["___ des Streiks fahren heute keine Züge.",["Wegen","Trotz","Seit","Mit"],"","Por causa da greve, não há trens hoje.","Causa: wegen."],
+["Während ___ Films darf man nicht telefonieren.",["des","dem","der","den"],"","Durante o filme não se pode telefonar.","der Film → während des Films."]]},
+{id:"de-g-obwohl",lvl:"B1",t:"obwohl × trotzdem",m:"embora · mesmo assim",f:"obwohl + verbo no fim (Nebensatz) · trotzdem + verbo na 2ª posição (Hauptsatz)",
+e:"Mesma ideia de contraste, posições diferentes do verbo.",c:"Obwohl es regnet, gehe ich raus. = Es regnet. Trotzdem gehe ich raus.",
+x:[["Obwohl ich müde bin, lerne ich noch eine Stunde.","","Embora esteja cansado, estudo mais uma hora."],["Der Test war schwer. Trotzdem habe ich bestanden.","","A prova foi difícil. Mesmo assim passei."]],
+q:[["___ er krank ist, geht er zur Arbeit.",["Obwohl","Trotzdem","Weil","Deshalb"],"","Embora esteja doente, ele vai trabalhar.","Verbo no fim (ist) → Nebensatz: obwohl."],
+["Es war teuer. ___ haben wir es gekauft.",["Trotzdem","Obwohl","Weil","Dass"],"","Era caro. Mesmo assim compramos.","Verbo logo depois (haben) → trotzdem."],
+["Ich gehe spazieren, obwohl es ___.",["regnet","regnet es","es regnet","hat geregnet es"],"","Vou passear, embora esteja chovendo.","obwohl manda o verbo para o fim."]]},
+{id:"de-g-alswenn",lvl:"B1",t:"als × wenn",m:"quando (uma vez no passado) × quando (sempre/futuro)",f:"als: uma vez no passado · wenn: repetido (toda vez) ou presente/futuro",
+e:"Uma situação única no passado pede als. Hábito no passado (immer wenn) ou condição pede wenn.",c:"Als ich Kind war… (fase única) × Immer wenn ich Zeit hatte… (repetido).",
+x:[["Als ich in Japan war, habe ich viel Sushi gegessen.","","Quando estive no Japão, comi muito sushi."],["Wenn ich nach Hause komme, koche ich.","","Quando chego em casa, cozinho."]],
+q:[["___ ich 18 war, habe ich den Führerschein gemacht.",["Als","Wenn","Wann","Ob"],"","Quando eu tinha 18 anos, tirei a carteira.","Uma vez no passado: als."],
+["Immer ___ es regnete, blieben wir drinnen.",["wenn","als","wann","ob"],"","Sempre que chovia, ficávamos dentro.","Repetido no passado: wenn."],
+["Ruf mich an, ___ du in Berlin bist.",["wenn","als","wann","dass"],"","Me liga quando estiver em Berlim.","Futuro: wenn."]]},
+{id:"de-g-indirekt",lvl:"B1",t:"Indirekte Fragen: ob / W-Wort",m:"perguntas indiretas (você sabe se…?)",f:"Können Sie mir sagen, + wo/wann/wie/ob + … verbo no fim",
+e:"Pergunta de sim/não vira ob. Com palavra interrogativa, ela fica e o verbo vai para o fim. Soa mais educado.",c:"Wo ist der Bahnhof? → Wissen Sie, wo der Bahnhof ist?",
+x:[["Wissen Sie, wann der nächste Zug fährt?","","O senhor sabe quando sai o próximo trem?"],["Ich weiß nicht, ob er heute kommt.","","Não sei se ele vem hoje."]],
+q:[["Kannst du mir sagen, ___ es in der Nähe eine Apotheke gibt?",["ob","wenn","dass","als"],"","Você pode me dizer se há uma farmácia por perto?","Sim/não → ob."],
+["Weißt du, wo ___?",["er wohnt","wohnt er","er wohnen","wohnt"],"","Você sabe onde ele mora?","Verbo no fim: wo er wohnt."],
+["Ich frage mich, wie viel das ___.",["kostet","kostet es","es kostet","kosten"],"","Me pergunto quanto custa.","Verbo no fim: wie viel das kostet."]]},
+{id:"de-g-verbpraep",lvl:"B1",t:"Verben mit Präposition + da-/wo-",m:"esperar por, alegrar-se com… · darauf, worauf",f:"warten auf + Akk · sich freuen auf (futuro) / über (passado) · denken an · sich interessieren für · Angst haben vor + Dat",
+e:"A preposição faz parte do verbo e precisa ser decorada junto. Para coisas: darauf / worauf? Para pessoas: auf ihn / auf wen?",c:"Worauf wartest du? – Auf den Bus. – Ich warte auch darauf.",
+x:[["Ich freue mich schon auf die Ferien.","","Já estou animado com as férias."],["Woran denkst du gerade?","","No que você está pensando agora?"]],
+q:[["Wir warten ___ den Bus.",["auf","für","an","über"],"","Estamos esperando o ônibus.","warten auf + Akk."],
+["Ich interessiere mich sehr ___ Geschichte.",["für","an","über","auf"],"","Me interesso muito por história.","sich interessieren für."],
+["Hast du an das Geschenk gedacht? – Ja, ich habe ___ gedacht.",["daran","darauf","dafür","woran"],"","Você lembrou do presente? – Sim, lembrei.","denken an → daran."]]}
+);
+
+/* ===== Conteúdo v2.6 — ALEMÃO: trechos novos (A2/B1) ===== */
+DE_TRECHOS.push(
+{id:"de-t-06",lvl:"A2",titulo:"Mein erster Tag im Deutschkurs",frases:[
+["Heute war mein erster Tag im Deutschkurs an der Volkshochschule.","","Hoje foi meu primeiro dia no curso de alemão da escola popular."],
+["Wir sind zwölf Leute aus acht Ländern, und unsere Lehrerin heißt Frau Weber.","","Somos doze pessoas de oito países, e nossa professora se chama senhora Weber."],
+["Zuerst mussten wir uns vorstellen und erzählen, warum wir Deutsch lernen.","","Primeiro tivemos de nos apresentar e contar por que aprendemos alemão."],
+["Ich habe gesagt, dass ich später in Deutschland arbeiten möchte.","","Eu disse que mais tarde quero trabalhar na Alemanha."],
+["Der Kurs findet zweimal pro Woche statt, immer dienstags und donnerstags.","","O curso acontece duas vezes por semana, sempre às terças e quintas."]],
+perguntas:[["Quando acontece o curso?","Terças e quintas","Segundas e quartas","Todo dia","Só no sábado"]]},
+{id:"de-t-07",lvl:"A2",titulo:"Einkaufen auf dem Markt",frases:[
+["Jeden Samstag gehe ich auf den Wochenmarkt in der Altstadt.","","Todo sábado vou à feira na cidade velha."],
+["Dort ist das Obst frischer als im Supermarkt, aber manchmal auch teurer.","","Lá as frutas são mais frescas que no supermercado, mas às vezes também mais caras."],
+["Heute habe ich ein Kilo Äpfel, Tomaten und einen Käse gekauft.","","Hoje comprei um quilo de maçãs, tomates e um queijo."],
+["Der Verkäufer hat mir noch ein Stück Brot geschenkt, weil ich Stammkunde bin.","","O vendedor ainda me deu um pedaço de pão, porque sou cliente fiel."],
+["Danach habe ich mit einer Freundin einen Kaffee getrunken.","","Depois tomei um café com uma amiga."]],
+perguntas:[["Por que o vendedor deu o pão?","Porque ele é cliente fiel","Porque o pão era velho","Porque era aniversário","Por engano"]]},
+{id:"de-t-08",lvl:"A2",titulo:"Ein verlorener Schlüssel",frases:[
+["Gestern Abend konnte ich meinen Schlüssel nicht finden.","","Ontem à noite não consegui achar minha chave."],
+["Ich habe in allen Taschen gesucht, aber er war nicht da.","","Procurei em todos os bolsos, mas ela não estava."],
+["Zum Glück hatte meine Nachbarin einen Ersatzschlüssel für meine Wohnung.","","Por sorte, minha vizinha tinha uma chave reserva do meu apartamento."],
+["Heute Morgen habe ich den Schlüssel dann im Auto gefunden, unter dem Sitz.","","Hoje de manhã achei a chave no carro, debaixo do banco."],
+["Jetzt hänge ich ihn immer an den Haken neben der Tür.","","Agora sempre penduro a chave no gancho ao lado da porta."]],
+perguntas:[["Onde estava a chave?","No carro, debaixo do banco","Na casa da vizinha","No bolso do casaco","No trabalho"]]},
+{id:"de-t-09",lvl:"A2",titulo:"Urlaub an der Ostsee",frases:[
+["Im Sommer waren wir eine Woche an der Ostsee.","","No verão passamos uma semana no Mar Báltico."],
+["Das Wetter war nicht immer gut, aber das Wasser war erstaunlich warm.","","O tempo nem sempre estava bom, mas a água estava surpreendentemente quente."],
+["Wir haben in einer kleinen Pension direkt am Strand gewohnt.","","Ficamos numa pequena pensão bem na praia."],
+["Jeden Morgen gab es frische Brötchen und selbstgemachte Marmelade.","","Toda manhã tinha pãezinhos frescos e geleia caseira."],
+["Nächstes Jahr wollen wir unbedingt wieder hinfahren.","","No ano que vem queremos voltar lá de qualquer jeito."]],
+perguntas:[["O que eles querem fazer no ano que vem?","Voltar ao mesmo lugar","Ir para a montanha","Ficar em casa","Viajar de avião"]]},
+{id:"de-t-10",lvl:"A2",titulo:"Beim Bäcker",frases:[
+["Guten Morgen! Ich hätte gern zwei Brötchen und ein Vollkornbrot.","","Bom dia! Eu queria dois pãezinhos e um pão integral."],
+["Möchten Sie das Brot geschnitten oder am Stück?","","A senhora quer o pão fatiado ou inteiro?"],
+["Geschnitten, bitte. Und haben Sie noch Apfelkuchen?","","Fatiado, por favor. E ainda tem torta de maçã?"],
+["Leider nicht mehr, aber der Käsekuchen ist ganz frisch.","","Infelizmente não, mas a torta de queijo está fresquinha."],
+["Dann nehme ich ein Stück Käsekuchen. Kann ich mit Karte zahlen?","","Então levo um pedaço de torta de queijo. Posso pagar com cartão?"]],
+perguntas:[["O que a cliente levou no lugar da torta de maçã?","Torta de queijo","Pãezinhos a mais","Um café","Nada"]]},
+{id:"de-t-11",lvl:"A2",titulo:"Mein Hobby: Laufen",frases:[
+["Seit einem Jahr gehe ich dreimal pro Woche laufen.","","Há um ano corro três vezes por semana."],
+["Am Anfang konnte ich nur zwei Kilometer laufen, ohne Pause zu machen.","","No começo eu só conseguia correr dois quilômetros sem parar."],
+["Jetzt schaffe ich schon zehn Kilometer in einer Stunde.","","Agora já consigo fazer dez quilômetros em uma hora."],
+["Am liebsten laufe ich früh am Morgen, wenn es noch kühl ist.","","Gosto mais de correr bem cedo, quando ainda está fresco."],
+["Im Herbst möchte ich zum ersten Mal an einem Wettkampf teilnehmen.","","No outono quero participar de uma prova pela primeira vez."]],
+perguntas:[["Quanto ele consegue correr agora?","Dez quilômetros em uma hora","Dois quilômetros","Uma maratona","Cinco quilômetros"]]},
+{id:"de-t-12",lvl:"B1",titulo:"Homeoffice: Fluch oder Segen?",frases:[
+["Seit der Pandemie arbeiten viele Menschen zumindest teilweise von zu Hause.","","Desde a pandemia, muita gente trabalha de casa pelo menos parte do tempo."],
+["Man spart sich den Weg zur Arbeit und kann seine Zeit freier einteilen.","","Economiza-se o trajeto e dá para organizar o tempo com mais liberdade."],
+["Andererseits fehlt vielen der direkte Kontakt zu den Kollegen.","","Por outro lado, muitos sentem falta do contato direto com os colegas."],
+["Außerdem fällt es manchen schwer, nach Feierabend wirklich abzuschalten.","","Além disso, alguns têm dificuldade de realmente desligar depois do expediente."],
+["Deshalb wünschen sich die meisten eine Mischung aus Büro und Homeoffice.","","Por isso, a maioria quer uma mistura de escritório e home office."]],
+perguntas:[["O que a maioria prefere?","Misturar escritório e casa","Só home office","Só escritório","Trabalhar menos horas"]]},
+{id:"de-t-13",lvl:"B1",titulo:"Das Pfandsystem",frases:[
+["In Deutschland bezahlt man beim Kauf vieler Flaschen ein sogenanntes Pfand.","","Na Alemanha, ao comprar muitas garrafas, paga-se o chamado depósito."],
+["Wenn man die leeren Flaschen zurück in den Supermarkt bringt, bekommt man das Geld wieder.","","Quando se devolvem as garrafas vazias ao supermercado, o dinheiro volta."],
+["Dafür gibt es in fast jedem Geschäft einen Automaten, der die Flaschen annimmt.","","Para isso, quase toda loja tem uma máquina que recebe as garrafas."],
+["Das System sorgt dafür, dass weniger Müll auf den Straßen landet.","","O sistema faz com que menos lixo vá parar nas ruas."],
+["Viele Touristen sind überrascht, wie gut das funktioniert.","","Muitos turistas ficam surpresos com o quanto isso funciona bem."]],
+perguntas:[["Para que serve o depósito nas garrafas?","Para que sejam devolvidas e haja menos lixo","Para pagar o supermercado","É um imposto do governo","Para comprar garrafas novas"]]},
+{id:"de-t-14",lvl:"B1",titulo:"Ein Brief an die Hausverwaltung",frases:[
+["Sehr geehrte Damen und Herren, seit drei Wochen funktioniert die Heizung in meiner Wohnung nicht.","","Prezados senhores, há três semanas o aquecimento do meu apartamento não funciona."],
+["Ich habe den Hausmeister bereits zweimal informiert, aber bisher ist nichts passiert.","","Já avisei o zelador duas vezes, mas até agora nada aconteceu."],
+["Da die Temperaturen nachts unter null Grad fallen, ist die Situation kaum auszuhalten.","","Como a temperatura cai abaixo de zero à noite, a situação é quase insuportável."],
+["Ich bitte Sie daher, das Problem bis Ende dieser Woche zu beheben.","","Peço, portanto, que resolvam o problema até o fim desta semana."],
+["Andernfalls sehe ich mich gezwungen, die Miete zu mindern. Mit freundlichen Grüßen.","","Caso contrário, serei obrigado a reduzir o aluguel. Atenciosamente."]],
+perguntas:[["O que a pessoa fará se não consertarem?","Reduzir o aluguel","Mudar de casa","Consertar sozinha","Chamar a polícia"]]},
+{id:"de-t-15",lvl:"B1",titulo:"Ehrenamt",frases:[
+["Fast jeder dritte Deutsche engagiert sich ehrenamtlich, zum Beispiel im Sportverein oder bei der Feuerwehr.","","Quase um em cada três alemães faz trabalho voluntário, por exemplo num clube esportivo ou nos bombeiros."],
+["Meine Nachbarin hilft zweimal pro Woche Kindern bei den Hausaufgaben.","","Minha vizinha ajuda crianças com o dever de casa duas vezes por semana."],
+["Sie sagt, dass sie dabei mindestens so viel lernt wie die Kinder.","","Ela diz que aprende com isso pelo menos tanto quanto as crianças."],
+["Obwohl sie kein Geld dafür bekommt, möchte sie diese Arbeit nicht missen.","","Embora não receba nada por isso, não quer abrir mão desse trabalho."],
+["Ohne Ehrenamtliche würden viele Angebote in den Städten gar nicht existieren.","","Sem voluntários, muitos serviços nas cidades nem existiriam."]],
+perguntas:[["O que a vizinha faz como voluntária?","Ajuda crianças com o dever de casa","É bombeira","Treina um time","Cuida de idosos"]]},
+{id:"de-t-16",lvl:"B1",titulo:"Wagner und Bayreuth",frases:[
+["Richard Wagner ließ in Bayreuth ein eigenes Festspielhaus nur für seine Opern bauen.","","Richard Wagner mandou construir em Bayreuth um teatro só para as suas óperas."],
+["Seit 1876 finden dort jeden Sommer die Bayreuther Festspiele statt.","","Desde 1876, todo verão acontece ali o Festival de Bayreuth."],
+["Die Karten sind so begehrt, dass manche Besucher jahrelang auf eine Zusage warten.","","Os ingressos são tão disputados que alguns esperam anos por uma resposta positiva."],
+["Das Haus ist bekannt für seine besondere Akustik, weil das Orchester unter der Bühne sitzt.","","O teatro é famoso pela acústica especial, porque a orquestra fica embaixo do palco."],
+["Wer einmal dort war, versteht, warum so viele Musikfans davon träumen.","","Quem já esteve lá entende por que tantos fãs de música sonham com isso."]],
+perguntas:[["Por que a acústica é especial?","A orquestra fica embaixo do palco","O teatro é muito grande","Não há cadeiras","As óperas são curtas"]]},
+{id:"de-t-17",lvl:"B1",titulo:"Sprachen lernen mit einer App",frases:[
+["Viele Menschen lernen heute Sprachen mit Apps auf dem Handy.","","Hoje muita gente aprende línguas com aplicativos no celular."],
+["Der Vorteil ist, dass man jeden Tag ein paar Minuten üben kann, egal wo man ist.","","A vantagem é que dá para praticar alguns minutos todo dia, onde quer que se esteja."],
+["Studien zeigen aber, dass man Wörter besser behält, wenn man sie aktiv benutzt.","","Mas estudos mostram que se guardam melhor as palavras quando elas são usadas ativamente."],
+["Deshalb sollte man nicht nur Wörter anklicken, sondern auch sprechen und schreiben.","","Por isso não se deve só clicar em palavras, mas também falar e escrever."],
+["Am wichtigsten ist jedoch, dass man regelmäßig dranbleibt.","","Mas o mais importante é manter a regularidade."]],
+perguntas:[["O que é mais importante, segundo o texto?","Manter a regularidade","Usar o app mais caro","Estudar horas por dia","Só clicar nas palavras"]]}
+);
+
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="2.5.1", SCHEMA=1;
+const APP_VERSION="2.6.0", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -886,6 +1294,7 @@ function schedule(it, rating){
 function grade(v,ok,info){
   const it=ensure(v.id);
   if(!it.st){ it.st=1; it.intro=TODAY(); it.S=0; }
+  if(it.S>0 && it.due<=TODAY() && it.ultRev!==TODAY() && typeof logRet==="function") logRet(v,ok);   // revisão de verdade (vencida)
   schedule(it, !ok?1:(info&&info.easy?4:3));          // FSRS decide o dia da volta
   if(ok){ it.ok++; it.st=Math.min(8,it.st+1); it.lastOk=TODAY(); }
   else { it.no++; if(it.st>=3) it.lapses++; it.st=Math.max(1,it.st-2);
@@ -916,7 +1325,7 @@ let SPEAK_ID=0, LAST_AUDIO=null;
 function stopAudio(){ if(typeof stopClip==="function") stopClip(); SPEAK_ID++; if(typeof SEQ!=="undefined") SEQ++; try{ speechSynthesis.cancel(); }catch(e){} }
 function speak(text,l,o){
   o=o||{}; const f=(typeof clipFor==="function")?clipFor(text,l):null;
-  if(f){ SPEAK_ID++; try{ speechSynthesis.cancel(); }catch(e){} LAST_AUDIO=()=>speak(text,l,o); playClip(f,o,()=>ttsSpeak(text,l,o)); return; }
+  if(f){ SPEAK_ID++; try{ speechSynthesis.cancel(); }catch(e){} LAST_AUDIO=()=>speak(text,l,o); playClip(f,o,()=>ttsSpeak(text,l,o),l); return; }
   ttsSpeak(text,l,o);
 }
 function ttsSpeak(text,l,o){
@@ -1499,8 +1908,9 @@ function blockEsc(box){
     const c=choosePassage(l); if(!c){ box.append(h("p",{text:"Sem trechos disponíveis. Peça um pacote."}),nextBtn()); return; }
     box.append(passageView(l,c,end=>end.append(h("div",{class:"row"},h("button",{class:"btn",text:"Outro trecho",onclick:trecho}),nextBtn())))); };
   if(!longs.length){ trecho(); return; }
-  box.append(h("p",{class:"small muted",text:"Primeiro "+longs.length+" frase(s) longa(s), só no áudio. Depois um trecho em 3 passadas com shadowing."}));
-  runSeq(box,longs.map(it=>d=>exSentence(l,it,d)),()=>trecho());
+  box.append(h("p",{class:"small muted",text:"Primeiro "+longs.length+" frase(s) longa(s), só no áudio"+(P.short?"":", e um ditado")+". Depois um trecho em 3 passadas com shadowing."}));
+  const dit=P.short?[]:ditadoItems(l,1);
+  runSeq(box,longs.map(it=>d=>exSentence(l,it,d)).concat(dit.map(it=>d=>exDitado(l,it,d))),()=>trecho());
 }
 function blockGram(box){
   const l=L(), weak=weakGram(l), g=weak||nextGram(l);
@@ -1588,7 +1998,7 @@ function renderHoje(m){
     mottoCard(),
     dl!==l?h("div",{class:"tip small"},"Hoje é dia de "+(dl==="ja"?"日本語":"Deutsch")+". ",h("button",{class:"linkbtn",text:"Trocar",onclick:()=>setLang(dl)})):null));
   if(!STORAGE_OK) m.append(h("div",{class:"warnbox",text:"Este ambiente não está guardando o seu progresso. Exporte o backup no fim de cada sessão (aba Progresso)."}));
-  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Novo: 🏯 Mundo 3D (Praticar) com 11 ambientes para explorar e achar objetos, com 📷 foto real de cada objeto; 📅 revisões pelo FSRS; ✍️🎙 produção; 🔊 ~4.700 palavras com áudio; exemplos nas palavras do catálogo; 💾 lembrete de backup; 🦊 Kitsu; kana opcional; escuro à noite. Saíram: duelo diário, semanas de XP ×2 e confete a cada combo; a liga foi para Progresso."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
+  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Novo: 📝 ditado (no bloco de escuta e em Praticar); 🔬 painel “Está funcionando?” em Progresso, com retenção real e re-teste do mês; 🔗 Mundo 3D com a ação de cada objeto e o modo Achar pela ação; 📚 gramática nova (japonês até N2: 30 pontos; alemão até B1: 25) e 21 trechos novos; 🔊 frases com voz gravada chegando aos poucos."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
   const pw=h("div",{class:"pomo-wrap"},pomoCard()); m.append(pw);
   const stage=h("div",{id:"stage",class:"stack"}); m.append(stage);
   if(!P.running){
@@ -1742,6 +2152,7 @@ function renderPraticar(m){
     tile("🎙 Fala","Ouça e repita; o app confere",b=>runSeq(b,falaItems(l).slice(0,5).map(it=>d=>exFala(l,it,d)),r=>b.append(h("p",{text:"Fala: "+r.ok+" boa(s) de "+(r.ok+r.no)+"."})))),
     tile("📖 Leitura","Trechos com áudio por frase",leitura),
     tile("🩹 Banco de erros","Treino com o que você errou",errTrain),
+    tile("📝 Ditado","Ouça a frase e escreva",ditadoTreino),
     tile("✍️ Produção","Do significado à palavra: escrever ou falar",producaoTreino),
     tile("🏯 Mundo 3D","11 ambientes: explore e ache objetos",mundo3d),
     tile("⚡ Catálogo","Blitz: N2 e alemão A1–B1",catalogMenu)),box);
@@ -1794,6 +2205,7 @@ function renderProgresso(m){
   counts.forEach((c,i)=>fc.append(h("div",{class:"fc"},h("b",{class:"tiny",text:c}),h("i",{style:`height:${70*c/mx}%`}),h("span",{text:i===0?"hoje":brDate(addDays(TODAY(),i))}))));
   m.append(h("div",{class:"card stack"},h("h3",{text:"14 semanas"}),heat,h("div",{class:"tiny muted",text:"vermelho = japonês · dourado = alemão · as duas cores = os dois idiomas no dia"})),h("div",{class:"card stack"},h("h3",{text:"Revisões dos próximos 7 dias"}),fc));
   m.append(knowledgeCard());
+  m.append(painelCard());
   m.append(h("div",{class:"card stack"},h("h3",{text:"Backup"}),h("div",{class:"row"},h("button",{class:"btn",text:"⬇ Exportar backup",onclick:exportBackup}),h("button",{class:"btn",text:"📋 Copiar backup",onclick:()=>{ S.lastBackup=TODAY(); save(); copyText(JSON.stringify(S)); }}),h("button",{class:"btn",text:"⬆ Importar backup",onclick:()=>importBox("backup")})),
     h("p",{class:"tiny muted",text:"Backup automático das últimas 3 sessões guardado no aparelho. "+(STORAGE_OK?"O armazenamento está funcionando.":"⚠️ O armazenamento NÃO está funcionando aqui.")})));
   m.append(badgesCard(),voiceCard(),settingsCard());
@@ -1941,7 +2353,9 @@ function howToPlay(){
    ["📅","Revisão na hora certa","Cada palavra volta quando a chance de você lembrar cai para 90% (FSRS, o mesmo algoritmo do Anki moderno). Errou: volta amanhã. Acertou escrevendo ou falando: demora mais para voltar."],
    ["✍️","Produção","Quanto mais você sabe uma palavra, mais o app pede para tirá-la da memória: ver o significado e escrever ou dizer a palavra. Treino extra em Praticar › Produção."],
    ["🔊","Áudio e exemplos","Cerca de 4.700 palavras têm áudio gravado; as do catálogo ganham frase de exemplo (do Tatoeba, com tradução em português; 🇬🇧 = só em inglês). Frases sem gravação usam a voz do aparelho."],
-   ["🏯","Mundo 3D","Em Praticar: 11 ambientes (casa, cozinha, estação, konbini, escola, clínica, cidade…). Gire, toque nos objetos para ouvir e ver a foto real, e jogue Achar: ache o objeto lendo 👀 ou só ouvindo 👂. No alemão, acerte também o artigo. O que errar vai para a revisão."],
+   ["🏯","Mundo 3D","Em Praticar: 11 ambientes (casa, cozinha, estação, konbini, escola, clínica, cidade…). Gire, toque nos objetos para ouvir e ver a foto real, e jogue Achar: ache o objeto lendo 👀 ou só ouvindo 👂. No alemão, acerte também o artigo. 🔗 Ação: o app mostra o que se faz com o objeto (電車に乗る) e você acha qual é. O que errar vai para a revisão."],
+   ["📝","Ditado","No bloco de escuta (e em Praticar) você ouve uma frase e escreve tudo. O app mostra em verde o que você pegou e em vermelho o que faltou. No japonês vale kana ou kanji."],
+   ["🔬","Está funcionando?","Em Progresso: a sua retenção real nas revisões (a meta é 90%), quantas palavras você soma por semana e um re-teste mensal que confere se o seu ✅ do catálogo é de verdade."],
    ["🦊","Kitsu e backup","Kitsu traz a frase do dia. Uma vez por semana aparece 💾 Baixar backup: um toque e o seu progresso fica salvo em Downloads."]];
   const box=h("div",{class:"card stack",style:"position:fixed;top:3%;left:3%;right:3%;bottom:96px;z-index:80;overflow:auto"},h("div",{class:"row"},h("h2",{text:"Como jogar"}),h("span",{class:"spacer"}),h("button",{class:"btn small",text:"Fechar",onclick:()=>{ S.tutorialSeen=true; save(); box.remove(); }})),
     ...steps.map(([ic,t,d])=>h("div",{class:"row",style:"align-items:flex-start;flex-wrap:nowrap;gap:12px;border-top:1px solid var(--line);padding-top:10px"},h("span",{style:"font-size:1.6rem",text:ic}),h("div",{},h("b",{text:t}),h("p",{class:"small",text:d})))),
@@ -1979,12 +2393,13 @@ function buildAudioIndex(){
   for(const l of ["ja","de"]) C[l].words.forEach(v=>{ const f=AUDIO_MAP[l+":"+(v.catKey||v.w)]||AUDIO_MAP[l+":"+v.w]||(v.art&&AUDIO_MAP[l+":"+v.art+" "+v.w])||AUDIO_MAP[l+":"+v.w.replace(/\s*\(sich\)/,"")]; if(f) AUDIO_TXT[l+"|"+sayW(v)]=f; });
   (DATA.n2||[]).forEach(a=>{ const f=AUDIO_MAP["ja:"+a[0]]; if(f){ AUDIO_TXT["ja|"+a[0]]=f; if(a[1]) AUDIO_TXT["ja|"+a[1]]=f; } });
   Object.values(DE_CAT.lists).forEach(lst=>lst.forEach(a=>{ const f=AUDIO_MAP["de:"+a[0]]; if(f){ AUDIO_TXT["de|"+a[0]]=f; AUDIO_TXT["de|"+a[0].replace(/^(der|die|das)\s+/,"")]=f; } }));
+  if(typeof W3D!=="undefined") W3D.forEach(env=>env.objs.forEach(o=>{ const fj=AUDIO_MAP["ja:"+o[1]], fd=AUDIO_MAP["de:"+o[3]]; if(fj){ AUDIO_TXT["ja|"+o[2]]=AUDIO_TXT["ja|"+o[2]]||fj; } if(fd) AUDIO_TXT["de|"+o[3]]=fd; }));
   (DE_DIAG||[]).forEach(a=>{ const w=a[0].replace(/^(der|die|das)\s+/,""); const f=AUDIO_MAP["de:"+w]; if(f){ AUDIO_TXT["de|"+a[0]]=f; AUDIO_TXT["de|"+w]=f; } });
 }
 let CLIP=null;
 function clipFor(text,l){ return AUDIO_TXT[l+"|"+text]||null; }
-function playClip(file,o,fallback){
-  try{ if(!CLIP) CLIP=new Audio(); CLIP.pause(); CLIP.src=file; CLIP.playbackRate=(o.rate&&o.rate<.8)?.85:1;
+function playClip(file,o,fallback,l){
+  try{ if(!CLIP) CLIP=new Audio(); CLIP.pause(); CLIP.src=file; CLIP.playbackRate=Math.max(.6,Math.min(1.6,o.rate||(l&&typeof defaultRate==="function"?defaultRate(l):1)));
     let n=0; const times=o.times||1;
     CLIP.onended=()=>{ n++; o.onrep&&o.onrep(n); if(n<times) setTimeout(()=>{ try{ CLIP.currentTime=0; CLIP.play(); }catch(e){} },o.gap||1500); else o.onend&&o.onend(); };
     CLIP.onerror=()=>fallback();
@@ -2067,7 +2482,7 @@ function applyExtra(){ let n=0;
 function loadExtra(){
   if(!/^https?:$/.test(location.protocol)) return;
   const get=f=>fetch("dados/"+f).then(r=>r.ok?r.json():null).catch(()=>null);
-  Promise.all([get("exemplos.json"),get("audio.json"),get("fotos.json")]).then(([ex,au,fo])=>{ if(ex&&ex.ja) EXTRA=ex; if(au) Object.assign(AUDIO_MAP,au); if(fo) FOTOS=fo; applyExtra(); buildAudioIndex(); });
+  Promise.all([get("exemplos.json"),get("audio.json"),get("fotos.json"),get("audio-frases.json")]).then(([ex,au,fo,af])=>{ if(ex&&ex.ja) EXTRA=ex; if(au) Object.assign(AUDIO_MAP,au); if(fo) FOTOS=fo; applyExtra(); buildAudioIndex(); if(af) Object.assign(AUDIO_TXT,af); });
 }
 
 /* ---- produção: dizer a palavra a partir do significado (reconhecimento de voz; sem microfone → escrever) ---- */
@@ -2243,7 +2658,7 @@ document.addEventListener("keydown",w3dKeys);
 /* ---- menu dos ambientes ---- */
 function mundo3d(box){ const l=L();
   box.append(h("div",{class:"card stack"},h("h3",{text:"Mundo 3D 🏯"}),
-    h("p",{class:"small",text:"Gire o ambiente (arraste, ou ← → no DeX). 🔍 Explorar: toque nos objetos para ouvir e ler. 🎯 Achar: o app pede uma palavra e você acha o objeto antes do tempo acabar — lendo (👀) ou só ouvindo (👂)."+(l==="de"?" No alemão, depois de achar, escolha o artigo (der/die/das).":"")+" O que você errar vai para a revisão."})));
+    h("p",{class:"small",text:"Gire o ambiente (arraste, ou ← → no DeX). 🔍 Explorar: toque nos objetos para ouvir e ler. 🎯 Achar: o app pede uma palavra e você acha o objeto antes do tempo acabar — lendo (👀) ou só ouvindo (👂)."+(l==="de"?" No alemão, depois de achar, escolha o artigo (der/die/das).":"")+" 🔗 Ação: o app mostra o que se faz com um objeto (電車に乗る / in den Zug einsteigen) e você acha qual é. O que você errar vai para a revisão."})));
   const grid=h("div",{class:"stats",style:"grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"});
   W3D.forEach(env=>{ const st=w3dState(env.id), seen=Object.keys(st.seen).filter(k=>k.startsWith(l+":")).length;
     grid.append(h("button",{class:"card w3d-card",style:`--acc:${env.acc};--wall:${env.wall}`,onclick:()=>{ box.innerHTML=""; w3dEnv(box,env,"explorar"); }},
@@ -2254,7 +2669,7 @@ function mundo3d(box){ const l=L();
 function w3dEnv(box,env,mode){ const l=L(); stopAudio();
   const info=h("div",{class:"w3d-info card"}), top=h("div",{class:"row w3d-bar"});
   const back=h("button",{class:"btn small",text:"← Ambientes",onclick:()=>{ G3.stop(); box.innerHTML=""; mundo3d(box); }});
-  const modes=[["explorar","🔍 Explorar"],["ler","🎯 Achar 👀"],["ouvir","🎯 Achar 👂"]].map(([k,t])=>h("button",{class:"btn small"+(k===mode?" primary":""),text:t,onclick:()=>{ G3.stop(); box.innerHTML=""; w3dEnv(box,env,k); }}));
+  const modes=[["explorar","🔍 Explorar"],["ler","🎯 Achar 👀"],["ouvir","🎯 Achar 👂"],["acao","🎯 Ação 🔗"]].map(([k,t])=>h("button",{class:"btn small"+(k===mode?" primary":""),text:t,onclick:()=>{ G3.stop(); box.innerHTML=""; w3dEnv(box,env,k); }}));
   top.append(back,h("span",{class:"spacer"}),...modes);
   let scene;
   const tap=(i,el)=>{ const o=env.objs[i]; if(mode==="explorar") w3dShow(l,env,o,el,info); else G3.tap(i,el); };
@@ -2273,6 +2688,7 @@ function w3dShow(l,env,o,el,info){ const st=w3dState(env.id); st.seen[l+":"+o[1]
   info.append(h("div",{class:"line",style:"grid-template-columns:auto 1fr auto"},h("span",{style:"font-size:2.6rem",text:o[0]}),
     h("div",{},h("div",{class:"jp",lang:l,style:"font-size:1.6rem;font-weight:800",text:w3dLabel(l,o)}),l==="ja"?h("div",{class:"kana",text:o[2]}):null,h("div",{class:"pt",text:o[4]})),
     h("div",{class:"stack"},audioBtn(w3dSay(l,o),l),h("button",{class:"btn small",disabled:inRev,text:inRev?"✓ revisão":"＋ revisão",onclick:e=>{ w3dToReview(l,o); e.target.disabled=true; e.target.textContent="✓ revisão"; toast("Vai aparecer nas revisões."); }}))),
+    w3dAcaoBox(l,env,o),
     fotoDoObjeto(env,o));
   pulse(info);
 }
@@ -2290,6 +2706,7 @@ const G3={t:null,
     $$(".w3d-obj").forEach(x=>x.classList.remove("sel","hint","bad"));
     this.prompt.innerHTML="";
     if(this.mode==="ouvir"){ this.prompt.append(h("span",{class:"small",text:"Ache o que você ouvir:"}),audioBtn(w3dSay(l,o),l)); speak(w3dSay(l,o),l); }
+    else if(this.mode==="acao") this.prompt.append(h("span",{class:"small",text:"Ache o objeto que completa:"}),h("b",{lang:l,style:"font-size:1.3rem",text:w3dAcaoGap(l,this.env,o)||w3dLabel(l,o)}));
     else this.prompt.append(h("span",{class:"small",text:"Ache:"}),h("b",{lang:l,style:"font-size:1.5rem",text:l==="ja"?o[1]:o[3].replace(/^(der|die|das)\s+/,"")}));
     this.draw(); },
   tap(i,el){ if(!this.on||this.await) return; const o=this.cur(), l=this.l;
@@ -2299,6 +2716,9 @@ const G3={t:null,
     el.classList.add("sel"); el.querySelector(".lab").textContent=w3dLabel(l,o); speak(w3dSay(l,o),l); w3dState(this.env.id).seen[l+":"+o[1]]=1;
     const hit=()=>{ this.combo++; this.ok++; const g=(10+Math.min(this.combo,10)*2)*(this.tries?1:2); this.score+=g; try{ xpFly(g,this.combo); }catch(e){} tally(l,"voc",true,this.tries?3:6);
       const hs=w3dState(this.env.id).hits; hs[l+":"+o[1]]=(hs[l+":"+o[1]]||0)+1; };
+    if(this.mode==="acao"){ hit(); this.await=1; const a=w3dAcao(this.env,o); this.extra.innerHTML=""; if(a) speak(l==="ja"?a[0]:a[2],l);
+      this.extra.append(h("div",{class:"feedback ok"},h("div",{class:"verdict",lang:l,text:"✓ "+(a?(l==="ja"?a[0]:a[2]):w3dLabel(l,o))}),a&&l==="ja"?h("div",{class:"kana",text:a[1]}):null,h("div",{class:"pt small",text:a?a[3]:o[4]})));
+      setTimeout(()=>{ this.await=null; this.qi++; this.next(); },1600); this.draw(); return; }
     if(l==="de"){ const art=o[3].split(" ")[0]; this.await=1; this.extra.innerHTML="";
       const pl=/^(die Essstäbchen|die Socken|die Süßigkeiten|die Unterlagen)$/.test(o[3]);
       this.extra.append(h("div",{class:"small",text:"Artigo"+(pl?" (plural)":"")+":"}),h("div",{class:"row"},...["der","die","das"].map(a=>h("button",{class:"btn",text:a,onclick:()=>{
@@ -2326,6 +2746,256 @@ function fotoBox(f,alt){ if(!f) return null;
     h("figcaption",{class:"tiny muted"},"Foto: "+f[1]+" · "+f[2]+" · ",h("a",{href:f[3],target:"_blank",rel:"noopener",text:"Commons"}))); }
 function fotoDoObjeto(env,o){ return fotoBox(FOTOS[env.id+":"+o[1]],o[4]); }
 function fotoDaPalavra(v){ const k=fotoKey(v.lang,v.w); return k?fotoBox(FOTOS[k],v.m):null; }
+
+function w3dAcaoBox(l,env,o){ const a=w3dAcao(env,o); if(!a) return null; const t=l==="ja"?a[0]:a[2];
+  return h("div",{class:"line acao",style:"grid-template-columns:auto 1fr"},audioBtn(t,l),h("div",{},h("div",{class:"tiny muted",text:"🔗 o que se faz com ele"}),h("div",{lang:l,style:"font-weight:700",text:t}),l==="ja"?h("div",{class:"kana",text:a[1]}):null,h("div",{class:"pt small",text:a[3]}))); }
+
+/* ===================== Mundo 3D: a ação que vai com cada objeto (colocações) =====================
+   "ambiente:palavra": [japonês, leitura, alemão, português] */
+const W3D_ACAO={
+"sala:ソファ":["ソファに座る","そふぁに すわる","sich aufs Sofa setzen","sentar no sofá"],
+"sala:テレビ":["テレビをつける","てれびを つける","den Fernseher einschalten","ligar a TV"],
+"sala:植木鉢":["植木鉢に水をやる","うえきばちに みずを やる","den Blumentopf gießen","regar o vaso"],
+"sala:額縁":["額縁を壁に掛ける","がくぶちを かべに かける","den Bilderrahmen an die Wand hängen","pendurar a moldura na parede"],
+"sala:掛け時計":["掛け時計が止まる","かけどけいが とまる","die Wanduhr bleibt stehen","o relógio de parede para"],
+"sala:照明":["照明を消す","しょうめいを けす","die Lampe ausschalten","apagar a luz"],
+"sala:窓":["窓を開ける","まどを あける","das Fenster öffnen","abrir a janela"],
+"sala:扉":["扉を閉める","とびらを しめる","die Tür schließen","fechar a porta"],
+"sala:本棚":["本棚に本を並べる","ほんだなに ほんを ならべる","Bücher ins Bücherregal stellen","arrumar os livros na estante"],
+"sala:ぬいぐるみ":["ぬいぐるみを抱く","ぬいぐるみを だく","das Kuscheltier umarmen","abraçar o bicho de pelúcia"],
+"sala:ゲーム機":["ゲーム機で遊ぶ","げーむきで あそぶ","mit der Spielkonsole spielen","jogar videogame"],
+"sala:洗濯かご":["洗濯物をかごに入れる","せんたくものを かごに いれる","die Wäsche in den Wäschekorb legen","pôr a roupa no cesto"],
+"sala:コンセント":["プラグをコンセントに差す","ぷらぐを こんせんとに さす","den Stecker in die Steckdose stecken","ligar o plugue na tomada"],
+"sala:段ボール":["段ボールを片付ける","だんぼーるを かたづける","den Karton wegräumen","guardar a caixa"],
+"cozinha:フライパン":["フライパンで焼く","ふらいぱんで やく","in der Pfanne braten","fritar na frigideira"],
+"cozinha:包丁":["包丁で野菜を切る","ほうちょうで やさいを きる","mit dem Küchenmesser Gemüse schneiden","cortar legumes com a faca"],
+"cozinha:箸":["箸を使う","はしを つかう","mit Stäbchen essen","usar hashi"],
+"cozinha:炊飯器":["炊飯器でご飯を炊く","すいはんきで ごはんを たく","Reis im Reiskocher kochen","fazer arroz na panela elétrica"],
+"cozinha:冷蔵庫":["冷蔵庫に入れる","れいぞうこに いれる","in den Kühlschrank stellen","pôr na geladeira"],
+"cozinha:蛇口":["蛇口をひねる","じゃぐちを ひねる","den Wasserhahn aufdrehen","abrir a torneira"],
+"cozinha:急須":["急須でお茶を入れる","きゅうすで おちゃを いれる","Tee in der Teekanne aufbrühen","fazer chá no bule"],
+"cozinha:お椀":["お椀に味噌汁をよそう","おわんに みそしるを よそう","Suppe in die Schüssel schöpfen","servir missoshiru na tigela"],
+"cozinha:塩":["塩を振る","しおを ふる","Salz streuen","pôr sal (salpicar)"],
+"cozinha:スポンジ":["スポンジで皿を洗う","すぽんじで さらを あらう","mit dem Schwamm abwaschen","lavar a louça com a esponja"],
+"cozinha:ごみ箱":["ごみを捨てる","ごみを すてる","den Müll wegwerfen","jogar o lixo fora"],
+"cozinha:調味料":["調味料を加える","ちょうみりょうを くわえる","Gewürze hinzufügen","acrescentar tempero"],
+"cozinha:弁当箱":["弁当を詰める","べんとうを つめる","die Brotdose packen","montar a marmita"],
+"quarto:ベッド":["ベッドで寝る","べっどで ねる","im Bett schlafen","dormir na cama"],
+"quarto:目覚まし時計":["目覚ましをかける","めざましを かける","den Wecker stellen","pôr o despertador"],
+"quarto:服":["服を着る","ふくを きる","sich anziehen","vestir a roupa"],
+"quarto:靴下":["靴下をはく","くつしたを はく","Socken anziehen","calçar as meias"],
+"quarto:鏡":["鏡を見る","かがみを みる","in den Spiegel schauen","olhar no espelho"],
+"quarto:上着":["上着を脱ぐ","うわぎを ぬぐ","die Jacke ausziehen","tirar o casaco"],
+"quarto:歯ブラシ":["歯を磨く","はを みがく","sich die Zähne putzen","escovar os dentes"],
+"quarto:シャンプー":["髪を洗う","かみを あらう","sich die Haare waschen","lavar o cabelo"],
+"quarto:お風呂":["お風呂に入る","おふろに はいる","ein Bad nehmen","tomar banho de banheira"],
+"quarto:トイレットペーパー":["トイレットペーパーが切れる","といれっとぺーぱーが きれる","Das Toilettenpapier ist alle.","acabar o papel higiênico"],
+"quarto:石鹸":["石鹸で手を洗う","せっけんで てを あらう","sich die Hände mit Seife waschen","lavar as mãos com sabonete"],
+"quarto:シャワー":["シャワーを浴びる","しゃわーを あびる","duschen","tomar banho de chuveiro"],
+"quarto:くし":["髪をとかす","かみを とかす","sich die Haare kämmen","pentear o cabelo"],
+"estacao:電車":["電車に乗る","でんしゃに のる","in den Zug einsteigen","entrar no trem"],
+"estacao:切符":["切符を買う","きっぷを かう","eine Fahrkarte kaufen","comprar o bilhete"],
+"estacao:ホーム":["ホームで待つ","ほーむで まつ","am Bahnsteig warten","esperar na plataforma"],
+"estacao:時刻表":["時刻表を調べる","じこくひょうを しらべる","im Fahrplan nachsehen","consultar o quadro de horários"],
+"estacao:路線図":["路線図を見る","ろせんずを みる","auf den Liniennetzplan schauen","olhar o mapa das linhas"],
+"estacao:荷物":["荷物を預ける","にもつを あずける","das Gepäck aufgeben","despachar a bagagem"],
+"estacao:ベンチ":["ベンチに座る","べんちに すわる","sich auf die Bank setzen","sentar no banco"],
+"estacao:駅員":["駅員に聞く","えきいんに きく","den Bahnmitarbeiter fragen","perguntar ao funcionário"],
+"estacao:アナウンス":["アナウンスが流れる","あなうんすが ながれる","Eine Durchsage kommt.","toca um anúncio"],
+"estacao:運賃":["運賃を払う","うんちんを はらう","den Fahrpreis bezahlen","pagar a tarifa"],
+"estacao:遅延":["電車が遅れる","でんしゃが おくれる","Der Zug hat Verspätung.","o trem atrasa"],
+"estacao:券売機":["券売機で切符を買う","けんばいきで きっぷを かう","am Fahrkartenautomaten kaufen","comprar na máquina"],
+"estacao:お手洗い":["お手洗いに行く","おてあらいに いく","auf die Toilette gehen","ir ao banheiro"],
+"loja:カート":["カートを押す","かーとを おす","den Einkaufswagen schieben","empurrar o carrinho"],
+"loja:買い物かご":["かごに入れる","かごに いれる","in den Einkaufskorb legen","pôr na cesta"],
+"loja:レシート":["レシートをもらう","れしーとを もらう","den Kassenbon bekommen","receber o recibo"],
+"loja:クレジットカード":["カードで払う","かーどで はらう","mit Karte bezahlen","pagar com cartão"],
+"loja:小銭":["小銭で払う","こぜにで はらう","mit Kleingeld bezahlen","pagar com trocado"],
+"loja:牛乳":["牛乳を飲む","ぎゅうにゅうを のむ","Milch trinken","beber leite"],
+"loja:食パン":["パンを焼く","ぱんを やく","Brot toasten","torrar o pão"],
+"loja:卵":["卵を割る","たまごを わる","ein Ei aufschlagen","quebrar um ovo"],
+"loja:お菓子":["お菓子を食べる","おかしを たべる","Süßigkeiten essen","comer doces"],
+"loja:飲み物":["飲み物を選ぶ","のみものを えらぶ","ein Getränk aussuchen","escolher uma bebida"],
+"loja:値札":["値札を見る","ねふだを みる","auf das Preisschild schauen","olhar a etiqueta de preço"],
+"loja:レジ袋":["レジ袋はいりません","れじぶくろは いりません","Ich brauche keine Tüte.","não preciso de sacola"],
+"loja:店員":["店員に聞く","てんいんに きく","den Verkäufer fragen","perguntar ao atendente"],
+"escola:先生":["先生に質問する","せんせいに しつもんする","dem Lehrer eine Frage stellen","fazer uma pergunta ao professor"],
+"escola:宿題":["宿題を出す","しゅくだいを だす","die Hausaufgabe abgeben","entregar o dever de casa"],
+"escola:鉛筆":["鉛筆で書く","えんぴつで かく","mit dem Bleistift schreiben","escrever a lápis"],
+"escola:定規":["定規で線を引く","じょうぎで せんを ひく","mit dem Lineal eine Linie ziehen","traçar uma linha com a régua"],
+"escola:電卓":["電卓で計算する","でんたくで けいさんする","mit dem Taschenrechner rechnen","calcular na calculadora"],
+"escola:ノート":["ノートを取る","のーとを とる","Notizen machen","tomar notas"],
+"escola:かばん":["かばんに入れる","かばんに いれる","in die Schultasche packen","pôr na mochila"],
+"escola:椅子":["椅子に座る","いすに すわる","sich auf den Stuhl setzen","sentar na cadeira"],
+"escola:時間割":["時間割を確認する","じかんわりを かくにんする","den Stundenplan checken","conferir o horário das aulas"],
+"escola:出席簿":["出席を取る","しゅっせきを とる","die Anwesenheit kontrollieren","fazer a chamada"],
+"escola:チョーク":["チョークで書く","ちょーくで かく","mit Kreide schreiben","escrever com giz"],
+"escola:黒板":["黒板を消す","こくばんを けす","die Tafel wischen","apagar o quadro"],
+"escola:チャイム":["チャイムが鳴る","ちゃいむが なる","Die Schulglocke läutet.","o sinal toca"],
+"escola:はさみ":["はさみで切る","はさみで きる","mit der Schere schneiden","cortar com a tesoura"],
+"parque:木":["木に登る","きに のぼる","auf einen Baum klettern","subir na árvore"],
+"parque:桜":["桜が咲く","さくらが さく","Die Kirschblüten blühen.","as cerejeiras florescem"],
+"parque:噴水":["噴水の前で待ち合わせる","ふんすいの まえで まちあわせる","sich am Springbrunnen treffen","encontrar-se no chafariz"],
+"parque:滑り台":["滑り台を滑る","すべりだいを すべる","die Rutsche hinunterrutschen","descer o escorregador"],
+"parque:犬":["犬を散歩させる","いぬを さんぽさせる","mit dem Hund Gassi gehen","passear com o cachorro"],
+"parque:鳥":["鳥が鳴く","とりが なく","Der Vogel singt.","o pássaro canta"],
+"parque:落ち葉":["落ち葉を掃く","おちばを はく","das Laub fegen","varrer as folhas"],
+"parque:石":["石を投げる","いしを なげる","einen Stein werfen","jogar uma pedra"],
+"parque:花壇":["花を植える","はなを うえる","Blumen pflanzen","plantar flores"],
+"parque:自転車":["自転車に乗る","じてんしゃに のる","Fahrrad fahren","andar de bicicleta"],
+"parque:雲":["雲が出る","くもが でる","Wolken ziehen auf.","aparecem nuvens"],
+"parque:アヒル":["アヒルにえさをやる","あひるに えさを やる","die Enten füttern","dar comida aos patos"],
+"parque:風鈴":["風鈴が鳴る","ふうりんが なる","Das Windspiel klingt.","o sino de vento toca"],
+"restaurante:メニュー":["メニューを見る","めにゅーを みる","die Speisekarte lesen","olhar o cardápio"],
+"restaurante:皿":["皿を洗う","さらを あらう","den Teller abwaschen","lavar o prato"],
+"restaurante:スプーン":["スプーンですくう","すぷーんで すくう","mit dem Löffel essen","pegar com a colher"],
+"restaurante:フォーク":["フォークで刺す","ふぉーくで さす","mit der Gabel aufspießen","espetar com o garfo"],
+"restaurante:グラス":["グラスに注ぐ","ぐらすに そそぐ","ins Glas einschenken","servir no copo"],
+"restaurante:お会計":["お会計をお願いします","おかいけいを おねがいします","Die Rechnung, bitte!","a conta, por favor"],
+"restaurante:店員":["店員を呼ぶ","てんいんを よぶ","den Kellner rufen","chamar o garçom"],
+"restaurante:ラーメン":["ラーメンをすする","らーめんを すする","Ramen schlürfen","sorver o lámen"],
+"restaurante:おしぼり":["おしぼりで手を拭く","おしぼりで てを ふく","sich mit dem Tuch die Hände abwischen","limpar as mãos com a toalhinha"],
+"restaurante:ろうそく":["ろうそくに火をつける","ろうそくに ひを つける","die Kerze anzünden","acender a vela"],
+"restaurante:デザート":["デザートを注文する","でざーとを ちゅうもんする","den Nachtisch bestellen","pedir a sobremesa"],
+"restaurante:唐辛子":["唐辛子で辛すぎる","とうがらしで からすぎる","Das ist zu scharf.","ficou apimentado demais"],
+"restaurante:ストロー":["ストローで飲む","すとろーで のむ","mit dem Strohhalm trinken","beber de canudo"],
+"clinica:医者":["医者に診てもらう","いしゃに みてもらう","zum Arzt gehen","ser atendido pelo médico"],
+"clinica:看護師":["看護師に呼ばれる","かんごしに よばれる","von der Krankenschwester aufgerufen werden","ser chamado pela enfermeira"],
+"clinica:薬":["薬を飲む","くすりを のむ","ein Medikament nehmen","tomar remédio"],
+"clinica:注射":["注射を打つ","ちゅうしゃを うつ","eine Spritze geben","aplicar uma injeção"],
+"clinica:体温計":["熱を測る","ねつを はかる","Fieber messen","medir a febre"],
+"clinica:絆創膏":["絆創膏を貼る","ばんそうこうを はる","ein Pflaster aufkleben","pôr um curativo"],
+"clinica:聴診器":["胸の音を聞く","むねの おとを きく","die Lunge abhören","auscultar o peito"],
+"clinica:処方箋":["処方箋を出す","しょほうせんを だす","ein Rezept ausstellen","passar a receita"],
+"clinica:ベッド":["ベッドに横になる","べっどに よこに なる","sich auf die Liege legen","deitar na maca"],
+"clinica:保険証":["保険証を見せる","ほけんしょうを みせる","die Versicherungskarte zeigen","mostrar a carteirinha"],
+"clinica:マスク":["マスクをする","ますくを する","eine Maske tragen","usar máscara"],
+"clinica:レントゲン":["レントゲンを撮る","れんとげんを とる","ein Röntgenbild machen","tirar um raio-x"],
+"clinica:予約":["予約を取る","よやくを とる","einen Termin machen","marcar consulta"],
+"escritorio:パソコン":["パソコンを起動する","ぱそこんを きどうする","den Computer hochfahren","ligar o computador"],
+"escritorio:コピー機":["コピーを取る","こぴーを とる","eine Kopie machen","tirar uma cópia"],
+"escritorio:クリップ":["クリップで留める","くりっぷで とめる","mit einer Büroklammer befestigen","prender com clipe"],
+"escritorio:書類":["書類を提出する","しょるいを ていしゅつする","die Unterlagen einreichen","entregar os documentos"],
+"escritorio:締め切り":["締め切りに間に合う","しめきりに まにあう","die Frist einhalten","cumprir o prazo"],
+"escritorio:電話":["電話に出る","でんわに でる","ans Telefon gehen","atender o telefone"],
+"escritorio:ファイル":["ファイルにとじる","ふぁいるに とじる","im Ordner ablegen","arquivar na pasta"],
+"escritorio:封筒":["封筒に入れる","ふうとうに いれる","in den Briefumschlag stecken","pôr no envelope"],
+"escritorio:ボールペン":["ボールペンで記入する","ぼーるぺんで きにゅうする","mit dem Kugelschreiber ausfüllen","preencher com caneta"],
+"escritorio:上司":["上司に報告する","じょうしに ほうこくする","dem Vorgesetzten berichten","reportar ao chefe"],
+"escritorio:名刺":["名刺を交換する","めいしを こうかんする","Visitenkarten austauschen","trocar cartões de visita"],
+"escritorio:休憩":["休憩を取る","きゅうけいを とる","eine Pause machen","fazer uma pausa"],
+"escritorio:印鑑":["印鑑を押す","いんかんを おす","abstempeln","carimbar"],
+"escritorio:売り上げ":["売り上げが伸びる","うりあげが のびる","Der Umsatz steigt.","o faturamento cresce"],
+"cidade:信号":["信号を待つ","しんごうを まつ","an der Ampel warten","esperar no semáforo"],
+"cidade:横断歩道":["横断歩道を渡る","おうだんほどうを わたる","den Zebrastreifen überqueren","atravessar na faixa"],
+"cidade:ポスト":["手紙を出す","てがみを だす","einen Brief einwerfen","pôr uma carta no correio"],
+"cidade:バス停":["バスを待つ","ばすを まつ","auf den Bus warten","esperar o ônibus"],
+"cidade:タクシー":["タクシーを拾う","たくしーを ひろう","ein Taxi nehmen","pegar um táxi"],
+"cidade:銀行":["お金を下ろす","おかねを おろす","Geld abheben","sacar dinheiro"],
+"cidade:駐車場":["車を止める","くるまを とめる","das Auto parken","estacionar o carro"],
+"cidade:工事":["工事中だ","こうじちゅうだ","Hier wird gebaut.","está em obras"],
+"cidade:神社":["神社にお参りする","じんじゃに おまいりする","am Schrein beten","rezar no santuário"],
+"cidade:城":["城を見学する","しろを けんがくする","die Burg besichtigen","visitar o castelo"],
+"cidade:市役所":["市役所で手続きをする","しやくしょで てつづきを する","im Rathaus einen Antrag stellen","fazer um trâmite na prefeitura"],
+"cidade:薬局":["薬局で薬をもらう","やっきょくで くすりを もらう","in der Apotheke Medikamente abholen","pegar o remédio na farmácia"],
+"cidade:タワー":["タワーに上る","たわーに のぼる","auf den Turm steigen","subir na torre"]
+};
+const w3dAcao=(env,o)=>W3D_ACAO[env.id+":"+o[1]];
+/* a frase da ação com o objeto escondido (para o modo Achar pela ação) */
+function w3dAcaoGap(l,env,o){ const a=w3dAcao(env,o); if(!a) return null;
+  if(l==="ja"){ const t=a[0]; return t.includes(o[1])?t.replace(o[1],"＿＿"):t; }
+  const noun=o[3].replace(/^(der|die|das)\s+/,""), stem=noun.slice(0,Math.max(4,noun.length-2));
+  const re=new RegExp("\\b"+stem.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"[a-zäöüß]*");
+  return re.test(a[2])?a[2].replace(re,"＿＿"):a[2]; }
+
+/* ===================== Ditado: ouvir a frase e escrever (v2.6) ===================== */
+const kataHira=s=>[...String(s||"")].map(c=>(c>="ァ"&&c<="ヶ")?String.fromCharCode(c.charCodeAt(0)-0x60):c).join("");
+const dtNormJa=s=>kataHira(s).replace(/[\s。、，．！？!?「」『』（）()・…〜～ー-]/g,"").replace(/は/g,"わ").replace(/へ/g,"え").replace(/を/g,"お");   // partículas como soam
+const dtWordsDe=s=>String(s||"").toLowerCase().replace(/[.,!?;:„“"()»«–-]/g," ").split(/\s+/).filter(Boolean);
+/* maior subsequência comum: marca quais itens do alvo a resposta acertou */
+function dtLCS(a,b){ const n=a.length,m=b.length, T=Array.from({length:n+1},()=>new Uint16Array(m+1));
+  for(let i=n-1;i>=0;i--) for(let j=m-1;j>=0;j--) T[i][j]=a[i]===b[j]?T[i+1][j+1]+1:Math.max(T[i+1][j],T[i][j+1]);
+  const hit=new Array(n).fill(false); let i=0,j=0; while(i<n&&j<m){ if(a[i]===b[j]){ hit[i]=true; i++; j++; } else if(T[i+1][j]>=T[i][j+1]) i++; else j++; }
+  return hit; }
+function dtCheck(l,it,ans){
+  if(l==="de"){ const alvo=it.text.split(/\s+/), na=dtWordsDe(ans), nt=alvo.map(w=>dtWordsDe(w)[0]||"");
+    const fix=(w)=>w.replace(/ß/g,"ss"); const hit=dtLCS(nt.map(fix),na.map(fix));
+    return {score:hit.filter(Boolean).length/Math.max(1,nt.length), parts:alvo.map((w,i)=>[w+" ",hit[i]])}; }
+  const a=dtNormJa(ans), byText=[...dtNormJa(it.text)], byKana=[...dtNormJa(it.kana||"")];
+  const hT=dtLCS(byText,[...a]), hK=byKana.length?dtLCS(byKana,[...a]):[];
+  const sT=hT.filter(Boolean).length/Math.max(1,byText.length), sK=byKana.length?hK.filter(Boolean).length/byKana.length:0;
+  return sK>sT?{score:sK,parts:byKana.map((c,i)=>[c,hK[i]]),kana:true}:{score:sT,parts:byText.map((c,i)=>[c,hT[i]])};
+}
+function exDitado(l,it,done){
+  const card=h("div",{class:"card ex-card"}); let plays=0;
+  const say=(r)=>{ plays++; speak(it.text,l,{rate:r||(plays>2?.75:null)}); };
+  const inp=h("textarea",{rows:"2",lang:l,placeholder:l==="ja"?"escreva o que ouviu (kana ou kanji)":"schreib, was du hörst",autocomplete:"off",autocapitalize:"off",spellcheck:"false"});
+  const res=h("div",{class:"stack"});
+  const check=()=>{ const a=inp.value.trim(); if(!a) return; inp.disabled=true; btn.disabled=true; stopAudio();
+    const r=dtCheck(l,it,a), ok=r.score>=.85, mid=r.score>=.6;
+    tally(l,"esc",ok||mid,ok?8:mid?4:1); addDay(l,{dit:1});
+    const diff=h("div",{class:"dt-diff",lang:l},...r.parts.map(([t,hit])=>h("span",{class:hit?"dt-ok":"dt-no",text:t})));
+    res.append(h("div",{class:"feedback "+(ok?"ok":mid?"ok":"no")},h("div",{class:"verdict",text:(ok?"🟢 Ótimo":mid?"🟡 Quase":"🔴 Ouça de novo")+" · "+Math.round(r.score*100)+"%"}),
+      h("div",{class:"tiny muted",text:"Verde = você pegou · vermelho = faltou ou errou"+(r.kana?" (conferido pela leitura)":"")}),diff,
+      r.kana?h("div",{lang:l,text:it.text}):(l==="ja"&&it.kana?h("div",{class:"kana",text:it.kana}):null),h("div",{class:"pt small",text:it.pt})),
+      h("div",{class:"row"},h("button",{class:"btn",text:"▶ Ouvir de novo",onclick:()=>say(1)}),h("span",{class:"spacer"})),contBtn(()=>done(ok||mid))); };
+  const btn=h("button",{class:"btn primary",text:"Conferir",onclick:check});
+  inp.addEventListener("keydown",e=>{ if(e.key==="Enter"&&!e.shiftKey){ e.preventDefault(); check(); } });
+  card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:"Ditado"}),h("span",{text:"Ouça e escreva a frase inteira"})),
+    h("div",{class:"prompt center"},h("div",{class:"row"},h("button",{class:"btn primary",text:"▶ Ouvir",onclick:()=>say()}),h("button",{class:"btn",text:"Devagar",onclick:()=>say(.7)}))),inp,h("div",{class:"row"},btn),res);
+  setTimeout(()=>say(),250); setTimeout(()=>{ try{ inp.focus({preventScroll:true}); }catch(e){} },300); return card;
+}
+/* frases curtas e médias, para dar para escrever sem decorar demais */
+function ditadoItems(l,n){ const p=sentencePool(l).filter(x=>l==="ja"?(x.n>=6&&x.n<=22&&x.kana):(x.n>=3&&x.n<=10)); return shuffle(p).slice(0,n); }
+function ditadoTreino(box){ const l=L(), its=ditadoItems(l,5);
+  if(!its.length){ box.append(h("div",{class:"card"},h("p",{text:"Ainda não há frases suficientes: aprenda algumas palavras no pomodoro."}))); return; }
+  box.append(h("div",{class:"card stack"},h("h3",{text:"Ditado 📝"}),h("p",{class:"small",text:"Ouça quantas vezes quiser e escreva a frase inteira. O app mostra palavra por palavra o que você pegou. Liga o som à escrita — o que mais falta em quem só lê."})));
+  const run=h("div",{class:"stack"}); box.append(run);
+  runSeq(run,its.map(it=>d=>exDitado(l,it,d)),r=>run.append(h("div",{class:"card"},h("p",{text:"Ditado: "+r.ok+" de "+(r.ok+r.no)+"."}),h("button",{class:"btn",text:"Mais 5",onclick:()=>{ box.innerHTML=""; ditadoTreino(box); }}))));
+}
+
+/* ===================== Painel "Está funcionando?" (v2.6) =====================
+   1) retenção real nas revisões (o FSRS mira 90 %) · 2) palavras sabidas por semana · 3) re-teste mensal do catálogo */
+function logRet(v,ok){ const l=v.lang||S.lang, d=TODAY(); S.ret=S.ret||{}; const r=S.ret[d]=S.ret[d]||{}; const x=r[l]=r[l]||[0,0]; x[0]++; if(ok) x[1]++; }
+function retencao(l,dias){ let n=0,ok=0; for(let i=0;i<dias;i++){ const x=((S.ret||{})[addDays(TODAY(),-i)]||{})[l]; if(x){ n+=x[0]; ok+=x[1]; } } return {n,ok,p:n?ok/n:null}; }
+function snapKnow(){ try{ const k=knowledge(), w=weekKey(); S.kHist=S.kHist||{}; S.kHist[w]={ja:k.jaTotal,de:k.deTotal}; }catch(e){} }
+const mesKey=()=>TODAY().slice(0,7);
+/* palavras marcadas ✅ no catálogo do idioma, para o re-teste */
+function retestPool(l){ const out=[]; Object.keys(CAT).filter(k=>CAT[k].lang===l).forEach(k=>{ const c=S.catalog[k]; if(!c) return; const it=catItems(k);
+  for(const i in c.ans) if(c.ans[i]==="k") out.push({k,i:+i,w:it[i]}); }); return out; }
+function painelCard(){ const l=L(); snapKnow();
+  const r30=retencao(l,30), r7=retencao(l,7);
+  const msg=r30.n<20?"Ainda poucas revisões para medir (precisa de 20). Siga no pomodoro.":
+    r30.p>=.93?"Você está lembrando mais do que a meta: dá para aprender mais palavras novas por dia.":
+    r30.p>=.85?"Na meta: o espaçamento das revisões está certo para você.":
+    "Abaixo da meta: aprenda menos palavras novas por uns dias e faça as revisões em dia.";
+  const ws=Object.keys(S.kHist||{}).sort().slice(-8), vals=ws.map(w=>S.kHist[w][l]||0), mx=Math.max(1,...vals), mn=Math.min(...vals,mx);
+  const delta=vals.length>1?vals[vals.length-1]-vals[vals.length-2]:0;
+  const bars=h("div",{class:"kbars"},...ws.map((w,i)=>h("div",{class:"kbar",title:brDate(w)+": "+fmt(vals[i])},h("i",{style:`height:${8+92*(vals[i]-mn)/Math.max(1,mx-mn)}%`}),h("span",{class:"tiny",text:brDate(w)}))));
+  const mes=(S.reteste||{})[mesKey()+":"+l], pool=retestPool(l);
+  return h("div",{class:"card stack"},h("h3",{text:"Está funcionando? 🔬"}),
+    h("div",{class:"meter"},h("span",{text:"Retenção 30 dias"}),h("div",{class:"bar"},h("i",{class:"grow",style:`width:${(r30.p||0)*100}%;background:${r30.p==null?"var(--line)":r30.p>=.85?"var(--ok)":"var(--accent)"}`})),h("span",{class:"v",text:r30.p==null?"—":Math.round(r30.p*100)+"%"})),
+    h("div",{class:"tiny muted",text:"Revisões certas / feitas: "+r30.ok+"/"+r30.n+" (7 dias: "+(r7.p==null?"—":Math.round(r7.p*100)+"%")+") · meta do FSRS: 90%"}),
+    h("div",{class:"small",text:msg}),
+    h("div",{class:"small",style:"font-weight:700;margin-top:6px",text:"Palavras sabidas por semana"+(delta?" · "+(delta>0?"+":"")+fmt(delta)+" nesta semana":"")}),
+    ws.length>1?bars:h("div",{class:"tiny muted",text:"O gráfico aparece a partir da 2ª semana."}),
+    h("div",{class:"small",style:"font-weight:700;margin-top:6px",text:"Re-teste do mês (catálogo)"}),
+    mes?h("div",{class:"small",text:"Feito em "+brDate(mes.d)+": das palavras que você marcou ✅, sabia mesmo "+Math.round(100*mes.ok/mes.n)+"% ("+mes.ok+"/"+mes.n+"). A estimativa do catálogo já usa esse número."}):
+      pool.length>=10?h("button",{class:"btn primary",text:"Fazer o re-teste (20 palavras, 3 min)",onclick:e=>{ const box=e.target.closest(".card"); box.innerHTML=""; reteste(box,l); }}):
+      h("div",{class:"tiny muted",text:"Libera quando houver pelo menos 10 palavras ✅ no catálogo deste idioma."}));
+}
+function reteste(box,l){ const pool=retestPool(l), its=shuffle(pool).slice(0,20);
+  box.append(h("h3",{text:"Re-teste do mês"}),h("p",{class:"small",text:"Palavras que você marcou ✅ no catálogo. Escolha o significado. Sem pressa: o objetivo é medir, não acertar tudo."}));
+  const run=h("div",{class:"stack"}); box.append(run); let ok=0,n=0;
+  runSeq(run,its.map(x=>d=>{ const all=catItems(x.k), opts=[x.w.m,...shuffle(all.filter(y=>y.m!==x.w.m)).slice(0,3).map(y=>y.m)];
+      const card=h("div",{class:"card ex-card"}); const l2=CAT[x.k].lang;
+      card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s6",text:"Re-teste"}),h("span",{text:CAT[x.k].title})),h("div",{class:"prompt center"},h("b",{lang:l2,style:"font-size:1.6rem",text:x.w.w}),x.w.r&&x.w.r!==x.w.w?h("div",{class:"kana",text:x.w.r}):null),
+        mcBlock(opts,0,(good)=>{ n++; if(good) ok++; const c=S.catalog[x.k]; c.chk[x.i]=good; if(!good){ c.ans[x.i]="v"; catToQueue(x.k,x.i,"v"); } save();
+          card.append(feedback(good,good?"Certo":"Era: "+x.w.m),contBtn(()=>d(good))); }));
+      return card; }),
+    ()=>{ S.reteste=S.reteste||{}; S.reteste[mesKey()+":"+l]={d:TODAY(),n,ok}; save();
+      run.append(h("div",{class:"card"},h("p",{text:"Seu ✅ vale "+Math.round(100*ok/Math.max(1,n))+"% ("+ok+"/"+n+"). As que você errou foram para a fila de estudo, e a estimativa do catálogo foi recalculada."}),h("button",{class:"btn",text:"Voltar",onclick:render}))); });
+}
 
 
 </script>

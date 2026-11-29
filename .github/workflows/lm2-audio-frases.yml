@@ -1,0 +1,62 @@
+name: lm2-audio-frases
+
+# Grava (voz sintética) as frases do Language Master 2: VOICEVOX no japonês, Piper/Thorsten no alemão.
+# Roda à mão (Actions -> lm2-audio-frases -> Run workflow), quando o conteúdo do app ou os exemplos mudam,
+# e no dia 6 de cada mês. Só grava o que falta; se não der tempo, a próxima rodada continua.
+on:
+  schedule:
+    - cron: "23 8 6 * *"     # dia 6, 05h23 de Brasília
+  push:
+    branches: [main]
+    paths: ["lm2/src/c_*.js", "lm2/src/w3d_acao.js", "lm2/dados/exemplos.json", "lm2/src/audio_frases.py", "lm2/src/frases_app.js"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lm2-audio-frases
+  cancel-in-progress: false
+
+jobs:
+  frases:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 200
+    services:
+      voicevox:
+        image: voicevox/voicevox_engine:cpu-0.25.2
+        ports:
+          - 50021:50021
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Dependências
+        run: |
+          pip install -r requirements.txt piper-tts==1.8.0
+          python -m piper.download_voices de_DE-thorsten-medium --data-dir voz
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+
+      - name: Esperar o VOICEVOX
+        run: |
+          for i in $(seq 1 60); do curl -sf localhost:50021/version && exit 0; sleep 5; done
+          echo "VOICEVOX nao subiu" && exit 1
+
+      - name: Gravar frases
+        env:
+          MINUTOS: "150"
+        run: python lm2/src/audio_frases.py
+
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add -A lm2/audio/f lm2/dados/audio-frases.json
+          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+          git commit -q -m "lm2: áudio das frases (voz sintética)"
+          git pull --rebase origin main
+          git push origin HEAD:main

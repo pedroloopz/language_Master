@@ -1,0 +1,87 @@
+/* ===== Conteúdo v2.6 — ALEMÃO: trechos novos (A2/B1) ===== */
+DE_TRECHOS.push(
+{id:"de-t-06",lvl:"A2",titulo:"Mein erster Tag im Deutschkurs",frases:[
+["Heute war mein erster Tag im Deutschkurs an der Volkshochschule.","","Hoje foi meu primeiro dia no curso de alemão da escola popular."],
+["Wir sind zwölf Leute aus acht Ländern, und unsere Lehrerin heißt Frau Weber.","","Somos doze pessoas de oito países, e nossa professora se chama senhora Weber."],
+["Zuerst mussten wir uns vorstellen und erzählen, warum wir Deutsch lernen.","","Primeiro tivemos de nos apresentar e contar por que aprendemos alemão."],
+["Ich habe gesagt, dass ich später in Deutschland arbeiten möchte.","","Eu disse que mais tarde quero trabalhar na Alemanha."],
+["Der Kurs findet zweimal pro Woche statt, immer dienstags und donnerstags.","","O curso acontece duas vezes por semana, sempre às terças e quintas."]],
+perguntas:[["Quando acontece o curso?","Terças e quintas","Segundas e quartas","Todo dia","Só no sábado"]]},
+{id:"de-t-07",lvl:"A2",titulo:"Einkaufen auf dem Markt",frases:[
+["Jeden Samstag gehe ich auf den Wochenmarkt in der Altstadt.","","Todo sábado vou à feira na cidade velha."],
+["Dort ist das Obst frischer als im Supermarkt, aber manchmal auch teurer.","","Lá as frutas são mais frescas que no supermercado, mas às vezes também mais caras."],
+["Heute habe ich ein Kilo Äpfel, Tomaten und einen Käse gekauft.","","Hoje comprei um quilo de maçãs, tomates e um queijo."],
+["Der Verkäufer hat mir noch ein Stück Brot geschenkt, weil ich Stammkunde bin.","","O vendedor ainda me deu um pedaço de pão, porque sou cliente fiel."],
+["Danach habe ich mit einer Freundin einen Kaffee getrunken.","","Depois tomei um café com uma amiga."]],
+perguntas:[["Por que o vendedor deu o pão?","Porque ele é cliente fiel","Porque o pão era velho","Porque era aniversário","Por engano"]]},
+{id:"de-t-08",lvl:"A2",titulo:"Ein verlorener Schlüssel",frases:[
+["Gestern Abend konnte ich meinen Schlüssel nicht finden.","","Ontem à noite não consegui achar minha chave."],
+["Ich habe in allen Taschen gesucht, aber er war nicht da.","","Procurei em todos os bolsos, mas ela não estava."],
+["Zum Glück hatte meine Nachbarin einen Ersatzschlüssel für meine Wohnung.","","Por sorte, minha vizinha tinha uma chave reserva do meu apartamento."],
+["Heute Morgen habe ich den Schlüssel dann im Auto gefunden, unter dem Sitz.","","Hoje de manhã achei a chave no carro, debaixo do banco."],
+["Jetzt hänge ich ihn immer an den Haken neben der Tür.","","Agora sempre penduro a chave no gancho ao lado da porta."]],
+perguntas:[["Onde estava a chave?","No carro, debaixo do banco","Na casa da vizinha","No bolso do casaco","No trabalho"]]},
+{id:"de-t-09",lvl:"A2",titulo:"Urlaub an der Ostsee",frases:[
+["Im Sommer waren wir eine Woche an der Ostsee.","","No verão passamos uma semana no Mar Báltico."],
+["Das Wetter war nicht immer gut, aber das Wasser war erstaunlich warm.","","O tempo nem sempre estava bom, mas a água estava surpreendentemente quente."],
+["Wir haben in einer kleinen Pension direkt am Strand gewohnt.","","Ficamos numa pequena pensão bem na praia."],
+["Jeden Morgen gab es frische Brötchen und selbstgemachte Marmelade.","","Toda manhã tinha pãezinhos frescos e geleia caseira."],
+["Nächstes Jahr wollen wir unbedingt wieder hinfahren.","","No ano que vem queremos voltar lá de qualquer jeito."]],
+perguntas:[["O que eles querem fazer no ano que vem?","Voltar ao mesmo lugar","Ir para a montanha","Ficar em casa","Viajar de avião"]]},
+{id:"de-t-10",lvl:"A2",titulo:"Beim Bäcker",frases:[
+["Guten Morgen! Ich hätte gern zwei Brötchen und ein Vollkornbrot.","","Bom dia! Eu queria dois pãezinhos e um pão integral."],
+["Möchten Sie das Brot geschnitten oder am Stück?","","A senhora quer o pão fatiado ou inteiro?"],
+["Geschnitten, bitte. Und haben Sie noch Apfelkuchen?","","Fatiado, por favor. E ainda tem torta de maçã?"],
+["Leider nicht mehr, aber der Käsekuchen ist ganz frisch.","","Infelizmente não, mas a torta de queijo está fresquinha."],
+["Dann nehme ich ein Stück Käsekuchen. Kann ich mit Karte zahlen?","","Então levo um pedaço de torta de queijo. Posso pagar com cartão?"]],
+perguntas:[["O que a cliente levou no lugar da torta de maçã?","Torta de queijo","Pãezinhos a mais","Um café","Nada"]]},
+{id:"de-t-11",lvl:"A2",titulo:"Mein Hobby: Laufen",frases:[
+["Seit einem Jahr gehe ich dreimal pro Woche laufen.","","Há um ano corro três vezes por semana."],
+["Am Anfang konnte ich nur zwei Kilometer laufen, ohne Pause zu machen.","","No começo eu só conseguia correr dois quilômetros sem parar."],
+["Jetzt schaffe ich schon zehn Kilometer in einer Stunde.","","Agora já consigo fazer dez quilômetros em uma hora."],
+["Am liebsten laufe ich früh am Morgen, wenn es noch kühl ist.","","Gosto mais de correr bem cedo, quando ainda está fresco."],
+["Im Herbst möchte ich zum ersten Mal an einem Wettkampf teilnehmen.","","No outono quero participar de uma prova pela primeira vez."]],
+perguntas:[["Quanto ele consegue correr agora?","Dez quilômetros em uma hora","Dois quilômetros","Uma maratona","Cinco quilômetros"]]},
+{id:"de-t-12",lvl:"B1",titulo:"Homeoffice: Fluch oder Segen?",frases:[
+["Seit der Pandemie arbeiten viele Menschen zumindest teilweise von zu Hause.","","Desde a pandemia, muita gente trabalha de casa pelo menos parte do tempo."],
+["Man spart sich den Weg zur Arbeit und kann seine Zeit freier einteilen.","","Economiza-se o trajeto e dá para organizar o tempo com mais liberdade."],
+["Andererseits fehlt vielen der direkte Kontakt zu den Kollegen.","","Por outro lado, muitos sentem falta do contato direto com os colegas."],
+["Außerdem fällt es manchen schwer, nach Feierabend wirklich abzuschalten.","","Além disso, alguns têm dificuldade de realmente desligar depois do expediente."],
+["Deshalb wünschen sich die meisten eine Mischung aus Büro und Homeoffice.","","Por isso, a maioria quer uma mistura de escritório e home office."]],
+perguntas:[["O que a maioria prefere?","Misturar escritório e casa","Só home office","Só escritório","Trabalhar menos horas"]]},
+{id:"de-t-13",lvl:"B1",titulo:"Das Pfandsystem",frases:[
+["In Deutschland bezahlt man beim Kauf vieler Flaschen ein sogenanntes Pfand.","","Na Alemanha, ao comprar muitas garrafas, paga-se o chamado depósito."],
+["Wenn man die leeren Flaschen zurück in den Supermarkt bringt, bekommt man das Geld wieder.","","Quando se devolvem as garrafas vazias ao supermercado, o dinheiro volta."],
+["Dafür gibt es in fast jedem Geschäft einen Automaten, der die Flaschen annimmt.","","Para isso, quase toda loja tem uma máquina que recebe as garrafas."],
+["Das System sorgt dafür, dass weniger Müll auf den Straßen landet.","","O sistema faz com que menos lixo vá parar nas ruas."],
+["Viele Touristen sind überrascht, wie gut das funktioniert.","","Muitos turistas ficam surpresos com o quanto isso funciona bem."]],
+perguntas:[["Para que serve o depósito nas garrafas?","Para que sejam devolvidas e haja menos lixo","Para pagar o supermercado","É um imposto do governo","Para comprar garrafas novas"]]},
+{id:"de-t-14",lvl:"B1",titulo:"Ein Brief an die Hausverwaltung",frases:[
+["Sehr geehrte Damen und Herren, seit drei Wochen funktioniert die Heizung in meiner Wohnung nicht.","","Prezados senhores, há três semanas o aquecimento do meu apartamento não funciona."],
+["Ich habe den Hausmeister bereits zweimal informiert, aber bisher ist nichts passiert.","","Já avisei o zelador duas vezes, mas até agora nada aconteceu."],
+["Da die Temperaturen nachts unter null Grad fallen, ist die Situation kaum auszuhalten.","","Como a temperatura cai abaixo de zero à noite, a situação é quase insuportável."],
+["Ich bitte Sie daher, das Problem bis Ende dieser Woche zu beheben.","","Peço, portanto, que resolvam o problema até o fim desta semana."],
+["Andernfalls sehe ich mich gezwungen, die Miete zu mindern. Mit freundlichen Grüßen.","","Caso contrário, serei obrigado a reduzir o aluguel. Atenciosamente."]],
+perguntas:[["O que a pessoa fará se não consertarem?","Reduzir o aluguel","Mudar de casa","Consertar sozinha","Chamar a polícia"]]},
+{id:"de-t-15",lvl:"B1",titulo:"Ehrenamt",frases:[
+["Fast jeder dritte Deutsche engagiert sich ehrenamtlich, zum Beispiel im Sportverein oder bei der Feuerwehr.","","Quase um em cada três alemães faz trabalho voluntário, por exemplo num clube esportivo ou nos bombeiros."],
+["Meine Nachbarin hilft zweimal pro Woche Kindern bei den Hausaufgaben.","","Minha vizinha ajuda crianças com o dever de casa duas vezes por semana."],
+["Sie sagt, dass sie dabei mindestens so viel lernt wie die Kinder.","","Ela diz que aprende com isso pelo menos tanto quanto as crianças."],
+["Obwohl sie kein Geld dafür bekommt, möchte sie diese Arbeit nicht missen.","","Embora não receba nada por isso, não quer abrir mão desse trabalho."],
+["Ohne Ehrenamtliche würden viele Angebote in den Städten gar nicht existieren.","","Sem voluntários, muitos serviços nas cidades nem existiriam."]],
+perguntas:[["O que a vizinha faz como voluntária?","Ajuda crianças com o dever de casa","É bombeira","Treina um time","Cuida de idosos"]]},
+{id:"de-t-16",lvl:"B1",titulo:"Wagner und Bayreuth",frases:[
+["Richard Wagner ließ in Bayreuth ein eigenes Festspielhaus nur für seine Opern bauen.","","Richard Wagner mandou construir em Bayreuth um teatro só para as suas óperas."],
+["Seit 1876 finden dort jeden Sommer die Bayreuther Festspiele statt.","","Desde 1876, todo verão acontece ali o Festival de Bayreuth."],
+["Die Karten sind so begehrt, dass manche Besucher jahrelang auf eine Zusage warten.","","Os ingressos são tão disputados que alguns esperam anos por uma resposta positiva."],
+["Das Haus ist bekannt für seine besondere Akustik, weil das Orchester unter der Bühne sitzt.","","O teatro é famoso pela acústica especial, porque a orquestra fica embaixo do palco."],
+["Wer einmal dort war, versteht, warum so viele Musikfans davon träumen.","","Quem já esteve lá entende por que tantos fãs de música sonham com isso."]],
+perguntas:[["Por que a acústica é especial?","A orquestra fica embaixo do palco","O teatro é muito grande","Não há cadeiras","As óperas são curtas"]]},
+{id:"de-t-17",lvl:"B1",titulo:"Sprachen lernen mit einer App",frases:[
+["Viele Menschen lernen heute Sprachen mit Apps auf dem Handy.","","Hoje muita gente aprende línguas com aplicativos no celular."],
+["Der Vorteil ist, dass man jeden Tag ein paar Minuten üben kann, egal wo man ist.","","A vantagem é que dá para praticar alguns minutos todo dia, onde quer que se esteja."],
+["Studien zeigen aber, dass man Wörter besser behält, wenn man sie aktiv benutzt.","","Mas estudos mostram que se guardam melhor as palavras quando elas são usadas ativamente."],
+["Deshalb sollte man nicht nur Wörter anklicken, sondern auch sprechen und schreiben.","","Por isso não se deve só clicar em palavras, mas também falar e escrever."],
+["Am wichtigsten ist jedoch, dass man regelmäßig dranbleibt.","","Mas o mais importante é manter a regularidade."]],
+perguntas:[["O que é mais importante, segundo o texto?","Manter a regularidade","Usar o app mais caro","Estudar horas por dia","Só clicar nas palavras"]]}
+);

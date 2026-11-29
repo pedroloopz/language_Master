@@ -1,0 +1,48 @@
+name: lm2-audio-palavras
+
+# Áudio das palavras do Language Master 2: corta os clipes da Release mais nova do gerar.
+# Roda sozinho quando o gerar termina bem, e à mão (Actions -> lm2-audio-palavras -> Run workflow).
+on:
+  workflow_run:
+    workflows: ["gerar"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lm2-audio-palavras
+  cancel-in-progress: false
+
+jobs:
+  palavras:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Dependências
+        run: |
+          pip install -r requirements.txt
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+
+      - name: Cortar clipes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python lm2/src/audio_palavras.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add -A lm2/audio lm2/dados/audio.json lm2/src/audio_fontes.json
+          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+          git commit -q -m "lm2: áudio das palavras da Release nova"
+          git pull --rebase origin main
+          git push origin HEAD:main

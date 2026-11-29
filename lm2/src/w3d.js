@@ -113,7 +113,7 @@ document.addEventListener("keydown",w3dKeys);
 /* ---- menu dos ambientes ---- */
 function mundo3d(box){ const l=L();
   box.append(h("div",{class:"card stack"},h("h3",{text:"Mundo 3D 🏯"}),
-    h("p",{class:"small",text:"Gire o ambiente (arraste, ou ← → no DeX). 🔍 Explorar: toque nos objetos para ouvir e ler. 🎯 Achar: o app pede uma palavra e você acha o objeto antes do tempo acabar — lendo (👀) ou só ouvindo (👂)."+(l==="de"?" No alemão, depois de achar, escolha o artigo (der/die/das).":"")+" O que você errar vai para a revisão."})));
+    h("p",{class:"small",text:"Gire o ambiente (arraste, ou ← → no DeX). 🔍 Explorar: toque nos objetos para ouvir e ler. 🎯 Achar: o app pede uma palavra e você acha o objeto antes do tempo acabar — lendo (👀) ou só ouvindo (👂)."+(l==="de"?" No alemão, depois de achar, escolha o artigo (der/die/das).":"")+" 🔗 Ação: o app mostra o que se faz com um objeto (電車に乗る / in den Zug einsteigen) e você acha qual é. O que você errar vai para a revisão."})));
   const grid=h("div",{class:"stats",style:"grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"});
   W3D.forEach(env=>{ const st=w3dState(env.id), seen=Object.keys(st.seen).filter(k=>k.startsWith(l+":")).length;
     grid.append(h("button",{class:"card w3d-card",style:`--acc:${env.acc};--wall:${env.wall}`,onclick:()=>{ box.innerHTML=""; w3dEnv(box,env,"explorar"); }},
@@ -124,7 +124,7 @@ function mundo3d(box){ const l=L();
 function w3dEnv(box,env,mode){ const l=L(); stopAudio();
   const info=h("div",{class:"w3d-info card"}), top=h("div",{class:"row w3d-bar"});
   const back=h("button",{class:"btn small",text:"← Ambientes",onclick:()=>{ G3.stop(); box.innerHTML=""; mundo3d(box); }});
-  const modes=[["explorar","🔍 Explorar"],["ler","🎯 Achar 👀"],["ouvir","🎯 Achar 👂"]].map(([k,t])=>h("button",{class:"btn small"+(k===mode?" primary":""),text:t,onclick:()=>{ G3.stop(); box.innerHTML=""; w3dEnv(box,env,k); }}));
+  const modes=[["explorar","🔍 Explorar"],["ler","🎯 Achar 👀"],["ouvir","🎯 Achar 👂"],["acao","🎯 Ação 🔗"]].map(([k,t])=>h("button",{class:"btn small"+(k===mode?" primary":""),text:t,onclick:()=>{ G3.stop(); box.innerHTML=""; w3dEnv(box,env,k); }}));
   top.append(back,h("span",{class:"spacer"}),...modes);
   let scene;
   const tap=(i,el)=>{ const o=env.objs[i]; if(mode==="explorar") w3dShow(l,env,o,el,info); else G3.tap(i,el); };
@@ -143,6 +143,7 @@ function w3dShow(l,env,o,el,info){ const st=w3dState(env.id); st.seen[l+":"+o[1]
   info.append(h("div",{class:"line",style:"grid-template-columns:auto 1fr auto"},h("span",{style:"font-size:2.6rem",text:o[0]}),
     h("div",{},h("div",{class:"jp",lang:l,style:"font-size:1.6rem;font-weight:800",text:w3dLabel(l,o)}),l==="ja"?h("div",{class:"kana",text:o[2]}):null,h("div",{class:"pt",text:o[4]})),
     h("div",{class:"stack"},audioBtn(w3dSay(l,o),l),h("button",{class:"btn small",disabled:inRev,text:inRev?"✓ revisão":"＋ revisão",onclick:e=>{ w3dToReview(l,o); e.target.disabled=true; e.target.textContent="✓ revisão"; toast("Vai aparecer nas revisões."); }}))),
+    w3dAcaoBox(l,env,o),
     fotoDoObjeto(env,o));
   pulse(info);
 }
@@ -160,6 +161,7 @@ const G3={t:null,
     $$(".w3d-obj").forEach(x=>x.classList.remove("sel","hint","bad"));
     this.prompt.innerHTML="";
     if(this.mode==="ouvir"){ this.prompt.append(h("span",{class:"small",text:"Ache o que você ouvir:"}),audioBtn(w3dSay(l,o),l)); speak(w3dSay(l,o),l); }
+    else if(this.mode==="acao") this.prompt.append(h("span",{class:"small",text:"Ache o objeto que completa:"}),h("b",{lang:l,style:"font-size:1.3rem",text:w3dAcaoGap(l,this.env,o)||w3dLabel(l,o)}));
     else this.prompt.append(h("span",{class:"small",text:"Ache:"}),h("b",{lang:l,style:"font-size:1.5rem",text:l==="ja"?o[1]:o[3].replace(/^(der|die|das)\s+/,"")}));
     this.draw(); },
   tap(i,el){ if(!this.on||this.await) return; const o=this.cur(), l=this.l;
@@ -169,6 +171,9 @@ const G3={t:null,
     el.classList.add("sel"); el.querySelector(".lab").textContent=w3dLabel(l,o); speak(w3dSay(l,o),l); w3dState(this.env.id).seen[l+":"+o[1]]=1;
     const hit=()=>{ this.combo++; this.ok++; const g=(10+Math.min(this.combo,10)*2)*(this.tries?1:2); this.score+=g; try{ xpFly(g,this.combo); }catch(e){} tally(l,"voc",true,this.tries?3:6);
       const hs=w3dState(this.env.id).hits; hs[l+":"+o[1]]=(hs[l+":"+o[1]]||0)+1; };
+    if(this.mode==="acao"){ hit(); this.await=1; const a=w3dAcao(this.env,o); this.extra.innerHTML=""; if(a) speak(l==="ja"?a[0]:a[2],l);
+      this.extra.append(h("div",{class:"feedback ok"},h("div",{class:"verdict",lang:l,text:"✓ "+(a?(l==="ja"?a[0]:a[2]):w3dLabel(l,o))}),a&&l==="ja"?h("div",{class:"kana",text:a[1]}):null,h("div",{class:"pt small",text:a?a[3]:o[4]})));
+      setTimeout(()=>{ this.await=null; this.qi++; this.next(); },1600); this.draw(); return; }
     if(l==="de"){ const art=o[3].split(" ")[0]; this.await=1; this.extra.innerHTML="";
       const pl=/^(die Essstäbchen|die Socken|die Süßigkeiten|die Unterlagen)$/.test(o[3]);
       this.extra.append(h("div",{class:"small",text:"Artigo"+(pl?" (plural)":"")+":"}),h("div",{class:"row"},...["der","die","das"].map(a=>h("button",{class:"btn",text:a,onclick:()=>{
@@ -196,3 +201,6 @@ function fotoBox(f,alt){ if(!f) return null;
     h("figcaption",{class:"tiny muted"},"Foto: "+f[1]+" · "+f[2]+" · ",h("a",{href:f[3],target:"_blank",rel:"noopener",text:"Commons"}))); }
 function fotoDoObjeto(env,o){ return fotoBox(FOTOS[env.id+":"+o[1]],o[4]); }
 function fotoDaPalavra(v){ const k=fotoKey(v.lang,v.w); return k?fotoBox(FOTOS[k],v.m):null; }
+
+function w3dAcaoBox(l,env,o){ const a=w3dAcao(env,o); if(!a) return null; const t=l==="ja"?a[0]:a[2];
+  return h("div",{class:"line acao",style:"grid-template-columns:auto 1fr"},audioBtn(t,l),h("div",{},h("div",{class:"tiny muted",text:"🔗 o que se faz com ele"}),h("div",{lang:l,style:"font-weight:700",text:t}),l==="ja"?h("div",{class:"kana",text:a[1]}):null,h("div",{class:"pt small",text:a[3]}))); }

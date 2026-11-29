@@ -9,7 +9,7 @@ function applyExtra(){ let n=0;
 function loadExtra(){
   if(!/^https?:$/.test(location.protocol)) return;
   const get=f=>fetch("dados/"+f).then(r=>r.ok?r.json():null).catch(()=>null);
-  Promise.all([get("exemplos.json"),get("audio.json"),get("fotos.json")]).then(([ex,au,fo])=>{ if(ex&&ex.ja) EXTRA=ex; if(au) Object.assign(AUDIO_MAP,au); if(fo) FOTOS=fo; applyExtra(); buildAudioIndex(); });
+  Promise.all([get("exemplos.json"),get("audio.json"),get("fotos.json"),get("audio-frases.json")]).then(([ex,au,fo,af])=>{ if(ex&&ex.ja) EXTRA=ex; if(au) Object.assign(AUDIO_MAP,au); if(fo) FOTOS=fo; applyExtra(); buildAudioIndex(); if(af) Object.assign(AUDIO_TXT,af); });
 }
 
 /* ---- produção: dizer a palavra a partir do significado (reconhecimento de voz; sem microfone → escrever) ---- */

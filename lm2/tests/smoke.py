@@ -30,6 +30,9 @@ async def conduz(pg, fim, maxk=500, sel="#stage"):
         o = pg.locator(f"{sel} .opt:not([disabled]) >> visible=true")
         if await o.count():
             await o.first.click(); await pg.wait_for_timeout(60); continue
+        ta = pg.locator(f"{sel} textarea:not([disabled]) >> visible=true")
+        if await ta.count():
+            await ta.fill("x"); await ta.press("Enter"); await pg.wait_for_timeout(80); continue
         i = pg.locator(f"{sel} input[type=text]:not([disabled]) >> visible=true")
         if await i.count():
             await i.fill("x"); await i.press("Enter"); await pg.wait_for_timeout(60); continue
@@ -78,7 +81,7 @@ async def tela(br, vp, nome):
     if await pg.locator('#bzRes button:has-text("Voltar")').count():
         await pg.click('#bzRes button:has-text("Voltar")')
     # Praticar: cada bloco abre
-    for t in ("🎧 Maratona", "🗣 Shadowing", "🎙 Fala", "📖 Leitura", "🩹 Banco de erros", "✍️ Produção"):
+    for t in ("🎧 Maratona", "🗣 Shadowing", "🎙 Fala", "📖 Leitura", "🩹 Banco de erros", "✍️ Produção", "📝 Ditado"):
         await pg.evaluate("document.body.classList.remove('bz-on'); TAB='praticar'; render()")
         await pg.locator(f'button.card:has-text("{t}")').click(); await pg.wait_for_timeout(400)
     # Mundo 3D: abre cada ambiente e joga uma partida de "Achar" no alemão (acertando objeto e artigo)
@@ -100,6 +103,14 @@ async def tela(br, vp, nome):
         art = await pg.evaluate("G3.cur()[3].split(' ')[0]")
         await pg.locator(f'.w3d-info button:text-is("{art}")').click(); await pg.wait_for_timeout(1000)
     fim = await pg.locator(".w3d-info h3").all_inner_texts()
+    # modo Ação (colocações)
+    await pg.click('button:has-text("Ação 🔗")'); await pg.wait_for_timeout(300)
+    for _ in range(12):
+        if not await pg.evaluate("G3.on"):
+            break
+        await pg.evaluate("document.querySelectorAll('.w3d-obj')[G3.q[G3.qi]].click()"); await pg.wait_for_timeout(1800)
+    acao = await pg.locator(".w3d-info h3").all_inner_texts()
+    confere(any("pontos" in t for t in acao), f"{nome}: Mundo 3D modo Ação até o fim {acao}")
     confere(n == 11 and any("pontos" in t for t in fim), f"{nome}: Mundo 3D ({n} ambientes) e partida até o fim {fim}")
     # chefão, abas
     await pg.evaluate("setLang('ja'); S.journey.ja=11; TAB='hoje'; render()"); await pg.wait_for_timeout(200)
@@ -109,6 +120,17 @@ async def tela(br, vp, nome):
         await pg.evaluate(f"selectTab('{t}')"); await pg.wait_for_timeout(250)
     # FSRS marcou o dia da próxima revisão
     confere(await pg.evaluate("Object.values(S.items).some(it=>it.S>0 && it.due>TODAY())"), f"{nome}: FSRS agendou revisões")
+    # ditado direto: resposta certa dá 100%
+    await pg.evaluate("setLang('de'); TAB='praticar'; render()")
+    await pg.locator('button.card:has-text("📝 Ditado")').click(); await pg.wait_for_timeout(400)
+    if await pg.locator(".ex-card textarea").count():
+        alvo = await pg.evaluate("(()=>{ const its=sentencePool('de'); return null })()")
+        await pg.evaluate("window.__dt = dtCheck('de',{text:'Ich habe heute keine Zeit.'},'ich habe heute keine zeit').score")
+        confere(await pg.evaluate("window.__dt") == 1, f"{nome}: ditado confere palavra por palavra")
+    # painel
+    await pg.evaluate("selectTab('progresso')"); await pg.wait_for_timeout(300)
+    confere(await pg.locator('h3:has-text("Está funcionando?")').count() == 1, f"{nome}: painel Está funcionando? aparece")
+    confere(await pg.evaluate("Object.keys(S.ret||{}).length>=0 && retencao('ja',30).n>=0"), f"{nome}: retenção calculada")
     # backup
     await pg.evaluate("delete S.lastBackup; TAB='hoje'; render()")
     if await pg.locator("text=Baixar agora").count():

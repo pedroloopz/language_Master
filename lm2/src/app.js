@@ -97,8 +97,9 @@ function blockEsc(box){
     const c=choosePassage(l); if(!c){ box.append(h("p",{text:"Sem trechos disponíveis. Peça um pacote."}),nextBtn()); return; }
     box.append(passageView(l,c,end=>end.append(h("div",{class:"row"},h("button",{class:"btn",text:"Outro trecho",onclick:trecho}),nextBtn())))); };
   if(!longs.length){ trecho(); return; }
-  box.append(h("p",{class:"small muted",text:"Primeiro "+longs.length+" frase(s) longa(s), só no áudio. Depois um trecho em 3 passadas com shadowing."}));
-  runSeq(box,longs.map(it=>d=>exSentence(l,it,d)),()=>trecho());
+  box.append(h("p",{class:"small muted",text:"Primeiro "+longs.length+" frase(s) longa(s), só no áudio"+(P.short?"":", e um ditado")+". Depois um trecho em 3 passadas com shadowing."}));
+  const dit=P.short?[]:ditadoItems(l,1);
+  runSeq(box,longs.map(it=>d=>exSentence(l,it,d)).concat(dit.map(it=>d=>exDitado(l,it,d))),()=>trecho());
 }
 function blockGram(box){
   const l=L(), weak=weakGram(l), g=weak||nextGram(l);
@@ -186,7 +187,7 @@ function renderHoje(m){
     mottoCard(),
     dl!==l?h("div",{class:"tip small"},"Hoje é dia de "+(dl==="ja"?"日本語":"Deutsch")+". ",h("button",{class:"linkbtn",text:"Trocar",onclick:()=>setLang(dl)})):null));
   if(!STORAGE_OK) m.append(h("div",{class:"warnbox",text:"Este ambiente não está guardando o seu progresso. Exporte o backup no fim de cada sessão (aba Progresso)."}));
-  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Novo: 🏯 Mundo 3D (Praticar) com 11 ambientes para explorar e achar objetos, com 📷 foto real de cada objeto; 📅 revisões pelo FSRS; ✍️🎙 produção; 🔊 ~4.700 palavras com áudio; exemplos nas palavras do catálogo; 💾 lembrete de backup; 🦊 Kitsu; kana opcional; escuro à noite. Saíram: duelo diário, semanas de XP ×2 e confete a cada combo; a liga foi para Progresso."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
+  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Novo: 📝 ditado (no bloco de escuta e em Praticar); 🔬 painel “Está funcionando?” em Progresso, com retenção real e re-teste do mês; 🔗 Mundo 3D com a ação de cada objeto e o modo Achar pela ação; 📚 gramática nova (japonês até N2: 30 pontos; alemão até B1: 25) e 21 trechos novos; 🔊 frases com voz gravada chegando aos poucos."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
   const pw=h("div",{class:"pomo-wrap"},pomoCard()); m.append(pw);
   const stage=h("div",{id:"stage",class:"stack"}); m.append(stage);
   if(!P.running){
@@ -340,6 +341,7 @@ function renderPraticar(m){
     tile("🎙 Fala","Ouça e repita; o app confere",b=>runSeq(b,falaItems(l).slice(0,5).map(it=>d=>exFala(l,it,d)),r=>b.append(h("p",{text:"Fala: "+r.ok+" boa(s) de "+(r.ok+r.no)+"."})))),
     tile("📖 Leitura","Trechos com áudio por frase",leitura),
     tile("🩹 Banco de erros","Treino com o que você errou",errTrain),
+    tile("📝 Ditado","Ouça a frase e escreva",ditadoTreino),
     tile("✍️ Produção","Do significado à palavra: escrever ou falar",producaoTreino),
     tile("🏯 Mundo 3D","11 ambientes: explore e ache objetos",mundo3d),
     tile("⚡ Catálogo","Blitz: N2 e alemão A1–B1",catalogMenu)),box);
@@ -392,6 +394,7 @@ function renderProgresso(m){
   counts.forEach((c,i)=>fc.append(h("div",{class:"fc"},h("b",{class:"tiny",text:c}),h("i",{style:`height:${70*c/mx}%`}),h("span",{text:i===0?"hoje":brDate(addDays(TODAY(),i))}))));
   m.append(h("div",{class:"card stack"},h("h3",{text:"14 semanas"}),heat,h("div",{class:"tiny muted",text:"vermelho = japonês · dourado = alemão · as duas cores = os dois idiomas no dia"})),h("div",{class:"card stack"},h("h3",{text:"Revisões dos próximos 7 dias"}),fc));
   m.append(knowledgeCard());
+  m.append(painelCard());
   m.append(h("div",{class:"card stack"},h("h3",{text:"Backup"}),h("div",{class:"row"},h("button",{class:"btn",text:"⬇ Exportar backup",onclick:exportBackup}),h("button",{class:"btn",text:"📋 Copiar backup",onclick:()=>{ S.lastBackup=TODAY(); save(); copyText(JSON.stringify(S)); }}),h("button",{class:"btn",text:"⬆ Importar backup",onclick:()=>importBox("backup")})),
     h("p",{class:"tiny muted",text:"Backup automático das últimas 3 sessões guardado no aparelho. "+(STORAGE_OK?"O armazenamento está funcionando.":"⚠️ O armazenamento NÃO está funcionando aqui.")})));
   m.append(badgesCard(),voiceCard(),settingsCard());
