@@ -39,6 +39,16 @@ jobs:
             find "/tmp/$k" -iname 'License*.txt' -exec cp {} "kits/$k/" \; -quit
             echo "$k: $(ls kits/$k/glb | wc -l) glb, $(ls kits/$k/prev | wc -l) png"
           done
+          # Furniture Kit 2.0 (GLB): o zip do OpenGameArt é a versão antiga, sem GLB; cópia do kit original (CC0) num repositório público
+          if [ "$(ls kits/furniture-kit/glb 2>/dev/null | wc -l)" = "0" ]; then
+            git clone -q --depth 1 --filter=blob:none --sparse https://github.com/RetroDECK/RetroQUEST /tmp/rq
+            (cd /tmp/rq && git sparse-checkout set assets/kenney_furniture-kit)
+            mkdir -p kits/furniture-kit/glb kits/furniture-kit/prev
+            find /tmp/rq/assets/kenney_furniture-kit -iname '*.glb' -exec cp {} kits/furniture-kit/glb/ \;
+            find /tmp/rq/assets/kenney_furniture-kit \( -ipath '*preview*' -o -ipath '*isometric*' \) -iname '*.png' -exec cp -n {} kits/furniture-kit/prev/ \; 2>/dev/null || true
+            find /tmp/rq/assets/kenney_furniture-kit -iname 'License*.txt' -exec cp {} kits/furniture-kit/ \; -quit
+            echo "furniture-kit (git): $(ls kits/furniture-kit/glb | wc -l) glb, $(ls kits/furniture-kit/prev | wc -l) png"
+          fi
           du -sh kits
       - name: Ramo modelos-kits
         run: |
