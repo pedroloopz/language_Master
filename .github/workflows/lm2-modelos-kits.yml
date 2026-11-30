@@ -37,6 +37,8 @@ jobs:
             find "/tmp/$k" -ipath '*preview*' -iname '*.png' -exec cp {} "kits/$k/prev/" \; 2>/dev/null || true
             find "/tmp/$k" -ipath '*isometric*' -iname '*.png' -exec cp -n {} "kits/$k/prev/" \; 2>/dev/null || true
             find "/tmp/$k" -iname 'License*.txt' -exec cp {} "kits/$k/" \; -quit
+            t=$(find "/tmp/$k" -ipath '*glb*' -ipath '*textures*' -iname '*.png' | head -1); [ -z "$t" ] && t=$(find "/tmp/$k" -ipath '*textures*' -iname 'colormap*.png' | head -1)
+            [ -n "$t" ] && mkdir -p "kits/$k/glb/Textures" && cp "$(dirname "$t")"/*.png "kits/$k/glb/Textures/"
             echo "$k: $(ls kits/$k/glb | wc -l) glb, $(ls kits/$k/prev | wc -l) png"
           done
           # Furniture Kit 2.0 (GLB): o zip do OpenGameArt é a versão antiga, sem GLB; cópia do kit original (CC0) num repositório público
