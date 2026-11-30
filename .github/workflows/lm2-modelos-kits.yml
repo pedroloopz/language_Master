@@ -1,0 +1,46 @@
+name: lm2-modelos-kits
+
+# Baixa kits 3D do Kenney (licença CC0) e põe os modelos (.glb) e as prévias no ramo modelos-kits,
+# para escolher quais entram no Mundo 3D do Language Master 2. Só à mão (Actions -> lm2-modelos-kits).
+on:
+  workflow_dispatch:
+    inputs:
+      kits:
+        description: "Kits do kenney.nl (nomes da URL, separados por espaço)"
+        required: false
+        default: "furniture-kit food-kit car-kit train-kit city-kit-commercial city-kit-suburban city-kit-roads nature-kit mini-characters blocky-characters survival-kit holiday-kit"
+
+permissions:
+  contents: write
+
+jobs:
+  kits:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Baixar
+        run: |
+          mkdir -p kits
+          for k in ${{ inputs.kits }}; do
+            url=$(curl -sL "https://kenney.nl/assets/$k" | grep -oE 'https://kenney\.nl/media/pages/assets/[^"]+\.zip' | head -1)
+            [ -z "$url" ] && { echo "sem zip: $k"; continue; }
+            echo "$k <- $url"
+            curl -sL "$url" -o "/tmp/$k.zip" && mkdir -p "/tmp/$k" && unzip -q -o "/tmp/$k.zip" -d "/tmp/$k" || { echo "falhou: $k"; continue; }
+            mkdir -p "kits/$k/glb" "kits/$k/prev"
+            find "/tmp/$k" -iname '*.glb' -exec cp {} "kits/$k/glb/" \;
+            find "/tmp/$k" -ipath '*preview*' -iname '*.png' -exec cp {} "kits/$k/prev/" \; 2>/dev/null || true
+            find "/tmp/$k" -ipath '*isometric*' -iname '*.png' -exec cp -n {} "kits/$k/prev/" \; 2>/dev/null || true
+            find "/tmp/$k" -iname 'License*.txt' -exec cp {} "kits/$k/" \; -quit
+            echo "$k: $(ls kits/$k/glb | wc -l) glb, $(ls kits/$k/prev | wc -l) png"
+          done
+          du -sh kits
+      - name: Ramo modelos-kits
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan modelos-kits
+          git rm -rf -q --cached .
+          git add kits
+          git commit -q -m "kits 3D do Kenney (CC0)"
+          git push -f origin modelos-kits
