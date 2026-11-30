@@ -23,8 +23,13 @@ jobs:
         run: |
           mkdir -p kits
           for k in ${{ inputs.kits }}; do
-            url=$(curl -sL "https://kenney.nl/assets/$k" | grep -oE 'https://kenney\.nl/media/pages/assets/[^"]+\.zip' | head -1)
-            [ -z "$url" ] && { echo "sem zip: $k"; continue; }
+            pag=$(curl -sL -A "Mozilla/5.0" "https://kenney.nl/assets/$k")
+            url=$(echo "$pag" | grep -oE '(https://kenney\.nl)?/media/[^"'"'"' ]+\.zip' | head -1)
+            [ -n "$url" ] && [ "${url#/}" != "$url" ] && url="https://kenney.nl$url"
+            if [ -z "$url" ]; then   # espelho oficial no OpenGameArt
+              url=$(curl -sL -A "Mozilla/5.0" "https://opengameart.org/content/$k" | grep -oE 'https://opengameart\.org/sites/default/files/[^"]+\.zip' | head -1)
+            fi
+            [ -z "$url" ] && { echo "sem zip: $k ($(echo "$pag" | grep -o 'zip' | wc -l) menções)"; echo "$pag" | grep -oE 'href="[^"]*(download|zip)[^"]*"' | head -5; continue; }
             echo "$k <- $url"
             curl -sL "$url" -o "/tmp/$k.zip" && mkdir -p "/tmp/$k" && unzip -q -o "/tmp/$k.zip" -d "/tmp/$k" || { echo "falhou: $k"; continue; }
             mkdir -p "kits/$k/glb" "kits/$k/prev"
