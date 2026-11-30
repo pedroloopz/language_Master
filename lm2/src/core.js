@@ -1,5 +1,5 @@
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="2.6.0", SCHEMA=1;
+const APP_VERSION="2.6.1", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -185,7 +185,8 @@ function speak(text,l,o){
   ttsSpeak(text,l,o);
 }
 function ttsSpeak(text,l,o){
-  o=o||{}; const my=++SPEAK_ID; let n=0; const times=o.times||1;
+  o=o||{}; if(typeof stopClip==="function") stopClip();   // nunca voz do aparelho por cima de um clipe
+  const my=++SPEAK_ID; let n=0; const times=o.times||1;
   LAST_AUDIO=()=>speak(text,l,o);
   const one=()=>{ if(my!==SPEAK_ID) return;
     let fired=false; const rate=o.rate||defaultRate(l);

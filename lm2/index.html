@@ -1143,7 +1143,7 @@ perguntas:[["O que é mais importante, segundo o texto?","Manter a regularidade"
 );
 
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="2.6.0", SCHEMA=1;
+const APP_VERSION="2.6.1", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -1329,7 +1329,8 @@ function speak(text,l,o){
   ttsSpeak(text,l,o);
 }
 function ttsSpeak(text,l,o){
-  o=o||{}; const my=++SPEAK_ID; let n=0; const times=o.times||1;
+  o=o||{}; if(typeof stopClip==="function") stopClip();   // nunca voz do aparelho por cima de um clipe
+  const my=++SPEAK_ID; let n=0; const times=o.times||1;
   LAST_AUDIO=()=>speak(text,l,o);
   const one=()=>{ if(my!==SPEAK_ID) return;
     let fired=false; const rate=o.rate||defaultRate(l);
@@ -2396,17 +2397,22 @@ function buildAudioIndex(){
   if(typeof W3D!=="undefined") W3D.forEach(env=>env.objs.forEach(o=>{ const fj=AUDIO_MAP["ja:"+o[1]], fd=AUDIO_MAP["de:"+o[3]]; if(fj){ AUDIO_TXT["ja|"+o[2]]=AUDIO_TXT["ja|"+o[2]]||fj; } if(fd) AUDIO_TXT["de|"+o[3]]=fd; }));
   (DE_DIAG||[]).forEach(a=>{ const w=a[0].replace(/^(der|die|das)\s+/,""); const f=AUDIO_MAP["de:"+w]; if(f){ AUDIO_TXT["de|"+a[0]]=f; AUDIO_TXT["de|"+w]=f; } });
 }
-let CLIP=null;
+let CLIP=null, CLIP_ID=0;
 function clipFor(text,l){ return AUDIO_TXT[l+"|"+text]||null; }
+/* Toca um clipe gravado. Cada chamada tem um número: chamada antiga não toca, não repete e não cai na voz
+   do aparelho depois que outra começou (antes, um play() interrompido virava voz do aparelho por cima). */
 function playClip(file,o,fallback,l){
+  const my=++CLIP_ID, vivo=()=>my===CLIP_ID;
+  const fb=()=>{ if(!vivo()) return; CLIP_ID++; try{ CLIP&&CLIP.pause(); }catch(e){} fallback(); };
   try{ if(!CLIP) CLIP=new Audio(); CLIP.pause(); CLIP.src=file; CLIP.playbackRate=Math.max(.6,Math.min(1.6,o.rate||(l&&typeof defaultRate==="function"?defaultRate(l):1)));
     let n=0; const times=o.times||1;
-    CLIP.onended=()=>{ n++; o.onrep&&o.onrep(n); if(n<times) setTimeout(()=>{ try{ CLIP.currentTime=0; CLIP.play(); }catch(e){} },o.gap||1500); else o.onend&&o.onend(); };
-    CLIP.onerror=()=>fallback();
-    o.onstart&&o.onstart(); const p=CLIP.play(); if(p&&p.catch) p.catch(()=>fallback());
-  }catch(e){ fallback(); }
+    CLIP.onended=()=>{ if(!vivo()) return; n++; o.onrep&&o.onrep(n);
+      if(n<times) setTimeout(()=>{ if(!vivo()) return; try{ CLIP.currentTime=0; CLIP.play().catch(()=>{}); }catch(e){} },o.gap||1500); else o.onend&&o.onend(); };
+    CLIP.onerror=()=>fb();
+    o.onstart&&o.onstart(); const p=CLIP.play(); if(p&&p.catch) p.catch(e=>{ if(e&&e.name==="AbortError") return; fb(); });
+  }catch(e){ fb(); }
 }
-function stopClip(){ try{ CLIP&&CLIP.pause(); }catch(e){} }
+function stopClip(){ CLIP_ID++; try{ CLIP&&CLIP.pause(); }catch(e){} }
 
 /* ---- conhecimento vivo: diagnóstico + o que você aprende no app ---- */
 const catKnown=k=>{ const c=S.catalog[k]; if(!c) return null; const st=catStats(k); return st.seen?{rate:st.rate,seen:st.seen,N:st.N}:null; };
