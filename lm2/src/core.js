@@ -1,5 +1,5 @@
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="2.7.0", SCHEMA=1;
+const APP_VERSION="2.8.0", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -41,16 +41,19 @@ function blankState(){return {schemaVersion:SCHEMA,appVersion:APP_VERSION,create
   catalog:{}, packs:[], note:"", deDiagDone:false, lastSeenVersion:null};}
 let S=blankState();
 function loadState(){
-  try{ const raw=localStorage.getItem(LS); if(raw){ S=migrate(JSON.parse(raw)); }
+  try{ const raw=localStorage.getItem(LS); if(raw){ let o=null; try{ o=JSON.parse(raw); }catch(e){ try{ localStorage.setItem("lm2_corrompido_"+Date.now(),raw); }catch(er){} o=recuperaBackup(); }
+         if(o){ const antes=o.appVersion; S=migrate(o); if(antes&&antes!==APP_VERSION){ try{ localStorage.setItem("lm2_antes_da_"+APP_VERSION,raw); }catch(e){} } S.appVersion=APP_VERSION; } }
+       else { const o=recuperaBackup(); if(o) S=migrate(o); }
        localStorage.setItem("lm2_probe","1"); if(localStorage.getItem("lm2_probe")!=="1") STORAGE_OK=false; }
   catch(e){ STORAGE_OK=false; }
   S.loads=(S.loads||0)+1;
 }
+function recuperaBackup(){ for(const k of ["lm2_bak_1","lm2_bak_2","lm2_bak_3"]){ try{ const r=localStorage.getItem(k); if(r){ const o=JSON.parse(r); if(o&&o.items) return o; } }catch(e){} } return null; }
 function migrate(o){
   const b=blankState();
   // versão 1: completa campos novos sem perder nada
   for(const k in b) if(o[k]===undefined) o[k]=b[k];
-  for(const k in b.settings) if(o.settings[k]===undefined) o.settings[k]=b.settings[k];
+  o.settings=o.settings||{}; for(const k in b.settings) if(o.settings[k]===undefined) o.settings[k]=b.settings[k];
   o.schemaVersion=SCHEMA; return o;
 }
 let saveT=null;
@@ -253,7 +256,7 @@ function coverage(l,text){
 
 /* ---------------- histórico diário ---------------- */
 function dayRec(l,d){ d=d||TODAY(); S.hist[d]=S.hist[d]||{}; return S.hist[d][l]=S.hist[d][l]||{min:0,ok:0,no:0,xp:0,esc:0,sh:0,fala:0,neu:0,rev:0,pomo:0}; }
-function addDay(l,o){ const r=dayRec(l); for(const k in o) r[k]=(r[k]||0)+o[k]; if(o.xp) S.xp=(S.xp||0)+o.xp; save(); refreshChrome(); if(typeof afterXP==="function") afterXP(); }
+function addDay(l,o){ const r=dayRec(l); for(const k in o) r[k]=(r[k]||0)+o[k]; if(o.xp) S.xp=(S.xp||0)+o.xp; save(); refreshChrome(); if(typeof afterXP==="function") afterXP(); if(typeof checaMetas==="function") checaMetas(l); }
 function xpOf(d){ const r=S.hist[d]||{}; return (r.ja?r.ja.xp:0)+(r.de?r.de.xp:0); }
 const LEVELS=[0,150,400,800,1400,2200,3200,4500,6000,8000,10500,13500,17000,21000,26000];
 function rankOf(xp){ let i=0; while(i<LEVELS.length-1 && xp>=LEVELS[i+1]) i++; const a=LEVELS[i], b=LEVELS[Math.min(i+1,LEVELS.length-1)]; return {lv:i+1, pct:b>a?(xp-a)/(b-a):1, next:b}; }

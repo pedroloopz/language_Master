@@ -56,10 +56,11 @@ function startPomo(){
   document.body.classList.add("running"); newSess(L(),P.short?"curto":"completo");
   clearInterval(P.iv); P.iv=setInterval(tick,250); TAB="hoje"; render(); showBlock();
 }
-function tick(){ if(!P.running||P.paused){ P.last=Date.now(); return; } const now=Date.now(); P.left-=now-P.last; P.last=now; if(P.left<=0){ nextBlock(false); } updateClock(); }
+function tick(){ if(!P.running||P.paused){ P.last=Date.now(); return; } const now=Date.now(); P.left-=now-P.last; P.last=now; if(P.left<=0&&!P.wantNext){ P.wantNext=true; avisoTempo(); } updateClock(); }
 function togglePause(){ P.paused=!P.paused; P.last=Date.now(); const b=POMO_EL&&POMO_EL.querySelector(".btn.primary"); if(b) b.textContent=P.paused?"Continuar":"Pausar"; }
 function nextBlock(manual){
-  stopAudio(); if(P.idx>=P.plan.length-1){ endPomo(false); return; }
+  stopAudio(); P.wantNext=false; if(!manual) try{ fanfarra("bloco"); }catch(e){}
+  if(P.idx>=P.plan.length-1){ endPomo(false); return; }
   P.idx++; P.left=P.plan[P.idx].min*60000; P.last=Date.now();
   try{ navigator.vibrate&&navigator.vibrate(120); }catch(e){}
   if(!manual) toast("Tempo do bloco acabou. Agora: "+P.plan[P.idx].name+".");
@@ -73,7 +74,10 @@ function showBlock(){
   ({rev:blockRev,new:blockNew,esc:blockEsc,gram:blockGram,fecha:blockFecha})[b.id](box);
 }
 const nextBtn=()=>h("button",{class:"btn primary",text:"Próximo bloco",onclick:()=>nextBlock(true)});
-function afterSeq(box,r,title){ box.innerHTML=""; box.append(h("div",{class:"card stack"},h("h3",{text:title}),h("p",{text:r.ok+" certo(s) e "+r.no+" erro(s)."}),nextBtn())); }
+function afterSeq(box,r,title){ box.innerHTML=""; const perf=r.no===0&&r.ok>=3;
+  box.append(h("div",{class:"card stack"},h("h3",{text:title+(perf?" · ✨ Perfeito!":"")}),h("p",{text:r.ok+" certo(s) e "+r.no+" erro(s)."}),nextBtn()));
+  if(perf) try{ fanfarra("perfeito"); }catch(e){}
+  if(P.running&&P.wantNext) setTimeout(()=>{ if(P.running&&P.wantNext&&document.body.contains(box)) nextBlock(false); },1500); }
 function blockRev(box){
   const l=L(), due=dueList(l), list=due.slice(0,30);
   if(!list.length){ box.append(h("div",{class:"card stack"},h("p",{text:"Nenhuma revisão vencida. Pode seguir."}),nextBtn())); return; }
@@ -95,11 +99,12 @@ function blockEsc(box){
   const l=L(), n=P.short?2:3, longs=pickLong(l,n);
   const trecho=()=>{ box.innerHTML=""; if(P.short){ afterSeq(box,{ok:SESS.skill.esc[0],no:SESS.skill.esc[1]},"Escuta feita"); return; }
     const c=choosePassage(l); if(!c){ box.append(h("p",{text:"Sem trechos disponíveis. Peça um pacote."}),nextBtn()); return; }
-    box.append(passageView(l,c,end=>end.append(h("div",{class:"row"},h("button",{class:"btn",text:"Outro trecho",onclick:trecho}),nextBtn())))); };
+    box.append(passageView(l,c,end=>{ end.append(h("div",{class:"row"},h("button",{class:"btn",text:"Outro trecho",onclick:trecho}),nextBtn()));
+      if(P.running&&P.wantNext) setTimeout(()=>{ if(P.running&&P.wantNext&&document.body.contains(end)) nextBlock(false); },2000); })); };
   if(!longs.length){ trecho(); return; }
   box.append(h("p",{class:"small muted",text:"Primeiro "+longs.length+" frase(s) longa(s), só no áudio"+(P.short?"":", e um ditado")+". Depois um trecho em 3 passadas com shadowing."}));
   const dit=P.short?[]:ditadoItems(l,1);
-  runSeq(box,longs.map(it=>d=>exSentence(l,it,d)).concat(dit.map(it=>d=>exDitado(l,it,d))),()=>trecho());
+  runSeq(box,longs.map(it=>d=>exSentence(l,it,d)).concat(dit.map(it=>d=>exDitado(l,it,d))),()=>{ if(P.running&&P.wantNext&&!P.short){ /* tempo acabou nas frases: o trecho com shadowing fica para depois */ } trecho(); });
 }
 function blockGram(box){
   const l=L(), weak=weakGram(l), g=weak||nextGram(l);
@@ -172,9 +177,9 @@ function professor(l){
 }
 
 /* ---------------- HOJE ---------------- */
-function goalsCard(){
-  const l=L(), r=dayRec(l), due=dueList(l).length;
-  const goals=[["Revisões em dia",due===0?1:0,1,due?due+" vencidas":"✓"],["Palavras novas",Math.min(r.neu,newPerDay(l)),newPerDay(l)],["1 trecho de escuta",Math.min(r.esc,1),1],["Shadowing (10 rep.)",Math.min(r.sh,10),10],["1 exercício de fala",Math.min(r.fala,1),1]];
+function metasDoDia(l){ const r=dayRec(l), due=dueList(l).length;
+  return [["Revisões em dia",due===0?1:0,1,due?due+" vencidas":"✓"],["Palavras novas",Math.min(r.neu,newPerDay(l)),newPerDay(l)],["1 trecho de escuta",Math.min(r.esc,1),1],["Shadowing (10 rep.)",Math.min(r.sh,10),10],["1 exercício de fala",Math.min(r.fala,1),1]]; }
+function goalsCard(){ const l=L(), goals=metasDoDia(l);
   return h("div",{class:"card stack"},h("h3",{text:"Metas de hoje"}),...goals.map(([t,a,n,lab])=>h("div",{class:"goal"+(a>=n?" done":"")},h("span",{class:"mark",text:a>=n?"✓":""}),h("span",{class:"gt",text:t}),h("span",{class:"gp",text:lab||a+"/"+n}))));
 }
 function renderHoje(m){
@@ -187,7 +192,7 @@ function renderHoje(m){
     mottoCard(),
     dl!==l?h("div",{class:"tip small"},"Hoje é dia de "+(dl==="ja"?"日本語":"Deutsch")+". ",h("button",{class:"linkbtn",text:"Trocar",onclick:()=>setLang(dl)})):null));
   if(!STORAGE_OK) m.append(h("div",{class:"warnbox",text:"Este ambiente não está guardando o seu progresso. Exporte o backup no fim de cada sessão (aba Progresso)."}));
-  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Novo: 🏯 Mundo 3D de verdade — móveis, comida, prédios, trem e pessoas em 3D (modelos Kenney), com luz e sombra. Gire com o dedo, ＋/－ para aproximar. Celular lento? Progresso › Ajustes › Mundo 3D: simples."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
+  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Novo: ▶ acertou? o app segue sozinho depois do áudio; 🎵 o som do acerto sobe a cada acerto seguido, com marcos de 🔥 5, 10, 20; 🏆 comemoração quando as metas do dia fecham; ✨ bloco perfeito; ⏰ o tempo do bloco não corta mais o trecho no meio — o shadowing sempre acontece. Seu progresso tem backup automático todo dia no próprio celular."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
   const pw=h("div",{class:"pomo-wrap"},pomoCard()); m.append(pw);
   const stage=h("div",{id:"stage",class:"stack"}); m.append(stage);
   if(!P.running){
@@ -406,6 +411,8 @@ function settingsCard(){
   const vs=l=>{ const list=VOICES.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(l)); return list.length?sel("Voz "+(l==="ja"?"japonês":"alemão"),(S.settings.voice||{})[l]||"",[["","automática"],...list.map(v=>[v.name,v.name])],x=>{ S.settings.voice[l]=x; save(); }):h("div",{class:"warnbox small",text:"Sem voz de "+(l==="ja"?"japonês":"alemão")+" neste aparelho. No Android: Configurações › Gerenciamento geral › Saída de conversão de texto em voz › mecanismo do Google › Instalar dados de voz › "+(l==="ja"?"日本語":"Deutsch")+"."}); };
   return h("div",{class:"card stack"},h("h3",{text:"Configurações"}),
     sel("Tema",S.settings.theme,[["auto","automático (escuro à noite)"],["light","claro"],["dark","escuro"]],v=>{ S.settings.theme=v; save(); applyTheme(); }),
+    sel("Avançar sozinho quando acertar",S.settings.autoNext===false?"nao":"sim",[["sim","sim (depois do áudio)"],["nao","não, eu toco em Continuar"]],v=>{ S.settings.autoNext=v==="sim"; save(); }),
+    sel("Vibrar ao acertar/errar",S.settings.vibra===false?"nao":"sim",[["sim","sim"],["nao","não"]],v=>{ S.settings.vibra=v==="sim"; save(); }),
     sel("Mundo 3D",S.settings.w3dSimples?"simples":"3d",[["3d","3D completo (modelos, luz e sombra)"],["simples","simples (celular lento)"]],v=>{ S.settings.w3dSimples=v==="simples"; save(); }),
     sel("Leitura em kana",S.settings.kana===false?"off":"on",[["on","sempre visível"],["off","escondida (toque para ver)"]],v=>{ S.settings.kana=v==="on"; save(); applyKana(); }),
     sel("Modo DeX",S.settings.dex,[["auto","automático (tela larga + mouse)"],["on","sempre"],["off","nunca"]],v=>{ S.settings.dex=v; save(); applyDex(); render(); }),
@@ -438,7 +445,7 @@ document.addEventListener("keydown",e=>{
 
 /* ---------------- início ---------------- */
 function boot(){
-  loadState(); buildContent(); buildAudioIndex(); applyTheme(); applyDex(); applyKana(); persistStorage(); loadExtra(); setInterval(applyTheme,600000);
+  loadState(); if(S.lastBak!==TODAY()&&Object.keys(S.items||{}).length){ rotateBackup(); S.lastBak=TODAY(); } buildContent(); buildAudioIndex(); applyTheme(); applyDex(); applyKana(); persistStorage(); loadExtra(); setInterval(applyTheme,600000);
   try{ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",applyTheme); matchMedia("(min-width: 980px) and (pointer: fine)").addEventListener("change",()=>{ const was=document.body.classList.contains("dex"); applyDex(); if(was!==document.body.classList.contains("dex")) render(); }); }catch(e){}
   const navs=$$("[data-tabs]"); navs.forEach(nv=>TABS.forEach(([k,ic,t])=>nv.append(h("button",{role:"tab","data-tab":k,"aria-selected":String(k===TAB),onclick:()=>selectTab(k)},h("span",{class:"ic",text:ic}),h("span",{text:t}),k==="revisar"?h("span",{class:"badge dueBadge",hidden:true,text:"0"}):null))));
   $$(".switch").forEach(sw=>["ja","de"].forEach(l=>sw.append(h("button",{type:"button","data-lang":l,"aria-pressed":"false",text:l==="ja"?"日本語":"Deutsch",onclick:()=>{ if(P.running){ toast("Termine ou encerre o pomodoro antes de trocar o idioma."); return; } setLang(l); }}))));

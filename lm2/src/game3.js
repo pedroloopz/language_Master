@@ -73,8 +73,8 @@ function confetti(n){
   requestAnimationFrame(step);
 }
 let ACX=null;
-function chime(good){ if(!S.settings.sounds) return; try{ ACX=ACX||new (window.AudioContext||window.webkitAudioContext)(); const t=ACX.currentTime;
-  const notes=good?[880,1320]:[300]; notes.forEach((f,i)=>{ const o=ACX.createOscillator(), g=ACX.createGain(); o.type="sine"; o.frequency.value=f; g.gain.setValueAtTime(0,t+i*.07); g.gain.linearRampToValueAtTime(good?.06:.04,t+i*.07+.01); g.gain.exponentialRampToValueAtTime(.0001,t+i*.07+.18); o.connect(g).connect(ACX.destination); o.start(t+i*.07); o.stop(t+i*.07+.2); }); }catch(e){} }
+function chime(good,combo){ if(!S.settings.sounds) return; try{ ACX=ACX||new (window.AudioContext||window.webkitAudioContext)(); const t=ACX.currentTime;
+  const k=good?Math.pow(2,Math.min(12,Math.max(0,(combo||1)-1))/12):1; const notes=good?[880*k,1320*k]:[300]; notes.forEach((f,i)=>{ const o=ACX.createOscillator(), g=ACX.createGain(); o.type="sine"; o.frequency.value=f; g.gain.setValueAtTime(0,t+i*.07); g.gain.linearRampToValueAtTime(good?.06:.04,t+i*.07+.01); g.gain.exponentialRampToValueAtTime(.0001,t+i*.07+.18); o.connect(g).connect(ACX.destination); o.start(t+i*.07); o.stop(t+i*.07+.2); }); }catch(e){} }
 function pulse(el){ if(!el||REDUCED()) return; el.classList.remove("pulse"); void el.offsetWidth; el.classList.add("pulse"); }
 
 /* ---- teste de vozes ---- */

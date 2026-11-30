@@ -340,6 +340,12 @@ textarea[lang]{width:100%;font-size:1.05rem;padding:10px;border-radius:12px;bord
 .w3d-lab3{position:absolute;left:0;top:0;display:none;font:700 15px/1.25 var(--body,system-ui);color:#1b1b1b;background:rgba(255,255,255,.94);border-radius:8px;padding:2px 8px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.3)}
 .w3d-carga{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.5);animation:w3dPisca 1.2s ease-in-out infinite}
 @keyframes w3dPisca{50%{opacity:.45}}
+/* avanço automático: o botão enche antes de seguir */
+.btn.auto{position:relative;overflow:hidden}
+.btn.auto.enchendo::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:rgba(255,255,255,.75);transform-origin:left;animation:encher .9s linear forwards}
+@keyframes encher{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion: reduce){.btn.auto.enchendo::after{animation:none}}
+.sh-linha.now{background:color-mix(in srgb,var(--accent) 14%,transparent);border-radius:10px;padding-left:8px!important;transition:background .3s}
 </style></head>
 <body class="lang-ja">
 <canvas id="bzSky"></canvas>
@@ -1152,7 +1158,7 @@ perguntas:[["O que é mais importante, segundo o texto?","Manter a regularidade"
 );
 
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="2.7.0", SCHEMA=1;
+const APP_VERSION="2.8.0", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -1194,16 +1200,19 @@ function blankState(){return {schemaVersion:SCHEMA,appVersion:APP_VERSION,create
   catalog:{}, packs:[], note:"", deDiagDone:false, lastSeenVersion:null};}
 let S=blankState();
 function loadState(){
-  try{ const raw=localStorage.getItem(LS); if(raw){ S=migrate(JSON.parse(raw)); }
+  try{ const raw=localStorage.getItem(LS); if(raw){ let o=null; try{ o=JSON.parse(raw); }catch(e){ try{ localStorage.setItem("lm2_corrompido_"+Date.now(),raw); }catch(er){} o=recuperaBackup(); }
+         if(o){ const antes=o.appVersion; S=migrate(o); if(antes&&antes!==APP_VERSION){ try{ localStorage.setItem("lm2_antes_da_"+APP_VERSION,raw); }catch(e){} } S.appVersion=APP_VERSION; } }
+       else { const o=recuperaBackup(); if(o) S=migrate(o); }
        localStorage.setItem("lm2_probe","1"); if(localStorage.getItem("lm2_probe")!=="1") STORAGE_OK=false; }
   catch(e){ STORAGE_OK=false; }
   S.loads=(S.loads||0)+1;
 }
+function recuperaBackup(){ for(const k of ["lm2_bak_1","lm2_bak_2","lm2_bak_3"]){ try{ const r=localStorage.getItem(k); if(r){ const o=JSON.parse(r); if(o&&o.items) return o; } }catch(e){} } return null; }
 function migrate(o){
   const b=blankState();
   // versão 1: completa campos novos sem perder nada
   for(const k in b) if(o[k]===undefined) o[k]=b[k];
-  for(const k in b.settings) if(o.settings[k]===undefined) o.settings[k]=b.settings[k];
+  o.settings=o.settings||{}; for(const k in b.settings) if(o.settings[k]===undefined) o.settings[k]=b.settings[k];
   o.schemaVersion=SCHEMA; return o;
 }
 let saveT=null;
@@ -1406,7 +1415,7 @@ function coverage(l,text){
 
 /* ---------------- histórico diário ---------------- */
 function dayRec(l,d){ d=d||TODAY(); S.hist[d]=S.hist[d]||{}; return S.hist[d][l]=S.hist[d][l]||{min:0,ok:0,no:0,xp:0,esc:0,sh:0,fala:0,neu:0,rev:0,pomo:0}; }
-function addDay(l,o){ const r=dayRec(l); for(const k in o) r[k]=(r[k]||0)+o[k]; if(o.xp) S.xp=(S.xp||0)+o.xp; save(); refreshChrome(); if(typeof afterXP==="function") afterXP(); }
+function addDay(l,o){ const r=dayRec(l); for(const k in o) r[k]=(r[k]||0)+o[k]; if(o.xp) S.xp=(S.xp||0)+o.xp; save(); refreshChrome(); if(typeof afterXP==="function") afterXP(); if(typeof checaMetas==="function") checaMetas(l); }
 function xpOf(d){ const r=S.hist[d]||{}; return (r.ja?r.ja.xp:0)+(r.de?r.de.xp:0); }
 const LEVELS=[0,150,400,800,1400,2200,3200,4500,6000,8000,10500,13500,17000,21000,26000];
 function rankOf(xp){ let i=0; while(i<LEVELS.length-1 && xp>=LEVELS[i+1]) i++; const a=LEVELS[i], b=LEVELS[Math.min(i+1,LEVELS.length-1)]; return {lv:i+1, pct:b>a?(xp-a)/(b-a):1, next:b}; }
@@ -1427,7 +1436,7 @@ function newSess(l,plan){ SESS={lang:l,plan,ok:0,no:0,xp:0,newWords:[],errs:[],s
 let COMBO=0;
 function tally(l,skill,ok,xp){
   COMBO=ok?COMBO+1:0; xp=((xp!=null?xp:(ok?5:1))+(COMBO>=5?2:0))*(typeof evMult==="function"?evMult(skill):1);
-  addDay(l,{[ok?"ok":"no"]:1, xp}); try{ xpFly(xp,COMBO); chime(ok); }catch(e){}
+  addDay(l,{[ok?"ok":"no"]:1, xp}); try{ xpFly(xp,COMBO); chime(ok,COMBO); vibra(ok); if(ok&&COMBO>=5&&COMBO%5===0) marcoCombo(COMBO); }catch(e){}
   if(SESS&&SESS.lang===l){ SESS[ok?"ok":"no"]++; SESS.xp+=xp; SESS.skill[skill][ok?0:1]++; }
   const b=S.evalBuf[l]||(S.evalBuf[l]={esc:[0,0],voc:[0,0],gram:[0,0],fala:[0,0],notes:[]});
   b[skill][ok?0:1]++;
@@ -1438,7 +1447,7 @@ function runSeq(box,steps,onDone,o){
   const bar=h("div",{class:"timerline",style:"height:4px"},h("i",{style:"width:0%"}));
   const slot=h("div",{class:"stack"}); box.append(bar,slot);
   const next=()=>{
-    if(i>=q.length){ bar.remove(); slot.remove(); onDone&&onDone(r); return; }
+    if(i>=q.length||(i>0&&o.blocoTempo!==false&&typeof P!=="undefined"&&P.running&&P.wantNext&&!o.ateOFim)){ bar.remove(); slot.remove(); onDone&&onDone(r); return; }
     bar.firstChild.style.width=(100*i/q.length)+"%";
     slot.innerHTML=""; const st=q[i];
     const el=st(ok=>{ r[ok?"ok":"no"]++; if(!ok && o.requeue && !st.requeued && q.length<steps.length*2){ const c=st; c.requeued=true; q.push(c); } i++; next(); });
@@ -1446,7 +1455,10 @@ function runSeq(box,steps,onDone,o){
   };
   next();
 }
-const contBtn=(fn,label)=>h("button",{class:"btn primary wide",type:"button",text:label||"Continuar",onclick:fn});
+const contBtn=(fn,label,auto)=>{ let feito=false; const go=()=>{ if(feito) return; feito=true; b.disabled=true; fn(); };
+  const b=h("button",{class:"btn primary wide"+(auto?" auto":""),type:"button",text:label||"Continuar",onclick:go});
+  if(auto&&S.settings.autoNext!==false) quandoAudioAcabar(()=>{ if(feito||!document.body.contains(b)) return; b.classList.add("enchendo"); setTimeout(()=>{ if(document.body.contains(b)) go(); },900); });
+  return b; };
 function mcBlock(opts,correctIdx,onPick,o){
   o=o||{}; const grid=h("div",{class:"opts"}); let done=false;
   shuffle(opts.map((_,i)=>i)).forEach((i,k)=>{
@@ -1485,7 +1497,7 @@ function vxMeaning(v,done,o){ // vê/ouve a palavra → significado
   const card=h("div",{class:"card ex-card"});
   let tb=null;
   const grid=mcBlock(opts,0,(ok,ans)=>{ tb&&tb.stop(); if(!o.pre) { const it=grade(v,ok,{wrong:ans,right:v.m,ponto:"palavra "+v.w}); if(ok) errHit(v); tally(l,"voc",ok); }
-    card.append(feedback(ok,ok?"Certo":"Era: "+v.m, exampleBox(v)), contBtn(()=>done(ok))); o.after&&o.after(ok); });
+    card.append(feedback(ok,ok?"Certo":"Era: "+v.m, exampleBox(v)), contBtn(()=>done(ok),null,ok)); o.after&&o.after(ok); });
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:o.pre?"Teste rápido":"Palavra"}),h("span",{text:o.pre?"Escolha o significado (6 s)":"O que significa?"}),h("span",{class:"spacer"}),audioBtn(sayW(v),l)),
     wordHead(v));
   if(o.pre){ tb=timerBar(6000,()=>grid.timeout()); card.append(tb); }
@@ -1496,7 +1508,7 @@ function vxListen(v,done){ // só áudio → significado
   const card=h("div",{class:"card ex-card"}); let plays=0;
   const say=()=>{ plays++; speak(sayW(v),l,{rate:plays>2?.75:null}); };
   const grid=mcBlock(opts,0,(ok,ans)=>{ grade(v,ok,{wrong:ans,right:v.m,ponto:"escuta da palavra "+v.w}); if(ok) errHit(v); tally(l,"voc",ok);
-    card.append(feedback(ok,ok?"Certo":"Era:",wordHead(v),h("b",{text:v.m})),contBtn(()=>done(ok))); });
+    card.append(feedback(ok,ok?"Certo":"Era:",wordHead(v),h("b",{text:v.m})),contBtn(()=>done(ok),null,ok)); });
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s4",text:"Só áudio"}),h("span",{text:"Ouça e escolha o significado"})),
     h("div",{class:"prompt center"},h("div",{class:"row"},h("button",{class:"btn primary",text:"▶ Ouvir",onclick:say}),h("button",{class:"btn",text:"Devagar",onclick:()=>speak(sayW(v),l,{rate:.7})}))),grid);
   setTimeout(say,200); return card;
@@ -1505,7 +1517,7 @@ function vxReverse(v,done){ // significado → palavra
   const l=v.lang, opts=[v.w,...distractors(l,v,"w",3)];
   const card=h("div",{class:"card ex-card"});
   const grid=mcBlock(opts,0,(ok,ans)=>{ grade(v,ok,{wrong:ans,right:v.w,ponto:"palavra "+v.w}); if(ok) errHit(v); tally(l,"voc",ok); speak(sayW(v),l);
-    card.append(feedback(ok,ok?"Certo":"Era: "+v.w, l==="ja"&&v.r?h("div",{class:"kana",text:v.r}):null, exampleBox(v)),contBtn(()=>done(ok))); },{lang:l});
+    card.append(feedback(ok,ok?"Certo":"Era: "+v.w, l==="ja"&&v.r?h("div",{class:"kana",text:v.r}):null, exampleBox(v)),contBtn(()=>done(ok),null,ok)); },{lang:l});
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:"Palavra"}),h("span",{text:"Qual é a palavra?"})),h("div",{class:"prompt center"},h("b",{text:v.m})),grid);
   return card;
 }
@@ -1516,7 +1528,7 @@ function vxType(v,done){ // produção: digitar
     const targets=l==="ja"?[v.r,v.w]:[v.w.replace(/\s*\(sich\)/,""),(v.art?v.art+" ":"")+v.w.replace(/\s*\(sich\)/,"")];
     const best=Math.max(...targets.map(t=>simil(a,t))); const ok=best>=.9;
     grade(v,ok,{wrong:a,right:l==="ja"?v.r:v.w,ponto:"escrever "+v.w,easy:ok}); if(ok) errHit(v); tally(l,"voc",ok,ok?8:1); speak(sayW(v),l);
-    card.append(feedback(ok,ok?"Certo":"Resposta: "+(l==="ja"?v.w+"（"+v.r+"）":(v.art?v.art+" ":"")+v.w),exampleBox(v)),contBtn(()=>done(ok))); };
+    card.append(feedback(ok,ok?"Certo":"Resposta: "+(l==="ja"?v.w+"（"+v.r+"）":(v.art?v.art+" ":"")+v.w),exampleBox(v)),contBtn(()=>done(ok),null,ok)); };
   const btn=h("button",{class:"btn primary",text:"Conferir",onclick:check}); inp.addEventListener("keydown",e=>{ if(e.key==="Enter") check(); });
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s6",text:"Produção"}),h("span",{text:"Escreva a palavra"}),h("span",{class:"spacer"}),audioBtn(sayW(v),l)),
     h("div",{class:"prompt center"},h("b",{text:v.m})),h("div",{class:"row"},inp,btn));
@@ -1553,7 +1565,7 @@ function gxMC(g,q,done,tag){
   const [s,opts,kana,pt,why]=q; const parts=s.split(BLANK);
   const full=parts.join(opts[0]);
   const grid=mcBlock(opts,0,(ok,ans)=>{ const it=grade(g,ok,{wrong:parts.join(ans),right:full,ponto:g.t}); if(ok) errHit(g); tally(l,"gram",ok);
-    speak(full,l); card.append(feedback(ok,ok?"Certo":"Errado",h("div",{lang:l,text:full}),l==="ja"&&kana?h("div",{class:"kana",text:kana}):null,h("div",{class:"pt small",text:pt}),why?h("div",{class:"small",text:"💡 "+why}):null),contBtn(()=>done(ok))); },{lang:l});
+    speak(full,l); card.append(feedback(ok,ok?"Certo":"Errado",h("div",{lang:l,text:full}),l==="ja"&&kana?h("div",{class:"kana",text:kana}):null,h("div",{class:"pt small",text:pt}),why?h("div",{class:"small",text:"💡 "+why}):null),contBtn(()=>done(ok),null,ok)); },{lang:l});
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:tag||"Gramática"}),h("span",{lang:l,text:g.t})),
     h("div",{class:"prompt",lang:l},parts[0],h("span",{style:"display:inline-block;min-width:3em;border-bottom:2px solid var(--accent)",text:" "}),parts[1]||""),grid);
   return card;
@@ -1586,7 +1598,7 @@ function exSentence(l,it,done){
   const pool=sentencePool(l); const opts=[it.pt,...shuffle(pool.filter(x=>x.pt!==it.pt)).slice(0,3).map(x=>x.pt)];
   const card=h("div",{class:"card ex-card"}); let plays=0;
   const say=()=>{ plays++; speak(it.text,l,{rate:plays>2?.75:null}); };
-  const grid=mcBlock(opts,0,(ok)=>{ tally(l,"esc",ok,ok?6:2); card.append(feedback(ok,ok?"Certo":"Era:",h("div",{lang:l,text:it.text}),l==="ja"&&it.kana?h("div",{class:"kana",text:it.kana}):null,h("div",{class:"pt small",text:it.pt})),contBtn(()=>done(ok))); });
+  const grid=mcBlock(opts,0,(ok)=>{ tally(l,"esc",ok,ok?6:2); card.append(feedback(ok,ok?"Certo":"Era:",h("div",{lang:l,text:it.text}),l==="ja"&&it.kana?h("div",{class:"kana",text:it.kana}):null,h("div",{class:"pt small",text:it.pt})),contBtn(()=>done(ok),null,ok)); });
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:"Escuta"}),h("span",{text:"Ouça e escolha a tradução"})),
     h("div",{class:"prompt center"},h("div",{class:"row"},h("button",{class:"btn primary",text:"▶ Ouvir",onclick:say}),h("button",{class:"btn",text:"Devagar",onclick:()=>speak(it.text,l,{rate:.7})}))),grid);
   setTimeout(say,250); return card;
@@ -1642,13 +1654,19 @@ function passageView(l,cand,onDone){
     body.append(h("p",{class:"small muted",text:"Confira: uma frase do trecho, só no áudio."}),exSentence(l,{text:f[0],kana:f[1],pt:f[2]},ok=>{ cand.checkOk=ok; p5(); })); }
   function p5(){ step=4; draw(); body.innerHTML=""; let srate=Math.min(rate,.9), hidden=false, n=0;
     const cnt=h("b",{text:"0"}); const bump=()=>{ n++; cnt.textContent=n; if(SESS) SESS.sh++; addDay(l,{sh:1,xp:n<=20?evMult("fala"):0}); };
-    const list=h("div",{class:"stack"});
-    fr.forEach(f=>{ const st=h("span",{class:"small muted"});
-      list.append(h("div",{class:"stack",style:"gap:4px;padding:8px 0;border-top:1px solid var(--line)"},h("div",{class:"sh-text",lang:l,style:"font-size:1.15rem",text:f[0]}),l==="ja"&&f[1]?h("div",{class:"kana",text:f[1]}):null,h("div",{class:"pt small",text:f[2]}),
-        h("div",{class:"row"},h("button",{class:"btn small primary",text:"× 3",onclick:()=>speak(f[0],l,{rate:srate,times:3,gap:1800,onrep:k=>{ bump(); st.textContent=k+"/3"; }})}),h("button",{class:"btn small ghost",text:"Parar",onclick:()=>{ stopAudio(); st.textContent=""; }}),st))); });
-    body.append(h("p",{class:"small muted",text:"Shadowing: fale colado na voz, sem esperar terminar. Na 2ª rodada, esconda o texto."}),
+    const list=h("div",{class:"stack"}), linhas=[], sts=[];
+    fr.forEach(f=>{ const st=h("span",{class:"small muted"}); sts.push(st);
+      list.append(linhas[linhas.push(h("div",{class:"stack sh-linha",style:"gap:4px;padding:8px 0;border-top:1px solid var(--line)"},h("div",{class:"sh-text",lang:l,style:"font-size:1.15rem",text:f[0]}),l==="ja"&&f[1]?h("div",{class:"kana",text:f[1]}):null,h("div",{class:"pt small",text:f[2]}),
+        h("div",{class:"row"},h("button",{class:"btn small primary",text:"× 3",onclick:()=>speak(f[0],l,{rate:srate,times:3,gap:1800,onrep:k=>{ bump(); st.textContent=k+"/3"; }})}),h("button",{class:"btn small ghost",text:"Parar",onclick:()=>{ guia=false; stopAudio(); st.textContent=""; }}),st)))-1]); });
+    /* shadowing guiado: cada frase 3 vezes, uma depois da outra; no fim conclui sozinho */
+    let guia=true; const s5=step;
+    const guiado=i=>{ if(!guia||step!==s5) return; linhas.forEach((x,j)=>x.classList.toggle("now",j===i));
+      if(i>=fr.length){ toast("🗣 Shadowing feito: "+n+" repetições!",2200); setTimeout(()=>{ if(guia&&step===s5) finish(); },1500); return; }
+      sts[i].textContent="0/3"; speak(fr[i][0],l,{rate:srate,times:3,gap:1800,onrep:k=>{ bump(); sts[i].textContent=k+"/3"; },onend:()=>setTimeout(()=>guiado(i+1),700)}); };
+    setTimeout(()=>guiado(0),700);
+    body.append(h("p",{class:"small muted",text:"Shadowing guiado: cada frase toca 3 vezes — fale colado na voz, sem esperar terminar. No fim o app conclui sozinho. Quer mais difícil? Marque Esconder texto."}),
       h("div",{class:"row"},rateCtl(()=>srate,v=>srate=v),h("label",{class:"row small"},h("input",{type:"checkbox",onchange:e=>{ hidden=e.target.checked; list.classList.toggle("sh-hidden",hidden); }}),"Esconder texto"),h("span",{class:"spacer"}),h("span",{class:"small"},"Repetições: ",cnt)),
-      list,h("div",{class:"row"},h("button",{class:"btn",text:"▶ Trecho todo",onclick:()=>play({rate:srate,onend:bump})}),h("button",{class:"btn primary",text:"Concluir trecho",onclick:finish})));
+      list,h("div",{class:"row"},h("button",{class:"btn ghost",text:"⏸ Pausar guia",onclick:e=>{ guia=!guia; e.target.textContent=guia?"⏸ Pausar guia":"▶ Continuar guia"; if(guia){ const i=linhas.findIndex(x=>x.classList.contains("now")); guiado(Math.max(0,i)); } else stopAudio(); }}),h("button",{class:"btn",text:"▶ Trecho todo",onclick:()=>{ guia=false; play({rate:srate,onend:()=>fr.forEach(()=>bump())}); }}),h("button",{class:"btn primary",text:"Concluir trecho",onclick:()=>{ guia=false; finish(); }})));
   }
   function finish(){ halt(); step=5; draw(); body.innerHTML="";
     const a=notas[0], b=notas[2]; const good=b==="tudo";
@@ -1877,10 +1895,11 @@ function startPomo(){
   document.body.classList.add("running"); newSess(L(),P.short?"curto":"completo");
   clearInterval(P.iv); P.iv=setInterval(tick,250); TAB="hoje"; render(); showBlock();
 }
-function tick(){ if(!P.running||P.paused){ P.last=Date.now(); return; } const now=Date.now(); P.left-=now-P.last; P.last=now; if(P.left<=0){ nextBlock(false); } updateClock(); }
+function tick(){ if(!P.running||P.paused){ P.last=Date.now(); return; } const now=Date.now(); P.left-=now-P.last; P.last=now; if(P.left<=0&&!P.wantNext){ P.wantNext=true; avisoTempo(); } updateClock(); }
 function togglePause(){ P.paused=!P.paused; P.last=Date.now(); const b=POMO_EL&&POMO_EL.querySelector(".btn.primary"); if(b) b.textContent=P.paused?"Continuar":"Pausar"; }
 function nextBlock(manual){
-  stopAudio(); if(P.idx>=P.plan.length-1){ endPomo(false); return; }
+  stopAudio(); P.wantNext=false; if(!manual) try{ fanfarra("bloco"); }catch(e){}
+  if(P.idx>=P.plan.length-1){ endPomo(false); return; }
   P.idx++; P.left=P.plan[P.idx].min*60000; P.last=Date.now();
   try{ navigator.vibrate&&navigator.vibrate(120); }catch(e){}
   if(!manual) toast("Tempo do bloco acabou. Agora: "+P.plan[P.idx].name+".");
@@ -1894,7 +1913,10 @@ function showBlock(){
   ({rev:blockRev,new:blockNew,esc:blockEsc,gram:blockGram,fecha:blockFecha})[b.id](box);
 }
 const nextBtn=()=>h("button",{class:"btn primary",text:"Próximo bloco",onclick:()=>nextBlock(true)});
-function afterSeq(box,r,title){ box.innerHTML=""; box.append(h("div",{class:"card stack"},h("h3",{text:title}),h("p",{text:r.ok+" certo(s) e "+r.no+" erro(s)."}),nextBtn())); }
+function afterSeq(box,r,title){ box.innerHTML=""; const perf=r.no===0&&r.ok>=3;
+  box.append(h("div",{class:"card stack"},h("h3",{text:title+(perf?" · ✨ Perfeito!":"")}),h("p",{text:r.ok+" certo(s) e "+r.no+" erro(s)."}),nextBtn()));
+  if(perf) try{ fanfarra("perfeito"); }catch(e){}
+  if(P.running&&P.wantNext) setTimeout(()=>{ if(P.running&&P.wantNext&&document.body.contains(box)) nextBlock(false); },1500); }
 function blockRev(box){
   const l=L(), due=dueList(l), list=due.slice(0,30);
   if(!list.length){ box.append(h("div",{class:"card stack"},h("p",{text:"Nenhuma revisão vencida. Pode seguir."}),nextBtn())); return; }
@@ -1916,11 +1938,12 @@ function blockEsc(box){
   const l=L(), n=P.short?2:3, longs=pickLong(l,n);
   const trecho=()=>{ box.innerHTML=""; if(P.short){ afterSeq(box,{ok:SESS.skill.esc[0],no:SESS.skill.esc[1]},"Escuta feita"); return; }
     const c=choosePassage(l); if(!c){ box.append(h("p",{text:"Sem trechos disponíveis. Peça um pacote."}),nextBtn()); return; }
-    box.append(passageView(l,c,end=>end.append(h("div",{class:"row"},h("button",{class:"btn",text:"Outro trecho",onclick:trecho}),nextBtn())))); };
+    box.append(passageView(l,c,end=>{ end.append(h("div",{class:"row"},h("button",{class:"btn",text:"Outro trecho",onclick:trecho}),nextBtn()));
+      if(P.running&&P.wantNext) setTimeout(()=>{ if(P.running&&P.wantNext&&document.body.contains(end)) nextBlock(false); },2000); })); };
   if(!longs.length){ trecho(); return; }
   box.append(h("p",{class:"small muted",text:"Primeiro "+longs.length+" frase(s) longa(s), só no áudio"+(P.short?"":", e um ditado")+". Depois um trecho em 3 passadas com shadowing."}));
   const dit=P.short?[]:ditadoItems(l,1);
-  runSeq(box,longs.map(it=>d=>exSentence(l,it,d)).concat(dit.map(it=>d=>exDitado(l,it,d))),()=>trecho());
+  runSeq(box,longs.map(it=>d=>exSentence(l,it,d)).concat(dit.map(it=>d=>exDitado(l,it,d))),()=>{ if(P.running&&P.wantNext&&!P.short){ /* tempo acabou nas frases: o trecho com shadowing fica para depois */ } trecho(); });
 }
 function blockGram(box){
   const l=L(), weak=weakGram(l), g=weak||nextGram(l);
@@ -1993,9 +2016,9 @@ function professor(l){
 }
 
 /* ---------------- HOJE ---------------- */
-function goalsCard(){
-  const l=L(), r=dayRec(l), due=dueList(l).length;
-  const goals=[["Revisões em dia",due===0?1:0,1,due?due+" vencidas":"✓"],["Palavras novas",Math.min(r.neu,newPerDay(l)),newPerDay(l)],["1 trecho de escuta",Math.min(r.esc,1),1],["Shadowing (10 rep.)",Math.min(r.sh,10),10],["1 exercício de fala",Math.min(r.fala,1),1]];
+function metasDoDia(l){ const r=dayRec(l), due=dueList(l).length;
+  return [["Revisões em dia",due===0?1:0,1,due?due+" vencidas":"✓"],["Palavras novas",Math.min(r.neu,newPerDay(l)),newPerDay(l)],["1 trecho de escuta",Math.min(r.esc,1),1],["Shadowing (10 rep.)",Math.min(r.sh,10),10],["1 exercício de fala",Math.min(r.fala,1),1]]; }
+function goalsCard(){ const l=L(), goals=metasDoDia(l);
   return h("div",{class:"card stack"},h("h3",{text:"Metas de hoje"}),...goals.map(([t,a,n,lab])=>h("div",{class:"goal"+(a>=n?" done":"")},h("span",{class:"mark",text:a>=n?"✓":""}),h("span",{class:"gt",text:t}),h("span",{class:"gp",text:lab||a+"/"+n}))));
 }
 function renderHoje(m){
@@ -2008,7 +2031,7 @@ function renderHoje(m){
     mottoCard(),
     dl!==l?h("div",{class:"tip small"},"Hoje é dia de "+(dl==="ja"?"日本語":"Deutsch")+". ",h("button",{class:"linkbtn",text:"Trocar",onclick:()=>setLang(dl)})):null));
   if(!STORAGE_OK) m.append(h("div",{class:"warnbox",text:"Este ambiente não está guardando o seu progresso. Exporte o backup no fim de cada sessão (aba Progresso)."}));
-  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Novo: 🏯 Mundo 3D de verdade — móveis, comida, prédios, trem e pessoas em 3D (modelos Kenney), com luz e sombra. Gire com o dedo, ＋/－ para aproximar. Celular lento? Progresso › Ajustes › Mundo 3D: simples."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
+  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Novo: ▶ acertou? o app segue sozinho depois do áudio; 🎵 o som do acerto sobe a cada acerto seguido, com marcos de 🔥 5, 10, 20; 🏆 comemoração quando as metas do dia fecham; ✨ bloco perfeito; ⏰ o tempo do bloco não corta mais o trecho no meio — o shadowing sempre acontece. Seu progresso tem backup automático todo dia no próprio celular."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
   const pw=h("div",{class:"pomo-wrap"},pomoCard()); m.append(pw);
   const stage=h("div",{id:"stage",class:"stack"}); m.append(stage);
   if(!P.running){
@@ -2227,6 +2250,8 @@ function settingsCard(){
   const vs=l=>{ const list=VOICES.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(l)); return list.length?sel("Voz "+(l==="ja"?"japonês":"alemão"),(S.settings.voice||{})[l]||"",[["","automática"],...list.map(v=>[v.name,v.name])],x=>{ S.settings.voice[l]=x; save(); }):h("div",{class:"warnbox small",text:"Sem voz de "+(l==="ja"?"japonês":"alemão")+" neste aparelho. No Android: Configurações › Gerenciamento geral › Saída de conversão de texto em voz › mecanismo do Google › Instalar dados de voz › "+(l==="ja"?"日本語":"Deutsch")+"."}); };
   return h("div",{class:"card stack"},h("h3",{text:"Configurações"}),
     sel("Tema",S.settings.theme,[["auto","automático (escuro à noite)"],["light","claro"],["dark","escuro"]],v=>{ S.settings.theme=v; save(); applyTheme(); }),
+    sel("Avançar sozinho quando acertar",S.settings.autoNext===false?"nao":"sim",[["sim","sim (depois do áudio)"],["nao","não, eu toco em Continuar"]],v=>{ S.settings.autoNext=v==="sim"; save(); }),
+    sel("Vibrar ao acertar/errar",S.settings.vibra===false?"nao":"sim",[["sim","sim"],["nao","não"]],v=>{ S.settings.vibra=v==="sim"; save(); }),
     sel("Mundo 3D",S.settings.w3dSimples?"simples":"3d",[["3d","3D completo (modelos, luz e sombra)"],["simples","simples (celular lento)"]],v=>{ S.settings.w3dSimples=v==="simples"; save(); }),
     sel("Leitura em kana",S.settings.kana===false?"off":"on",[["on","sempre visível"],["off","escondida (toque para ver)"]],v=>{ S.settings.kana=v==="on"; save(); applyKana(); }),
     sel("Modo DeX",S.settings.dex,[["auto","automático (tela larga + mouse)"],["on","sempre"],["off","nunca"]],v=>{ S.settings.dex=v; save(); applyDex(); render(); }),
@@ -2259,7 +2284,7 @@ document.addEventListener("keydown",e=>{
 
 /* ---------------- início ---------------- */
 function boot(){
-  loadState(); buildContent(); buildAudioIndex(); applyTheme(); applyDex(); applyKana(); persistStorage(); loadExtra(); setInterval(applyTheme,600000);
+  loadState(); if(S.lastBak!==TODAY()&&Object.keys(S.items||{}).length){ rotateBackup(); S.lastBak=TODAY(); } buildContent(); buildAudioIndex(); applyTheme(); applyDex(); applyKana(); persistStorage(); loadExtra(); setInterval(applyTheme,600000);
   try{ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",applyTheme); matchMedia("(min-width: 980px) and (pointer: fine)").addEventListener("change",()=>{ const was=document.body.classList.contains("dex"); applyDex(); if(was!==document.body.classList.contains("dex")) render(); }); }catch(e){}
   const navs=$$("[data-tabs]"); navs.forEach(nv=>TABS.forEach(([k,ic,t])=>nv.append(h("button",{role:"tab","data-tab":k,"aria-selected":String(k===TAB),onclick:()=>selectTab(k)},h("span",{class:"ic",text:ic}),h("span",{text:t}),k==="revisar"?h("span",{class:"badge dueBadge",hidden:true,text:"0"}):null))));
   $$(".switch").forEach(sw=>["ja","de"].forEach(l=>sw.append(h("button",{type:"button","data-lang":l,"aria-pressed":"false",text:l==="ja"?"日本語":"Deutsch",onclick:()=>{ if(P.running){ toast("Termine ou encerre o pomodoro antes de trocar o idioma."); return; } setLang(l); }}))));
@@ -2350,7 +2375,7 @@ function badgesCard(){ S.badges=S.badges||{}; const got=BADGES.filter(b=>S.badge
 /* XP voando, combo da sessão e subida de nível */
 function xpFly(n,combo){ if(!n) return; const e=h("div",{class:"xpfly",text:"+"+n+" XP"+(combo>=5?" 🔥"+combo:"")}); document.body.append(e); setTimeout(()=>e.remove(),900); }
 let lastRank=null;
-function afterXP(){ const r=rankOf(S.xp||0).lv; if(lastRank!=null && r>lastRank){ toast("🎉 Subiu para o nível "+r+"!",4500); confetti(100); try{ navigator.vibrate&&navigator.vibrate([80,60,80]); }catch(e){} } lastRank=r; checkBadges(); }
+function afterXP(){ const r=rankOf(S.xp||0).lv; if(lastRank!=null && r>lastRank){ toast("🎉 Subiu para o nível "+r+"!",4500); confetti(100); try{ fanfarra("nivel"); }catch(e){} try{ navigator.vibrate&&navigator.vibrate([80,60,80]); }catch(e){} } lastRank=r; checkBadges(); }
 /* tutorial */
 function howToPlay(){
   const steps=[["🍅","Todo dia, um pomodoro","Às 21:00, toque em Começar pomodoro. São 5 blocos (revisão, palavras novas, escuta, gramática, fechamento) que passam sozinhos. Sem tempo? “Só tenho 10 min”."],
@@ -2472,8 +2497,8 @@ function confetti(n){
   requestAnimationFrame(step);
 }
 let ACX=null;
-function chime(good){ if(!S.settings.sounds) return; try{ ACX=ACX||new (window.AudioContext||window.webkitAudioContext)(); const t=ACX.currentTime;
-  const notes=good?[880,1320]:[300]; notes.forEach((f,i)=>{ const o=ACX.createOscillator(), g=ACX.createGain(); o.type="sine"; o.frequency.value=f; g.gain.setValueAtTime(0,t+i*.07); g.gain.linearRampToValueAtTime(good?.06:.04,t+i*.07+.01); g.gain.exponentialRampToValueAtTime(.0001,t+i*.07+.18); o.connect(g).connect(ACX.destination); o.start(t+i*.07); o.stop(t+i*.07+.2); }); }catch(e){} }
+function chime(good,combo){ if(!S.settings.sounds) return; try{ ACX=ACX||new (window.AudioContext||window.webkitAudioContext)(); const t=ACX.currentTime;
+  const k=good?Math.pow(2,Math.min(12,Math.max(0,(combo||1)-1))/12):1; const notes=good?[880*k,1320*k]:[300]; notes.forEach((f,i)=>{ const o=ACX.createOscillator(), g=ACX.createGain(); o.type="sine"; o.frequency.value=f; g.gain.setValueAtTime(0,t+i*.07); g.gain.linearRampToValueAtTime(good?.06:.04,t+i*.07+.01); g.gain.exponentialRampToValueAtTime(.0001,t+i*.07+.18); o.connect(g).connect(ACX.destination); o.start(t+i*.07); o.stop(t+i*.07+.2); }); }catch(e){} }
 function pulse(el){ if(!el||REDUCED()) return; el.classList.remove("pulse"); void el.offsetWidth; el.classList.add("pulse"); }
 
 /* ---- teste de vozes ---- */
@@ -2509,7 +2534,7 @@ function vxSay(v,done){
   let fim=false;
   const finish=(score,heard)=>{ if(fim) return; fim=true; const ok=score>=.8;
     grade(v,ok,{wrong:heard||"(nada)",right:l==="ja"?v.r:v.w,ponto:"dizer "+v.w,easy:ok}); if(ok) errHit(v); tally(l,"voc",ok,ok?8:1); speak(sayW(v),l);
-    res.innerHTML=""; res.append(feedback(ok,ok?"Certo":"Era: "+(l==="ja"?v.w+"（"+v.r+"）":(v.art?v.art+" ":"")+v.w),h("div",{class:"small",text:"Entendi: "+(heard||"(nada)")}),exampleBox(v)),contBtn(()=>done(ok))); };
+    res.innerHTML=""; res.append(feedback(ok,ok?"Certo":"Era: "+(l==="ja"?v.w+"（"+v.r+"）":(v.art?v.art+" ":"")+v.w),h("div",{class:"small",text:"Entendi: "+(heard||"(nada)")}),exampleBox(v)),contBtn(()=>done(ok),null,ok)); };
   const mic=h("button",{class:"btn primary",text:"🎙 Dizer"});
   mic.onclick=()=>{ try{ stopAudio(); const r=new SR(); r.lang=l==="ja"?"ja-JP":"de-DE"; r.interimResults=false; r.maxAlternatives=5;
     mic.disabled=true; mic.textContent="Ouvindo…";
@@ -3182,7 +3207,7 @@ function exDitado(l,it,done){
     res.append(h("div",{class:"feedback "+(ok?"ok":mid?"ok":"no")},h("div",{class:"verdict",text:(ok?"🟢 Ótimo":mid?"🟡 Quase":"🔴 Ouça de novo")+" · "+Math.round(r.score*100)+"%"}),
       h("div",{class:"tiny muted",text:"Verde = você pegou · vermelho = faltou ou errou"+(r.kana?" (conferido pela leitura)":"")}),diff,
       r.kana?h("div",{lang:l,text:it.text}):(l==="ja"&&it.kana?h("div",{class:"kana",text:it.kana}):null),h("div",{class:"pt small",text:it.pt})),
-      h("div",{class:"row"},h("button",{class:"btn",text:"▶ Ouvir de novo",onclick:()=>say(1)}),h("span",{class:"spacer"})),contBtn(()=>done(ok||mid))); };
+      h("div",{class:"row"},h("button",{class:"btn",text:"▶ Ouvir de novo",onclick:()=>say(1)}),h("span",{class:"spacer"})),contBtn(()=>done(ok||mid),null,ok)); };
   const btn=h("button",{class:"btn primary",text:"Conferir",onclick:check});
   inp.addEventListener("keydown",e=>{ if(e.key==="Enter"&&!e.shiftKey){ e.preventDefault(); check(); } });
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:"Ditado"}),h("span",{text:"Ouça e escreva a frase inteira"})),
@@ -3235,11 +3260,39 @@ function reteste(box,l){ const pool=retestPool(l), its=shuffle(pool).slice(0,20)
       const card=h("div",{class:"card ex-card"}); const l2=CAT[x.k].lang;
       card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s6",text:"Re-teste"}),h("span",{text:CAT[x.k].title})),h("div",{class:"prompt center"},h("b",{lang:l2,style:"font-size:1.6rem",text:x.w.w}),x.w.r&&x.w.r!==x.w.w?h("div",{class:"kana",text:x.w.r}):null),
         mcBlock(opts,0,(good)=>{ n++; if(good) ok++; const c=S.catalog[x.k]; c.chk[x.i]=good; if(!good){ c.ans[x.i]="v"; catToQueue(x.k,x.i,"v"); } save();
-          card.append(feedback(good,good?"Certo":"Era: "+x.w.m),contBtn(()=>d(good))); }));
+          card.append(feedback(good,good?"Certo":"Era: "+x.w.m),contBtn(()=>d(good),null,good)); }));
       return card; }),
     ()=>{ S.reteste=S.reteste||{}; S.reteste[mesKey()+":"+l]={d:TODAY(),n,ok}; save();
       run.append(h("div",{class:"card"},h("p",{text:"Seu ✅ vale "+Math.round(100*ok/Math.max(1,n))+"% ("+ok+"/"+n+"). As que você errou foram para a fila de estudo, e a estimativa do catálogo foi recalculada."}),h("button",{class:"btn",text:"Voltar",onclick:render}))); });
 }
+
+/* ===================== v2.8: mais lúdico, sem exagero ===================== */
+/* espera o áudio que estiver tocando acabar (clipe gravado ou voz do aparelho) */
+function quandoAudioAcabar(cb){ const t0=Date.now(); let quieto=0;
+  const tocando=()=>{ try{ if(window.speechSynthesis&&(speechSynthesis.speaking||speechSynthesis.pending)) return true; }catch(e){} return !!(CLIP&&!CLIP.paused&&!CLIP.ended); };
+  const iv=setInterval(()=>{ const dt=Date.now()-t0; quieto=tocando()?0:quieto+1;
+    if((dt>500&&quieto>=3)||dt>10000){ clearInterval(iv); cb(); } },120); }
+function vibra(ok){ if(S.settings.vibra===false) return; try{ navigator.vibrate&&navigator.vibrate(ok?12:[25,45,25]); }catch(e){} }
+/* sons curtos (Web Audio, nada baixado) */
+function tons(notas,vol,tipo){ if(!S.settings.sounds) return; try{ ACX=ACX||new (window.AudioContext||window.webkitAudioContext)(); const t=ACX.currentTime;
+  notas.forEach(([f,ini,dur])=>{ const o=ACX.createOscillator(), g=ACX.createGain(); o.type=tipo||"triangle"; o.frequency.value=f;
+    g.gain.setValueAtTime(0,t+ini); g.gain.linearRampToValueAtTime(vol||.05,t+ini+.015); g.gain.exponentialRampToValueAtTime(.0001,t+ini+dur);
+    o.connect(g).connect(ACX.destination); o.start(t+ini); o.stop(t+ini+dur+.02); }); }catch(e){} }
+function fanfarra(tipo){
+  if(tipo==="bloco") tons([[523,0,.16],[659,.1,.16],[784,.2,.28]],.045);
+  else if(tipo==="perfeito") tons([[784,0,.12],[988,.08,.12],[1175,.16,.12],[1568,.24,.35]],.04,"sine");
+  else if(tipo==="nivel") tons([[523,0,.15],[659,.12,.15],[784,.24,.15],[1047,.36,.45]],.055);
+  else if(tipo==="metas") tons([[392,0,.18],[523,.14,.18],[659,.28,.18],[784,.42,.18],[1047,.56,.6]],.055);
+  else if(tipo==="tempo") tons([[880,0,.12],[660,.16,.2]],.04,"sine");
+}
+/* marcos da sequência de acertos */
+function marcoCombo(n){ const txt={5:"🔥 5 seguidas!",10:"🔥🔥 10 seguidas!",15:"⚡ 15 seguidas!",20:"🌟 20 seguidas! すごい！"}[n]||("🌟 "+n+" seguidas!");
+  toast(txt,1600); tons([[1047,0,.1],[1319,.07,.1],[1568,.14,.22]],.04,"sine"); if(n>=10) try{ confetti(30); }catch(e){} }
+/* fim do tempo do bloco: avisa e deixa terminar o que está fazendo */
+function avisoTempo(){ fanfarra("tempo"); toast("⏰ Tempo do bloco: termine o que está fazendo e o app segue sozinho.",3500); }
+/* metas do dia: comemora uma vez por dia e por idioma */
+function checaMetas(l){ try{ const g=metasDoDia(l); if(!g.every(x=>x[1]>=x[2])) return; S.metasFeitas=S.metasFeitas||{}; const k=TODAY()+":"+l; if(S.metasFeitas[k]) return;
+  S.metasFeitas[k]=1; save(); setTimeout(()=>{ fanfarra("metas"); confetti(120); toast("🏆 Metas de hoje completas ("+(l==="ja"?"日本語":"Deutsch")+")! お疲れさま / Gut gemacht!",5000); },600); }catch(e){} }
 
 
 </script>

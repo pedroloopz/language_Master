@@ -330,3 +330,9 @@ textarea[lang]{width:100%;font-size:1.05rem;padding:10px;border-radius:12px;bord
 .w3d-lab3{position:absolute;left:0;top:0;display:none;font:700 15px/1.25 var(--body,system-ui);color:#1b1b1b;background:rgba(255,255,255,.94);border-radius:8px;padding:2px 8px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.3)}
 .w3d-carga{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.5);animation:w3dPisca 1.2s ease-in-out infinite}
 @keyframes w3dPisca{50%{opacity:.45}}
+/* avanço automático: o botão enche antes de seguir */
+.btn.auto{position:relative;overflow:hidden}
+.btn.auto.enchendo::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:rgba(255,255,255,.75);transform-origin:left;animation:encher .9s linear forwards}
+@keyframes encher{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion: reduce){.btn.auto.enchendo::after{animation:none}}
+.sh-linha.now{background:color-mix(in srgb,var(--accent) 14%,transparent);border-radius:10px;padding-left:8px!important;transition:background .3s}

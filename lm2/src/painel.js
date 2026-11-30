@@ -35,7 +35,7 @@ function reteste(box,l){ const pool=retestPool(l), its=shuffle(pool).slice(0,20)
       const card=h("div",{class:"card ex-card"}); const l2=CAT[x.k].lang;
       card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s6",text:"Re-teste"}),h("span",{text:CAT[x.k].title})),h("div",{class:"prompt center"},h("b",{lang:l2,style:"font-size:1.6rem",text:x.w.w}),x.w.r&&x.w.r!==x.w.w?h("div",{class:"kana",text:x.w.r}):null),
         mcBlock(opts,0,(good)=>{ n++; if(good) ok++; const c=S.catalog[x.k]; c.chk[x.i]=good; if(!good){ c.ans[x.i]="v"; catToQueue(x.k,x.i,"v"); } save();
-          card.append(feedback(good,good?"Certo":"Era: "+x.w.m),contBtn(()=>d(good))); }));
+          card.append(feedback(good,good?"Certo":"Era: "+x.w.m),contBtn(()=>d(good),null,good)); }));
       return card; }),
     ()=>{ S.reteste=S.reteste||{}; S.reteste[mesKey()+":"+l]={d:TODAY(),n,ok}; save();
       run.append(h("div",{class:"card"},h("p",{text:"Seu ✅ vale "+Math.round(100*ok/Math.max(1,n))+"% ("+ok+"/"+n+"). As que você errou foram para a fila de estudo, e a estimativa do catálogo foi recalculada."}),h("button",{class:"btn",text:"Voltar",onclick:render}))); });

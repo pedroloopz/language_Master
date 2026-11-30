@@ -4,7 +4,7 @@ function newSess(l,plan){ SESS={lang:l,plan,ok:0,no:0,xp:0,newWords:[],errs:[],s
 let COMBO=0;
 function tally(l,skill,ok,xp){
   COMBO=ok?COMBO+1:0; xp=((xp!=null?xp:(ok?5:1))+(COMBO>=5?2:0))*(typeof evMult==="function"?evMult(skill):1);
-  addDay(l,{[ok?"ok":"no"]:1, xp}); try{ xpFly(xp,COMBO); chime(ok); }catch(e){}
+  addDay(l,{[ok?"ok":"no"]:1, xp}); try{ xpFly(xp,COMBO); chime(ok,COMBO); vibra(ok); if(ok&&COMBO>=5&&COMBO%5===0) marcoCombo(COMBO); }catch(e){}
   if(SESS&&SESS.lang===l){ SESS[ok?"ok":"no"]++; SESS.xp+=xp; SESS.skill[skill][ok?0:1]++; }
   const b=S.evalBuf[l]||(S.evalBuf[l]={esc:[0,0],voc:[0,0],gram:[0,0],fala:[0,0],notes:[]});
   b[skill][ok?0:1]++;
@@ -15,7 +15,7 @@ function runSeq(box,steps,onDone,o){
   const bar=h("div",{class:"timerline",style:"height:4px"},h("i",{style:"width:0%"}));
   const slot=h("div",{class:"stack"}); box.append(bar,slot);
   const next=()=>{
-    if(i>=q.length){ bar.remove(); slot.remove(); onDone&&onDone(r); return; }
+    if(i>=q.length||(i>0&&o.blocoTempo!==false&&typeof P!=="undefined"&&P.running&&P.wantNext&&!o.ateOFim)){ bar.remove(); slot.remove(); onDone&&onDone(r); return; }
     bar.firstChild.style.width=(100*i/q.length)+"%";
     slot.innerHTML=""; const st=q[i];
     const el=st(ok=>{ r[ok?"ok":"no"]++; if(!ok && o.requeue && !st.requeued && q.length<steps.length*2){ const c=st; c.requeued=true; q.push(c); } i++; next(); });
@@ -23,7 +23,10 @@ function runSeq(box,steps,onDone,o){
   };
   next();
 }
-const contBtn=(fn,label)=>h("button",{class:"btn primary wide",type:"button",text:label||"Continuar",onclick:fn});
+const contBtn=(fn,label,auto)=>{ let feito=false; const go=()=>{ if(feito) return; feito=true; b.disabled=true; fn(); };
+  const b=h("button",{class:"btn primary wide"+(auto?" auto":""),type:"button",text:label||"Continuar",onclick:go});
+  if(auto&&S.settings.autoNext!==false) quandoAudioAcabar(()=>{ if(feito||!document.body.contains(b)) return; b.classList.add("enchendo"); setTimeout(()=>{ if(document.body.contains(b)) go(); },900); });
+  return b; };
 function mcBlock(opts,correctIdx,onPick,o){
   o=o||{}; const grid=h("div",{class:"opts"}); let done=false;
   shuffle(opts.map((_,i)=>i)).forEach((i,k)=>{
@@ -62,7 +65,7 @@ function vxMeaning(v,done,o){ // vê/ouve a palavra → significado
   const card=h("div",{class:"card ex-card"});
   let tb=null;
   const grid=mcBlock(opts,0,(ok,ans)=>{ tb&&tb.stop(); if(!o.pre) { const it=grade(v,ok,{wrong:ans,right:v.m,ponto:"palavra "+v.w}); if(ok) errHit(v); tally(l,"voc",ok); }
-    card.append(feedback(ok,ok?"Certo":"Era: "+v.m, exampleBox(v)), contBtn(()=>done(ok))); o.after&&o.after(ok); });
+    card.append(feedback(ok,ok?"Certo":"Era: "+v.m, exampleBox(v)), contBtn(()=>done(ok),null,ok)); o.after&&o.after(ok); });
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:o.pre?"Teste rápido":"Palavra"}),h("span",{text:o.pre?"Escolha o significado (6 s)":"O que significa?"}),h("span",{class:"spacer"}),audioBtn(sayW(v),l)),
     wordHead(v));
   if(o.pre){ tb=timerBar(6000,()=>grid.timeout()); card.append(tb); }
@@ -73,7 +76,7 @@ function vxListen(v,done){ // só áudio → significado
   const card=h("div",{class:"card ex-card"}); let plays=0;
   const say=()=>{ plays++; speak(sayW(v),l,{rate:plays>2?.75:null}); };
   const grid=mcBlock(opts,0,(ok,ans)=>{ grade(v,ok,{wrong:ans,right:v.m,ponto:"escuta da palavra "+v.w}); if(ok) errHit(v); tally(l,"voc",ok);
-    card.append(feedback(ok,ok?"Certo":"Era:",wordHead(v),h("b",{text:v.m})),contBtn(()=>done(ok))); });
+    card.append(feedback(ok,ok?"Certo":"Era:",wordHead(v),h("b",{text:v.m})),contBtn(()=>done(ok),null,ok)); });
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s4",text:"Só áudio"}),h("span",{text:"Ouça e escolha o significado"})),
     h("div",{class:"prompt center"},h("div",{class:"row"},h("button",{class:"btn primary",text:"▶ Ouvir",onclick:say}),h("button",{class:"btn",text:"Devagar",onclick:()=>speak(sayW(v),l,{rate:.7})}))),grid);
   setTimeout(say,200); return card;
@@ -82,7 +85,7 @@ function vxReverse(v,done){ // significado → palavra
   const l=v.lang, opts=[v.w,...distractors(l,v,"w",3)];
   const card=h("div",{class:"card ex-card"});
   const grid=mcBlock(opts,0,(ok,ans)=>{ grade(v,ok,{wrong:ans,right:v.w,ponto:"palavra "+v.w}); if(ok) errHit(v); tally(l,"voc",ok); speak(sayW(v),l);
-    card.append(feedback(ok,ok?"Certo":"Era: "+v.w, l==="ja"&&v.r?h("div",{class:"kana",text:v.r}):null, exampleBox(v)),contBtn(()=>done(ok))); },{lang:l});
+    card.append(feedback(ok,ok?"Certo":"Era: "+v.w, l==="ja"&&v.r?h("div",{class:"kana",text:v.r}):null, exampleBox(v)),contBtn(()=>done(ok),null,ok)); },{lang:l});
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:"Palavra"}),h("span",{text:"Qual é a palavra?"})),h("div",{class:"prompt center"},h("b",{text:v.m})),grid);
   return card;
 }
@@ -93,7 +96,7 @@ function vxType(v,done){ // produção: digitar
     const targets=l==="ja"?[v.r,v.w]:[v.w.replace(/\s*\(sich\)/,""),(v.art?v.art+" ":"")+v.w.replace(/\s*\(sich\)/,"")];
     const best=Math.max(...targets.map(t=>simil(a,t))); const ok=best>=.9;
     grade(v,ok,{wrong:a,right:l==="ja"?v.r:v.w,ponto:"escrever "+v.w,easy:ok}); if(ok) errHit(v); tally(l,"voc",ok,ok?8:1); speak(sayW(v),l);
-    card.append(feedback(ok,ok?"Certo":"Resposta: "+(l==="ja"?v.w+"（"+v.r+"）":(v.art?v.art+" ":"")+v.w),exampleBox(v)),contBtn(()=>done(ok))); };
+    card.append(feedback(ok,ok?"Certo":"Resposta: "+(l==="ja"?v.w+"（"+v.r+"）":(v.art?v.art+" ":"")+v.w),exampleBox(v)),contBtn(()=>done(ok),null,ok)); };
   const btn=h("button",{class:"btn primary",text:"Conferir",onclick:check}); inp.addEventListener("keydown",e=>{ if(e.key==="Enter") check(); });
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s6",text:"Produção"}),h("span",{text:"Escreva a palavra"}),h("span",{class:"spacer"}),audioBtn(sayW(v),l)),
     h("div",{class:"prompt center"},h("b",{text:v.m})),h("div",{class:"row"},inp,btn));
@@ -130,7 +133,7 @@ function gxMC(g,q,done,tag){
   const [s,opts,kana,pt,why]=q; const parts=s.split(BLANK);
   const full=parts.join(opts[0]);
   const grid=mcBlock(opts,0,(ok,ans)=>{ const it=grade(g,ok,{wrong:parts.join(ans),right:full,ponto:g.t}); if(ok) errHit(g); tally(l,"gram",ok);
-    speak(full,l); card.append(feedback(ok,ok?"Certo":"Errado",h("div",{lang:l,text:full}),l==="ja"&&kana?h("div",{class:"kana",text:kana}):null,h("div",{class:"pt small",text:pt}),why?h("div",{class:"small",text:"💡 "+why}):null),contBtn(()=>done(ok))); },{lang:l});
+    speak(full,l); card.append(feedback(ok,ok?"Certo":"Errado",h("div",{lang:l,text:full}),l==="ja"&&kana?h("div",{class:"kana",text:kana}):null,h("div",{class:"pt small",text:pt}),why?h("div",{class:"small",text:"💡 "+why}):null),contBtn(()=>done(ok),null,ok)); },{lang:l});
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:tag||"Gramática"}),h("span",{lang:l,text:g.t})),
     h("div",{class:"prompt",lang:l},parts[0],h("span",{style:"display:inline-block;min-width:3em;border-bottom:2px solid var(--accent)",text:" "}),parts[1]||""),grid);
   return card;
@@ -163,7 +166,7 @@ function exSentence(l,it,done){
   const pool=sentencePool(l); const opts=[it.pt,...shuffle(pool.filter(x=>x.pt!==it.pt)).slice(0,3).map(x=>x.pt)];
   const card=h("div",{class:"card ex-card"}); let plays=0;
   const say=()=>{ plays++; speak(it.text,l,{rate:plays>2?.75:null}); };
-  const grid=mcBlock(opts,0,(ok)=>{ tally(l,"esc",ok,ok?6:2); card.append(feedback(ok,ok?"Certo":"Era:",h("div",{lang:l,text:it.text}),l==="ja"&&it.kana?h("div",{class:"kana",text:it.kana}):null,h("div",{class:"pt small",text:it.pt})),contBtn(()=>done(ok))); });
+  const grid=mcBlock(opts,0,(ok)=>{ tally(l,"esc",ok,ok?6:2); card.append(feedback(ok,ok?"Certo":"Era:",h("div",{lang:l,text:it.text}),l==="ja"&&it.kana?h("div",{class:"kana",text:it.kana}):null,h("div",{class:"pt small",text:it.pt})),contBtn(()=>done(ok),null,ok)); });
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:"Escuta"}),h("span",{text:"Ouça e escolha a tradução"})),
     h("div",{class:"prompt center"},h("div",{class:"row"},h("button",{class:"btn primary",text:"▶ Ouvir",onclick:say}),h("button",{class:"btn",text:"Devagar",onclick:()=>speak(it.text,l,{rate:.7})}))),grid);
   setTimeout(say,250); return card;
@@ -219,13 +222,19 @@ function passageView(l,cand,onDone){
     body.append(h("p",{class:"small muted",text:"Confira: uma frase do trecho, só no áudio."}),exSentence(l,{text:f[0],kana:f[1],pt:f[2]},ok=>{ cand.checkOk=ok; p5(); })); }
   function p5(){ step=4; draw(); body.innerHTML=""; let srate=Math.min(rate,.9), hidden=false, n=0;
     const cnt=h("b",{text:"0"}); const bump=()=>{ n++; cnt.textContent=n; if(SESS) SESS.sh++; addDay(l,{sh:1,xp:n<=20?evMult("fala"):0}); };
-    const list=h("div",{class:"stack"});
-    fr.forEach(f=>{ const st=h("span",{class:"small muted"});
-      list.append(h("div",{class:"stack",style:"gap:4px;padding:8px 0;border-top:1px solid var(--line)"},h("div",{class:"sh-text",lang:l,style:"font-size:1.15rem",text:f[0]}),l==="ja"&&f[1]?h("div",{class:"kana",text:f[1]}):null,h("div",{class:"pt small",text:f[2]}),
-        h("div",{class:"row"},h("button",{class:"btn small primary",text:"× 3",onclick:()=>speak(f[0],l,{rate:srate,times:3,gap:1800,onrep:k=>{ bump(); st.textContent=k+"/3"; }})}),h("button",{class:"btn small ghost",text:"Parar",onclick:()=>{ stopAudio(); st.textContent=""; }}),st))); });
-    body.append(h("p",{class:"small muted",text:"Shadowing: fale colado na voz, sem esperar terminar. Na 2ª rodada, esconda o texto."}),
+    const list=h("div",{class:"stack"}), linhas=[], sts=[];
+    fr.forEach(f=>{ const st=h("span",{class:"small muted"}); sts.push(st);
+      list.append(linhas[linhas.push(h("div",{class:"stack sh-linha",style:"gap:4px;padding:8px 0;border-top:1px solid var(--line)"},h("div",{class:"sh-text",lang:l,style:"font-size:1.15rem",text:f[0]}),l==="ja"&&f[1]?h("div",{class:"kana",text:f[1]}):null,h("div",{class:"pt small",text:f[2]}),
+        h("div",{class:"row"},h("button",{class:"btn small primary",text:"× 3",onclick:()=>speak(f[0],l,{rate:srate,times:3,gap:1800,onrep:k=>{ bump(); st.textContent=k+"/3"; }})}),h("button",{class:"btn small ghost",text:"Parar",onclick:()=>{ guia=false; stopAudio(); st.textContent=""; }}),st)))-1]); });
+    /* shadowing guiado: cada frase 3 vezes, uma depois da outra; no fim conclui sozinho */
+    let guia=true; const s5=step;
+    const guiado=i=>{ if(!guia||step!==s5) return; linhas.forEach((x,j)=>x.classList.toggle("now",j===i));
+      if(i>=fr.length){ toast("🗣 Shadowing feito: "+n+" repetições!",2200); setTimeout(()=>{ if(guia&&step===s5) finish(); },1500); return; }
+      sts[i].textContent="0/3"; speak(fr[i][0],l,{rate:srate,times:3,gap:1800,onrep:k=>{ bump(); sts[i].textContent=k+"/3"; },onend:()=>setTimeout(()=>guiado(i+1),700)}); };
+    setTimeout(()=>guiado(0),700);
+    body.append(h("p",{class:"small muted",text:"Shadowing guiado: cada frase toca 3 vezes — fale colado na voz, sem esperar terminar. No fim o app conclui sozinho. Quer mais difícil? Marque Esconder texto."}),
       h("div",{class:"row"},rateCtl(()=>srate,v=>srate=v),h("label",{class:"row small"},h("input",{type:"checkbox",onchange:e=>{ hidden=e.target.checked; list.classList.toggle("sh-hidden",hidden); }}),"Esconder texto"),h("span",{class:"spacer"}),h("span",{class:"small"},"Repetições: ",cnt)),
-      list,h("div",{class:"row"},h("button",{class:"btn",text:"▶ Trecho todo",onclick:()=>play({rate:srate,onend:bump})}),h("button",{class:"btn primary",text:"Concluir trecho",onclick:finish})));
+      list,h("div",{class:"row"},h("button",{class:"btn ghost",text:"⏸ Pausar guia",onclick:e=>{ guia=!guia; e.target.textContent=guia?"⏸ Pausar guia":"▶ Continuar guia"; if(guia){ const i=linhas.findIndex(x=>x.classList.contains("now")); guiado(Math.max(0,i)); } else stopAudio(); }}),h("button",{class:"btn",text:"▶ Trecho todo",onclick:()=>{ guia=false; play({rate:srate,onend:()=>fr.forEach(()=>bump())}); }}),h("button",{class:"btn primary",text:"Concluir trecho",onclick:()=>{ guia=false; finish(); }})));
   }
   function finish(){ halt(); step=5; draw(); body.innerHTML="";
     const a=notas[0], b=notas[2]; const good=b==="tudo";

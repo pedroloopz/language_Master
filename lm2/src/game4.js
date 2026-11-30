@@ -20,7 +20,7 @@ function vxSay(v,done){
   let fim=false;
   const finish=(score,heard)=>{ if(fim) return; fim=true; const ok=score>=.8;
     grade(v,ok,{wrong:heard||"(nada)",right:l==="ja"?v.r:v.w,ponto:"dizer "+v.w,easy:ok}); if(ok) errHit(v); tally(l,"voc",ok,ok?8:1); speak(sayW(v),l);
-    res.innerHTML=""; res.append(feedback(ok,ok?"Certo":"Era: "+(l==="ja"?v.w+"（"+v.r+"）":(v.art?v.art+" ":"")+v.w),h("div",{class:"small",text:"Entendi: "+(heard||"(nada)")}),exampleBox(v)),contBtn(()=>done(ok))); };
+    res.innerHTML=""; res.append(feedback(ok,ok?"Certo":"Era: "+(l==="ja"?v.w+"（"+v.r+"）":(v.art?v.art+" ":"")+v.w),h("div",{class:"small",text:"Entendi: "+(heard||"(nada)")}),exampleBox(v)),contBtn(()=>done(ok),null,ok)); };
   const mic=h("button",{class:"btn primary",text:"🎙 Dizer"});
   mic.onclick=()=>{ try{ stopAudio(); const r=new SR(); r.lang=l==="ja"?"ja-JP":"de-DE"; r.interimResults=false; r.maxAlternatives=5;
     mic.disabled=true; mic.textContent="Ouvindo…";

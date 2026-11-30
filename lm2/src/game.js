@@ -79,7 +79,7 @@ function badgesCard(){ S.badges=S.badges||{}; const got=BADGES.filter(b=>S.badge
 /* XP voando, combo da sessão e subida de nível */
 function xpFly(n,combo){ if(!n) return; const e=h("div",{class:"xpfly",text:"+"+n+" XP"+(combo>=5?" 🔥"+combo:"")}); document.body.append(e); setTimeout(()=>e.remove(),900); }
 let lastRank=null;
-function afterXP(){ const r=rankOf(S.xp||0).lv; if(lastRank!=null && r>lastRank){ toast("🎉 Subiu para o nível "+r+"!",4500); confetti(100); try{ navigator.vibrate&&navigator.vibrate([80,60,80]); }catch(e){} } lastRank=r; checkBadges(); }
+function afterXP(){ const r=rankOf(S.xp||0).lv; if(lastRank!=null && r>lastRank){ toast("🎉 Subiu para o nível "+r+"!",4500); confetti(100); try{ fanfarra("nivel"); }catch(e){} try{ navigator.vibrate&&navigator.vibrate([80,60,80]); }catch(e){} } lastRank=r; checkBadges(); }
 /* tutorial */
 function howToPlay(){
   const steps=[["🍅","Todo dia, um pomodoro","Às 21:00, toque em Começar pomodoro. São 5 blocos (revisão, palavras novas, escuta, gramática, fechamento) que passam sozinhos. Sem tempo? “Só tenho 10 min”."],

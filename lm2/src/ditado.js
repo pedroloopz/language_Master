@@ -28,7 +28,7 @@ function exDitado(l,it,done){
     res.append(h("div",{class:"feedback "+(ok?"ok":mid?"ok":"no")},h("div",{class:"verdict",text:(ok?"🟢 Ótimo":mid?"🟡 Quase":"🔴 Ouça de novo")+" · "+Math.round(r.score*100)+"%"}),
       h("div",{class:"tiny muted",text:"Verde = você pegou · vermelho = faltou ou errou"+(r.kana?" (conferido pela leitura)":"")}),diff,
       r.kana?h("div",{lang:l,text:it.text}):(l==="ja"&&it.kana?h("div",{class:"kana",text:it.kana}):null),h("div",{class:"pt small",text:it.pt})),
-      h("div",{class:"row"},h("button",{class:"btn",text:"▶ Ouvir de novo",onclick:()=>say(1)}),h("span",{class:"spacer"})),contBtn(()=>done(ok||mid))); };
+      h("div",{class:"row"},h("button",{class:"btn",text:"▶ Ouvir de novo",onclick:()=>say(1)}),h("span",{class:"spacer"})),contBtn(()=>done(ok||mid),null,ok)); };
   const btn=h("button",{class:"btn primary",text:"Conferir",onclick:check});
   inp.addEventListener("keydown",e=>{ if(e.key==="Enter"&&!e.shiftKey){ e.preventDefault(); check(); } });
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:"Ditado"}),h("span",{text:"Ouça e escreva a frase inteira"})),
