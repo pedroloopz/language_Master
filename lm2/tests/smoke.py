@@ -92,6 +92,11 @@ async def tela(br, vp, nome):
         await pg.locator(".w3d-card").nth(i).click(); await pg.wait_for_timeout(250)
         await pg.click('button:has-text("← Ambientes")'); await pg.wait_for_timeout(150)
     await pg.locator(".w3d-card").first.click(); await pg.wait_for_timeout(200)
+    for _ in range(40):
+        if await pg.locator(".w3d-cv").count() and not await pg.locator(".w3d-carga").count():
+            break
+        await pg.wait_for_timeout(500)
+    confere(await pg.locator(".w3d-cv").count() == 1, f"{nome}: Mundo 3D com modelos (WebGL) montado")
     await pg.evaluate("document.querySelectorAll('.w3d-obj')[0].click()"); await pg.wait_for_timeout(600)
     foto = await pg.evaluate("(()=>{ const i=document.querySelector('.w3d-info .foto img'); return i ? i.complete && i.naturalWidth : 0 })()")
     confere(foto > 0, f"{nome}: foto real do objeto aparece no cartão ({foto}px)")
@@ -145,7 +150,7 @@ async def tela(br, vp, nome):
 
 async def main():
     async with async_playwright() as p:
-        br = await p.chromium.launch(args=["--autoplay-policy=no-user-gesture-required"])
+        br = await p.chromium.launch(args=["--autoplay-policy=no-user-gesture-required", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
         await tela(br, {"width": 400, "height": 860}, "celular")
         await tela(br, {"width": 1280, "height": 800}, "DeX")
         await br.close()

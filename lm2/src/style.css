@@ -321,3 +321,12 @@ textarea[lang]{width:100%;font-size:1.05rem;padding:10px;border-radius:12px;bord
 .kbar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
 .kbar i{display:block;width:100%;background:var(--accent);border-radius:6px 6px 2px 2px;min-height:4px}
 .kbar span{margin-top:2px;opacity:.7}
+/* Mundo 3D de verdade */
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sr .w3d-obj{transform:none!important;position:static!important}
+.w3d3 .w3d-cv{position:absolute;inset:0;width:100%!important;height:100%!important;display:block;touch-action:pan-y;cursor:grab}
+.w3d3 .w3d-cv:active{cursor:grabbing}
+.w3d-labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.w3d-lab3{position:absolute;left:0;top:0;display:none;font:700 15px/1.25 var(--body,system-ui);color:#1b1b1b;background:rgba(255,255,255,.94);border-radius:8px;padding:2px 8px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.w3d-carga{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.5);animation:w3dPisca 1.2s ease-in-out infinite}
+@keyframes w3dPisca{50%{opacity:.45}}

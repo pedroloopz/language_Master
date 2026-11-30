@@ -121,15 +121,16 @@ function mundo3d(box){ const l=L();
       h("div",{class:"tiny muted",text:seen+"/"+env.objs.length+" vistos"+(st.best?" · recorde "+st.best:"")}))); });
   box.append(grid);
 }
-function w3dEnv(box,env,mode){ const l=L(); stopAudio();
+function w3dEnv(box,env,mode,opt){ const l=L(); stopAudio(); opt=opt||{};
   const info=h("div",{class:"w3d-info card"}), top=h("div",{class:"row w3d-bar"});
   const back=h("button",{class:"btn small",text:"← Ambientes",onclick:()=>{ G3.stop(); box.innerHTML=""; mundo3d(box); }});
   const modes=[["explorar","🔍 Explorar"],["ler","🎯 Achar 👀"],["ouvir","🎯 Achar 👂"],["acao","🎯 Ação 🔗"]].map(([k,t])=>h("button",{class:"btn small"+(k===mode?" primary":""),text:t,onclick:()=>{ G3.stop(); box.innerHTML=""; w3dEnv(box,env,k); }}));
   top.append(back,h("span",{class:"spacer"}),...modes);
   let scene;
   const tap=(i,el)=>{ const o=env.objs[i]; if(mode==="explorar") w3dShow(l,env,o,el,info); else G3.tap(i,el); };
-  scene=w3dScene(env,tap);
-  const rot=h("div",{class:"w3d-rot"},h("button",{class:"btn small",text:"⟲",onclick:()=>scene.turn(-5)}),h("b",{lang:l,text:env.ic+" "+(l==="ja"?env.ja:env.de)}),h("button",{class:"btn small",text:"⟳",onclick:()=>scene.turn(5)}));
+  const tres=!opt.css&&typeof w3dPode3D==="function"&&w3dPode3D(env);
+  scene=tres?w3dScene3D(env,tap,()=>{ G3.stop(); box.innerHTML=""; w3dEnv(box,env,mode,{css:true}); toast("3D indisponível agora: usando a versão simples."); }):w3dScene(env,tap);
+  const rot=h("div",{class:"w3d-rot"},h("button",{class:"btn small",text:"⟲",onclick:()=>scene.turn(-5)}),tres?h("button",{class:"btn small",text:"－",title:"afastar",onclick:()=>scene.zoom(1.15)}):null,h("b",{lang:l,text:env.ic+" "+(l==="ja"?env.ja:env.de)}),tres?h("button",{class:"btn small",text:"＋",title:"aproximar",onclick:()=>scene.zoom(.87)}):null,h("button",{class:"btn small",text:"⟳",onclick:()=>scene.turn(5)}));
   box.append(top,scene,rot,info);
   if(mode==="explorar"){ info.append(h("p",{class:"small muted",text:"Toque num objeto. 🔊 ouve, ＋ manda para a revisão."})); G3.stop(); }
   else G3.start(l,env,mode,scene,info);

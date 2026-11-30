@@ -331,6 +331,15 @@ textarea[lang]{width:100%;font-size:1.05rem;padding:10px;border-radius:12px;bord
 .kbar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
 .kbar i{display:block;width:100%;background:var(--accent);border-radius:6px 6px 2px 2px;min-height:4px}
 .kbar span{margin-top:2px;opacity:.7}
+/* Mundo 3D de verdade */
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sr .w3d-obj{transform:none!important;position:static!important}
+.w3d3 .w3d-cv{position:absolute;inset:0;width:100%!important;height:100%!important;display:block;touch-action:pan-y;cursor:grab}
+.w3d3 .w3d-cv:active{cursor:grabbing}
+.w3d-labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.w3d-lab3{position:absolute;left:0;top:0;display:none;font:700 15px/1.25 var(--body,system-ui);color:#1b1b1b;background:rgba(255,255,255,.94);border-radius:8px;padding:2px 8px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.w3d-carga{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.5);animation:w3dPisca 1.2s ease-in-out infinite}
+@keyframes w3dPisca{50%{opacity:.45}}
 </style></head>
 <body class="lang-ja">
 <canvas id="bzSky"></canvas>
@@ -1143,7 +1152,7 @@ perguntas:[["O que é mais importante, segundo o texto?","Manter a regularidade"
 );
 
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="2.6.1", SCHEMA=1;
+const APP_VERSION="2.7.0", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -1999,7 +2008,7 @@ function renderHoje(m){
     mottoCard(),
     dl!==l?h("div",{class:"tip small"},"Hoje é dia de "+(dl==="ja"?"日本語":"Deutsch")+". ",h("button",{class:"linkbtn",text:"Trocar",onclick:()=>setLang(dl)})):null));
   if(!STORAGE_OK) m.append(h("div",{class:"warnbox",text:"Este ambiente não está guardando o seu progresso. Exporte o backup no fim de cada sessão (aba Progresso)."}));
-  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Novo: 📝 ditado (no bloco de escuta e em Praticar); 🔬 painel “Está funcionando?” em Progresso, com retenção real e re-teste do mês; 🔗 Mundo 3D com a ação de cada objeto e o modo Achar pela ação; 📚 gramática nova (japonês até N2: 30 pontos; alemão até B1: 25) e 21 trechos novos; 🔊 frases com voz gravada chegando aos poucos."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
+  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Novo: 🏯 Mundo 3D de verdade — móveis, comida, prédios, trem e pessoas em 3D (modelos Kenney), com luz e sombra. Gire com o dedo, ＋/－ para aproximar. Celular lento? Progresso › Ajustes › Mundo 3D: simples."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
   const pw=h("div",{class:"pomo-wrap"},pomoCard()); m.append(pw);
   const stage=h("div",{id:"stage",class:"stack"}); m.append(stage);
   if(!P.running){
@@ -2218,6 +2227,7 @@ function settingsCard(){
   const vs=l=>{ const list=VOICES.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(l)); return list.length?sel("Voz "+(l==="ja"?"japonês":"alemão"),(S.settings.voice||{})[l]||"",[["","automática"],...list.map(v=>[v.name,v.name])],x=>{ S.settings.voice[l]=x; save(); }):h("div",{class:"warnbox small",text:"Sem voz de "+(l==="ja"?"japonês":"alemão")+" neste aparelho. No Android: Configurações › Gerenciamento geral › Saída de conversão de texto em voz › mecanismo do Google › Instalar dados de voz › "+(l==="ja"?"日本語":"Deutsch")+"."}); };
   return h("div",{class:"card stack"},h("h3",{text:"Configurações"}),
     sel("Tema",S.settings.theme,[["auto","automático (escuro à noite)"],["light","claro"],["dark","escuro"]],v=>{ S.settings.theme=v; save(); applyTheme(); }),
+    sel("Mundo 3D",S.settings.w3dSimples?"simples":"3d",[["3d","3D completo (modelos, luz e sombra)"],["simples","simples (celular lento)"]],v=>{ S.settings.w3dSimples=v==="simples"; save(); }),
     sel("Leitura em kana",S.settings.kana===false?"off":"on",[["on","sempre visível"],["off","escondida (toque para ver)"]],v=>{ S.settings.kana=v==="on"; save(); applyKana(); }),
     sel("Modo DeX",S.settings.dex,[["auto","automático (tela larga + mouse)"],["on","sempre"],["off","nunca"]],v=>{ S.settings.dex=v; save(); applyDex(); render(); }),
     sel("Dias de alemão",S.settings.dayRule.de.join(","),[["2,4,6","ter/qui/sáb (padrão)"],["1,3,5","seg/qua/sex"],["6,0","fim de semana"],["","nenhum (só japonês)"]],v=>{ const de=v?v.split(",").map(Number):[]; S.settings.dayRule={de,ja:[0,1,2,3,4,5,6].filter(d=>!de.includes(d))}; save(); render(); }),
@@ -2672,15 +2682,16 @@ function mundo3d(box){ const l=L();
       h("div",{class:"tiny muted",text:seen+"/"+env.objs.length+" vistos"+(st.best?" · recorde "+st.best:"")}))); });
   box.append(grid);
 }
-function w3dEnv(box,env,mode){ const l=L(); stopAudio();
+function w3dEnv(box,env,mode,opt){ const l=L(); stopAudio(); opt=opt||{};
   const info=h("div",{class:"w3d-info card"}), top=h("div",{class:"row w3d-bar"});
   const back=h("button",{class:"btn small",text:"← Ambientes",onclick:()=>{ G3.stop(); box.innerHTML=""; mundo3d(box); }});
   const modes=[["explorar","🔍 Explorar"],["ler","🎯 Achar 👀"],["ouvir","🎯 Achar 👂"],["acao","🎯 Ação 🔗"]].map(([k,t])=>h("button",{class:"btn small"+(k===mode?" primary":""),text:t,onclick:()=>{ G3.stop(); box.innerHTML=""; w3dEnv(box,env,k); }}));
   top.append(back,h("span",{class:"spacer"}),...modes);
   let scene;
   const tap=(i,el)=>{ const o=env.objs[i]; if(mode==="explorar") w3dShow(l,env,o,el,info); else G3.tap(i,el); };
-  scene=w3dScene(env,tap);
-  const rot=h("div",{class:"w3d-rot"},h("button",{class:"btn small",text:"⟲",onclick:()=>scene.turn(-5)}),h("b",{lang:l,text:env.ic+" "+(l==="ja"?env.ja:env.de)}),h("button",{class:"btn small",text:"⟳",onclick:()=>scene.turn(5)}));
+  const tres=!opt.css&&typeof w3dPode3D==="function"&&w3dPode3D(env);
+  scene=tres?w3dScene3D(env,tap,()=>{ G3.stop(); box.innerHTML=""; w3dEnv(box,env,mode,{css:true}); toast("3D indisponível agora: usando a versão simples."); }):w3dScene(env,tap);
+  const rot=h("div",{class:"w3d-rot"},h("button",{class:"btn small",text:"⟲",onclick:()=>scene.turn(-5)}),tres?h("button",{class:"btn small",text:"－",title:"afastar",onclick:()=>scene.zoom(1.15)}):null,h("b",{lang:l,text:env.ic+" "+(l==="ja"?env.ja:env.de)}),tres?h("button",{class:"btn small",text:"＋",title:"aproximar",onclick:()=>scene.zoom(.87)}):null,h("button",{class:"btn small",text:"⟳",onclick:()=>scene.turn(5)}));
   box.append(top,scene,rot,info);
   if(mode==="explorar"){ info.append(h("p",{class:"small muted",text:"Toque num objeto. 🔊 ouve, ＋ manda para a revisão."})); G3.stop(); }
   else G3.start(l,env,mode,scene,info);
@@ -2913,6 +2924,233 @@ function w3dAcaoGap(l,env,o){ const a=w3dAcao(env,o); if(!a) return null;
   const noun=o[3].replace(/^(der|die|das)\s+/,""), stem=noun.slice(0,Math.max(4,noun.length-2));
   const re=new RegExp("\\b"+stem.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"[a-zäöüß]*");
   return re.test(a[2])?a[2].replace(re,"＿＿"):a[2]; }
+
+/* ===================== Mundo 3D de verdade: modelos (Kenney, CC0) e cenário de cada ambiente =====================
+   objs: "palavra": [modelo, tamanho em metros (maior lado), lugar, base opcional [modelo, tamanho]]
+     modelo "kit/arquivo" (lm2/modelos/kit/arquivo.glb) · "emoji" (placa com o emoji do objeto) · "proc:…" (feito em código)
+     lugar: w = encostado na parede · f = chão livre · t = em cima da mesa/balcão · h = alto na parede · a = no ar (ao ar livre)
+   mesa: o móvel onde ficam os objetos "t" · props: decoração [modelo, x, z, giro em graus, tamanho] */
+const W3D_3D={
+ sala:{tipo:"in",chao:"madeira",mesa:["furniture-kit/tableCoffee",1.3],props:[["furniture-kit/rugRectangle",0,0.4,0,3.2],["furniture-kit/loungeChair",-2.2,1.6,60,1.0],["furniture-kit/sideTable",2.6,2.6,0,0.6]],objs:{
+  "ソファ":["furniture-kit/loungeSofa",2.1,"w"],"テレビ":["furniture-kit/televisionModern",1.1,"w",["furniture-kit/cabinetTelevision",1.6]],"植木鉢":["furniture-kit/pottedPlant",0.9,"f"],
+  "額縁":["emoji",0.7,"h"],"掛け時計":["emoji",0.6,"h"],"照明":["furniture-kit/lampSquareFloor",1.6,"f"],"窓":["emoji",1.0,"h"],"扉":["furniture-kit/doorwayFront",2.1,"w"],
+  "本棚":["furniture-kit/bookcaseClosedWide",1.8,"w"],"ぬいぐるみ":["furniture-kit/bear",0.45,"t"],"ゲーム機":["emoji",0.35,"t"],"洗濯かご":["emoji",0.6,"f"],
+  "コンセント":["emoji",0.35,"h"],"段ボール":["furniture-kit/cardboardBoxClosed",0.7,"f"]}},
+ cozinha:{tipo:"in",chao:"azulejo",mesa:["furniture-kit/kitchenBar",1.6],props:[["furniture-kit/kitchenStove",-3.45,-1.2,0,1.0],["furniture-kit/hoodModern",-3.55,-1.2,0,1.0],["furniture-kit/kitchenCabinet",-3.45,0.0,0,1.0],["furniture-kit/kitchenCabinetUpper",-3.7,0.0,0,1.0]],objs:{
+  "フライパン":["food-kit/frying-pan",0.45,"t"],"包丁":["food-kit/cooking-knife-chopping",0.4,"t"],"箸":["food-kit/chopstick",0.35,"t"],"炊飯器":["emoji",0.45,"t"],
+  "冷蔵庫":["furniture-kit/kitchenFridgeLarge",2.0,"w"],"蛇口":["furniture-kit/kitchenSink",1.1,"w"],"急須":["emoji",0.4,"t"],"お椀":["food-kit/bowl-soup",0.3,"t"],
+  "塩":["food-kit/shaker-salt",0.18,"t"],"スポンジ":["emoji",0.3,"t"],"ごみ箱":["furniture-kit/trashcan",0.7,"f"],"調味料":["food-kit/soy",0.25,"t"],"弁当箱":["emoji",0.4,"t"]}},
+ quarto:{tipo:"in",chao:"madeira",mesa:["furniture-kit/cabinetBedDrawerTable",0.7],props:[["furniture-kit/rugRound",0.5,0.5,0,2.2],["furniture-kit/toilet",3.3,-3.2,-90,0.8],["furniture-kit/bathroomSink",3.4,-1.8,-90,0.9],["furniture-kit/coatRackStanding",-3.3,3.2,0,1.8]],objs:{
+  "ベッド":["furniture-kit/bedDouble",2.3,"w"],"目覚まし時計":["emoji",0.35,"t"],"服":["emoji",0.6,"f"],"靴下":["holiday-kit/sock-red",0.4,"f"],"鏡":["furniture-kit/bathroomMirror",0.9,"h"],
+  "上着":["emoji",0.6,"h"],"歯ブラシ":["emoji",0.3,"t"],"シャンプー":["emoji",0.3,"t"],"お風呂":["furniture-kit/bathtub",2.0,"w"],"トイレットペーパー":["emoji",0.35,"f"],
+  "石鹸":["emoji",0.25,"t"],"シャワー":["furniture-kit/shower",2.2,"w"],"くし":["emoji",0.3,"t"]}},
+ estacao:{tipo:"out",chao:"plataforma",trilho:true,mesa:["furniture-kit/bench",1.6],props:[["city-kit-roads/light-square",-4.5,-2.5,0,3.0],["city-kit-roads/light-square",4.5,-2.5,0,3.0]],objs:{
+  "電車":["train-kit/train-electric-city-a",7.0,"trem"],"切符":["emoji",0.35,"t"],"ホーム":["proc:plataforma",1.0,"x"],"時刻表":["emoji",1.0,"h"],"路線図":["emoji",1.0,"h"],
+  "荷物":["mini-characters/item-luggage-upright",0.7,"f"],"ベンチ":["furniture-kit/benchCushion",1.6,"f"],"駅員":["mini-characters/character-male-c",1.3,"f"],"アナウンス":["emoji",0.8,"h"],
+  "運賃":["emoji",0.9,"h"],"遅延":["emoji",0.9,"h"],"券売機":["emoji",1.0,"f"],"お手洗い":["emoji",0.9,"h"]}},
+ loja:{tipo:"in",chao:"piso",mesa:["furniture-kit/kitchenBar",1.8],props:[["furniture-kit/bookcaseOpen",-3.5,1.6,90,1.8],["furniture-kit/bookcaseOpen",3.5,1.6,-90,1.8],["furniture-kit/kitchenFridgeLarge",-1.4,-3.5,0,2.0]],objs:{
+  "カート":["emoji",0.9,"f"],"買い物かご":["emoji",0.6,"f"],"レシート":["emoji",0.3,"t"],"クレジットカード":["emoji",0.3,"t"],"小銭":["emoji",0.3,"t"],
+  "牛乳":["food-kit/carton",0.35,"t"],"食パン":["food-kit/loaf",0.45,"t"],"卵":["food-kit/egg",0.18,"t"],"お菓子":["food-kit/candy-bar",0.3,"t"],"飲み物":["food-kit/soda-bottle",0.4,"t"],
+  "値札":["emoji",0.5,"h"],"レジ袋":["food-kit/bag",0.45,"t"],"店員":["mini-characters/character-female-b",1.3,"f"]}},
+ escola:{tipo:"in",chao:"madeira",mesa:["furniture-kit/desk",1.4],props:[["furniture-kit/chairDesk",-1.6,1.9,180,0.9],["furniture-kit/desk",1.6,1.0,0,1.4],["furniture-kit/chair",1.6,1.9,180,0.9]],objs:{
+  "先生":["mini-characters/character-male-a",1.3,"f"],"宿題":["emoji",0.35,"t"],"鉛筆":["emoji",0.3,"t"],"定規":["emoji",0.3,"t"],"電卓":["emoji",0.3,"t"],"ノート":["furniture-kit/books",0.4,"t"],
+  "かばん":["emoji",0.55,"f"],"椅子":["furniture-kit/chair",0.9,"f"],"時間割":["emoji",1.0,"h"],"出席簿":["emoji",0.35,"t"],"チョーク":["emoji",0.3,"t"],"黒板":["proc:quadro",3.0,"h"],
+  "チャイム":["emoji",0.6,"h"],"はさみ":["emoji",0.3,"t"]}},
+ parque:{tipo:"out",chao:"grama",mesa:null,props:[["nature-kit/tree_detailed",-5,-4,0,3.2],["nature-kit/tree_cone",5,-4.5,0,3.0],["furniture-kit/bench",0,-4.6,0,1.6],["nature-kit/plant_bushLarge",4.5,4,0,1.2]],objs:{
+  "木":["nature-kit/tree_oak",3.4,"w"],"桜":["nature-kit/tree_default",3.0,"w",null,"#F6B8CF"],"噴水":["proc:chafariz",2.2,"f"],"滑り台":["emoji",1.4,"f"],"犬":["emoji",0.7,"f"],
+  "鳥":["emoji",0.6,"a"],"落ち葉":["emoji",0.6,"f"],"石":["nature-kit/rock_largeA",1.1,"f"],"花壇":["nature-kit/flower_redA",0.8,"f"],"自転車":["emoji",1.1,"f"],
+  "雲":["emoji",1.6,"a"],"アヒル":["emoji",0.6,"f"],"風鈴":["emoji",0.6,"a"]}},
+ restaurante:{tipo:"in",chao:"madeira",mesa:["furniture-kit/tableCloth",1.6],props:[["furniture-kit/chairCushion",-0.9,1.2,180,0.9],["furniture-kit/chairCushion",0.9,1.2,180,0.9],["furniture-kit/tableRound",-2.6,-2.4,0,1.2],["furniture-kit/chairCushion",-2.6,-1.5,180,0.9]],objs:{
+  "メニュー":["emoji",0.35,"t"],"皿":["food-kit/plate-dinner",0.35,"t"],"スプーン":["food-kit/utensil-spoon",0.25,"t"],"フォーク":["food-kit/utensil-fork",0.25,"t"],"グラス":["food-kit/glass-wine",0.25,"t"],
+  "お会計":["emoji",0.3,"t"],"店員":["mini-characters/character-male-d",1.3,"f"],"ラーメン":["food-kit/bowl-broth",0.35,"t"],"おしぼり":["emoji",0.3,"t"],"ろうそく":["emoji",0.3,"t"],
+  "デザート":["food-kit/cake",0.35,"t"],"唐辛子":["emoji",0.3,"t"],"ストロー":["food-kit/soda-glass",0.3,"t"]}},
+ clinica:{tipo:"in",chao:"piso",mesa:["furniture-kit/desk",1.4],props:[["mini-characters/wheelchair",2.6,2.4,-30,1.1],["furniture-kit/chairDesk",0,1.0,180,0.9],["furniture-kit/bathroomCabinet",-3.5,2.2,90,1.0]],objs:{
+  "医者":["mini-characters/character-male-e",1.3,"f"],"看護師":["mini-characters/character-female-c",1.3,"f"],"薬":["emoji",0.3,"t"],"注射":["emoji",0.3,"t"],"体温計":["emoji",0.3,"t"],
+  "絆創膏":["emoji",0.3,"t"],"聴診器":["emoji",0.3,"t"],"処方箋":["emoji",0.3,"t"],"ベッド":["furniture-kit/bedSingle",2.1,"w"],"保険証":["emoji",0.3,"t"],"マスク":["mini-characters/aid-mask",0.3,"t"],
+  "レントゲン":["emoji",0.9,"h"],"予約":["emoji",0.8,"h"]}},
+ escritorio:{tipo:"in",chao:"piso",mesa:["furniture-kit/desk",1.5],props:[["furniture-kit/chairDesk",0,1.0,180,0.9],["furniture-kit/pottedPlant",3.3,3.3,0,1.0],["furniture-kit/bookcaseClosed",-3.5,-2.6,90,1.8]],objs:{
+  "パソコン":["furniture-kit/computerScreen",0.5,"t"],"コピー機":["emoji",1.0,"f"],"クリップ":["emoji",0.25,"t"],"書類":["emoji",0.3,"t"],"締め切り":["emoji",0.8,"h"],"電話":["emoji",0.3,"t"],
+  "ファイル":["emoji",0.35,"t"],"封筒":["emoji",0.3,"t"],"ボールペン":["emoji",0.25,"t"],"上司":["mini-characters/character-male-f",1.3,"f"],"名刺":["emoji",0.25,"t"],
+  "休憩":["furniture-kit/kitchenCoffeeMachine",0.5,"w",["furniture-kit/kitchenCabinet",1.0]],"印鑑":["emoji",0.25,"t"],"売り上げ":["emoji",1.0,"h"]}},
+ cidade:{tipo:"out",chao:"asfalto",rua:true,mesa:null,props:[["city-kit-suburban/tree-large",-5.5,5.2,0,2.6],["city-kit-roads/light-square",-2.2,1.6,0,3.0],["city-kit-roads/construction-cone",3.6,2.6,0,0.6]],objs:{
+  "信号":["city-kit-roads/traffic-light",3.0,"f"],"横断歩道":["proc:faixa",3.0,"x"],"ポスト":["emoji",1.0,"f"],"バス停":["emoji",1.4,"f"],"タクシー":["car-kit/taxi",2.6,"f"],
+  "銀行":["city-kit-commercial/building-c",4.5,"w"],"駐車場":["emoji",1.2,"f"],"工事":["city-kit-roads/construction-barrier",1.4,"f"],"神社":["proc:torii",2.6,"w"],"城":["emoji",3.0,"w"],
+  "市役所":["city-kit-commercial/building-a",4.5,"w"],"薬局":["city-kit-commercial/building-e",4.0,"w"],"タワー":["city-kit-commercial/building-skyscraper-a",7.0,"w"]}}
+};
+
+/* ===================== Mundo 3D de verdade (three.js + modelos Kenney CC0) =====================
+   Carrega só quando você abre um ambiente (vendor/w3d-engine.js + modelos/…). Sem WebGL ou se algo falhar,
+   volta para o diorama simples. Os objetos continuam sendo botões (escondidos) com as mesmas classes
+   (sel / hint / bad / .lab): o jogo não muda, o 3D só "assiste" a esses botões e anima. */
+let W3E=null;
+const w3dEngine=()=>W3E||(W3E=import("./vendor/w3d-engine.js"));
+const W3_GLB={};
+function w3dTemWebGL(){ try{ const c=document.createElement("canvas"); return !!(window.WebGLRenderingContext&&(c.getContext("webgl2")||c.getContext("webgl"))); }catch(e){ return false; } }
+function w3dPode3D(env){ return typeof W3D_3D!=="undefined"&&W3D_3D[env.id]&&!S.settings.w3dSimples&&/^https?:$/.test(location.protocol)&&w3dTemWebGL(); }
+
+/* textura do chão desenhada em canvas */
+function w3dChaoTex(T,estilo){ const c=document.createElement("canvas"); c.width=c.height=256; const g=c.getContext("2d");
+  const P={madeira:["#B9875A","#A9774C"],azulejo:["#E9EEF0","#D3DCE0"],piso:["#E4E1DA","#D2CEC4"],grama:["#7FB65A","#73A852"],asfalto:["#5D6166","#55595E"],plataforma:["#B8B4AC","#ABA79F"]}[estilo]||["#ccc","#bbb"];
+  g.fillStyle=P[0]; g.fillRect(0,0,256,256);
+  if(estilo==="madeira"){ for(let i=0;i<8;i++){ g.fillStyle=i%2?P[1]:P[0]; g.fillRect(0,i*32,256,32); g.fillStyle="rgba(0,0,0,.12)"; g.fillRect(0,i*32,256,2); g.fillRect((i*97)%256,i*32,2,32); } }
+  else if(estilo==="grama"){ for(let i=0;i<900;i++){ g.fillStyle=Math.random()<.5?P[1]:"#8CC466"; g.fillRect(Math.random()*256,Math.random()*256,2,3); } }
+  else if(estilo==="asfalto"){ for(let i=0;i<1400;i++){ g.fillStyle=Math.random()<.5?"#666a70":"#4f5358"; g.fillRect(Math.random()*256,Math.random()*256,2,2); } }
+  else { g.strokeStyle="rgba(0,0,0,.13)"; g.lineWidth=2; for(let i=0;i<=256;i+=64){ g.beginPath(); g.moveTo(i,0); g.lineTo(i,256); g.stroke(); g.beginPath(); g.moveTo(0,i); g.lineTo(256,i); g.stroke(); } }
+  const t=new T.CanvasTexture(c); t.wrapS=t.wrapT=T.RepeatWrapping; t.colorSpace=T.SRGBColorSpace; return t; }
+function w3dEmojiTex(T,emo,fundo){ const c=document.createElement("canvas"); c.width=c.height=256; const g=c.getContext("2d");
+  if(fundo){ g.fillStyle=fundo; g.beginPath(); g.roundRect?g.roundRect(8,8,240,240,28):g.rect(8,8,240,240); g.fill(); }
+  g.font="190px 'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif"; g.textAlign="center"; g.textBaseline="middle"; g.fillText(emo,128,140);
+  const t=new T.CanvasTexture(c); t.colorSpace=T.SRGBColorSpace; return t; }
+async function w3dGLB(T,m){ if(!W3_GLB[m]) W3_GLB[m]=new Promise((ok,err)=>new T.GLTFLoader().load("modelos/"+m+".glb",g=>ok(g),undefined,err)); return W3_GLB[m]; }
+function w3dNorm(T,obj,tam){ const b=new T.Box3().setFromObject(obj), s=b.getSize(new T.Vector3()); const k=tam/Math.max(s.x,s.y,s.z,1e-3); obj.scale.multiplyScalar(k);
+  const b2=new T.Box3().setFromObject(obj), c=b2.getCenter(new T.Vector3()); obj.position.x-=c.x; obj.position.z-=c.z; obj.position.y-=b2.min.y; return obj; }
+function w3dSombra(o){ o.traverse(m=>{ if(m.isMesh){ m.castShadow=true; m.receiveShadow=true; } }); }
+
+/* objetos feitos em código */
+function w3dProc(T,tipo,tam){ const g=new T.Group(), M=(c,o)=>new T.MeshStandardMaterial(Object.assign({color:c,roughness:.8},o||{}));
+  const box=(w,h,d,c,x,y,z)=>{ const m=new T.Mesh(new T.BoxGeometry(w,h,d),M(c)); m.position.set(x||0,y||0,z||0); g.add(m); return m; };
+  if(tipo==="torii"){ const red="#D2322D"; box(.22,2.4,.22,red,-1,1.2,0); box(.22,2.4,.22,red,1,1.2,0); box(2.9,.2,.3,"#2A2A2A",0,2.5,0); box(2.6,.16,.22,red,0,2.32,0); box(2.3,.14,.16,red,0,1.9,0); box(.16,.42,.12,red,0,2.1,0); }
+  else if(tipo==="chafariz"){ const c1=new T.Mesh(new T.CylinderGeometry(1,1.1,.4,28),M("#C9C4BA")); c1.position.y=.2; g.add(c1);
+    const w=new T.Mesh(new T.CylinderGeometry(.9,.9,.05,28),M("#5AB4E6",{roughness:.15,metalness:.1})); w.position.y=.38; g.add(w);
+    const p=new T.Mesh(new T.CylinderGeometry(.12,.16,.9,12),M("#C9C4BA")); p.position.y=.8; g.add(p);
+    const t=new T.Mesh(new T.CylinderGeometry(.4,.3,.15,20),M("#C9C4BA")); t.position.y=1.25; g.add(t);
+    const j=new T.Mesh(new T.ConeGeometry(.12,.5,10),M("#9ED8F7",{transparent:true,opacity:.8})); j.position.y=1.55; g.add(j); }
+  else if(tipo==="quadro"){ box(3,1.4,.06,"#6B4A2B",0,.7,0); box(2.8,1.2,.04,"#24503E",0,.7,.03); box(.5,.05,.08,"#EEE",.9,.08,.06); }
+  else if(tipo==="faixa"){ for(let i=-2;i<=2;i++) box(2.4,.02,.32,"#F2F2F2",0,.022,i*.58); }
+  else if(tipo==="plataforma"){ box(12,.04,.36,"#F2C230",0,.02,0); }
+  w3dSombra(g); return g; }
+
+function w3dScene3D(env,onTap,onFail){
+  const d3=W3D_3D[env.id], fora=d3.tipo==="out";
+  const wrap=h("div",{class:"w3d w3d3"+(fora?" sky":""),style:`--wall:${env.wall};--floor:${env.floor};--acc:${env.acc}`});
+  const lista=h("div",{class:"sr"}), labels=h("div",{class:"w3d-labels"}), carga=h("div",{class:"w3d-carga",text:"Montando o 3D…"});
+  const els=env.objs.map((o,i)=>{ const b=h("button",{class:"w3d-obj","aria-label":o[4]},h("span",{class:"e",text:o[0]}),h("span",{class:"lab"})); b.addEventListener("click",()=>onTap(i,b)); lista.append(b); return b; });
+  wrap.append(lista,labels,carga); wrap.els=els;
+  let yaw=0.5, vel=0, zoom=1, dist0=fora?17:13.5, vivo=true;
+  wrap.turn=d=>{ vel=d*0.012; };
+  wrap.zoom=f=>{ zoom=Math.max(.6,Math.min(1.5,zoom*f)); };
+  (async()=>{ try{
+    const T=await w3dEngine();
+    const W=wrap.clientWidth||400, H=wrap.clientHeight||420;
+    const r=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:"low-power"}); r.setPixelRatio(Math.min(2,devicePixelRatio||1)); r.setSize(W,H);
+    r.shadowMap.enabled=true;  r.toneMapping=T.ACESFilmicToneMapping; r.toneMappingExposure=1.05;
+    const cena=new T.Scene(), cam=new T.PerspectiveCamera(38,W/H,.1,200);
+    cena.add(new T.HemisphereLight(fora?"#EAF4FF":"#FFF6E8",fora?"#5B6B4A":"#4A4458",fora?1.5:1.35));
+    const sol=new T.DirectionalLight("#FFFFFF",fora?2.4:1.9); sol.position.set(6,11,5); sol.castShadow=true; sol.shadow.mapSize.set(1024,1024);
+    const sc=sol.shadow.camera; sc.left=sc.bottom=-9; sc.right=sc.top=9; sc.near=1; sc.far=40; sol.shadow.bias=-.0005; sol.shadow.normalBias=.02; cena.add(sol);
+    const R=fora?6.5:4, tex=w3dChaoTex(T,d3.chao); tex.repeat.set(fora?6:4,fora?6:4);
+    const chao=new T.Mesh(new T.BoxGeometry(2*R,.2,2*R),new T.MeshStandardMaterial({map:tex,roughness:.9})); chao.position.y=-.1; chao.receiveShadow=true; cena.add(chao);
+    const paredes=[];
+    if(!fora){ const pm=new T.MeshStandardMaterial({color:env.wall,roughness:.95}), rod=new T.MeshStandardMaterial({color:env.acc,roughness:.7});
+      [[0,-R,0],[R,0,-Math.PI/2],[0,R,Math.PI],[-R,0,Math.PI/2]].forEach(([x,z,ry])=>{ const g=new T.Group(); g.position.set(x,0,z); g.rotation.y=ry;
+        const p=new T.Mesh(new T.BoxGeometry(2*R,2.8,.16),pm); p.position.set(0,1.4,-.08); p.receiveShadow=true; g.add(p);
+        const s=new T.Mesh(new T.BoxGeometry(2*R,.14,.04),rod); s.position.set(0,.07,.02); g.add(s); paredes.push(g); cena.add(g); }); }
+    if(d3.trilho){ const pl=new T.Mesh(new T.BoxGeometry(2*R,.5,1.6),new T.MeshStandardMaterial({color:"#55524D",roughness:1})); pl.position.set(0,-.6,-R-.8); cena.add(pl);
+      for(const z of [-R-.45,-R-1.15]){ const t=new T.Mesh(new T.BoxGeometry(2*R,.08,.08),new T.MeshStandardMaterial({color:"#9AA0A6",metalness:.6,roughness:.4})); t.position.set(0,-.31,z); cena.add(t); }
+      for(let x=-R;x<=R;x+=.6){ const s=new T.Mesh(new T.BoxGeometry(.2,.05,1.2),new T.MeshStandardMaterial({color:"#6B4E33"})); s.position.set(x,-.34,-R-.8); s.receiveShadow=true; cena.add(s); } }
+    if(d3.rua){ const rua=new T.Mesh(new T.BoxGeometry(2*R,.02,3),new T.MeshStandardMaterial({color:"#3E4247",roughness:.95})); rua.position.set(0,.011,0); rua.receiveShadow=true; cena.add(rua);
+      for(let x=-R+.5;x<R;x+=1.4){ const l=new T.Mesh(new T.BoxGeometry(.7,.02,.1),new T.MeshStandardMaterial({color:"#F2D14B"})); l.position.set(x,.025,0); cena.add(l); } }
+    if(env.id==="parque"){ const lago=new T.Mesh(new T.CylinderGeometry(1.5,1.5,.05,32),new T.MeshStandardMaterial({color:"#5AB4E6",roughness:.15})); lago.position.set(2.6,.02,2.4); cena.add(lago); }
+    const carregar=async(m,tam,cor)=>{ const g=await w3dGLB(T,m); let pele=false; g.scene.traverse(x=>{ if(x.isSkinnedMesh) pele=true; }); const o=pele?T.skeletonClone(g.scene):g.scene.clone(true);
+      if(cor) o.traverse(x=>{ if(x.isMesh&&x.material&&/leaf|leaves|foliage/i.test(x.material.name||"")){ x.material=x.material.clone(); x.material.color.set(cor); } });
+      w3dSombra(o); w3dNorm(T,o,tam); const holder=new T.Group(); holder.add(o);
+      if(g.animations&&g.animations.length){ const mx=new T.AnimationMixer(o); const cl=g.animations.find(a=>/idle/i.test(a.name))||g.animations[0]; mx.clipAction(cl).play(); holder.userData.mixer=mx; }
+      return holder; };
+    const emoji=(o,tam,parede)=>{ const t=w3dEmojiTex(T,o[0],parede?"rgba(255,255,255,.92)":null), g=new T.Group();
+      if(parede){ const pl=new T.Mesh(new T.PlaneGeometry(tam,tam),new T.MeshStandardMaterial({map:t,transparent:true,roughness:.8})); pl.position.y=tam/2; g.add(pl);
+        const fr=new T.Mesh(new T.BoxGeometry(tam*1.08,tam*1.08,.04),new T.MeshStandardMaterial({color:env.acc})); fr.position.set(0,tam/2,-.03); g.add(fr); }
+      else { const sp=new T.Sprite(new T.SpriteMaterial({map:t,transparent:true})); sp.position.y=tam/2; sp.scale.set(tam,tam,1); g.add(sp);
+        const sb=new T.Mesh(new T.CircleGeometry(tam*.32,20),new T.MeshBasicMaterial({color:"#000",transparent:true,opacity:.22,depthWrite:false})); sb.rotation.x=-Math.PI/2; sb.position.y=.01; g.add(sb); }
+      return g; };
+    // decoração
+    const decor=async p=>{ try{ const o=await carregar(p[0],p[4]||1); o.position.set(p[1],0,p[2]); o.rotation.y=(p[3]||0)*Math.PI/180; cena.add(o); }catch(e){} };
+    await Promise.all(d3.props.map(decor));
+    // mesas para os objetos pequenos
+    const specs=env.objs.map(o=>d3.objs[o[1]]||["emoji",.6,"f"]);
+    const nT=specs.filter(s=>s[2]==="t").length, mesas=[];
+    if(nT&&d3.mesa){ const pos=fora?[[0,1.2],[-2.2,1.2],[2.2,1.2]]:[[0,-.2],[-1.6,-.2],[1.6,-.2]];
+      for(let k=0;k<Math.min(3,Math.ceil(nT/6));k++){ const m=await carregar(d3.mesa[0],d3.mesa[1]); m.position.set(pos[k][0],0,pos[k][1]); cena.add(m);
+        const b=new T.Box3().setFromObject(m); mesas.push({b,usado:0}); } }
+    const vagasMesa=[]; mesas.forEach(({b})=>{ const s=b.getSize(new T.Vector3()), nx=Math.max(1,Math.floor((s.x-.15)/.4)), nz=Math.max(1,Math.floor((s.z-.1)/.36));
+      for(let iz=0;iz<nz;iz++) for(let ix=0;ix<nx;ix++) vagasMesa.push([b.min.x+(ix+.5)*s.x/nx,b.max.y,b.min.z+(iz+.5)*s.z/nz]); });
+    // vagas na parede / no chão / no ar
+    const ang0=.35; let nw=0,nh=0,nf=0,na=0,nt=0;
+    const cntW=specs.filter(s=>s[2]==="w").length, cntH=specs.filter(s=>s[2]==="h").length, cntF=specs.filter(s=>s[2]==="f").length;
+    const objs3=[];
+    for(let i=0;i<env.objs.length;i++){ const o=env.objs[i], s=specs[i]; let g;
+      try{ g=s[0]==="emoji"?emoji(o,s[1],s[2]==="h"&&!fora):s[0].startsWith("proc:")?w3dProc(T,s[0].slice(5),s[1]):await carregar(s[0],s[1],s[4]); }
+      catch(e){ g=emoji(o,Math.min(1,s[1]),false); }
+      let base=null; if(s[3]){ try{ base=await carregar(s[3][0],s[3][1]); }catch(e){} }
+      const sz=new T.Box3().setFromObject(g).getSize(new T.Vector3());
+      if(s[2]==="w"){ if(!fora){ const wall=[0,3,1,2][nw%4], k=Math.floor(nw/4), off=[-1.7,1.5,0,-2.8,2.8][k%5]; nw++;
+          const dep=Math.max(sz.z,base?new T.Box3().setFromObject(base).getSize(new T.Vector3()).z:0);
+          const d=R-dep/2-.18, P=[[off,-d,0],[d,off,-Math.PI/2],[-off,d,Math.PI],[-d,-off,Math.PI/2]][wall]; g.position.set(P[0],0,P[1]); g.rotation.y=P[2]; g.userData.parede=wall; }
+        else { const a=ang0+Math.PI*2*nw/Math.max(1,cntW)+.3, rr=R-1.3; nw++; g.position.set(Math.cos(a)*rr,0,Math.sin(a)*rr); g.rotation.y=Math.atan2(-g.position.x,-g.position.z); } }
+      else if(s[2]==="h"){ if(!fora){ const wall=[0,3,1,2][nh%4], k=Math.floor(nh/4), off=[.2,-2.6,2.6][k%3]; nh++; const d=R-.03,
+          P=[[off,-d,0],[d,off,-Math.PI/2],[-off,d,Math.PI],[-d,-off,Math.PI/2]][wall]; g.position.set(P[0],s[0]==="proc:quadro"?1.0:1.55,P[1]); g.rotation.y=P[2]; g.userData.parede=wall; }
+        else { const a=ang0+Math.PI*2*nh/Math.max(1,cntH)+1.1, rr=R-2.6; nh++; const poste=new T.Mesh(new T.CylinderGeometry(.05,.05,1.6,8),new T.MeshStandardMaterial({color:"#6A6F75"}));
+          poste.position.y=.8; poste.castShadow=true; const g2=new T.Group(); g2.add(poste); g.position.y=1.5; g2.add(g); g=g2; g.position.set(Math.cos(a)*rr,0,Math.sin(a)*rr); g.rotation.y=Math.atan2(-g.position.x,-g.position.z); } }
+      else if(s[2]==="t"&&vagasMesa.length){ const v=vagasMesa[nt%vagasMesa.length]; nt++; g.position.set(v[0],v[1],v[2]); g.rotation.y=Math.random()*.6-.3; }
+      else if(s[2]==="a"){ const a=1.3+na*2.1; na++; g.position.set(Math.cos(a)*2.6,3.1+(na%2)*.6,Math.sin(a)*2.6); }
+      else if(s[2]==="trem"){ g.position.set(0,-.3,-R-.8); g.rotation.y=Math.PI/2; }
+      else if(s[2]==="x"){ g.position.set(env.id==="cidade"?1.8:0,0,env.id==="estacao"?-R+.2:0); }
+      else { const a=ang0+Math.PI*2*nf/Math.max(1,cntF)+.15, rr=fora?(d3.rua?(nf%2?3.2:-3.2):3.0):2.75; nf++;
+        if(d3.rua){ g.position.set(-R+1.2+(nf*2.1)%(2*R-2),0,rr); } else g.position.set(Math.cos(a)*rr,0,Math.sin(a)*rr);
+        g.rotation.y=Math.atan2(-g.position.x,-g.position.z); }
+      if(base){ const bb=new T.Box3().setFromObject(base); base.position.copy(g.position); base.rotation.y=g.rotation.y; cena.add(base); g.position.y+=bb.max.y-bb.min.y; g.userData.base=base; }
+      if(g.userData.parede!==undefined){ const mats=[]; [g,g.userData.base].forEach(x=>x&&x.traverse(m=>{ if(m.isMesh||m.isSprite){ m.material=m.material.clone(); m.material.transparent=true; mats.push(m.material); } })); g.userData.mats=mats; }
+      // área de toque maior que o objeto (fácil de acertar no celular)
+      const bx=new T.Box3().setFromObject(g), bs=bx.getSize(new T.Vector3()), bc=bx.getCenter(new T.Vector3());
+      const hit=new T.Mesh(new T.BoxGeometry(Math.max(.55,bs.x+.1),Math.max(.55,bs.y+.1),Math.max(.55,bs.z+.1)),new T.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false,colorWrite:false}));
+      hit.position.copy(bc); hit.userData.i=i; cena.add(hit);
+      g.userData.i=i; g.userData.y0=g.position.y; g.userData.topo=bx.max.y; cena.add(g);
+      const anel=new T.Mesh(new T.TorusGeometry(Math.max(.35,Math.max(bs.x,bs.z)*.6),.04,8,40),new T.MeshBasicMaterial({color:"#FFD23F",transparent:true,opacity:0}));
+      anel.rotation.x=Math.PI/2; anel.position.set(bc.x,bx.min.y+.03,bc.z); cena.add(anel);
+      objs3.push({g,hit,anel,s0:g.scale.clone(),fx:null});
+    }
+    // espelha as classes dos botões no 3D
+    const tl=performance.now(), efeito=(i,c,on)=>{ const ob=objs3[i]; if(!ob) return; ob.fx=on?{c,t:performance.now()}:(ob.fx&&ob.fx.c===c?null:ob.fx); };
+    els.forEach((b,i)=>{ let antes=b.className; new MutationObserver(()=>{ const agora=b.className; ["sel","hint","bad"].forEach(c=>{ const a=antes.includes(c), n=agora.includes(c); if(a!==n) efeito(i,c,n); }); antes=agora; }).observe(b,{attributes:true,attributeFilter:["class"]}); });
+    const labEls=els.map((b,i)=>{ const d=h("div",{class:"w3d-lab3"}); labels.append(d); return d; });
+    // câmera, toque, giro
+    const cv=r.domElement; cv.className="w3d-cv"; wrap.insertBefore(cv,lista); carga.remove();
+    const ray=new T.Raycaster(), pt=new T.Vector2(); let drag=null, moveu=false;
+    cv.addEventListener("pointerdown",e=>{ drag={x:e.clientX,y0:yaw,lx:e.clientX,id:e.pointerId}; moveu=false; vel=0; });
+    cv.addEventListener("pointermove",e=>{ if(!drag) return; const dx=e.clientX-drag.x; if(!moveu&&Math.abs(dx)>7){ moveu=true; try{ cv.setPointerCapture(drag.id); }catch(er){} }
+      if(moveu){ yaw=drag.y0-dx*.008; vel=-(e.clientX-drag.lx)*.008; drag.lx=e.clientX; } });
+    cv.addEventListener("pointerup",e=>{ const d=drag; drag=null; if(!d||moveu) return;
+      const rc=cv.getBoundingClientRect(); pt.set(((e.clientX-rc.left)/rc.width)*2-1,-((e.clientY-rc.top)/rc.height)*2+1); ray.setFromCamera(pt,cam);
+      const hs=ray.intersectObjects(objs3.map(o=>o.hit),false); if(hs.length){ const i=hs[0].object.userData.i; els[i].click(); } });
+    cv.addEventListener("pointercancel",()=>{ drag=null; });
+    cv.addEventListener("wheel",e=>{ e.preventDefault(); wrap.zoom(e.deltaY>0?1.08:.93); },{passive:false});
+    const ajusta=()=>{ const w=wrap.clientWidth||W, hh=wrap.clientHeight||H; r.setSize(w,hh); cam.aspect=w/hh; cam.updateProjectionMatrix(); };
+    try{ new ResizeObserver(ajusta).observe(wrap); }catch(e){}
+    let tAnt=performance.now(); const v3=new T.Vector3();
+    const loop=()=>{ if(!vivo) return; if(!document.body.contains(wrap)){ vivo=false; r.dispose(); return; }
+      const t=performance.now(), dt=Math.min(.05,(t-tAnt)/1000); tAnt=t;
+      if(!drag){ yaw+=vel; vel*=.92; if(Math.abs(vel)<1e-4) vel=0; }
+      const asp=cam.aspect, dist=dist0*zoom*Math.min(1.9,Math.max(1,1.05/asp));
+      cam.position.set(Math.sin(yaw)*dist*Math.cos(.72),dist*Math.sin(.72)+.4,Math.cos(yaw)*dist*Math.cos(.72)); cam.lookAt(0,.7,0);
+      paredes.forEach(p=>{ const n=new T.Vector3(-p.position.x,0,-p.position.z).normalize(); p.visible=n.dot(v3.copy(cam.position).sub(p.position))>0; });
+      objs3.forEach(o=>{ const w=o.g.userData.parede; if(w===undefined||!paredes[w]) return; const alvo=paredes[w].visible?1:.22; const ms=o.g.userData.mats;
+        if(ms&&Math.abs((o.g.userData.op||1)-alvo)>.01){ const op=(o.g.userData.op||1)+(alvo-(o.g.userData.op||1))*.2; o.g.userData.op=op; ms.forEach(m=>{ m.opacity=op; m.depthWrite=op>.9; }); } });
+      objs3.forEach((o,i)=>{ const g=o.g; if(g.userData.mixer){ g.userData.mixer.update(dt); g.rotation.y=yaw; }   // personagens olham para você
+        let sc=1, dy=0, shake=0, ring=0, cor="#FFD23F";
+        if(o.fx){ const u=(t-o.fx.t)/1000;
+          if(o.fx.c==="sel"){ const k=Math.min(1,u/.55); dy=Math.sin(k*Math.PI)*.35; sc=1+Math.sin(k*Math.PI)*.18; ring=Math.max(0,1-u/1.4); }
+          if(o.fx.c==="hint"){ sc=1+.12*(1+Math.sin(u*7))/2; ring=.6+.4*Math.sin(u*7); }
+          if(o.fx.c==="bad"){ shake=Math.sin(u*40)*Math.max(0,.12-u*.25); ring=Math.max(0,1-u/.5); cor="#E5484D"; } }
+        g.scale.copy(o.s0).multiplyScalar(sc); g.position.y=g.userData.y0+dy; g.position.x+=shake-(g.userData.sh||0); g.userData.sh=shake;
+        o.anel.material.opacity=ring; o.anel.material.color.set(cor);
+        const lab=els[i].querySelector(".lab").textContent, d=labEls[i];
+        if(lab){ v3.set(o.hit.position.x,g.userData.topo+.25+dy,o.hit.position.z).project(cam);
+          if(v3.z<1){ d.textContent=lab; d.style.display="block"; d.style.transform=`translate(-50%,-100%) translate(${(v3.x+1)/2*cv.clientWidth}px,${(1-v3.y)/2*cv.clientHeight}px)`; } else d.style.display="none"; }
+        else d.style.display="none"; });
+      r.render(cena,cam); requestAnimationFrame(loop); };
+    ajusta(); loop();
+  }catch(e){ console.warn("Mundo 3D: voltando ao simples",e); vivo=false; if(onFail) onFail(); } })();
+  return wrap;
+}
 
 /* ===================== Ditado: ouvir a frase e escrever (v2.6) ===================== */
 const kataHira=s=>[...String(s||"")].map(c=>(c>="ァ"&&c<="ヶ")?String.fromCharCode(c.charCodeAt(0)-0x60):c).join("");
