@@ -20,7 +20,7 @@ Gerado automaticamente por `gerar.py`. Cada base mantem a licenca da fonte.
 ## Resumo desta versao
 
 - de: 4782 palavras | audio nativo 4626 | sintetico 0 | 16 pacotes MP3 | frases do app com audio: 1839 | frases do Tatoeba: 10
-- ja: 8000 palavras | audio nativo 2206 | sintetico 5794 | 27 pacotes MP3 | frases do app com audio: 2695 | frases do Tatoeba: 0
+- ja: 8000 palavras | audio nativo 2903 | sintetico 5097 | 27 pacotes MP3 | frases do app com audio: 2695 | frases do Tatoeba: 0
 
 ## Audios nativos (autor e licenca de cada arquivo)
 
@@ -4787,6 +4787,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1577100 | [LL-Q5287 (jpn)-Fukujinzuke-何.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BD%95.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1920240 | [LL-Q5287 (jpn)-Fukujinzuke-どの.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A9%E3%81%AE.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2842390 | [LL-Q5287 (jpn)-Fukujinzuke-私.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A7%81.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1311110 | [LL-Q5287 (jpn)-Fukujinzuke-私.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A7%81.wav) | Speaker: Fukujinzuke
@@ -4829,6 +4831,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1184270 | [LL-Q5287 (jpn)-Fukujinzuke-ください.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1277450 | [LL-Q5287 (jpn)-Fukujinzuke-好き.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A5%BD%E3%81%8D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1461140 | [LL-Q5287 (jpn)-I JethroBT-二.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-I_JethroBT-%E4%BA%8C.wav) | Speaker: I JethroBT
 Recorder: I JethroBT | CC BY-SA 4.0 |
 | ja-1352130 | [LL-Q5287 (jpn)-Fukujinzuke-上.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%8A.wav) | Speaker: Fukujinzuke
@@ -4836,6 +4840,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1584460 | [LL-Q5287 (jpn)-Fukujinzuke-万.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%87.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1416830 | [LL-Q5287 (jpn)-Fukujinzuke-誰.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%AA%B0.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1163940 | [LL-Q5287 (jpn)-Fukujinzuke-ちょっと.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1522150 | [LL-Q5287 (jpn)-Fukujinzuke-本.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%AC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -4852,6 +4858,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1527110 | [LL-Q5287 (jpn)-Fukujinzuke-まだ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%BE%E3%81%A0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1327190 | [LL-Q5287 (jpn)-Fukujinzuke-手.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%89%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1202150 | [LL-Q5287 (jpn)-Fukujinzuke-みんな.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%BF%E3%82%93%E3%81%AA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1006730 | [LL-Q5287 (jpn)-Fukujinzuke-そして.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9D%E3%81%97%E3%81%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -4875,9 +4883,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1344930 | [LL-Q5287 (jpn)-Fukujinzuke-女.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A5%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1301330 | [LL-Q5287 (jpn)-Fukujinzuke-三日.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%89%E6%97%A5.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1578850 | [LL-Q5287 (jpn)-Fukujinzuke-行く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A1%8C%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1316380 | [LL-Q5287 (jpn)-Fukujinzuke-次.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AC%A1.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1547330 | [LL-Q5287 (jpn)-Fukujinzuke-欲しい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AC%B2%E3%81%97%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1259290 | [LL-Q5287 (jpn)-Fukujinzuke-見る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A6%8B%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -4887,6 +4899,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1582120 | [LL-Q5287 (jpn)-葵心-店.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E5%BA%97.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1012620 | [LL-Q5287 (jpn)-Fukujinzuke-もっと.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%82%E3%81%A3%E3%81%A8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1151260 | [LL-Q5287 (jpn)-CKali-悪い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%82%AA%E3%81%84.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1387210 | [LL-Q5287 (jpn)-Fukujinzuke-先.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%88.wav) | Speaker: Fukujinzuke
@@ -4899,10 +4913,12 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1380440 | [LL-Q5287 (jpn)-Fukujinzuke-声.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A3%B0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1158880 | [LL-Q5287 (jpn)-Fukujinzuke-違う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%81%95%E3%81%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1582310 | [LL-Q5287 (jpn)-Fukujinzuke-頭.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A0%AD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1579840 | [LL-Q5287 (jpn)-I JethroBT-十.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-I_JethroBT-%E5%8D%81.wav) | Speaker: I JethroBT
-Recorder: I JethroBT | CC BY-SA 4.0 |
+| ja-1579840 | [LL-Q5287 (jpn)-Fukujinzuke-十.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1348870 | [LL-Q5287 (jpn)-Fukujinzuke-少し.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B0%91%E3%81%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1188890 | [LL-Q5287 (jpn)-Fukujinzuke-いつも.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%A4%E3%82%82.wav) | Speaker: Fukujinzuke
@@ -4937,6 +4953,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1387990 | [LL-Q5287 (jpn)-葵心-先生.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E5%85%88%E7%94%9F.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1396130 | [LL-Q5287 (jpn)-Fukujinzuke-全部.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%A8%E9%83%A8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1536350 | [LL-Q5287 (jpn)-Fukujinzuke-夜.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%9C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1254790 | [LL-Q5287 (jpn)-Fukujinzuke-結婚.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B5%90%E5%A9%9A.wav) | Speaker: Fukujinzuke
@@ -4951,11 +4969,17 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-1540170 | [LL-Q5287 (jpn)-葵心-友達.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E5%8F%8B%E9%81%94.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1342550 | [LL-Q5287 (jpn)-Fukujinzuke-初めて.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%88%9D%E3%82%81%E3%81%A6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1160820 | [LL-Q5287 (jpn)-Fukujinzuke-一つ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%80%E3%81%A4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1361490 | [LL-Q5287 (jpn)-CKali-新しい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%96%B0%E3%81%97%E3%81%84.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1344970 | [LL-Q5287 (jpn)-Fukujinzuke-女の子.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A5%B3%E3%81%AE%E5%AD%90.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1577120 | [LL-Q5287 (jpn)-Fukujinzuke-なぜ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AA%E3%81%9C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1415000 | [LL-Q5287 (jpn)-Fukujinzuke-大変.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A7%E5%A4%89.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1338240 | [LL-Q5287 (jpn)-Fukujinzuke-出る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%87%BA%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -4996,6 +5020,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1320760 | [LL-Q5287 (jpn)-葵心-質問.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E8%B3%AA%E5%95%8F.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
 | ja-1413240 | [LL-Q5287 (jpn)-Fukujinzuke-大学.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A7%E5%AD%A6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1236070 | [LL-Q5287 (jpn)-Fukujinzuke-強い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BC%B7%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1404630 | [LL-Q5287 (jpn)-Fukujinzuke-足.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B6%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5059,11 +5085,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1500940 | [LL-Q5287 (jpn)-Fukujinzuke-服.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1512670 | [LL-Q5287 (jpn)-葵心-勉強.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E5%8B%89%E5%BC%B7.wav) | Speaker: 葵心
-Recorder: 葵心 | CC0 |
+| ja-1512670 | [LL-Q5287 (jpn)-Fukujinzuke-勉強.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8B%89%E5%BC%B7.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1257240 | [LL-Q5287 (jpn)-Fukujinzuke-嫌い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AB%8C%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1073210 | [LL-Q5287 (jpn)-Fukujinzuke-スポーツ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1207240 | [LL-Q5287 (jpn)-Fukujinzuke-楽しい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A5%BD%E3%81%97%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1534520 | [LL-Q5287 (jpn)-Fukujinzuke-木.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5093,6 +5121,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1038350 | [LL-Q5287 (jpn)-Fukujinzuke-カメラ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AB%E3%83%A1%E3%83%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1413660 | [LL-Q5287 (jpn)-Fukujinzuke-大好き.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A7%E5%A5%BD%E3%81%8D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1338180 | [LL-Q5287 (jpn)-Fukujinzuke-出す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%87%BA%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1451470 | [LL-Q5287 (jpn)-CKali-動物.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%8B%95%E7%89%A9.wav) | Speaker: CKali
@@ -5107,19 +5137,23 @@ Recorder: 葵心 | CC0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1243490 | [LL-Q5287 (jpn)-Fukujinzuke-銀行.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%8A%80%E8%A1%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1348910 | [LL-Q5287 (jpn)-I JethroBT-すくない.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-I_JethroBT-%E3%81%99%E3%81%8F%E3%81%AA%E3%81%84.wav) | Speaker: I JethroBT
-Recorder: I JethroBT | CC BY-SA 4.0 |
+| ja-1348910 | [LL-Q5287 (jpn)-Fukujinzuke-少ない.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B0%91%E3%81%AA%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1245290 | [LL-Q5287 (jpn)-Fukujinzuke-空.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A9%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1242130 | [LL-Q5287 (jpn)-Fukujinzuke-近い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%BF%91%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1429750 | [LL-Q5287 (jpn)-Fukujinzuke-長い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%95%B7%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1482290 | [LL-Q5287 (jpn)-Fukujinzuke-番号.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%95%AA%E5%8F%B7.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1579470 | [LL-Q5287 (jpn)-Fukujinzuke-四.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9B%9B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1189130 | [LL-Q5287 (jpn)-Fukujinzuke-どうぞ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A9%E3%81%86%E3%81%9E.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1463520 | [LL-Q5287 (jpn)-Fukujinzuke-肉.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%82%89.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1202170 | [LL-Q5287 (jpn)-Fukujinzuke-皆さん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9A%86%E3%81%95%E3%82%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1406820 | [LL-Q5287 (jpn)-Fukujinzuke-村.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9D%91.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5132,6 +5166,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1122650 | [LL-Q5287 (jpn)-Higa4-ホテル.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Higa4-%E3%83%9B%E3%83%86%E3%83%AB.wav) | Speaker: Higa4
 Recorder: Higa4 | CC0 |
 | ja-1465610 | [LL-Q5287 (jpn)-Fukujinzuke-入れる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%A5%E3%82%8C%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1541620 | [LL-Q5287 (jpn)-Fukujinzuke-有名.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%89%E5%90%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1171900 | [LL-Q5287 (jpn)-Fukujinzuke-雨.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9B%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5167,6 +5203,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1268060 | [LL-Q5287 (jpn)-Fukujinzuke-五.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%94.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1079760 | [LL-Q5287 (jpn)-Fukujinzuke-テスト.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%86%E3%82%B9%E3%83%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1317170 | [LL-Q5287 (jpn)-Fukujinzuke-耳.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%80%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1268570 | [LL-Q5287 (jpn)-Fukujinzuke-五日.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%94%E6%97%A5.wav) | Speaker: Fukujinzuke
@@ -5195,6 +5233,10 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1443000 | [LL-Q5287 (jpn)-Fukujinzuke-電気.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9B%BB%E6%B0%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1013050 | [LL-Q5287 (jpn)-Fukujinzuke-ゆっくり.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%86%E3%81%A3%E3%81%8F%E3%82%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1180570 | [LL-Q5287 (jpn)-Fukujinzuke-横.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A8%AA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1219980 | [LL-Q5287 (jpn)-Fukujinzuke-いくら.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%8F%E3%82%89.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1390020 | [LL-Q5287 (jpn)-Fukujinzuke-川.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B7%9D.wav) | Speaker: Fukujinzuke
@@ -5214,6 +5256,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1299400 | [LL-Q5287 (jpn)-Fukujinzuke-雑誌.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9B%91%E8%AA%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1380840 | [LL-Q5287 (jpn)-Fukujinzuke-西.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A5%BF.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1479890 | [LL-Q5287 (jpn)-Fukujinzuke-半分.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%8A%E5%88%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1273270 | [LL-Q5287 (jpn)-Fukujinzuke-公園.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%AC%E5%9C%92.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5243,6 +5287,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1227500 | [LL-Q5287 (jpn)-CKali-休み.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E4%BC%91%E3%81%BF.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1266440 | [LL-Q5287 (jpn)-Fukujinzuke-呼ぶ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%91%BC%E3%81%B6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1307630 | [LL-Q5287 (jpn)-Fukujinzuke-姉.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A7%89.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1268990 | [LL-Q5287 (jpn)-Fukujinzuke-午後.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%88%E5%BE%8C.wav) | Speaker: Fukujinzuke
@@ -5264,6 +5310,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1430250 | [LL-Q5287 (jpn)-Fukujinzuke-鳥.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%B3%A5.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1307500 | [LL-Q5287 (jpn)-Fukujinzuke-始まる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A7%8B%E3%81%BE%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1512610 | [LL-Q5287 (jpn)-Fukujinzuke-便利.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BE%BF%E5%88%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1577980 | [LL-Q5287 (jpn)-Fukujinzuke-居る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B1%85%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5315,6 +5363,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: 葵心 | CC0 |
 | ja-1008450 | [LL-Q5287 (jpn)-Fukujinzuke-では.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A7%E3%81%AF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1342540 | [LL-Q5287 (jpn)-Fukujinzuke-はじめ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AF%E3%81%98%E3%82%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1451150 | [LL-Q5287 (jpn)-Fukujinzuke-働く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%83%8D%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1486720 | [LL-Q5287 (jpn)-Fukujinzuke-鼻.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%BC%BB.wav) | Speaker: Fukujinzuke
@@ -5345,9 +5395,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-1578150 | [LL-Q5287 (jpn)-Fukujinzuke-九.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B9%9D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1289590 | [LL-Q5287 (jpn)-Fukujinzuke-困る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9B%B0%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1210360 | [LL-Q5287 (jpn)-フィリピン人-寒い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E3%83%95%E3%82%A3%E3%83%AA%E3%83%94%E3%83%B3%E4%BA%BA-%E5%AF%92%E3%81%84.wav) | Speaker: フィリピン人
 Recorder: フィリピン人 | CC0 |
 | ja-1474910 | [LL-Q5287 (jpn)-Fukujinzuke-白い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%99%BD%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1548370 | [LL-Q5287 (jpn)-Fukujinzuke-頼む.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A0%BC%E3%82%80.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1438690 | [LL-Q5287 (jpn)-Fukujinzuke-天気.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A9%E6%B0%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1577280 | [LL-Q5287 (jpn)-Fukujinzuke-暇.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9A%87.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5361,6 +5417,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: 葵心 | CC0 |
 | ja-1358340 | [LL-Q5287 (jpn)-葵心-食べ物.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E9%A3%9F%E3%81%B9%E7%89%A9.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1125150 | [LL-Q5287 (jpn)-Fukujinzuke-ポスト.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%9D%E3%82%B9%E3%83%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1602710 | [LL-Q5287 (jpn)-葵心-両親.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E4%B8%A1%E8%A6%AA.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
 | ja-1519290 | [LL-Q5287 (jpn)-Fukujinzuke-忙しい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BF%99%E3%81%97%E3%81%84.wav) | Speaker: Fukujinzuke
@@ -5397,6 +5455,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1002430 | [LL-Q5287 (jpn)-Fukujinzuke-お茶.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E8%8C%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1548220 | [LL-Q5287 (jpn)-Fukujinzuke-来年.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9D%A5%E5%B9%B4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1042820 | [LL-Q5287 (jpn)-Fukujinzuke-ギター.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AE%E3%82%BF%E3%83%BC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1418620 | [LL-Q5287 (jpn)-Fukujinzuke-短い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9F%AD%E3%81%84.wav) | Speaker: Fukujinzuke
@@ -5411,12 +5471,18 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Higa4 | CC0 |
 | ja-1001990 | [LL-Q5287 (jpn)-Fukujinzuke-お姉さん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E5%A7%89%E3%81%95%E3%82%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1598680 | [LL-Q5287 (jpn)-Fukujinzuke-時々.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%99%82%E3%80%85.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1093450 | [LL-Q5287 (jpn)-Fukujinzuke-ノート.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%8E%E3%83%BC%E3%83%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1185200 | [LL-Q5287 (jpn)-Fukujinzuke-下手.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%8B%E6%89%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1120990 | [LL-Q5287 (jpn)-葵心-ペット.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E3%83%9A%E3%83%83%E3%83%88.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1124970 | [LL-Q5287 (jpn)-Fukujinzuke-ポケット.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1259210 | [LL-Q5287 (jpn)-Fukujinzuke-見せる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A6%8B%E3%81%9B%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1000320 | [LL-Q5287 (jpn)-CKali-あそこ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%81%82%E3%81%9D%E3%81%93.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1218380 | [LL-Q5287 (jpn)-Fukujinzuke-危ない.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%B1%E3%81%AA%E3%81%84.wav) | Speaker: Fukujinzuke
@@ -5445,6 +5511,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1597040 | [LL-Q5287 (jpn)-Fukujinzuke-立つ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%AB%8B%E3%81%A4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1524690 | [LL-Q5287 (jpn)-Fukujinzuke-毎週.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AF%8E%E9%80%B1.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1343460 | [LL-Q5287 (jpn)-CKali-暑い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%9A%91%E3%81%84.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1514320 | [LL-Q5287 (jpn)-Fukujinzuke-歩く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AD%A9%E3%81%8F.wav) | Speaker: Fukujinzuke
@@ -5467,6 +5535,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1049000 | [LL-Q5287 (jpn)-CKali-コート.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%82%B3%E3%83%BC%E3%83%88.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1387870 | [LL-Q5287 (jpn)-Fukujinzuke-先週.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%88%E9%80%B1.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1001710 | [LL-Q5287 (jpn)-Fukujinzuke-お菓子.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E8%8F%93%E5%AD%90.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1252560 | [LL-Q5287 (jpn)-Fukujinzuke-軽い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%BB%BD%E3%81%84.wav) | Speaker: Fukujinzuke
@@ -5483,11 +5553,17 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1121380 | [LL-Q5287 (jpn)-Fukujinzuke-ペン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%9A%E3%83%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-2784220 | [LL-Q5287 (jpn)-Fukujinzuke-マッチ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%9E%E3%83%83%E3%83%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1296400 | [LL-Q5287 (jpn)-Fukujinzuke-有る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%89%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2845606 | [LL-Q5287 (jpn)-Fukujinzuke-いかが.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%8B%E3%81%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1002590 | [LL-Q5287 (jpn)-Fukujinzuke-お父さん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E7%88%B6%E3%81%95%E3%82%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1289100 | [LL-Q5287 (jpn)-Fukujinzuke-今月.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%8A%E6%9C%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1078750 | [LL-Q5287 (jpn)-Fukujinzuke-テープ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%86%E3%83%BC%E3%83%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1464900 | [LL-Q5287 (jpn)-Fukujinzuke-日曜日.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%97%A5%E6%9B%9C%E6%97%A5.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5503,7 +5579,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1179330 | [LL-Q5287 (jpn)-Fukujinzuke-奥さん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A5%A5%E3%81%95%E3%82%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1350110 | [LL-Q5287 (jpn)-Fukujinzuke-消す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B6%88%E3%81%99.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1061820 | [LL-Q5287 (jpn)-Fukujinzuke-シャワー.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B7%E3%83%A3%E3%83%AF%E3%83%BC.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1445590 | [LL-Q5287 (jpn)-Fukujinzuke-土曜日.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9C%9F%E6%9B%9C%E6%97%A5.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1584350 | [LL-Q5287 (jpn)-Fukujinzuke-毎月.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AF%8E%E6%9C%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1542790 | [LL-Q5287 (jpn)-CKali-夕方.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%A4%95%E6%96%B9.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
@@ -5542,6 +5624,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1429700 | [LL-Q5287 (jpn)-Fukujinzuke-飛ぶ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A3%9B%E3%81%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1299685 | [LL-Q5287 (jpn)-Fukujinzuke-お皿.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E7%9A%BF.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1420900 | [LL-Q5287 (jpn)-Fukujinzuke-地下鉄.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9C%B0%E4%B8%8B%E9%89%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1576760 | [LL-Q5287 (jpn)-Fukujinzuke-黄色.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%BB%84%E8%89%B2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5589,6 +5673,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1074260 | [LL-Q5287 (jpn)-Fukujinzuke-ズボン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%BA%E3%83%9C%E3%83%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1358550 | [LL-Q5287 (jpn)-Fukujinzuke-食堂.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A3%9F%E5%A0%82.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1089890 | [LL-Q5287 (jpn)-Fukujinzuke-ナイフ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%8A%E3%82%A4%E3%83%95.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1098620 | [LL-Q5287 (jpn)-Fukujinzuke-バター.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%90%E3%82%BF%E3%83%BC.wav) | Speaker: Fukujinzuke
@@ -5601,11 +5687,19 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1039220 | [LL-Q5287 (jpn)-Fukujinzuke-カレンダー.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1387500 | [LL-Q5287 (jpn)-Fukujinzuke-先月.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%88%E6%9C%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1299740 | [LL-Q5287 (jpn)-Fukujinzuke-三つ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%89%E3%81%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1546020 | [LL-Q5287 (jpn)-Fukujinzuke-洋服.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B4%8B%E6%9C%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1586420 | [LL-Q5287 (jpn)-CKali-暖かい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%9A%96%E3%81%8B%E3%81%84.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1280770 | [LL-Q5287 (jpn)-Fukujinzuke-紅茶.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B4%85%E8%8C%B6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1413890 | [LL-Q5287 (jpn)-Fukujinzuke-大使館.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A7%E4%BD%BF%E9%A4%A8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1444610 | [LL-Q5287 (jpn)-Fukujinzuke-渡す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B8%A1%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1444680 | [LL-Q5287 (jpn)-Fukujinzuke-渡る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B8%A1%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5613,7 +5707,9 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1372190 | [LL-Q5287 (jpn)-Fukujinzuke-水曜日.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B0%B4%E6%9B%9C%E6%97%A5.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1524930 | [LL-Q5287 (jpn)-Fukujinzuke-また.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%BE%E3%81%9F.wav) | Speaker: Fukujinzuke
+| ja-1524930 | [LL-Q5287 (jpn)-Fukujinzuke-又.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1310620 | [LL-Q5287 (jpn)-Fukujinzuke-止まる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AD%A2%E3%81%BE%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1582820 | [LL-Q5287 (jpn)-Fukujinzuke-入口.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%A5%E5%8F%A3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5627,6 +5723,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1227560 | [LL-Q5287 (jpn)-Fukujinzuke-休む.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BC%91%E3%82%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1422970 | [LL-Q5287 (jpn)-Fukujinzuke-着く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9D%80%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1207590 | [LL-Q5287 (jpn)-Fukujinzuke-かかる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%81%8B%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1318970 | [LL-Q5287 (jpn)-Fukujinzuke-辞書.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%BE%9E%E6%9B%B8.wav) | Speaker: Fukujinzuke
@@ -5635,11 +5733,17 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1246740 | [LL-Q5287 (jpn)-Fukujinzuke-靴下.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9D%B4%E4%B8%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1592970 | [LL-Q5287 (jpn)-Fukujinzuke-交差点.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%A4%E5%B7%AE%E7%82%B9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1228260 | [LL-Q5287 (jpn)-Fukujinzuke-吸う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%90%B8%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1008910 | [LL-Q5287 (jpn)-Fukujinzuke-如何.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A6%82%E4%BD%95.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1534890 | [LL-Q5287 (jpn)-Fukujinzuke-木曜日.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%A8%E6%9B%9C%E6%97%A5.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1547900 | [LL-Q5287 (jpn)-Fukujinzuke-来月.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9D%A5%E6%9C%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1598550 | [LL-Q5287 (jpn)-Fukujinzuke-出かける.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%87%BA%E3%81%8B%E3%81%91%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1390930 | [LL-Q5287 (jpn)-CKali-洗う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%B4%97%E3%81%86.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
@@ -5651,6 +5755,12 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1422720 | [LL-Q5287 (jpn)-Fukujinzuke-茶色.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%8C%B6%E8%89%B2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1427900 | [LL-Q5287 (jpn)-Fukujinzuke-はる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AF%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1524730 | [LL-Q5287 (jpn)-Fukujinzuke-毎晩.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AF%8E%E6%99%A9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1092820 | [LL-Q5287 (jpn)-Fukujinzuke-ネクタイ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%8D%E3%82%AF%E3%82%BF%E3%82%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1110110 | [LL-Q5287 (jpn)-Fukujinzuke-フォーク.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1408180 | [LL-Q5287 (jpn)-Fukujinzuke-太い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%AA%E3%81%84.wav) | Speaker: Fukujinzuke
@@ -5661,13 +5771,19 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1226440 | [LL-Q5287 (jpn)-Fukujinzuke-喫茶店.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%96%AB%E8%8C%B6%E5%BA%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1297210 | [LL-Q5287 (jpn)-Fukujinzuke-さく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%95%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1193060 | [LL-Q5287 (jpn)-Fukujinzuke-果物.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9E%9C%E7%89%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1208910 | [LL-Q5287 (jpn)-葵心-鞄.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E9%9E%84.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
 | ja-2846389 | [LL-Q5287 (jpn)-葵心-コップ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E3%82%B3%E3%83%83%E3%83%97.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1476410 | [LL-Q5287 (jpn)-Fukujinzuke-箸.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%AE%B8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1589500 | [LL-Q5287 (jpn)-Fukujinzuke-降りる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%99%8D%E3%82%8A%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1592340 | [LL-Q5287 (jpn)-Fukujinzuke-曇り.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9B%87%E3%82%8A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1412640 | [LL-Q5287 (jpn)-葵心-台所.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E5%8F%B0%E6%89%80.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
@@ -5677,7 +5793,11 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1207610 | [LL-Q5287 (jpn)-Fukujinzuke-掛ける.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8E%9B%E3%81%91%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1554370 | [LL-Q5287 (jpn)-Fukujinzuke-涼しい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B6%BC%E3%81%97%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1370760 | [LL-Q5287 (jpn)-Fukujinzuke-吹く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%90%B9%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1352570 | [LL-Q5287 (jpn)-Fukujinzuke-のぼる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AE%E3%81%BC%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1584910 | [LL-Q5287 (jpn)-Fukujinzuke-夕飯.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%95%E9%A3%AF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5685,11 +5805,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1072590 | [LL-Q5287 (jpn)-Fukujinzuke-スプーン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B9%E3%83%97%E3%83%BC%E3%83%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1597150 | [LL-Q5287 (jpn)-Fukujinzuke-たばこ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9F%E3%81%B0%E3%81%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1289470 | [LL-Q5287 (jpn)-Fukujinzuke-今晩.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%8A%E6%99%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1157070 | [LL-Q5287 (jpn)-Fukujinzuke-いす.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1231580 | [LL-Q5287 (jpn)-Fukujinzuke-牛肉.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%89%9B%E8%82%89.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1499690 | [LL-Q5287 (jpn)-Fukujinzuke-封筒.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B0%81%E7%AD%92.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1546640 | [LL-Q5287 (jpn)-Fukujinzuke-要る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A6%81%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5701,6 +5825,10 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1275320 | [LL-Q5287 (jpn)-Fukujinzuke-厚い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8E%9A%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1457440 | [LL-Q5287 (jpn)-Fukujinzuke-豚肉.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B1%9A%E8%82%89.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1419370 | [LL-Q5287 (jpn)-Fukujinzuke-弾く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BC%BE%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1604230 | [LL-Q5287 (jpn)-Fukujinzuke-丸い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%B8%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1042650 | [LL-Q5287 (jpn)-Fukujinzuke-キロメートル.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AD%E3%83%AD%E3%83%A1%E3%83%BC%E3%83%88%E3%83%AB.wav) | Speaker: Fukujinzuke
@@ -5711,7 +5839,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1411160 | [LL-Q5287 (jpn)-Fukujinzuke-貸す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B2%B8%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1607260 | [LL-Q5287 (jpn)-Fukujinzuke-はく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AF%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1522980 | [LL-Q5287 (jpn)-Fukujinzuke-本棚.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%AC%E6%A3%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1319220 | [LL-Q5287 (jpn)-Fukujinzuke-七つ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%83%E3%81%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1307040 | [LL-Q5287 (jpn)-Fukujinzuke-四つ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9B%9B%E3%81%A4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1174340 | [LL-Q5287 (jpn)-Fukujinzuke-泳ぐ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B3%B3%E3%81%90.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5725,11 +5859,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1288810 | [LL-Q5287 (jpn)-Fukujinzuke-ここ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%93%E3%81%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1532870 | [LL-Q5287 (jpn)-Fukujinzuke-なく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AA%E3%81%8F.wav) | Speaker: Fukujinzuke
+| ja-1532870 | [LL-Q5287 (jpn)-Fukujinzuke-鳴く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%B3%B4%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1002100 | [LL-Q5287 (jpn)-Fukujinzuke-お手洗い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E6%89%8B%E6%B4%97%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1002330 | [LL-Q5287 (jpn)-Fukujinzuke-おばあさん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%B0%E3%81%82%E3%81%95%E3%82%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1583095 | [LL-Q5287 (jpn)-Fukujinzuke-八つ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%AB%E3%81%A4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1006830 | [LL-Q5287 (jpn)-Fukujinzuke-その.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9D%E3%81%AE.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5739,7 +5875,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1162130 | [LL-Q5287 (jpn)-葵心-一月.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E4%B8%80%E6%9C%88.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1529530 | [LL-Q5287 (jpn)-Fukujinzuke-無くす.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%84%A1%E3%81%8F%E3%81%99.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1201940 | [LL-Q5287 (jpn)-Fukujinzuke-灰皿.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%81%B0%E7%9A%BF.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1270590 | [LL-Q5287 (jpn)-Fukujinzuke-御飯.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BE%A1%E9%A3%AF.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1333070 | [LL-Q5287 (jpn)-Fukujinzuke-習う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%BF%92%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1586330 | [LL-Q5287 (jpn)-Fukujinzuke-朝御飯.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%9D%E5%BE%A1%E9%A3%AF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5749,9 +5891,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1508590 | [LL-Q5287 (jpn)-Fukujinzuke-閉める.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%96%89%E3%82%81%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1436570 | [LL-Q5287 (jpn)-Fukujinzuke-しめる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%97%E3%82%81%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1584640 | [LL-Q5287 (jpn)-CKali-あさって.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%81%82%E3%81%95%E3%81%A3%E3%81%A6.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1194870 | [LL-Q5287 (jpn)-Fukujinzuke-花瓶.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%8A%B1%E7%93%B6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1585315 | [LL-Q5287 (jpn)-Fukujinzuke-六つ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%AD%E3%81%A4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1481920 | [LL-Q5287 (jpn)-Fukujinzuke-煩い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%85%A9%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5759,11 +5905,19 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1546590 | [LL-Q5287 (jpn)-Fukujinzuke-葉書.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%91%89%E6%9B%B8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1476960 | [LL-Q5287 (jpn)-Fukujinzuke-八百屋.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%AB%E7%99%BE%E5%B1%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1006670 | [LL-Q5287 (jpn)-Fukujinzuke-そこ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9D%E3%81%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1042620 | [LL-Q5287 (jpn)-Fukujinzuke-キログラム.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AD%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1589600 | [LL-Q5287 (jpn)-Fukujinzuke-終る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B5%82%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1243600 | [LL-Q5287 (jpn)-Fukujinzuke-九つ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B9%9D%E3%81%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1157000 | [LL-Q5287 (jpn)-Fukujinzuke-易しい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%98%93%E3%81%97%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1382590 | [LL-Q5287 (jpn)-Fukujinzuke-せっけん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9B%E3%81%A3%E3%81%91%E3%82%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1547450 | [LL-Q5287 (jpn)-Fukujinzuke-あびる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%81%B3%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5771,9 +5925,11 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1505990 | [LL-Q5287 (jpn)-Fukujinzuke-しかし.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%97%E3%81%8B%E3%81%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1157170 | [LL-Q5287 (jpn)-Fukujinzuke-する.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%99%E3%82%8B.wav) | Speaker: Fukujinzuke
+| ja-1157170 | [LL-Q5287 (jpn)-Fukujinzuke-為る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%82%BA%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1532350 | [LL-Q5287 (jpn)-Fukujinzuke-明い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%98%8E%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1315140 | [LL-Q5287 (jpn)-Fukujinzuke-字引.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AD%97%E5%BC%95.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2524270 | [LL-Q5287 (jpn)-Fukujinzuke-こと.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%93%E3%81%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5823,6 +5979,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1005180 | [LL-Q5287 (jpn)-Fukujinzuke-先.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1293780 | [LL-Q5287 (jpn)-Fukujinzuke-最近.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%80%E8%BF%91.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1546200 | [LL-Q5287 (jpn)-Fukujinzuke-用.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%94%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1316300 | [LL-Q5287 (jpn)-Fukujinzuke-時代.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%99%82%E4%BB%A3.wav) | Speaker: Fukujinzuke
@@ -5833,9 +5991,17 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1360480 | [LL-Q5287 (jpn)-Fukujinzuke-心.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BF%83.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1293810 | [LL-Q5287 (jpn)-Fukujinzuke-最後.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%80%E5%BE%8C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1355850 | [LL-Q5287 (jpn)-Fukujinzuke-場所.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A0%B4%E6%89%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1509430 | [LL-Q5287 (jpn)-Fukujinzuke-別.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%88%A5.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1441390 | [LL-Q5287 (jpn)-Fukujinzuke-点.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%82%B9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1322700 | [LL-Q5287 (jpn)-Fukujinzuke-社会.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A4%BE%E4%BC%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1293990 | [LL-Q5287 (jpn)-Fukujinzuke-最初.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%80%E5%88%9D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1550140 | [LL-Q5287 (jpn)-Fukujinzuke-理由.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%90%86%E7%94%B1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5843,7 +6009,11 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1526920 | [LL-Q5287 (jpn)-葵心-漫画.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E6%BC%AB%E7%94%BB.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1530970 | [LL-Q5287 (jpn)-Fukujinzuke-無理.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%84%A1%E7%90%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1155090 | [LL-Q5287 (jpn)-Fukujinzuke-以外.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%A5%E5%A4%96.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1497190 | [LL-Q5287 (jpn)-Fukujinzuke-普通.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%99%AE%E9%80%9A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1214330 | [LL-Q5287 (jpn)-Fukujinzuke-簡単.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B0%A1%E5%8D%98.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5853,6 +6023,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1576900 | [LL-Q5287 (jpn)-Fukujinzuke-音.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9F%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1516750 | [LL-Q5287 (jpn)-Fukujinzuke-放送.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%94%BE%E9%80%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1531190 | [LL-Q5287 (jpn)-Fukujinzuke-娘.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A8%98.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1225130 | [LL-Q5287 (jpn)-Fukujinzuke-技術.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8A%80%E8%A1%93.wav) | Speaker: Fukujinzuke
@@ -5860,6 +6032,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1258520 | [LL-Q5287 (jpn)-Fukujinzuke-研究.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A0%94%E7%A9%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1386460 | [LL-Q5287 (jpn)-Fukujinzuke-説明.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%AA%AC%E6%98%8E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1454670 | [LL-Q5287 (jpn)-Fukujinzuke-特に.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%89%B9%E3%81%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1529410 | [LL-Q5287 (jpn)-Fukujinzuke-夢.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5879,9 +6053,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1426530 | [LL-Q5287 (jpn)-Fukujinzuke-注意.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B3%A8%E6%84%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1007310 | [LL-Q5287 (jpn)-Fukujinzuke-だから.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A0%E3%81%8B%E3%82%89.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1153930 | [LL-Q5287 (jpn)-Fukujinzuke-安全.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%89%E5%85%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1157080 | [LL-Q5287 (jpn)-Fukujinzuke-ため.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9F%E3%82%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1259140 | [LL-Q5287 (jpn)-Fukujinzuke-見える.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A6%8B%E3%81%88%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1559900 | [LL-Q5287 (jpn)-Fukujinzuke-連絡.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%80%A3%E7%B5%A1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1155060 | [LL-Q5287 (jpn)-Fukujinzuke-以下.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%A5%E4%B8%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5903,11 +6083,17 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1593480 | [LL-Q5287 (jpn)-Fukujinzuke-怖い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%80%96%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1455280 | [LL-Q5287 (jpn)-Fukujinzuke-特別.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%89%B9%E5%88%A5.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1482340 | [LL-Q5287 (jpn)-Fukujinzuke-番組.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%95%AA%E7%B5%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1272780 | [LL-Q5287 (jpn)-Fukujinzuke-光.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%89.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1251320 | [LL-Q5287 (jpn)-Fukujinzuke-経済.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B5%8C%E6%B8%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1313850 | [LL-Q5287 (jpn)-Fukujinzuke-事故.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%8B%E6%95%85.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1395620 | [LL-Q5287 (jpn)-Fukujinzuke-全然.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%A8%E7%84%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1505120 | [LL-Q5287 (jpn)-Fukujinzuke-文化.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%96%87%E5%8C%96.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5921,6 +6107,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1589590 | [LL-Q5287 (jpn)-Fukujinzuke-終わり.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B5%82%E3%82%8F%E3%82%8A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1304680 | [LL-Q5287 (jpn)-Fukujinzuke-残念.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AE%8B%E5%BF%B5.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1182620 | [LL-Q5287 (jpn)-Fukujinzuke-億.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%84%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1589060 | [LL-Q5287 (jpn)-Fukujinzuke-行う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A1%8C%E3%81%86.wav) | Speaker: Fukujinzuke
@@ -5933,6 +6121,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1294330 | [LL-Q5287 (jpn)-Fukujinzuke-妻.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A6%BB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1510640 | [LL-Q5287 (jpn)-Fukujinzuke-変.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%89.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1293700 | [LL-Q5287 (jpn)-Fukujinzuke-最も.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%80%E3%82%82.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2607730 | [LL-Q5287 (jpn)-Fukujinzuke-もし.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%82%E3%81%97.wav) | Speaker: Fukujinzuke
@@ -5942,6 +6132,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1222590 | [LL-Q5287 (jpn)-Fukujinzuke-気分.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B0%97%E5%88%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1283500 | [LL-Q5287 (jpn)-Fukujinzuke-高校.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%AB%98%E6%A0%A1.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1320140 | [LL-Q5287 (jpn)-Fukujinzuke-失敗.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%B1%E6%95%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1153890 | [LL-Q5287 (jpn)-Fukujinzuke-安心.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%89%E5%BF%83.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5959,13 +6151,19 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1192700 | [LL-Q5287 (jpn)-Fukujinzuke-科学.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A7%91%E5%AD%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1546220 | [LL-Q5287 (jpn)-Fukujinzuke-用意.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%94%A8%E6%84%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1550190 | [LL-Q5287 (jpn)-Fukujinzuke-裏.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A3%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1446760 | [LL-Q5287 (jpn)-Fukujinzuke-島.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B3%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1543750 | [LL-Q5287 (jpn)-Fukujinzuke-予約.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%88%E7%B4%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1172870 | [LL-Q5287 (jpn)-Fukujinzuke-運転手.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%81%8B%E8%BB%A2%E6%89%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1487400 | [LL-Q5287 (jpn)-Fukujinzuke-必ず.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BF%85%E3%81%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1405890 | [LL-Q5287 (jpn)-Fukujinzuke-卒業.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%92%E6%A5%AD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1193610 | [LL-Q5287 (jpn)-Fukujinzuke-火.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%81%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -5991,6 +6189,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1226630 | [LL-Q5287 (jpn)-Fukujinzuke-客.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%A2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1075500 | [LL-Q5287 (jpn)-Fukujinzuke-ソフト.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%BD%E3%83%95%E3%83%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1480670 | [LL-Q5287 (jpn)-Fukujinzuke-反対.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%8D%E5%AF%BE.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1496480 | [LL-Q5287 (jpn)-Fukujinzuke-夫.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%AB.wav) | Speaker: Fukujinzuke
@@ -6003,9 +6203,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2853889 | [LL-Q5287 (jpn)-Fukujinzuke-けれど.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%91%E3%82%8C%E3%81%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1374550 | [LL-Q5287 (jpn)-Fukujinzuke-すごい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%99%E3%81%94%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1517480 | [LL-Q5287 (jpn)-Fukujinzuke-法律.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B3%95%E5%BE%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1486360 | [LL-Q5287 (jpn)-Fukujinzuke-美しい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%BE%8E%E3%81%97%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1220800 | [LL-Q5287 (jpn)-Fukujinzuke-機会.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A9%9F%E4%BC%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1329000 | [LL-Q5287 (jpn)-Fukujinzuke-趣味.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B6%A3%E5%91%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1348430 | [LL-Q5287 (jpn)-Fukujinzuke-小説.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B0%8F%E8%AA%AC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6015,11 +6221,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1421210 | [LL-Q5287 (jpn)-Fukujinzuke-地震.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9C%B0%E9%9C%87.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1116840 | [LL-Q5287 (jpn)-Fukujinzuke-プレゼント.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1329590 | [LL-Q5287 (jpn)-Fukujinzuke-受ける.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%97%E3%81%91%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1001640 | [LL-Q5287 (jpn)-Fukujinzuke-おかげ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%8B%E3%81%92.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1376600 | [LL-Q5287 (jpn)-Fukujinzuke-正しい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AD%A3%E3%81%97%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1556370 | [LL-Q5287 (jpn)-Fukujinzuke-例えば.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BE%8B%E3%81%88%E3%81%B0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1198660 | [LL-Q5287 (jpn)-Fukujinzuke-会場.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BC%9A%E5%A0%B4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6034,6 +6244,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1592270 | [LL-Q5287 (jpn)-Fukujinzuke-首.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A6%96.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1308690 | [LL-Q5287 (jpn)-Fukujinzuke-市民.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B8%82%E6%B0%91.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1106010 | [LL-Q5287 (jpn)-Fukujinzuke-ビル.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%93%E3%83%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1165670 | [LL-Q5287 (jpn)-Fukujinzuke-一杯.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%80%E6%9D%AF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6079,6 +6291,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1401910 | [LL-Q5287 (jpn)-Fukujinzuke-草.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%8D%89.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1538130 | [LL-Q5287 (jpn)-Fukujinzuke-約束.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B4%84%E6%9D%9F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1284430 | [LL-Q5287 (jpn)-Fukujinzuke-合う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%90%88%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1155180 | [LL-Q5287 (jpn)-Fukujinzuke-以内.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%A5%E5%86%85.wav) | Speaker: Fukujinzuke
@@ -6087,11 +6301,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1242350 | [LL-Q5287 (jpn)-Fukujinzuke-近所.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%BF%91%E6%89%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1303770 | [LL-Q5287 (jpn)-Fukujinzuke-産業.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%94%A3%E6%A5%AD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1347870 | [LL-Q5287 (jpn)-Fukujinzuke-小学校.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B0%8F%E5%AD%A6%E6%A0%A1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1101570 | [LL-Q5287 (jpn)-Fukujinzuke-パソコン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1604135 | [LL-Q5287 (jpn)-Fukujinzuke-お祭り.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E7%A5%AD%E3%82%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1388410 | [LL-Q5287 (jpn)-Fukujinzuke-先輩.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%88%E8%BC%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1367300 | [LL-Q5287 (jpn)-Fukujinzuke-人口.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%BA%E5%8F%A3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6106,6 +6324,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1304510 | [LL-Q5287 (jpn)-Fukujinzuke-残る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AE%8B%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1523400 | [LL-Q5287 (jpn)-Fukujinzuke-翻訳.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%BF%BB%E8%A8%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1554010 | [LL-Q5287 (jpn)-Fukujinzuke-両方.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%A1%E6%96%B9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1015840 | [LL-Q5287 (jpn)-CKali-アジア.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%82%A2%E3%82%B8%E3%82%A2.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
@@ -6125,6 +6345,8 @@ Recorder: I JethroBT | CC BY-SA 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1245570 | [LL-Q5287 (jpn)-Fukujinzuke-空港.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A9%BA%E6%B8%AF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1289520 | [LL-Q5287 (jpn)-Fukujinzuke-今夜.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%8A%E5%A4%9C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1238550 | [LL-Q5287 (jpn)-Fukujinzuke-鏡.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%8F%A1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1426680 | [LL-Q5287 (jpn)-Fukujinzuke-虫.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%99%AB.wav) | Speaker: Fukujinzuke
@@ -6134,6 +6356,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1254180 | [LL-Q5287 (jpn)-Fukujinzuke-決める.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B1%BA%E3%82%81%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1283510 | [LL-Q5287 (jpn)-Fukujinzuke-高校生.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%AB%98%E6%A0%A1%E7%94%9F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1501350 | [LL-Q5287 (jpn)-Fukujinzuke-複雑.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A4%87%E9%9B%91.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1451490 | [LL-Q5287 (jpn)-CKali-動物園.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%8B%95%E7%89%A9%E5%9C%92.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
@@ -6163,7 +6387,11 @@ Recorder: 葵心 | CC0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1463930 | [LL-Q5287 (jpn)-Fukujinzuke-日記.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%97%A5%E8%A8%98.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1426920 | [LL-Q5287 (jpn)-Fukujinzuke-駐車場.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A7%90%E8%BB%8A%E5%A0%B4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1588060 | [LL-Q5287 (jpn)-Fukujinzuke-受付.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%97%E4%BB%98.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1465850 | [LL-Q5287 (jpn)-Fukujinzuke-入学.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%A5%E5%AD%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1309260 | [LL-Q5287 (jpn)-Fukujinzuke-思い出す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%80%9D%E3%81%84%E5%87%BA%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6172,6 +6400,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1053350 | [LL-Q5287 (jpn)-葵心-コンピュータ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
 | ja-1334080 | [LL-Q5287 (jpn)-Fukujinzuke-住所.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BD%8F%E6%89%80.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1440670 | [LL-Q5287 (jpn)-Fukujinzuke-店員.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BA%97%E5%93%A1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1512220 | [LL-Q5287 (jpn)-葵心-返事.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E8%BF%94%E4%BA%8B.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
@@ -6183,7 +6413,15 @@ Recorder: 葵心 | CC0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1202440 | [LL-Q5287 (jpn)-Fukujinzuke-開く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%96%8B%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1200220 | [LL-Q5287 (jpn)-Fukujinzuke-怪我.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%80%AA%E6%88%91.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1431850 | [LL-Q5287 (jpn)-Fukujinzuke-珍しい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%8F%8D%E3%81%97%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1442750 | [LL-Q5287 (jpn)-Fukujinzuke-田舎.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%94%B0%E8%88%8E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1295070 | [LL-Q5287 (jpn)-Fukujinzuke-すむ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%99%E3%82%80.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1279990 | [LL-Q5287 (jpn)-Fukujinzuke-港.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B8%AF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2429350 | [LL-Q5287 (jpn)-Fukujinzuke-おかねもち.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%8B%E3%81%AD%E3%82%82%E3%81%A1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6201,6 +6439,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1413260 | [LL-Q5287 (jpn)-I JethroBT-大学生.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-I_JethroBT-%E5%A4%A7%E5%AD%A6%E7%94%9F.wav) | Speaker: I JethroBT
 Recorder: I JethroBT | CC BY-SA 4.0 |
+| ja-1450330 | [LL-Q5287 (jpn)-Fukujinzuke-逃げる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%80%83%E3%81%92%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1310460 | [LL-Q5287 (jpn)-Fukujinzuke-うまい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%86%E3%81%BE%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1929050 | [LL-Q5287 (jpn)-CKali-アフリカ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB.wav) | Speaker: CKali
@@ -6215,17 +6455,29 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1555440 | [LL-Q5287 (jpn)-Fukujinzuke-林.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9E%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1501620 | [LL-Q5287 (jpn)-Fukujinzuke-払う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%89%95%E3%81%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1267180 | [LL-Q5287 (jpn)-Fukujinzuke-故障.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%95%85%E9%9A%9C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1448580 | [LL-Q5287 (jpn)-Fukujinzuke-ゆ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%86.wav) | Speaker: Fukujinzuke
+| ja-1600280 | [LL-Q5287 (jpn)-Fukujinzuke-のど.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AE%E3%81%A9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1448580 | [LL-Q5287 (jpn)-Fukujinzuke-湯.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B9%AF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1267280 | [LL-Q5287 (jpn)-Fukujinzuke-湖.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B9%96.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1315240 | [LL-Q5287 (jpn)-Fukujinzuke-寺.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AF%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1019280 | [LL-Q5287 (jpn)-Fukujinzuke-アルコール.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A2%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1546880 | [LL-Q5287 (jpn)-Fukujinzuke-踊り.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B8%8A%E3%82%8A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1217070 | [LL-Q5287 (jpn)-Fukujinzuke-おもちゃ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%82%82%E3%81%A1%E3%82%83.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1333090 | [LL-Q5287 (jpn)-Fukujinzuke-習慣.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%BF%92%E6%85%A3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1310670 | [LL-Q5287 (jpn)-Fukujinzuke-止める.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AD%A2%E3%82%81%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1310680 | [LL-Q5287 (jpn)-Fukujinzuke-止める.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AD%A2%E3%82%81%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1311450 | [LL-Q5287 (jpn)-Fukujinzuke-糸.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B3%B8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6253,13 +6505,21 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1270390 | [LL-Q5287 (jpn)-Fukujinzuke-御主人.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BE%A1%E4%B8%BB%E4%BA%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1604550 | [LL-Q5287 (jpn)-Fukujinzuke-見つかる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A6%8B%E3%81%A4%E3%81%8B%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1079290 | [LL-Q5287 (jpn)-Fukujinzuke-テキスト.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1505190 | [LL-Q5287 (jpn)-Fukujinzuke-文学.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%96%87%E5%AD%A6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1218760 | [LL-Q5287 (jpn)-Fukujinzuke-喜ぶ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%96%9C%E3%81%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1587290 | [LL-Q5287 (jpn)-Fukujinzuke-いただく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1178450 | [LL-Q5287 (jpn)-Fukujinzuke-遠慮.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%81%A0%E6%85%AE.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1279590 | [LL-Q5287 (jpn)-Fukujinzuke-校長.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A0%A1%E9%95%B7.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1057850 | [LL-Q5287 (jpn)-Fukujinzuke-サラダ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B5%E3%83%A9%E3%83%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1002400 | [LL-Q5287 (jpn)-Fukujinzuke-お宅.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E5%AE%85.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6280,6 +6540,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1270810 | [LL-Q5287 (jpn)-Fukujinzuke-お礼.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E7%A4%BC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1213870 | [LL-Q5287 (jpn)-Fukujinzuke-看護婦.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9C%8B%E8%AD%B7%E5%A9%A6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1495740 | [LL-Q5287 (jpn)-Fukujinzuke-付く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%98%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1383260 | [LL-Q5287 (jpn)-Fukujinzuke-あかちゃん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%81%8B%E3%81%A1%E3%82%83%E3%82%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6309,6 +6571,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Higa4 | CC0 |
 | ja-1589030 | [LL-Q5287 (jpn)-Fukujinzuke-贈り物.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B4%88%E3%82%8A%E7%89%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1365250 | [LL-Q5287 (jpn)-Fukujinzuke-親切.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A6%AA%E5%88%87.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1396860 | [LL-Q5287 (jpn)-Fukujinzuke-祖母.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A5%96%E6%AF%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1599390 | [LL-Q5287 (jpn)-Fukujinzuke-直す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9B%B4%E3%81%99.wav) | Speaker: Fukujinzuke
@@ -6317,21 +6581,33 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1599340 | [LL-Q5287 (jpn)-CKali-泥棒.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%B3%A5%E6%A3%92.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1017330 | [LL-Q5287 (jpn)-Fukujinzuke-アナウンサー.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A2%E3%83%8A%E3%82%A6%E3%83%B3%E3%82%B5%E3%83%BC.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1438770 | [LL-Q5287 (jpn)-Fukujinzuke-天気予報.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A9%E6%B0%97%E4%BA%88%E5%A0%B1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1447000 | [LL-Q5287 (jpn)-Fukujinzuke-投げる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8A%95%E3%81%92%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1601810 | [LL-Q5287 (jpn)-CKali-ひげ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%81%B2%E3%81%92.wav) | Speaker: CKali
-Recorder: CKali | CC0 |
+| ja-1553130 | [LL-Q5287 (jpn)-Fukujinzuke-旅館.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%97%85%E9%A4%A8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1601810 | [LL-Q5287 (jpn)-Fukujinzuke-髭.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%AB%AD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1222770 | [LL-Q5287 (jpn)-Fukujinzuke-祈る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A5%88%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1371320 | [LL-Q5287 (jpn)-Fukujinzuke-水泳.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B0%B4%E6%B3%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1193950 | [LL-Q5287 (jpn)-Fukujinzuke-火事.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%81%AB%E4%BA%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1357980 | [LL-Q5287 (jpn)-Fukujinzuke-触る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A7%A6%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1006280 | [LL-Q5287 (jpn)-Fukujinzuke-すると.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%99%E3%82%8B%E3%81%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1182710 | [LL-Q5287 (jpn)-Fukujinzuke-屋上.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B1%8B%E4%B8%8A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1335440 | [LL-Q5287 (jpn)-Fukujinzuke-柔道.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9F%94%E9%81%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1444270 | [LL-Q5287 (jpn)-Fukujinzuke-塗る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A1%97%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1350600 | [LL-Q5287 (jpn)-Fukujinzuke-焼く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%84%BC%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1282490 | [LL-Q5287 (jpn)-Fukujinzuke-郊外.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%83%8A%E5%A4%96.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6347,6 +6623,10 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1195840 | [LL-Q5287 (jpn)-Fukujinzuke-課長.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%AA%B2%E9%95%B7.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1328090 | [LL-Q5287 (jpn)-Fukujinzuke-手袋.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%89%8B%E8%A2%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1212670 | [LL-Q5287 (jpn)-Fukujinzuke-なれる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AA%E3%82%8C%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1589040 | [LL-Q5287 (jpn)-Fukujinzuke-遅れる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%81%85%E3%82%8C%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1505600 | [LL-Q5287 (jpn)-Fukujinzuke-文法.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%96%87%E6%B3%95.wav) | Speaker: Fukujinzuke
@@ -6355,7 +6635,17 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1423240 | [LL-Q5287 (jpn)-Fukujinzuke-着物.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9D%80%E7%89%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1036290 | [LL-Q5287 (jpn)-Fukujinzuke-カーテン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1605630 | [LL-Q5287 (jpn)-Fukujinzuke-柔らかい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9F%94%E3%82%89%E3%81%8B%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1545710 | [LL-Q5287 (jpn)-Fukujinzuke-揺れる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8F%BA%E3%82%8C%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1015220 | [LL-Q5287 (jpn)-Fukujinzuke-アクセサリー.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B5%E3%83%AA%E3%83%BC.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1001870 | [LL-Q5287 (jpn)-Fukujinzuke-お見舞い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E8%A6%8B%E8%88%9E%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1356750 | [LL-Q5287 (jpn)-Fukujinzuke-畳.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%95%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1357210 | [LL-Q5287 (jpn)-Fukujinzuke-飾る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A3%BE%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6371,6 +6661,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1595270 | [LL-Q5287 (jpn)-Fukujinzuke-辞典.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%BE%9E%E5%85%B8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1445790 | [LL-Q5287 (jpn)-Fukujinzuke-倒れる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%80%92%E3%82%8C%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1002170 | [LL-Q5287 (jpn)-Fukujinzuke-お嬢さん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E5%AC%A2%E3%81%95%E3%82%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1158210 | [LL-Q5287 (jpn)-Fukujinzuke-移る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A7%BB%E3%82%8B.wav) | Speaker: Fukujinzuke
@@ -6383,7 +6675,11 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1238840 | [LL-Q5287 (jpn)-Fukujinzuke-おっしゃる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%A3%E3%81%97%E3%82%83%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1457210 | [LL-Q5287 (jpn)-Fukujinzuke-届ける.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B1%8A%E3%81%91%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1383310 | [LL-Q5287 (jpn)-Fukujinzuke-赤ん坊.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B5%A4%E3%82%93%E5%9D%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1257330 | [LL-Q5287 (jpn)-Fukujinzuke-建てる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BB%BA%E3%81%A6%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1593410 | [LL-Q5287 (jpn)-Fukujinzuke-込む.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%BE%BC%E3%82%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6405,6 +6701,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1518540 | [LL-Q5287 (jpn)-Fukujinzuke-亡くなる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%A1%E3%81%8F%E3%81%AA%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1408220 | [LL-Q5287 (jpn)-Fukujinzuke-太る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%AA%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1385920 | [LL-Q5287 (jpn)-Fukujinzuke-折れる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8A%98%E3%82%8C%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1260000 | [LL-Q5287 (jpn)-Fukujinzuke-見物.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A6%8B%E7%89%A9.wav) | Speaker: Fukujinzuke
@@ -6415,19 +6713,31 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1369900 | [LL-Q5287 (jpn)-Fukujinzuke-ごみ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%94%E3%81%BF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1369940 | [LL-Q5287 (jpn)-Fukujinzuke-尋ねる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B0%8B%E3%81%AD%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1448440 | [LL-Q5287 (jpn)-Fukujinzuke-盗む.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9B%97%E3%82%80.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1219680 | [LL-Q5287 (jpn)-I JethroBT-寄る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-I_JethroBT-%E5%AF%84%E3%82%8B.wav) | Speaker: I JethroBT
 Recorder: I JethroBT | CC BY-SA 4.0 |
+| ja-1597780 | [LL-Q5287 (jpn)-Fukujinzuke-捕まえる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8D%95%E3%81%BE%E3%81%88%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1228650 | [LL-Q5287 (jpn)-Fukujinzuke-急ぐ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%80%A5%E3%81%90.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1258710 | [LL-Q5287 (jpn)-Fukujinzuke-絹.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B5%B9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1485520 | [LL-Q5287 (jpn)-Fukujinzuke-飛行場.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A3%9B%E8%A1%8C%E5%A0%B4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1404740 | [LL-Q5287 (jpn)-Fukujinzuke-足りる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B6%B3%E3%82%8A%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1385910 | [LL-Q5287 (jpn)-Fukujinzuke-折る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8A%98%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1032030 | [LL-Q5287 (jpn)-Fukujinzuke-オートバイ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AA%E3%83%BC%E3%83%88%E3%83%90%E3%82%A4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1208020 | [LL-Q5287 (jpn)-Fukujinzuke-われる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%8F%E3%82%8C%E3%82%8B.wav) | Speaker: Fukujinzuke
+| ja-1208020 | [LL-Q5287 (jpn)-Fukujinzuke-割れる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%89%B2%E3%82%8C%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1209650 | [LL-Q5287 (jpn)-Fukujinzuke-乾く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B9%BE%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1108180 | [LL-Q5287 (jpn)-Fukujinzuke-ファックス.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%95%E3%82%A1%E3%83%83%E3%82%AF%E3%82%B9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1593590 | [LL-Q5287 (jpn)-Fukujinzuke-ごちそう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%94%E3%81%A1%E3%81%9D%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6435,17 +6745,27 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1185290 | [LL-Q5287 (jpn)-Fukujinzuke-下宿.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%8B%E5%AE%BF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1490670 | [LL-Q5287 (jpn)-Fukujinzuke-品物.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%93%81%E7%89%A9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1350080 | [LL-Q5287 (jpn)-Fukujinzuke-消しゴム.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B6%88%E3%81%97%E3%82%B4%E3%83%A0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1499230 | [LL-Q5287 (jpn)-Fukujinzuke-葡萄.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%91%A1%E8%90%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1404700 | [LL-Q5287 (jpn)-Fukujinzuke-足す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B6%B3%E3%81%99.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1195140 | [LL-Q5287 (jpn)-Fukujinzuke-いじめる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%98%E3%82%81%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1556630 | [LL-Q5287 (jpn)-Fukujinzuke-冷える.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%86%B7%E3%81%88%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1179005 | [LL-Q5287 (jpn)-Fukujinzuke-汚れる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B1%9A%E3%82%8C%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1548550 | [LL-Q5287 (jpn)-Fukujinzuke-落る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%90%BD%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1192420 | [LL-Q5287 (jpn)-CKali-家内.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%AE%B6%E5%86%85.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1586265 | [LL-Q5287 (jpn)-Fukujinzuke-空く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A9%BA%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1434120 | [LL-Q5287 (jpn)-Fukujinzuke-釣る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%87%A3%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1357250 | [LL-Q5287 (jpn)-Fukujinzuke-植える.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A4%8D%E3%81%88%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6460,6 +6780,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1588320 | [LL-Q5287 (jpn)-Fukujinzuke-写す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%86%99%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1589110 | [LL-Q5287 (jpn)-Fukujinzuke-押し入れ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8A%BC%E3%81%97%E5%85%A5%E3%82%8C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1302070 | [LL-Q5287 (jpn)-Fukujinzuke-参る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%82%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1004310 | [LL-Q5287 (jpn)-Fukujinzuke-こう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%93%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6521,6 +6843,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1580825 | [LL-Q5287 (jpn)-Fukujinzuke-数.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%95%B0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1547710 | [LL-Q5287 (jpn)-Fukujinzuke-来.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9D%A5.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1949190 | [LL-Q5287 (jpn)-Fukujinzuke-他.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%96.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1586820 | [LL-Q5287 (jpn)-Fukujinzuke-ありがとう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86.wav) | Speaker: Fukujinzuke
@@ -6541,6 +6865,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1242590 | [LL-Q5287 (jpn)-Fukujinzuke-金.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%87%91.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1191060 | [LL-Q5287 (jpn)-Fukujinzuke-可能.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%AF%E8%83%BD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1242600 | [LL-Q5287 (jpn)-Fukujinzuke-金.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%87%91.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1215240 | [LL-Q5287 (jpn)-Fukujinzuke-間.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%96%93.wav) | Speaker: Fukujinzuke
@@ -6549,6 +6875,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1366770 | [LL-Q5287 (jpn)-葵心-人間.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E4%BA%BA%E9%96%93.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1155400 | [LL-Q5287 (jpn)-Fukujinzuke-位.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BD%8D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1605840 | [LL-Q5287 (jpn)-Fukujinzuke-様.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A7%98.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1420020 | [LL-Q5287 (jpn)-Fukujinzuke-男の人.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%94%B7%E3%81%AE%E4%BA%BA.wav) | Speaker: Fukujinzuke
@@ -6581,17 +6909,29 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1401000 | [LL-Q5287 (jpn)-CKali-相手.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E7%9B%B8%E6%89%8B.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
-| ja-1250090 | [LL-Q5287 (jpn)-Fukujinzuke-かた.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%81%9F.wav) | Speaker: Fukujinzuke
+| ja-1517090 | [LL-Q5287 (jpn)-Fukujinzuke-方法.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%96%B9%E6%B3%95.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1250090 | [LL-Q5287 (jpn)-Fukujinzuke-型.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9E%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1297910 | [LL-Q5287 (jpn)-Fukujinzuke-作品.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BD%9C%E5%93%81.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1263650 | [LL-Q5287 (jpn)-Fukujinzuke-現在.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%8F%BE%E5%9C%A8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1406150 | [LL-Q5287 (jpn)-Fukujinzuke-存在.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AD%98%E5%9C%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1578790 | [LL-Q5287 (jpn)-Fukujinzuke-行き.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A1%8C%E3%81%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1313830 | [LL-Q5287 (jpn)-Fukujinzuke-事件.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%8B%E4%BB%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1432920 | [LL-Q5287 (jpn)-Fukujinzuke-通り.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%80%9A%E3%82%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-2022640 | [LL-Q5287 (jpn)-Fukujinzuke-番.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%95%AA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1293850 | [LL-Q5287 (jpn)-Fukujinzuke-最高.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%80%E9%AB%98.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1356730 | [LL-Q5287 (jpn)-Fukujinzuke-状態.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%8A%B6%E6%85%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1345140 | [LL-Q5287 (jpn)-Fukujinzuke-女子.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A5%B3%E5%AD%90.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1538100 | [LL-Q5287 (jpn)-Fukujinzuke-約.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B4%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6609,15 +6949,21 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1590560 | [LL-Q5287 (jpn)-CKali-かなり.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%81%8B%E3%81%AA%E3%82%8A.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1367010 | [LL-Q5287 (jpn)-Fukujinzuke-人気.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%BA%E6%B0%97.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1549910 | [LL-Q5287 (jpn)-Fukujinzuke-理解.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%90%86%E8%A7%A3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2859161 | [LL-Q5287 (jpn)-Fukujinzuke-音.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9F%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1208360 | [LL-Q5287 (jpn)-Fukujinzuke-活動.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B4%BB%E5%8B%95.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1356700 | [LL-Q5287 (jpn)-Fukujinzuke-状況.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%8A%B6%E6%B3%81.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1595730 | [LL-Q5287 (jpn)-Fukujinzuke-すべて.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%99%E3%81%B9%E3%81%A6.wav) | Speaker: Fukujinzuke
+| ja-1595730 | [LL-Q5287 (jpn)-Fukujinzuke-全て.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%A8%E3%81%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1459400 | [LL-Q5287 (jpn)-Fukujinzuke-内容.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%86%85%E5%AE%B9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1211510 | [LL-Q5287 (jpn)-Fukujinzuke-完全.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%8C%E5%85%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1394770 | [LL-Q5287 (jpn)-Fukujinzuke-全.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6629,11 +6975,11 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1499490 | [LL-Q5287 (jpn)-Fukujinzuke-部分.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%83%A8%E5%88%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1956960 | [LL-Q5287 (jpn)-Fukujinzuke-む.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%80.wav) | Speaker: Fukujinzuke
+| ja-1956960 | [LL-Q5287 (jpn)-Fukujinzuke-無.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%84%A1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1150410 | [LL-Q5287 (jpn)-Fukujinzuke-愛.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%84%9B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1221130 | [LL-Q5287 (jpn)-Fukujinzuke-きのう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8D%E3%81%AE%E3%81%86.wav) | Speaker: Fukujinzuke
+| ja-1221130 | [LL-Q5287 (jpn)-Fukujinzuke-機能.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A9%9F%E8%83%BD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1429120 | [LL-Q5287 (jpn)-Fukujinzuke-調査.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%AA%BF%E6%9F%BB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6653,9 +6999,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1420730 | [LL-Q5287 (jpn)-Fukujinzuke-地.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9C%B0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1214200 | [LL-Q5287 (jpn)-Fukujinzuke-管理.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%AE%A1%E7%90%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1420800 | [LL-Q5287 (jpn)-Fukujinzuke-地域.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9C%B0%E5%9F%9F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1188880 | [LL-Q5287 (jpn)-Fukujinzuke-いつまでも.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%A4%E3%81%BE%E3%81%A7%E3%82%82.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1036400 | [LL-Q5287 (jpn)-Fukujinzuke-カード.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AB%E3%83%BC%E3%83%89.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1155150 | [LL-Q5287 (jpn)-Fukujinzuke-以前.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%A5%E5%89%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6665,9 +7015,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1196030 | [LL-Q5287 (jpn)-Fukujinzuke-過去.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%81%8E%E5%8E%BB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1220570 | [LL-Q5287 (jpn)-Fukujinzuke-期待.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%9F%E5%BE%85.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1282100 | [LL-Q5287 (jpn)-Fukujinzuke-行動.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A1%8C%E5%8B%95.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1392250 | [LL-Q5287 (jpn)-Fukujinzuke-選手.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%81%B8%E6%89%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1412560 | [LL-Q5287 (jpn)-Fukujinzuke-台.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%B0.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1414850 | [LL-Q5287 (jpn)-Fukujinzuke-大部分.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A7%E9%83%A8%E5%88%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1219910 | [LL-Q5287 (jpn)-Fukujinzuke-希望.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B8%8C%E6%9C%9B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6679,17 +7035,37 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1410800 | [LL-Q5287 (jpn)-Fukujinzuke-いただきます.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1375690 | [LL-Q5287 (jpn)-Fukujinzuke-成功.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%88%90%E5%8A%9F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1477310 | [LL-Q5287 (jpn)-CKali-発見.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E7%99%BA%E8%A6%8B.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1591720 | [LL-Q5287 (jpn)-Fukujinzuke-協力.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%94%E5%8A%9B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1583470 | [LL-Q5287 (jpn)-Fukujinzuke-品.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%93%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1325260 | [LL-Q5287 (jpn)-Fukujinzuke-主義.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%BB%E7%BE%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-2648780 | [LL-Q5287 (jpn)-Fukujinzuke-品.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%93%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1609350 | [LL-Q5287 (jpn)-Fukujinzuke-生まれ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%94%9F%E3%81%BE%E3%82%8C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1397450 | [LL-Q5287 (jpn)-Fukujinzuke-組.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B5%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1329010 | [LL-Q5287 (jpn)-Fukujinzuke-さけ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%95%E3%81%91.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1383180 | [LL-Q5287 (jpn)-Fukujinzuke-責任.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B2%AC%E4%BB%BB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1412170 | [LL-Q5287 (jpn)-Fukujinzuke-代表.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%A3%E8%A1%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1582000 | [LL-Q5287 (jpn)-Fukujinzuke-敵.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%95%B5.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1270910 | [LL-Q5287 (jpn)-Fukujinzuke-語.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%AA%9E.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2083540 | [LL-Q5287 (jpn)-Fukujinzuke-小.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B0%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1347310 | [LL-Q5287 (jpn)-Fukujinzuke-商品.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%95%86%E5%93%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1312250 | [LL-Q5287 (jpn)-Fukujinzuke-試し.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A9%A6%E3%81%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1484350 | [LL-Q5287 (jpn)-Fukujinzuke-被害.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A2%AB%E5%AE%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6713,13 +7089,25 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1418160 | [LL-Q5287 (jpn)-Fukujinzuke-担当.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8B%85%E5%BD%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1271750 | [LL-Q5287 (jpn)-Fukujinzuke-交換.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%A4%E6%8F%9B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1594060 | [LL-Q5287 (jpn)-Fukujinzuke-幸せ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B9%B8%E3%81%9B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1424550 | [LL-Q5287 (jpn)-Fukujinzuke-中心.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%AD%E5%BF%83.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1173430 | [LL-Q5287 (jpn)-Fukujinzuke-営業.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%96%B6%E6%A5%AD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1212380 | [LL-Q5287 (jpn)-Fukujinzuke-感謝.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%84%9F%E8%AC%9D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1318090 | [LL-Q5287 (jpn)-Fukujinzuke-自然.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%87%AA%E7%84%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1449090 | [LL-Q5287 (jpn)-Fukujinzuke-当時.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BD%93%E6%99%82.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1585230 | [LL-Q5287 (jpn)-Fukujinzuke-例.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BE%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1223150 | [LL-Q5287 (jpn)-Fukujinzuke-記憶.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A8%98%E6%86%B6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1318340 | [LL-Q5287 (jpn)-Fukujinzuke-自動.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%87%AA%E5%8B%95.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1478620 | [LL-Q5287 (jpn)-Fukujinzuke-判断.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%88%A4%E6%96%AD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6739,7 +7127,11 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1245280 | [LL-Q5287 (jpn)-Fukujinzuke-空.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A9%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1425790 | [LL-Q5287 (jpn)-Fukujinzuke-仲間.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%B2%E9%96%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1471560 | [LL-Q5287 (jpn)-Fukujinzuke-馬.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A6%AC.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1302280 | [LL-Q5287 (jpn)-Fukujinzuke-参考.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%82%E8%80%83.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1321140 | [LL-Q5287 (jpn)-Fukujinzuke-実施.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%9F%E6%96%BD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6769,13 +7161,19 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1286170 | [LL-Q5287 (jpn)-Fukujinzuke-国家.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9B%BD%E5%AE%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1483730 | [LL-Q5287 (jpn)-Fukujinzuke-疲れ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%96%B2%E3%82%8C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2836242 | [LL-Q5287 (jpn)-Fukujinzuke-値.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%80%A4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1922780 | [LL-Q5287 (jpn)-Fukujinzuke-不.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2423740 | [LL-Q5287 (jpn)-Fukujinzuke-不.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1537970 | [LL-Q5287 (jpn)-Fukujinzuke-役.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BD%B9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1349170 | [LL-Q5287 (jpn)-Fukujinzuke-少年.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B0%91%E5%B9%B4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1374880 | [LL-Q5287 (jpn)-Fukujinzuke-制度.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%88%B6%E5%BA%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1421450 | [LL-Q5287 (jpn)-Fukujinzuke-地方.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9C%B0%E6%96%B9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6787,7 +7185,7 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1411470 | [LL-Q5287 (jpn)-Fukujinzuke-逮捕.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%80%AE%E6%8D%95.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1530510 | [LL-Q5287 (jpn)-Fukujinzuke-むだ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%80%E3%81%A0.wav) | Speaker: Fukujinzuke
+| ja-1530510 | [LL-Q5287 (jpn)-Fukujinzuke-無駄.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%84%A1%E9%A7%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1531940 | [LL-Q5287 (jpn)-Fukujinzuke-命.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%91%BD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6795,7 +7193,11 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1289140 | [LL-Q5287 (jpn)-Fukujinzuke-今後.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%8A%E5%BE%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1420070 | [LL-Q5287 (jpn)-Fukujinzuke-男子.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%94%B7%E5%AD%90.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1433330 | [LL-Q5287 (jpn)-Fukujinzuke-通信.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%80%9A%E4%BF%A1.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1510890 | [LL-Q5287 (jpn)-Fukujinzuke-変化.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%89%E5%8C%96.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1444950 | [LL-Q5287 (jpn)-Fukujinzuke-都.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%83%BD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6805,7 +7207,11 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2252690 | [LL-Q5287 (jpn)-Fukujinzuke-ド.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%89.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1919590 | [LL-Q5287 (jpn)-Fukujinzuke-きゅう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8D%E3%82%85%E3%81%86.wav) | Speaker: Fukujinzuke
+| ja-1919590 | [LL-Q5287 (jpn)-Fukujinzuke-級.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B4%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1328890 | [LL-Q5287 (jpn)-Fukujinzuke-種類.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A8%AE%E9%A1%9E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1239560 | [LL-Q5287 (jpn)-Fukujinzuke-局.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B1%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1331840 | [LL-Q5287 (jpn)-Fukujinzuke-州.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B7%9E.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6818,6 +7224,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1445270 | [LL-Q5287 (jpn)-Fukujinzuke-土.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9C%9F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1444990 | [LL-Q5287 (jpn)-Fukujinzuke-都市.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%83%BD%E5%B8%82.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1601260 | [LL-Q5287 (jpn)-Fukujinzuke-馬鹿.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A6%AC%E9%B9%BF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1484150 | [LL-Q5287 (jpn)-Fukujinzuke-秘密.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A7%98%E5%AF%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6833,25 +7241,41 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1325910 | [LL-Q5287 (jpn)-Fukujinzuke-主張.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%BB%E5%BC%B5.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1341210 | [LL-Q5287 (jpn)-Fukujinzuke-瞬間.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9E%AC%E9%96%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1419270 | [LL-Q5287 (jpn)-Fukujinzuke-団体.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9B%A3%E4%BD%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1296680 | [LL-Q5287 (jpn)-Fukujinzuke-罪.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%BD%AA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1443320 | [LL-Q5287 (jpn)-Fukujinzuke-電子.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9B%BB%E5%AD%90.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1129240 | [LL-Q5287 (jpn)-Fukujinzuke-ママ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%9E%E3%83%9E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1502480 | [LL-Q5287 (jpn)-Fukujinzuke-物語.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%89%A9%E8%AA%9E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1212330 | [LL-Q5287 (jpn)-Fukujinzuke-感覚.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%84%9F%E8%A6%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1241550 | [LL-Q5287 (jpn)-Fukujinzuke-禁止.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A6%81%E6%AD%A2.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1497180 | [LL-Q5287 (jpn)-Fukujinzuke-ふだん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%B5%E3%81%A0%E3%82%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1254480 | [LL-Q5287 (jpn)-Fukujinzuke-穴.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A9%B4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1586850 | [LL-Q5287 (jpn)-Fukujinzuke-あるいは.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%82%8B%E3%81%84%E3%81%AF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1220810 | [LL-Q5287 (jpn)-Fukujinzuke-きかい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8D%E3%81%8B%E3%81%84.wav) | Speaker: Fukujinzuke
+| ja-1220810 | [LL-Q5287 (jpn)-Fukujinzuke-機械.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A9%9F%E6%A2%B0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1508070 | [LL-Q5287 (jpn)-葵心-平和.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E5%B9%B3%E5%92%8C.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
 | ja-1158450 | [LL-Q5287 (jpn)-Fukujinzuke-維持.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B6%AD%E6%8C%81.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1609560 | [LL-Q5287 (jpn)-Fukujinzuke-勝ち.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8B%9D%E3%81%A1.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1212410 | [LL-Q5287 (jpn)-Fukujinzuke-感情.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%84%9F%E6%83%85.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1230380 | [LL-Q5287 (jpn)-Fukujinzuke-きゅう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8D%E3%82%85%E3%81%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1359730 | [LL-Q5287 (jpn)-Fukujinzuke-信頼.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BF%A1%E9%A0%BC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1386020 | [LL-Q5287 (jpn)-CKali-設計.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E8%A8%AD%E8%A8%88.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
@@ -6865,17 +7289,27 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1454500 | [LL-Q5287 (jpn)-Fukujinzuke-得る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BE%97%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1257890 | [LL-Q5287 (jpn)-Fukujinzuke-検査.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A4%9C%E6%9F%BB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1593710 | [LL-Q5287 (jpn)-CKali-桜.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%A1%9C.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1355710 | [LL-Q5287 (jpn)-Fukujinzuke-城.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9F%8E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1375290 | [LL-Q5287 (jpn)-Fukujinzuke-性格.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%80%A7%E6%A0%BC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1155210 | [LL-Q5287 (jpn)-Fukujinzuke-以来.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%A5%E6%9D%A5.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1258200 | [LL-Q5287 (jpn)-Fukujinzuke-権利.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A8%A9%E5%88%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1270680 | [LL-Q5287 (jpn)-Fukujinzuke-ごめんなさい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%94%E3%82%81%E3%82%93%E3%81%AA%E3%81%95%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1420590 | [LL-Q5287 (jpn)-Fukujinzuke-知識.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9F%A5%E8%AD%98.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1505090 | [LL-Q5287 (jpn)-Fukujinzuke-文.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%96%87.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1123550 | [LL-Q5287 (jpn)-Fukujinzuke-ボール.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%9C%E3%83%BC%E3%83%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1019450 | [LL-Q5287 (jpn)-Fukujinzuke-アルバム.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2826528 | [LL-Q5287 (jpn)-Fukujinzuke-御.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BE%A1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6883,17 +7317,23 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1320970 | [LL-Q5287 (jpn)-Fukujinzuke-実験.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%9F%E9%A8%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1409800 | [LL-Q5287 (jpn)-Fukujinzuke-たい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9F%E3%81%84.wav) | Speaker: Fukujinzuke
+| ja-1409800 | [LL-Q5287 (jpn)-Fukujinzuke-対.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AF%BE.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1492570 | [LL-Q5287 (jpn)-Fukujinzuke-不思議.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%8D%E6%80%9D%E8%AD%B0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1029430 | [LL-Q5287 (jpn)-Fukujinzuke-エネルギー.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1199720 | [LL-Q5287 (jpn)-Fukujinzuke-回復.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9B%9E%E5%BE%A9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1289400 | [LL-Q5287 (jpn)-Fukujinzuke-こんにちは.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1581400 | [LL-Q5287 (jpn)-Fukujinzuke-他人.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%96%E4%BA%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1474620 | [LL-Q5287 (jpn)-Fukujinzuke-博士.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%9A%E5%A3%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1475910 | [LL-Q5287 (jpn)-Fukujinzuke-爆発.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%88%86%E7%99%BA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1533550 | [LL-Q5287 (jpn)-Fukujinzuke-面倒.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9D%A2%E5%80%92.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1545820 | [LL-Q5287 (jpn)-Fukujinzuke-様子.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A7%98%E5%AD%90.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6913,7 +7353,11 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1345430 | [LL-Q5287 (jpn)-Fukujinzuke-女優.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A5%B3%E5%84%AA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1077250 | [LL-Q5287 (jpn)-Fukujinzuke-ダンス.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%80%E3%83%B3%E3%82%B9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1155710 | [LL-Q5287 (jpn)-Fukujinzuke-依頼.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BE%9D%E9%A0%BC.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1157510 | [LL-Q5287 (jpn)-Fukujinzuke-異なる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%95%B0%E3%81%AA%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1279310 | [LL-Q5287 (jpn)-Fukujinzuke-さらに.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%95%E3%82%89%E3%81%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6922,6 +7366,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1337000 | [LL-Q5287 (jpn)-I JethroBT-じゅう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-I_JethroBT-%E3%81%98%E3%82%85%E3%81%86.wav) | Speaker: I JethroBT
 Recorder: I JethroBT | CC BY-SA 4.0 |
 | ja-1369530 | [LL-Q5287 (jpn)-Fukujinzuke-人類.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%BA%E9%A1%9E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1525250 | [LL-Q5287 (jpn)-Fukujinzuke-末.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1295060 | [LL-Q5287 (jpn)-Fukujinzuke-すみません.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%99%E3%81%BF%E3%81%BE%E3%81%9B%E3%82%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6934,6 +7380,8 @@ Recorder: CKali | CC0 |
 | ja-1481350 | [LL-Q5287 (jpn)-Fukujinzuke-板.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9D%BF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1607520 | [LL-Q5287 (jpn)-Fukujinzuke-演奏.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%BC%94%E5%A5%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1198230 | [LL-Q5287 (jpn)-Fukujinzuke-会員.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BC%9A%E5%93%A1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1256730 | [LL-Q5287 (jpn)-Fukujinzuke-けん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%91%E3%82%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6955,6 +7403,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1105360 | [LL-Q5287 (jpn)-Fukujinzuke-ビデオ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%93%E3%83%87%E3%82%AA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1503870 | [LL-Q5287 (jpn)-Fukujinzuke-分析.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%88%86%E6%9E%90.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1607050 | [LL-Q5287 (jpn)-Fukujinzuke-我々.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%88%91%E3%80%85.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1544730 | [LL-Q5287 (jpn)-CKali-与える.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E4%B8%8E%E3%81%88%E3%82%8B.wav) | Speaker: CKali
@@ -6963,6 +7413,12 @@ Recorder: CKali | CC0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1200960 | [LL-Q5287 (jpn)-CKali-改善.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%94%B9%E5%96%84.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1252140 | [LL-Q5287 (jpn)-Fukujinzuke-計算.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A8%88%E7%AE%97.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1253410 | [LL-Q5287 (jpn)-Fukujinzuke-劇場.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8A%87%E5%A0%B4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1330790 | [LL-Q5287 (jpn)-Fukujinzuke-収入.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%8E%E5%85%A5.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1329300 | [LL-Q5287 (jpn)-Fukujinzuke-首相.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A6%96%E7%9B%B8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2796520 | [LL-Q5287 (jpn)-Fukujinzuke-ビール.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%93%E3%83%BC%E3%83%AB.wav) | Speaker: Fukujinzuke
@@ -6970,6 +7426,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1237130 | [LL-Q5287 (jpn)-Fukujinzuke-教師.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%95%99%E5%B8%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1272730 | [LL-Q5287 (jpn)-Fukujinzuke-候補.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%80%99%E8%A3%9C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1277500 | [LL-Q5287 (jpn)-Fukujinzuke-好み.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A5%BD%E3%81%BF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1373990 | [LL-Q5287 (jpn)-Fukujinzuke-世紀.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%96%E7%B4%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -6985,6 +7443,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1476450 | [LL-Q5287 (jpn)-Fukujinzuke-肌.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%82%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1121740 | [LL-Q5287 (jpn)-Fukujinzuke-ホーム.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%9B%E3%83%BC%E3%83%A0.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1320810 | [LL-Q5287 (jpn)-Fukujinzuke-実.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%9F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1159930 | [LL-Q5287 (jpn)-Fukujinzuke-医師.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8C%BB%E5%B8%AB.wav) | Speaker: Fukujinzuke
@@ -6993,9 +7453,11 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1331400 | [LL-Q5287 (jpn)-Fukujinzuke-宗教.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%97%E6%95%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1370320 | [LL-Q5287 (jpn)-Fukujinzuke-ず.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9A.wav) | Speaker: Fukujinzuke
+| ja-1370320 | [LL-Q5287 (jpn)-Fukujinzuke-図.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9B%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1379530 | [LL-Q5287 (jpn)-Fukujinzuke-生命.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%94%9F%E5%91%BD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1442260 | [LL-Q5287 (jpn)-Fukujinzuke-伝統.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BC%9D%E7%B5%B1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1445980 | [LL-Q5287 (jpn)-Fukujinzuke-党.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%9A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7003,15 +7465,29 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1223250 | [LL-Q5287 (jpn)-Fukujinzuke-記者.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A8%98%E8%80%85.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1257420 | [LL-Q5287 (jpn)-Fukujinzuke-建設.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BB%BA%E8%A8%AD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1414160 | [LL-Q5287 (jpn)-Fukujinzuke-大臣.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A7%E8%87%A3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1502560 | [LL-Q5287 (jpn)-Fukujinzuke-物質.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%89%A9%E8%B3%AA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1549470 | [LL-Q5287 (jpn)-Fukujinzuke-利益.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%88%A9%E7%9B%8A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1351400 | [LL-Q5287 (jpn)-Fukujinzuke-笑顔.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%AC%91%E9%A1%94.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1207500 | [LL-Q5287 (jpn)-Fukujinzuke-額.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A1%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1226160 | [LL-Q5287 (jpn)-Fukujinzuke-議論.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%AD%B0%E8%AB%96.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1595090 | [LL-Q5287 (jpn)-Fukujinzuke-銀.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%8A%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1257500 | [LL-Q5287 (jpn)-Fukujinzuke-建築.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BB%BA%E7%AF%89.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1327790 | [LL-Q5287 (jpn)-Fukujinzuke-手術.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%89%8B%E8%A1%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1351270 | [LL-Q5287 (jpn)-Fukujinzuke-章.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%AB%A0.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1417040 | [LL-Q5287 (jpn)-Fukujinzuke-単位.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%98%E4%BD%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1207510 | [LL-Q5287 (jpn)-Fukujinzuke-額.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A1%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7025,11 +7501,17 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1225630 | [LL-Q5287 (jpn)-葵心-疑問.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E7%96%91%E5%95%8F.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1333150 | [LL-Q5287 (jpn)-Fukujinzuke-臭い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%87%AD%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1379430 | [LL-Q5287 (jpn)-Fukujinzuke-生物.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%94%9F%E7%89%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2055530 | [LL-Q5287 (jpn)-Fukujinzuke-だが.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A0%E3%81%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1213060 | [LL-Q5287 (jpn)-Fukujinzuke-汗.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B1%97.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1002290 | [LL-Q5287 (jpn)-Fukujinzuke-おまえ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%BE%E3%81%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1212570 | [LL-Q5287 (jpn)-Fukujinzuke-感動.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%84%9F%E5%8B%95.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1257590 | [LL-Q5287 (jpn)-Fukujinzuke-憲法.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%86%B2%E6%B3%95.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7051,7 +7533,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: 葵心 | CC0 |
 | ja-1044830 | [LL-Q5287 (jpn)-Fukujinzuke-クリスマス.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1358600 | [LL-Q5287 (jpn)-Fukujinzuke-食品.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A3%9F%E5%93%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1411070 | [LL-Q5287 (jpn)-Fukujinzuke-袋.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A2%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1532160 | [LL-Q5287 (jpn)-Fukujinzuke-命令.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%91%BD%E4%BB%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1349380 | [LL-Q5287 (jpn)-Fukujinzuke-床.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BA%8A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1555710 | [LL-Q5287 (jpn)-Fukujinzuke-輪.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%BC%AA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7081,17 +7569,29 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1357300 | [LL-Q5287 (jpn)-Fukujinzuke-植物.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A4%8D%E7%89%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1596960 | [LL-Q5287 (jpn)-Fukujinzuke-戦う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%88%A6%E3%81%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1470970 | [LL-Q5287 (jpn)-フィリピン人-波.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E3%83%95%E3%82%A3%E3%83%AA%E3%83%94%E3%83%B3%E4%BA%BA-%E6%B3%A2.wav) | Speaker: フィリピン人
 Recorder: フィリピン人 | CC0 |
+| ja-1373850 | [LL-Q5287 (jpn)-Fukujinzuke-世の中.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%96%E3%81%AE%E4%B8%AD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1583460 | [LL-Q5287 (jpn)-CKali-描く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%8F%8F%E3%81%8F.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1223680 | [LL-Q5287 (jpn)-Fukujinzuke-起こる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B5%B7%E3%81%93%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1252050 | [LL-Q5287 (jpn)-Fukujinzuke-計.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A8%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1264650 | [LL-Q5287 (jpn)-Fukujinzuke-限界.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%99%90%E7%95%8C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1286240 | [LL-Q5287 (jpn)-Fukujinzuke-国会.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9B%BD%E4%BC%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1373060 | [LL-Q5287 (jpn)-Fukujinzuke-数字.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%95%B0%E5%AD%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1426910 | [LL-Q5287 (jpn)-Fukujinzuke-駐車.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A7%90%E8%BB%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1425710 | [LL-Q5287 (jpn)-Fukujinzuke-なか.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AA%E3%81%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1494970 | [LL-Q5287 (jpn)-Fukujinzuke-不満.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%8D%E6%BA%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1482010 | [LL-Q5287 (jpn)-葵心-飯.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E9%A3%AF.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
@@ -7100,6 +7600,10 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1549340 | [LL-Q5287 (jpn)-Fukujinzuke-嵐.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B5%90.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1174070 | [LL-Q5287 (jpn)-Fukujinzuke-永遠.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B0%B8%E9%81%A0.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1270990 | [LL-Q5287 (jpn)-Fukujinzuke-語る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%AA%9E%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1580260 | [LL-Q5287 (jpn)-Fukujinzuke-傷.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%82%B7.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1359240 | [LL-Q5287 (jpn)-Fukujinzuke-信号.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BF%A1%E5%8F%B7.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7115,13 +7619,21 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1190710 | [LL-Q5287 (jpn)-Fukujinzuke-可.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%AF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1206800 | [LL-Q5287 (jpn)-Fukujinzuke-学者.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AD%A6%E8%80%85.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1261140 | [LL-Q5287 (jpn)-Fukujinzuke-原.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8E%9F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1107060 | [LL-Q5287 (jpn)-Fukujinzuke-ピン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%94%E3%83%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1241810 | [LL-Q5287 (jpn)-Fukujinzuke-筋肉.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%AD%8B%E8%82%89.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1288340 | [LL-Q5287 (jpn)-Fukujinzuke-こし.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%93%E3%81%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1376590 | [LL-Q5287 (jpn)-Fukujinzuke-正.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AD%A3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1581590 | [LL-Q5287 (jpn)-Fukujinzuke-谷.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B0%B7.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1437960 | [LL-Q5287 (jpn)-Fukujinzuke-鉄道.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%89%84%E9%81%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1179320 | [LL-Q5287 (jpn)-Fukujinzuke-奥.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A5%A5.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7129,19 +7641,33 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1208460 | [LL-Q5287 (jpn)-Fukujinzuke-活用.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B4%BB%E7%94%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1367380 | [LL-Q5287 (jpn)-Fukujinzuke-人工.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%BA%E5%B7%A5.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1455500 | [LL-Q5287 (jpn)-Fukujinzuke-毒.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AF%92.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1481630 | [LL-Q5287 (jpn)-Fukujinzuke-犯人.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%8A%AF%E4%BA%BA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1583640 | [LL-Q5287 (jpn)-Fukujinzuke-夫婦.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%AB%E5%A9%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1375040 | [LL-Q5287 (jpn)-Fukujinzuke-勢い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8B%A2%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1156610 | [LL-Q5287 (jpn)-Fukujinzuke-意思.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%84%8F%E6%80%9D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1230360 | [LL-Q5287 (jpn)-Fukujinzuke-給料.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B5%A6%E6%96%99.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1206530 | [LL-Q5287 (jpn)-Fukujinzuke-学ぶ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AD%A6%E3%81%B6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1539740 | [LL-Q5287 (jpn)-Fukujinzuke-勇気.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8B%87%E6%B0%97.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1561090 | [LL-Q5287 (jpn)-Fukujinzuke-老人.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%80%81%E4%BA%BA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1351280 | [LL-Q5287 (jpn)-Fukujinzuke-笑い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%AC%91%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1156410 | [LL-Q5287 (jpn)-Fukujinzuke-意外.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%84%8F%E5%A4%96.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1186760 | [LL-Q5287 (jpn)-Fukujinzuke-化学.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8C%96%E5%AD%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1537250 | [LL-Q5287 (jpn)-Fukujinzuke-の.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AE.wav) | Speaker: Fukujinzuke
+| ja-1537250 | [LL-Q5287 (jpn)-Fukujinzuke-野.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%87%8E.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1575990 | [LL-Q5287 (jpn)-Fukujinzuke-一言.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%80%E8%A8%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7155,22 +7681,42 @@ Recorder: CKali | CC0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1177500 | [LL-Q5287 (jpn)-Fukujinzuke-縁.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B8%81.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1221950 | [LL-Q5287 (jpn)-Fukujinzuke-気温.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B0%97%E6%B8%A9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1263550 | [LL-Q5287 (jpn)-Fukujinzuke-現金.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%8F%BE%E9%87%91.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1372370 | [LL-Q5287 (jpn)-Fukujinzuke-睡眠.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9D%A1%E7%9C%A0.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1191680 | [LL-Q5287 (jpn)-Fukujinzuke-嫁.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AB%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1538590 | [LL-Q5287 (jpn)-Fukujinzuke-油.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B2%B9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1488840 | [LL-Q5287 (jpn)-Fukujinzuke-氷.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B0%B7.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1240180 | [LL-Q5287 (jpn)-Fukujinzuke-極.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A5%B5.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1229880 | [LL-Q5287 (jpn)-Fukujinzuke-きゅう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8D%E3%82%85%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1243040 | [LL-Q5287 (jpn)-Fukujinzuke-金属.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%87%91%E5%B1%9E.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1436050 | [LL-Q5287 (jpn)-Fukujinzuke-そこ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9D%E3%81%93.wav) | Speaker: Fukujinzuke
+| ja-1388300 | [LL-Q5287 (jpn)-Fukujinzuke-先日.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%88%E6%97%A5.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1436050 | [LL-Q5287 (jpn)-Fukujinzuke-底.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BA%95.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1171680 | [LL-Q5287 (jpn)-Fukujinzuke-羽.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%BE%BD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1133830 | [LL-Q5287 (jpn)-Fukujinzuke-メモ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%A1%E3%83%A2.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1512080 | [LL-Q5287 (jpn)-Fukujinzuke-辺り.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%BE%BA%E3%82%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1296670 | [LL-Q5287 (jpn)-Fukujinzuke-材料.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9D%90%E6%96%99.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1355540 | [LL-Q5287 (jpn)-Fukujinzuke-冗談.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%86%97%E8%AB%87.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1422570 | [LL-Q5287 (jpn)-CKali-茶.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E8%8C%B6.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1519750 | [LL-Q5287 (jpn)-Fukujinzuke-棒.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A3%92.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1519830 | [LL-Q5287 (jpn)-CKali-冒険.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%86%92%E9%99%BA.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1404320 | [LL-Q5287 (jpn)-Fukujinzuke-息.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%81%AF.wav) | Speaker: Fukujinzuke
@@ -7179,23 +7725,37 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1483800 | [LL-Q5287 (jpn)-Fukujinzuke-皮.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9A%AE.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1227720 | [LL-Q5287 (jpn)-Fukujinzuke-休憩.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BC%91%E6%86%A9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1345020 | [LL-Q5287 (jpn)-CKali-女王.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%A5%B3%E7%8E%8B.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1471970 | [LL-Q5287 (jpn)-Fukujinzuke-俳優.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BF%B3%E5%84%AA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1164740 | [LL-Q5287 (jpn)-Fukujinzuke-一致.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%80%E8%87%B4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1217270 | [LL-Q5287 (jpn)-Fukujinzuke-岩.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B2%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1174760 | [LL-Q5287 (jpn)-Fukujinzuke-衛星.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A1%9B%E6%98%9F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1214540 | [LL-Q5287 (jpn)-Fukujinzuke-缶.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%BC%B6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1296820 | [LL-Q5287 (jpn)-Fukujinzuke-財産.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B2%A1%E7%94%A3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1581790 | [LL-Q5287 (jpn)-Fukujinzuke-直.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9B%B4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1579490 | [LL-Q5287 (jpn)-Fukujinzuke-姉妹.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A7%89%E5%A6%B9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1430580 | [LL-Q5287 (jpn)-Fukujinzuke-直.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9B%B4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1182700 | [LL-Q5287 (jpn)-Fukujinzuke-屋根.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B1%8B%E6%A0%B9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1183510 | [LL-Q5287 (jpn)-Fukujinzuke-温度.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B8%A9%E5%BA%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1203540 | [LL-Q5287 (jpn)-Fukujinzuke-外交.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%96%E4%BA%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1577650 | [LL-Q5287 (jpn)-Fukujinzuke-管.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%AE%A1.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1412400 | [LL-Q5287 (jpn)-Fukujinzuke-代理.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%A3%E7%90%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1311870 | [LL-Q5287 (jpn)-Fukujinzuke-至る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%87%B3%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7207,17 +7767,25 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1472650 | [LL-Q5287 (jpn)-Fukujinzuke-背.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%83%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1409200 | [LL-Q5287 (jpn)-Fukujinzuke-体育.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BD%93%E8%82%B2.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1547530 | [LL-Q5287 (jpn)-Fukujinzuke-翼.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%BF%BC.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1464880 | [LL-Q5287 (jpn)-Fukujinzuke-日曜.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%97%A5%E6%9B%9C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1000920 | [LL-Q5287 (jpn)-Fukujinzuke-いらっしゃい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%82%89%E3%81%A3%E3%81%97%E3%82%83%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1226040 | [LL-Q5287 (jpn)-Fukujinzuke-議会.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%AD%B0%E4%BC%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1253310 | [LL-Q5287 (jpn)-Fukujinzuke-劇.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8A%87.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1266470 | [LL-Q5287 (jpn)-葵心-呼吸.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E5%91%BC%E5%90%B8.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
 | ja-1375740 | [LL-Q5287 (jpn)-Fukujinzuke-成人.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%88%90%E4%BA%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1487320 | [LL-Q5287 (jpn)-Fukujinzuke-膝.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%86%9D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1557050 | [LL-Q5287 (jpn)-Fukujinzuke-冷静.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%86%B7%E9%9D%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1153440 | [LL-Q5287 (jpn)-CKali-扱う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%89%B1%E3%81%86.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
@@ -7235,6 +7803,10 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1176820 | [LL-Q5287 (jpn)-Fukujinzuke-演技.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%BC%94%E6%8A%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1246270 | [LL-Q5287 (jpn)-Fukujinzuke-偶然.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%81%B6%E7%84%B6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1323940 | [LL-Q5287 (jpn)-Fukujinzuke-借金.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%80%9F%E9%87%91.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1514840 | [LL-Q5287 (jpn)-Fukujinzuke-墓.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A2%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1390780 | [LL-Q5287 (jpn)-Fukujinzuke-泉.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B3%89.wav) | Speaker: Fukujinzuke
@@ -7245,6 +7817,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1437610 | [LL-Q5287 (jpn)-Fukujinzuke-哲学.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%93%B2%E5%AD%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1406230 | [LL-Q5287 (jpn)-Fukujinzuke-孫.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AD%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1329340 | [LL-Q5287 (jpn)-Fukujinzuke-首都.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A6%96%E9%83%BD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1179040 | [LL-Q5287 (jpn)-Fukujinzuke-汚染.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B1%9A%E6%9F%93.wav) | Speaker: Fukujinzuke
@@ -7252,6 +7826,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1417330 | [LL-Q5287 (jpn)-Fukujinzuke-単語.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%98%E8%AA%9E.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1290020 | [LL-Q5287 (jpn)-Fukujinzuke-根.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A0%B9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1477960 | [LL-Q5287 (jpn)-Fukujinzuke-髪の毛.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%AB%AA%E3%81%AE%E6%AF%9B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1067040 | [LL-Q5287 (jpn)-Fukujinzuke-スープ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B9%E3%83%BC%E3%83%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7267,6 +7843,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1267610 | [LL-Q5287 (jpn)-Fukujinzuke-虎.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%99%8E.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1516220 | [LL-Q5287 (jpn)-Fukujinzuke-宝石.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%9D%E7%9F%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1131990 | [LL-Q5287 (jpn)-Fukujinzuke-ミルク.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%9F%E3%83%AB%E3%82%AF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1150450 | [LL-Q5287 (jpn)-CKali-愛する.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%84%9B%E3%81%99%E3%82%8B.wav) | Speaker: CKali
@@ -7277,11 +7855,21 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-1065950 | [LL-Q5287 (jpn)-Fukujinzuke-ジュース.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%B9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1505650 | [LL-Q5287 (jpn)-Fukujinzuke-文明.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%96%87%E6%98%8E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1299680 | [LL-Q5287 (jpn)-I JethroBT-皿.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-I_JethroBT-%E7%9A%BF.wav) | Speaker: I JethroBT
 Recorder: I JethroBT | CC BY-SA 4.0 |
+| ja-1597850 | [LL-Q5287 (jpn)-Fukujinzuke-次々.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AC%A1%E3%80%85.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1446740 | [LL-Q5287 (jpn)-Fukujinzuke-塔.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A1%94.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1600260 | [LL-Q5287 (jpn)-Fukujinzuke-残す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AE%8B%E3%81%99.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1378590 | [LL-Q5287 (jpn)-CKali-生き物.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E7%94%9F%E3%81%8D%E7%89%A9.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1243310 | [LL-Q5287 (jpn)-Fukujinzuke-金曜.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%87%91%E6%9B%9C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1592100 | [LL-Q5287 (jpn)-Fukujinzuke-食う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A3%9F%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1278400 | [LL-Q5287 (jpn)-Fukujinzuke-幸福.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B9%B8%E7%A6%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7289,7 +7877,11 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1442730 | [LL-Q5287 (jpn)-Fukujinzuke-田.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%94%B0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1445580 | [LL-Q5287 (jpn)-Fukujinzuke-土曜.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9C%9F%E6%9B%9C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1474720 | [LL-Q5287 (jpn)-Fukujinzuke-博物館.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%9A%E7%89%A9%E9%A4%A8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1477910 | [LL-Q5287 (jpn)-Fukujinzuke-発明.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%99%BA%E6%98%8E.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1158500 | [LL-Q5287 (jpn)-Fukujinzuke-胃.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%83%83.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7309,21 +7901,37 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1001560 | [LL-Q5287 (jpn)-Fukujinzuke-おや.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%82%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1198430 | [LL-Q5287 (jpn)-Fukujinzuke-会計.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BC%9A%E8%A8%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1589840 | [LL-Q5287 (jpn)-Fukujinzuke-係.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BF%82.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1585060 | [LL-Q5287 (jpn)-Fukujinzuke-雷.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9B%B7.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1255880 | [LL-Q5287 (jpn)-Fukujinzuke-月曜.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%88%E6%9B%9C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1086410 | [LL-Q5287 (jpn)-Fukujinzuke-トランプ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1496840 | [LL-Q5287 (jpn)-Fukujinzuke-布.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B8%83.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1398750 | [LL-Q5287 (jpn)-Fukujinzuke-双子.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%8C%E5%AD%90.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1193880 | [LL-Q5287 (jpn)-Fukujinzuke-火災.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%81%AB%E7%81%BD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1046430 | [LL-Q5287 (jpn)-葵心-グラス.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E3%82%B0%E3%83%A9%E3%82%B9.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
 | ja-1326990 | [LL-Q5287 (jpn)-I JethroBT-取れる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-I_JethroBT-%E5%8F%96%E3%82%8C%E3%82%8B.wav) | Speaker: I JethroBT
 Recorder: I JethroBT | CC BY-SA 4.0 |
+| ja-1087630 | [LL-Q5287 (jpn)-Fukujinzuke-トンネル.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1581610 | [LL-Q5287 (jpn)-Fukujinzuke-端.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%AB%AF.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1473460 | [LL-Q5287 (jpn)-Fukujinzuke-梅.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A2%85.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1282240 | [LL-Q5287 (jpn)-Fukujinzuke-こうえん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%93%E3%81%86%E3%81%88%E3%82%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1929950 | [LL-Q5287 (jpn)-Fukujinzuke-し.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%97.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1437670 | [LL-Q5287 (jpn)-Fukujinzuke-徹底.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BE%B9%E5%BA%95.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1220240 | [LL-Q5287 (jpn)-Fukujinzuke-旗.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%97%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7331,20 +7939,40 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1588920 | [LL-Q5287 (jpn)-Fukujinzuke-丘.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%98.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1382100 | [LL-Q5287 (jpn)-Fukujinzuke-税金.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A8%8E%E9%87%91.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1456420 | [LL-Q5287 (jpn)-Fukujinzuke-読書.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%AA%AD%E6%9B%B8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1519630 | [LL-Q5287 (jpn)-Fukujinzuke-望む.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%9B%E3%82%80.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1582290 | [LL-Q5287 (jpn)-Fukujinzuke-ひ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%B2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1501760 | [LL-Q5287 (jpn)-Fukujinzuke-仏.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1222640 | [LL-Q5287 (jpn)-Fukujinzuke-きみ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8D%E3%81%BF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1469890 | [LL-Q5287 (jpn)-Fukujinzuke-濃い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%BF%83%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1368020 | [LL-Q5287 (jpn)-Fukujinzuke-人種.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%BA%E7%A8%AE.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1067770 | [LL-Q5287 (jpn)-Fukujinzuke-スキー.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B9%E3%82%AD%E3%83%BC.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1415150 | [LL-Q5287 (jpn)-Fukujinzuke-大陸.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A7%E9%99%B8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1170650 | [LL-Q5287 (jpn)-Fukujinzuke-隠す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9A%A0%E3%81%99.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1436900 | [LL-Q5287 (jpn)-Fukujinzuke-泥.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B3%A5.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1491370 | [LL-Q5287 (jpn)-Fukujinzuke-不可.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%8D%E5%8F%AF.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1267740 | [LL-Q5287 (jpn)-Fukujinzuke-ほこり.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%BB%E3%81%93%E3%82%8A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1445360 | [LL-Q5287 (jpn)-葵心-土産.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E5%9C%9F%E7%94%A3.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
 | ja-1536930 | [LL-Q5287 (jpn)-CKali-夜中.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%A4%9C%E4%B8%AD.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1137880 | [LL-Q5287 (jpn)-Fukujinzuke-ライター.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1197020 | [LL-Q5287 (jpn)-CKali-わがまま.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%82%8F%E3%81%8C%E3%81%BE%E3%81%BE.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1981450 | [LL-Q5287 (jpn)-Fukujinzuke-あんなに.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%82%93%E3%81%AA%E3%81%AB.wav) | Speaker: Fukujinzuke
@@ -7353,11 +7981,23 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2078590 | [LL-Q5287 (jpn)-Fukujinzuke-けん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%91%E3%82%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1366210 | [LL-Q5287 (jpn)-Fukujinzuke-針.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%87%9D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1557450 | [LL-Q5287 (jpn)-Fukujinzuke-れい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%8C%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1147220 | [LL-Q5287 (jpn)-Fukujinzuke-ロケット.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%AD%E3%82%B1%E3%83%83%E3%83%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1319750 | [LL-Q5287 (jpn)-Fukujinzuke-失う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%B1%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1176430 | [LL-Q5287 (jpn)-Fukujinzuke-延期.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BB%B6%E6%9C%9F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1244320 | [LL-Q5287 (jpn)-Fukujinzuke-苦しい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%8B%A6%E3%81%97%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1344650 | [LL-Q5287 (jpn)-Fukujinzuke-助手.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8A%A9%E6%89%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1470120 | [LL-Q5287 (jpn)-Fukujinzuke-能.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%83%BD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1524750 | [LL-Q5287 (jpn)-Fukujinzuke-幕.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B9%95.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1155920 | [LL-Q5287 (jpn)-Fukujinzuke-偉大.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%81%89%E5%A4%A7.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7365,7 +8005,17 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1044480 | [LL-Q5287 (jpn)-葵心-クリーム.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1291880 | [LL-Q5287 (jpn)-Fukujinzuke-座席.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BA%A7%E5%B8%AD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1382830 | [LL-Q5287 (jpn)-Fukujinzuke-石油.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9F%B3%E6%B2%B9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1240810 | [LL-Q5287 (jpn)-Fukujinzuke-勤め.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8B%A4%E3%82%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1408815 | [LL-Q5287 (jpn)-Fukujinzuke-打つ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%89%93%E3%81%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1220930 | [LL-Q5287 (jpn)-Fukujinzuke-機嫌.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A9%9F%E5%AB%8C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1219490 | [LL-Q5287 (jpn)-Fukujinzuke-奇妙.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A5%87%E5%A6%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1177180 | [LL-Q5287 (jpn)-Fukujinzuke-煙.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%85%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7373,12 +8023,22 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-1473960 | [LL-Q5287 (jpn)-Fukujinzuke-売れる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A3%B2%E3%82%8C%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1540130 | [LL-Q5287 (jpn)-Fukujinzuke-友情.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%8B%E6%83%85.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1183590 | [LL-Q5287 (jpn)-Fukujinzuke-穏やか.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A9%8F%E3%82%84%E3%81%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1224020 | [LL-Q5287 (jpn)-Fukujinzuke-輝く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%BC%9D%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1415470 | [LL-Q5287 (jpn)-Fukujinzuke-題.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A1%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1182500 | [LL-Q5287 (jpn)-Fukujinzuke-沖.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B2%96.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1260260 | [LL-Q5287 (jpn)-I JethroBT-賢い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-I_JethroBT-%E8%B3%A2%E3%81%84.wav) | Speaker: I JethroBT
 Recorder: I JethroBT | CC BY-SA 4.0 |
+| ja-1470620 | [LL-Q5287 (jpn)-Fukujinzuke-農家.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%BE%B2%E5%AE%B6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1502550 | [LL-Q5287 (jpn)-Fukujinzuke-物事.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%89%A9%E4%BA%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1612620 | [LL-Q5287 (jpn)-Fukujinzuke-あちこち.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%81%A1%E3%81%93%E3%81%A1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1263490 | [LL-Q5287 (jpn)-Fukujinzuke-表す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A1%A8%E3%81%99.wav) | Speaker: Fukujinzuke
@@ -7387,9 +8047,19 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1176960 | [LL-Q5287 (jpn)-Fukujinzuke-演説.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%BC%94%E8%AA%AC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1487410 | [LL-Q5287 (jpn)-Fukujinzuke-必ずしも.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BF%85%E3%81%9A%E3%81%97%E3%82%82.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1217040 | [LL-Q5287 (jpn)-Fukujinzuke-岸.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B2%B8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1010050 | [LL-Q5287 (jpn)-Fukujinzuke-のんびり.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AE%E3%82%93%E3%81%B3%E3%82%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1545110 | [LL-Q5287 (jpn)-Fukujinzuke-幼い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B9%BC%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1593800 | [LL-Q5287 (jpn)-Fukujinzuke-砂漠.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A0%82%E6%BC%A0.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1420530 | [LL-Q5287 (jpn)-Fukujinzuke-知恵.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9F%A5%E6%81%B5.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1328170 | [LL-Q5287 (jpn)-Fukujinzuke-手伝い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%89%8B%E4%BC%9D%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1197710 | [LL-Q5287 (jpn)-Fukujinzuke-め.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%81.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7401,9 +8071,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1274640 | [LL-Q5287 (jpn)-Fukujinzuke-こうへい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%93%E3%81%86%E3%81%B8%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1426520 | [LL-Q5287 (jpn)-Fukujinzuke-注.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B3%A8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1455850 | [LL-Q5287 (jpn)-Fukujinzuke-独身.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%8B%AC%E8%BA%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1491120 | [LL-Q5287 (jpn)-Fukujinzuke-瓶.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%93%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1263120 | [LL-Q5287 (jpn)-Fukujinzuke-減る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B8%9B%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1321630 | [LL-Q5287 (jpn)-Fukujinzuke-芝居.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%8A%9D%E5%B1%85.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1416170 | [LL-Q5287 (jpn)-Fukujinzuke-叩く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%A9%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7413,15 +8089,23 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1660100 | [LL-Q5287 (jpn)-I JethroBT-お昼.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-I_JethroBT-%E3%81%8A%E6%98%BC.wav) | Speaker: I JethroBT
 Recorder: I JethroBT | CC BY-SA 4.0 |
+| ja-1202300 | [LL-Q5287 (jpn)-Fukujinzuke-絵画.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B5%B5%E7%94%BB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1201860 | [LL-Q5287 (jpn)-Fukujinzuke-灰.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%81%B0.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1495220 | [LL-Q5287 (jpn)-Fukujinzuke-不利.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%8D%E5%88%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1412880 | [LL-Q5287 (jpn)-Fukujinzuke-大いに.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A7%E3%81%84%E3%81%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1191980 | [LL-Q5287 (jpn)-Fukujinzuke-かじ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%81%98.wav) | Speaker: Fukujinzuke
+| ja-1191980 | [LL-Q5287 (jpn)-Fukujinzuke-家事.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%B6%E4%BA%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1222170 | [LL-Q5287 (jpn)-Fukujinzuke-気候.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B0%97%E5%80%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1344410 | [LL-Q5287 (jpn)-Fukujinzuke-助ける.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8A%A9%E3%81%91%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1487770 | [LL-Q5287 (jpn)-Fukujinzuke-筆.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%AD%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1413880 | [LL-Q5287 (jpn)-Fukujinzuke-大使.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A7%E4%BD%BF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1152730 | [LL-Q5287 (jpn)-Fukujinzuke-握手.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8F%A1%E6%89%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7433,11 +8117,21 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1531110 | [LL-Q5287 (jpn)-Fukujinzuke-霧.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9C%A7.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1394250 | [LL-Q5287 (jpn)-Fukujinzuke-善.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%96%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1126190 | [LL-Q5287 (jpn)-Fukujinzuke-マーケット.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1416340 | [LL-Q5287 (jpn)-Fukujinzuke-奪う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A5%AA%E3%81%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1241490 | [LL-Q5287 (jpn)-Fukujinzuke-禁煙.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A6%81%E7%85%99.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1546620 | [LL-Q5287 (jpn)-Fukujinzuke-要するに.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A6%81%E3%81%99%E3%82%8B%E3%81%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1337370 | [LL-Q5287 (jpn)-Fukujinzuke-祝い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A5%9D%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1575730 | [LL-Q5287 (jpn)-Fukujinzuke-悪口.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%82%AA%E5%8F%A3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1562800 | [LL-Q5287 (jpn)-Fukujinzuke-湾.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B9%BE.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1329650 | [LL-Q5287 (jpn)-Fukujinzuke-受け取る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%97%E3%81%91%E5%8F%96%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7447,6 +8141,10 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1436730 | [LL-Q5287 (jpn)-CKali-諦める.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E8%AB%A6%E3%82%81%E3%82%8B.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1309670 | [LL-Q5287 (jpn)-Fukujinzuke-指す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8C%87%E3%81%99.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1464030 | [LL-Q5287 (jpn)-Fukujinzuke-日光.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%97%A5%E5%85%89.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2646460 | [LL-Q5287 (jpn)-Fukujinzuke-吐く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%90%90%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1225510 | [LL-Q5287 (jpn)-Fukujinzuke-疑う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%96%91%E3%81%86.wav) | Speaker: Fukujinzuke
@@ -7457,9 +8155,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1406000 | [LL-Q5287 (jpn)-Fukujinzuke-袖.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A2%96.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1081040 | [LL-Q5287 (jpn)-Fukujinzuke-テント.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%86%E3%83%B3%E3%83%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1254670 | [LL-Q5287 (jpn)-Fukujinzuke-結ぶ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B5%90%E3%81%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1180900 | [LL-Q5287 (jpn)-Fukujinzuke-横断.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A8%AA%E6%96%AD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1319860 | [LL-Q5287 (jpn)-Fukujinzuke-失業.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%B1%E6%A5%AD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1580270 | [LL-Q5287 (jpn)-Fukujinzuke-商人.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%95%86%E4%BA%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7468,6 +8170,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1397720 | [LL-Q5287 (jpn)-Fukujinzuke-訴える.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A8%B4%E3%81%88%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1002450 | [LL-Q5287 (jpn)-Fukujinzuke-おしゃべり.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%97%E3%82%83%E3%81%B9%E3%82%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1592930 | [LL-Q5287 (jpn)-Fukujinzuke-幸運.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B9%B8%E9%81%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1231650 | [LL-Q5287 (jpn)-Fukujinzuke-さる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%95%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7479,15 +8183,27 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1545770 | [LL-Q5287 (jpn)-Fukujinzuke-曜日.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9B%9C%E6%97%A5.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1389460 | [LL-Q5287 (jpn)-Fukujinzuke-しめる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%97%E3%82%81%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1206650 | [LL-Q5287 (jpn)-CKali-学期.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%AD%A6%E6%9C%9F.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1596750 | [LL-Q5287 (jpn)-Fukujinzuke-退屈.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%80%80%E5%B1%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1009410 | [LL-Q5287 (jpn)-Fukujinzuke-なぜなら.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AA%E3%81%9C%E3%81%AA%E3%82%89.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1101510 | [LL-Q5287 (jpn)-Fukujinzuke-パスポート.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%91%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1534880 | [LL-Q5287 (jpn)-Fukujinzuke-木曜.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%A8%E6%9B%9C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1347530 | [LL-Q5287 (jpn)-CKali-奨学金.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%A5%A8%E5%AD%A6%E9%87%91.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1361330 | [LL-Q5287 (jpn)-Fukujinzuke-ふる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%B5%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1584160 | [LL-Q5287 (jpn)-Fukujinzuke-頬.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A0%AC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1022210 | [LL-Q5287 (jpn)-Fukujinzuke-インク.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A4%E3%83%B3%E3%82%AF.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1403060 | [LL-Q5287 (jpn)-Fukujinzuke-騒音.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A8%92%E9%9F%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1197120 | [LL-Q5287 (jpn)-Fukujinzuke-画家.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%94%BB%E5%AE%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7495,7 +8211,9 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1403120 | [LL-Q5287 (jpn)-Fukujinzuke-ます.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%BE%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1194280 | [LL-Q5287 (jpn)-Fukujinzuke-かよう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%82%88%E3%81%86.wav) | Speaker: Fukujinzuke
+| ja-1194280 | [LL-Q5287 (jpn)-Fukujinzuke-火曜.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%81%AB%E6%9B%9C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1480380 | [LL-Q5287 (jpn)-Fukujinzuke-反抗.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%8D%E6%8A%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1443970 | [LL-Q5287 (jpn)-Fukujinzuke-兎.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%8E.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7505,6 +8223,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1150110 | [LL-Q5287 (jpn)-Fukujinzuke-哀れ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%93%80%E3%82%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1533950 | [LL-Q5287 (jpn)-Fukujinzuke-毛布.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AF%9B%E5%B8%83.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1013980 | [LL-Q5287 (jpn)-CKali-アイスクリーム.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%82%A2%E3%82%A4%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1253570 | [LL-Q5287 (jpn)-Fukujinzuke-撃つ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%92%83%E3%81%A4.wav) | Speaker: Fukujinzuke
@@ -7513,13 +8233,23 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1332760 | [LL-Q5287 (jpn)-Fukujinzuke-終える.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B5%82%E3%81%88%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1484330 | [LL-Q5287 (jpn)-Fukujinzuke-被る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A2%AB%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1164340 | [LL-Q5287 (jpn)-Fukujinzuke-一層.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%80%E5%B1%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1377080 | [LL-Q5287 (jpn)-Fukujinzuke-正午.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AD%A3%E5%8D%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1158810 | [LL-Q5287 (jpn)-Fukujinzuke-衣服.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A1%A3%E6%9C%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1337390 | [LL-Q5287 (jpn)-Fukujinzuke-祝う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A5%9D%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1243940 | [LL-Q5287 (jpn)-Fukujinzuke-く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1459830 | [LL-Q5287 (jpn)-Fukujinzuke-縄.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B8%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1533330 | [LL-Q5287 (jpn)-Fukujinzuke-綿.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B6%BF.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1533340 | [LL-Q5287 (jpn)-Fukujinzuke-綿.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B6%BF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1372900 | [LL-Q5287 (jpn)-Fukujinzuke-数える.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%95%B0%E3%81%88%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7531,9 +8261,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1589580 | [LL-Q5287 (jpn)-Fukujinzuke-おろす.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%82%8D%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1502430 | [LL-Q5287 (jpn)-Fukujinzuke-物価.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%89%A9%E4%BE%A1.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1253920 | [LL-Q5287 (jpn)-Fukujinzuke-かける.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%81%91%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1588840 | [LL-Q5287 (jpn)-Fukujinzuke-覆う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A6%86%E3%81%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1280530 | [LL-Q5287 (jpn)-Fukujinzuke-硬貨.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A1%AC%E8%B2%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1382700 | [LL-Q5287 (jpn)-Fukujinzuke-石炭.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9F%B3%E7%82%AD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7543,8 +8277,12 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-1348630 | [LL-Q5287 (jpn)-CKali-小麦.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%B0%8F%E9%BA%A6.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1075480 | [LL-Q5287 (jpn)-Fukujinzuke-ソファー.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%BD%E3%83%95%E3%82%A1%E3%83%BC.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1451380 | [LL-Q5287 (jpn)-葵心-動詞.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E5%8B%95%E8%A9%9E.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1277080 | [LL-Q5287 (jpn)-Fukujinzuke-向く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%90%91%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1335290 | [LL-Q5287 (jpn)-Fukujinzuke-従兄弟.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BE%93%E5%85%84%E5%BC%9F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1589200 | [LL-Q5287 (jpn)-Fukujinzuke-恐れる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%81%90%E3%82%8C%E3%82%8B.wav) | Speaker: Fukujinzuke
@@ -7552,6 +8290,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1312970 | [LL-Q5287 (jpn)-Fukujinzuke-かう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1643510 | [LL-Q5287 (jpn)-Fukujinzuke-老い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%80%81%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1225110 | [LL-Q5287 (jpn)-Fukujinzuke-技師.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8A%80%E5%B8%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1097740 | [LL-Q5287 (jpn)-Fukujinzuke-バイオリン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%90%E3%82%A4%E3%82%AA%E3%83%AA%E3%83%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7593,11 +8333,21 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1379210 | [LL-Q5287 (jpn)-Fukujinzuke-あいにく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%81%84%E3%81%AB%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1610040 | [LL-Q5287 (jpn)-Fukujinzuke-せい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9B%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1483200 | [LL-Q5287 (jpn)-Fukujinzuke-悲しむ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%82%B2%E3%81%97%E3%82%80.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1231720 | [LL-Q5287 (jpn)-Fukujinzuke-居間.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B1%85%E9%96%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1155980 | [LL-Q5287 (jpn)-Fukujinzuke-囲む.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9B%B2%E3%82%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1288950 | [LL-Q5287 (jpn)-Fukujinzuke-今にも.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%8A%E3%81%AB%E3%82%82.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1956150 | [LL-Q5287 (jpn)-Fukujinzuke-くん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8F%E3%82%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1550830 | [LL-Q5287 (jpn)-Fukujinzuke-はなす.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AF%E3%81%AA%E3%81%99.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1121390 | [LL-Q5287 (jpn)-Fukujinzuke-ペンキ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%9A%E3%83%B3%E3%82%AD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1593100 | [LL-Q5287 (jpn)-Fukujinzuke-凍る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%87%8D%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7605,13 +8355,21 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1582130 | [LL-Q5287 (jpn)-Fukujinzuke-転ぶ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%BB%A2%E3%81%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1512410 | [LL-Q5287 (jpn)-Fukujinzuke-たより.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9F%E3%82%88%E3%82%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1603420 | [LL-Q5287 (jpn)-CKali-吠える.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%90%A0%E3%81%88%E3%82%8B.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1298200 | [LL-Q5287 (jpn)-Fukujinzuke-さく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%95%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1600650 | [LL-Q5287 (jpn)-Fukujinzuke-はかる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AF%E3%81%8B%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1587700 | [LL-Q5287 (jpn)-Fukujinzuke-いらいら.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%82%89%E3%81%84%E3%82%89.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1573820 | [LL-Q5287 (jpn)-Fukujinzuke-はさみ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AF%E3%81%95%E3%81%BF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1288940 | [LL-Q5287 (jpn)-Fukujinzuke-今に.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%8A%E3%81%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1516460 | [LL-Q5287 (jpn)-Fukujinzuke-放す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%94%BE%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1565300 | [LL-Q5287 (jpn)-Fukujinzuke-うなる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%86%E3%81%AA%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7655,6 +8413,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2029090 | [LL-Q5287 (jpn)-Fukujinzuke-よ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1002940 | [LL-Q5287 (jpn)-Fukujinzuke-かな.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%81%AA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2029120 | [LL-Q5287 (jpn)-Fukujinzuke-さ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%95.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2029080 | [LL-Q5287 (jpn)-Fukujinzuke-ね.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AD.wav) | Speaker: Fukujinzuke
@@ -7664,6 +8424,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1366410 | [LL-Q5287 (jpn)-Fukujinzuke-人.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2028960 | [LL-Q5287 (jpn)-Fukujinzuke-や.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-2086960 | [LL-Q5287 (jpn)-Fukujinzuke-って.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A3%E3%81%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2029040 | [LL-Q5287 (jpn)-Fukujinzuke-ば.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%B0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7705,9 +8467,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1576870 | [LL-Q5287 (jpn)-Fukujinzuke-俺.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BF%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1461560 | [LL-Q5287 (jpn)-Fukujinzuke-にがつ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AB%E3%81%8C%E3%81%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1392570 | [LL-Q5287 (jpn)-Fukujinzuke-前.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%89%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1004820 | [LL-Q5287 (jpn)-Fukujinzuke-これまで.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1300250 | [LL-Q5287 (jpn)-Fukujinzuke-さんがつ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%95%E3%82%93%E3%81%8C%E3%81%A4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2122310 | [LL-Q5287 (jpn)-Fukujinzuke-え.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7743,13 +8509,21 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1584500 | [LL-Q5287 (jpn)-Fukujinzuke-万人.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%87%E4%BA%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1561330 | [LL-Q5287 (jpn)-Fukujinzuke-ろくがつ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%8D%E3%81%8F%E3%81%8C%E3%81%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1009780 | [LL-Q5287 (jpn)-Fukujinzuke-について.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1319280 | [LL-Q5287 (jpn)-Fukujinzuke-しちがつ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%97%E3%81%A1%E3%81%8C%E3%81%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1251000 | [LL-Q5287 (jpn)-Fukujinzuke-けい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%91%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1166270 | [LL-Q5287 (jpn)-Fukujinzuke-いちぶ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%A1%E3%81%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1243660 | [LL-Q5287 (jpn)-Fukujinzuke-くがつ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8F%E3%81%8C%E3%81%A4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1589320 | [LL-Q5287 (jpn)-Fukujinzuke-おもい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%82%82%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1154340 | [LL-Q5287 (jpn)-Fukujinzuke-くらい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8F%E3%82%89%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1554840 | [LL-Q5287 (jpn)-Fukujinzuke-力.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8A%9B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7763,7 +8537,7 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1340430 | [LL-Q5287 (jpn)-Fukujinzuke-でき.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A7%E3%81%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-2068010 | [LL-Q5287 (jpn)-Fukujinzuke-い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84.wav) | Speaker: Fukujinzuke
+| ja-2068010 | [LL-Q5287 (jpn)-Fukujinzuke-位.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BD%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1545790 | [LL-Q5287 (jpn)-Fukujinzuke-様.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A7%98.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7774,6 +8548,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1294940 | [LL-Q5287 (jpn)-Fukujinzuke-歳.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AD%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1344980 | [LL-Q5287 (jpn)-Fukujinzuke-女の人.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A5%B3%E3%81%AE%E4%BA%BA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-2182750 | [LL-Q5287 (jpn)-Fukujinzuke-数分.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%95%B0%E5%88%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1861770 | [LL-Q5287 (jpn)-Fukujinzuke-多く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%9A%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7787,6 +8563,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2098290 | [LL-Q5287 (jpn)-Fukujinzuke-内.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%86%85.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1955970 | [LL-Q5287 (jpn)-Fukujinzuke-感.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%84%9F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1217730 | [LL-Q5287 (jpn)-Fukujinzuke-顔.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A1%94.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1450690 | [LL-Q5287 (jpn)-Fukujinzuke-頭.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A0%AD.wav) | Speaker: Fukujinzuke
@@ -7797,15 +8575,25 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2067770 | [LL-Q5287 (jpn)-Fukujinzuke-ら.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%89.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1429340 | [LL-Q5287 (jpn)-Fukujinzuke-ちょう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A1%E3%82%87%E3%81%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1017590 | [LL-Q5287 (jpn)-CKali-アニメ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%82%A2%E3%83%8B%E3%83%A1.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-2004390 | [LL-Q5287 (jpn)-Fukujinzuke-下.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1499290 | [LL-Q5287 (jpn)-Fukujinzuke-部.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%83%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1468900 | [LL-Q5287 (jpn)-Fukujinzuke-年生.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B9%B4%E7%94%9F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1589430 | [LL-Q5287 (jpn)-Fukujinzuke-おやつ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%82%84%E3%81%A4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1659120 | [LL-Q5287 (jpn)-Fukujinzuke-受け.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%97%E3%81%91.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1445640 | [LL-Q5287 (jpn)-Fukujinzuke-やつ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%84%E3%81%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1334910 | [LL-Q5287 (jpn)-Fukujinzuke-じゅうにがつ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%98%E3%82%85%E3%81%86%E3%81%AB%E3%81%8C%E3%81%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1334570 | [LL-Q5287 (jpn)-Fukujinzuke-じゅうがつ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%98%E3%82%85%E3%81%86%E3%81%8C%E3%81%A4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1191080 | [LL-Q5287 (jpn)-Fukujinzuke-可能性.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%AF%E8%83%BD%E6%80%A7.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7813,11 +8601,19 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-1239700 | [LL-Q5287 (jpn)-Fukujinzuke-曲.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9B%B2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1416220 | [LL-Q5287 (jpn)-Fukujinzuke-たち.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9F%E3%81%A1.wav) | Speaker: Fukujinzuke
+| ja-1461870 | [LL-Q5287 (jpn)-Fukujinzuke-にじ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AB%E3%81%98.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1432930 | [LL-Q5287 (jpn)-Fukujinzuke-通り.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%80%9A%E3%82%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1416220 | [LL-Q5287 (jpn)-Fukujinzuke-達.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%81%94.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1454490 | [LL-Q5287 (jpn)-Fukujinzuke-得.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BE%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1424270 | [LL-Q5287 (jpn)-Fukujinzuke-中国.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%AD%E5%9B%BD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1321920 | [LL-Q5287 (jpn)-Fukujinzuke-写真家.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%86%99%E7%9C%9F%E5%AE%B6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1585410 | [LL-Q5287 (jpn)-Fukujinzuke-まま.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%BE%E3%81%BE.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2227930 | [LL-Q5287 (jpn)-Fukujinzuke-外.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%96.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7841,11 +8637,17 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1334610 | [LL-Q5287 (jpn)-Fukujinzuke-十三.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%81%E4%B8%89.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1255940 | [LL-Q5287 (jpn)-Fukujinzuke-けん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%91%E3%82%93.wav) | Speaker: Fukujinzuke
+| ja-1255940 | [LL-Q5287 (jpn)-Fukujinzuke-件.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1060300 | [LL-Q5287 (jpn)-Fukujinzuke-システム.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1444810 | [LL-Q5287 (jpn)-Fukujinzuke-登録.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%99%BB%E9%8C%B2.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1284220 | [LL-Q5287 (jpn)-Fukujinzuke-号.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%B7.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1378500 | [LL-Q5287 (jpn)-Fukujinzuke-いき.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%8D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1225170 | [LL-Q5287 (jpn)-Fukujinzuke-技術者.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8A%80%E8%A1%93%E8%80%85.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1168610 | [LL-Q5287 (jpn)-Fukujinzuke-員.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%93%A1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7865,6 +8667,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-1642760 | [LL-Q5287 (jpn)-Fukujinzuke-ね.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1597470 | [LL-Q5287 (jpn)-Fukujinzuke-着.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9D%80.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1264740 | [LL-Q5287 (jpn)-Fukujinzuke-こ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2150610 | [LL-Q5287 (jpn)-Fukujinzuke-米.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B1%B3.wav) | Speaker: Fukujinzuke
@@ -7872,6 +8676,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1471120 | [LL-Q5287 (jpn)-Fukujinzuke-派.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B4%BE.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1451730 | [LL-Q5287 (jpn)-Fukujinzuke-同.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%90%8C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1292290 | [LL-Q5287 (jpn)-Fukujinzuke-再.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%86%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1166180 | [LL-Q5287 (jpn)-Fukujinzuke-一部.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%80%E9%83%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7885,13 +8691,19 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1324940 | [LL-Q5287 (jpn)-Fukujinzuke-主.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%BB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1313670 | [LL-Q5287 (jpn)-Fukujinzuke-事業.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%8B%E6%A5%AD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1497610 | [LL-Q5287 (jpn)-Fukujinzuke-父.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%88%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1257900 | [LL-Q5287 (jpn)-Fukujinzuke-検索.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A4%9C%E7%B4%A2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1204860 | [LL-Q5287 (jpn)-Fukujinzuke-各.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%90%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1132620 | [LL-Q5287 (jpn)-Fukujinzuke-メール.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%A1%E3%83%BC%E3%83%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1161690 | [LL-Q5287 (jpn)-Fukujinzuke-いちご.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%A1%E3%81%94.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1163270 | [LL-Q5287 (jpn)-Fukujinzuke-一週間.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%80%E9%80%B1%E9%96%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2153770 | [LL-Q5287 (jpn)-Fukujinzuke-小.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B0%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7902,6 +8714,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1465580 | [LL-Q5287 (jpn)-Fukujinzuke-入る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%A5%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1392190 | [LL-Q5287 (jpn)-Fukujinzuke-選挙.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%81%B8%E6%8C%99.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1375980 | [LL-Q5287 (jpn)-Fukujinzuke-政治家.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%94%BF%E6%B2%BB%E5%AE%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1310100 | [LL-Q5287 (jpn)-Fukujinzuke-支援.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%94%AF%E6%8F%B4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7935,11 +8749,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-1464700 | [LL-Q5287 (jpn)-Fukujinzuke-日本人.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%97%A5%E6%9C%AC%E4%BA%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-2242840 | [LL-Q5287 (jpn)-Fukujinzuke-み.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%BF.wav) | Speaker: Fukujinzuke
+| ja-2242840 | [LL-Q5287 (jpn)-Fukujinzuke-未.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%AA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1527090 | [LL-Q5287 (jpn)-Fukujinzuke-未.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%AA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1286930 | [LL-Q5287 (jpn)-Fukujinzuke-国内.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9B%BD%E5%86%85.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1486350 | [LL-Q5287 (jpn)-Fukujinzuke-美.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%BE%8E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1182580 | [LL-Q5287 (jpn)-Fukujinzuke-沖縄.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B2%96%E7%B8%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1464530 | [LL-Q5287 (jpn)-Fukujinzuke-にほんご.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AB%E3%81%BB%E3%82%93%E3%81%94.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7947,13 +8765,17 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1652350 | [LL-Q5287 (jpn)-Fukujinzuke-京都.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%AC%E9%83%BD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1560470 | [LL-Q5287 (jpn)-Fukujinzuke-労働者.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8A%B4%E5%83%8D%E8%80%85.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1203020 | [LL-Q5287 (jpn)-Fukujinzuke-かい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1580650 | [LL-Q5287 (jpn)-Fukujinzuke-人々.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%BA%E3%80%85.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1407450 | [LL-Q5287 (jpn)-Fukujinzuke-た.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9F.wav) | Speaker: Fukujinzuke
+| ja-1407450 | [LL-Q5287 (jpn)-Fukujinzuke-多.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%9A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1363170 | [LL-Q5287 (jpn)-Fukujinzuke-真.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9C%9F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1250680 | [LL-Q5287 (jpn)-Fukujinzuke-携帯.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%90%BA%E5%B8%AF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1155110 | [LL-Q5287 (jpn)-Fukujinzuke-以降.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%A5%E9%99%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7961,13 +8783,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1775880 | [LL-Q5287 (jpn)-Fukujinzuke-ロシア.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%AD%E3%82%B7%E3%82%A2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1634130 | [LL-Q5287 (jpn)-Fukujinzuke-良さ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%89%AF%E3%81%95.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1581630 | [LL-Q5287 (jpn)-Fukujinzuke-値.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%80%A4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1484710 | [LL-Q5287 (jpn)-Fukujinzuke-ひ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%B2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1470380 | [LL-Q5287 (jpn)-Fukujinzuke-脳.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%84%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-2815550 | [LL-Q5287 (jpn)-Fukujinzuke-し.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%97.wav) | Speaker: Fukujinzuke
+| ja-2815550 | [LL-Q5287 (jpn)-Fukujinzuke-士.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A3%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1599200 | [LL-Q5287 (jpn)-Fukujinzuke-ドイツ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%89%E3%82%A4%E3%83%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -7979,17 +8803,27 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1537300 | [LL-Q5287 (jpn)-Fukujinzuke-野球.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%87%8E%E7%90%83.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1524230 | [LL-Q5287 (jpn)-Fukujinzuke-魔法.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%AD%94%E6%B3%95.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1520810 | [LL-Q5287 (jpn)-Fukujinzuke-北海道.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8C%97%E6%B5%B7%E9%81%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1346190 | [LL-Q5287 (jpn)-Fukujinzuke-かって.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%81%A3%E3%81%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1322740 | [LL-Q5287 (jpn)-Fukujinzuke-社会主義.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A4%BE%E4%BC%9A%E4%B8%BB%E7%BE%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1218880 | [LL-Q5287 (jpn)-Fukujinzuke-器.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%99%A8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1089090 | [LL-Q5287 (jpn)-Fukujinzuke-ドル.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%89%E3%83%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1749300 | [LL-Q5287 (jpn)-Fukujinzuke-想像力.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%83%B3%E5%83%8F%E5%8A%9B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1636070 | [LL-Q5287 (jpn)-Fukujinzuke-かい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1512850 | [LL-Q5287 (jpn)-Fukujinzuke-弁護士.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BC%81%E8%AD%B7%E5%A3%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1477120 | [LL-Q5287 (jpn)-Fukujinzuke-発.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%99%BA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1380580 | [LL-Q5287 (jpn)-Fukujinzuke-せい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9B%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1179840 | [LL-Q5287 (jpn)-Fukujinzuke-応援.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BF%9C%E6%8F%B4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8015,17 +8849,25 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1484590 | [LL-Q5287 (jpn)-Fukujinzuke-ひ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%B2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1192680 | [LL-Q5287 (jpn)-Fukujinzuke-か.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B.wav) | Speaker: Fukujinzuke
+| ja-1208980 | [LL-Q5287 (jpn)-Fukujinzuke-株式会社.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1192680 | [LL-Q5287 (jpn)-Fukujinzuke-科.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A7%91.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1056700 | [LL-Q5287 (jpn)-Fukujinzuke-サッカー.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1374620 | [LL-Q5287 (jpn)-Fukujinzuke-せい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9B%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1308305 | [LL-Q5287 (jpn)-Fukujinzuke-市場.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B8%82%E5%A0%B4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1156110 | [LL-Q5287 (jpn)-Fukujinzuke-委員会.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A7%94%E5%93%A1%E4%BC%9A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1133620 | [LL-Q5287 (jpn)-Fukujinzuke-メディア.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1270220 | [LL-Q5287 (jpn)-Fukujinzuke-おかげさまで.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%8B%E3%81%92%E3%81%95%E3%81%BE%E3%81%A7.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1956400 | [LL-Q5287 (jpn)-Fukujinzuke-しゅう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%97%E3%82%85%E3%81%86.wav) | Speaker: Fukujinzuke
+| ja-2164610 | [LL-Q5287 (jpn)-Fukujinzuke-横浜.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A8%AA%E6%B5%9C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1956400 | [LL-Q5287 (jpn)-Fukujinzuke-集.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9B%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1956260 | [LL-Q5287 (jpn)-Fukujinzuke-合.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%90%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8039,7 +8881,7 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1401470 | [LL-Q5287 (jpn)-Fukujinzuke-そう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9D%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1273280 | [LL-Q5287 (jpn)-Fukujinzuke-こうえん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%93%E3%81%86%E3%81%88%E3%82%93.wav) | Speaker: Fukujinzuke
+| ja-1273280 | [LL-Q5287 (jpn)-Fukujinzuke-公演.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%AC%E6%BC%94.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1612780 | [LL-Q5287 (jpn)-Fukujinzuke-お帰り.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E5%B8%B0%E3%82%8A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8051,11 +8893,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1163190 | [LL-Q5287 (jpn)-Fukujinzuke-いっしゅ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%A3%E3%81%97%E3%82%85.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1511870 | [LL-Q5287 (jpn)-Fukujinzuke-へん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%B8%E3%82%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1305500 | [LL-Q5287 (jpn)-Fukujinzuke-しよう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%97%E3%82%88%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1163520 | [LL-Q5287 (jpn)-Fukujinzuke-いちじょう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%A1%E3%81%98%E3%82%87%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1505080 | [LL-Q5287 (jpn)-Fukujinzuke-文.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%96%87.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1452400 | [LL-Q5287 (jpn)-Fukujinzuke-どうし.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A9%E3%81%86%E3%81%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1334590 | [LL-Q5287 (jpn)-LaKoalita-十五.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-LaKoalita-%E5%8D%81%E4%BA%94.wav) | Speaker: LaKoalita
 Recorder: LaKoalita | CC BY-SA 4.0 |
@@ -8065,7 +8911,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-2826190 | [LL-Q5287 (jpn)-Fukujinzuke-各々.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%90%84%E3%80%85.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1579170 | [LL-Q5287 (jpn)-Fukujinzuke-魂.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%AD%82.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1528570 | [LL-Q5287 (jpn)-Fukujinzuke-民.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B0%91.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1513440 | [LL-Q5287 (jpn)-Fukujinzuke-保険.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BF%9D%E9%99%BA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1409810 | [LL-Q5287 (jpn)-Fukujinzuke-対.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AF%BE.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1315120 | [LL-Q5287 (jpn)-Fukujinzuke-字.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AD%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8073,21 +8925,39 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1250690 | [LL-Q5287 (jpn)-Fukujinzuke-携帯電話.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%90%BA%E5%B8%AF%E9%9B%BB%E8%A9%B1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1154910 | [LL-Q5287 (jpn)-Fukujinzuke-闇.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%97%87.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1151230 | [LL-Q5287 (jpn)-Fukujinzuke-悪.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%82%AA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1107800 | [LL-Q5287 (jpn)-Fukujinzuke-ファイル.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1041920 | [LL-Q5287 (jpn)-CKali-キャラクター.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1000520 | [LL-Q5287 (jpn)-Fukujinzuke-あら.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%82%89.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-2834601 | [LL-Q5287 (jpn)-Fukujinzuke-博士.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%9A%E5%A3%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1602150 | [LL-Q5287 (jpn)-Fukujinzuke-姫.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A7%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1558800 | [LL-Q5287 (jpn)-Fukujinzuke-恋愛.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%81%8B%E6%84%9B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1390420 | [LL-Q5287 (jpn)-Fukujinzuke-戦闘.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%88%A6%E9%97%98.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1375950 | [LL-Q5287 (jpn)-Fukujinzuke-政策.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%94%BF%E7%AD%96.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1299100 | [LL-Q5287 (jpn)-Fukujinzuke-殺人.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AE%BA%E4%BA%BA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1070320 | [LL-Q5287 (jpn)-CKali-ステージ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-2231160 | [LL-Q5287 (jpn)-Fukujinzuke-お互いに.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E4%BA%92%E3%81%84%E3%81%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1162900 | [LL-Q5287 (jpn)-Fukujinzuke-いちじ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%A1%E3%81%98.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1104780 | [LL-Q5287 (jpn)-Fukujinzuke-ビジネス.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1002340 | [LL-Q5287 (jpn)-Fukujinzuke-おはようございます.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1554270 | [LL-Q5287 (jpn)-Fukujinzuke-料.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%96%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1410420 | [LL-Q5287 (jpn)-Fukujinzuke-たい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9F%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8097,17 +8967,35 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2854424 | [LL-Q5287 (jpn)-Fukujinzuke-園.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9C%92.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-2006560 | [LL-Q5287 (jpn)-Fukujinzuke-ずつ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9A%E3%81%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1733130 | [LL-Q5287 (jpn)-Fukujinzuke-治療法.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B2%BB%E7%99%82%E6%B3%95.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1516770 | [LL-Q5287 (jpn)-Fukujinzuke-放題.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%94%BE%E9%A1%8C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1375930 | [LL-Q5287 (jpn)-Fukujinzuke-政権.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%94%BF%E6%A8%A9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1291690 | [LL-Q5287 (jpn)-Fukujinzuke-詐欺.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A9%90%E6%AC%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1176240 | [LL-Q5287 (jpn)-Fukujinzuke-園.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9C%92.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-2153730 | [LL-Q5287 (jpn)-Fukujinzuke-業.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A5%AD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1525260 | [LL-Q5287 (jpn)-Fukujinzuke-末.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1335050 | [LL-Q5287 (jpn)-Fukujinzuke-十八.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%81%E5%85%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1309940 | [LL-Q5287 (jpn)-Fukujinzuke-指摘.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8C%87%E6%91%98.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1103480 | [LL-Q5287 (jpn)-Fukujinzuke-パン屋.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%91%E3%83%B3%E5%B1%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1956560 | [LL-Q5287 (jpn)-Fukujinzuke-選.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%81%B8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1514300 | [LL-Q5287 (jpn)-Fukujinzuke-ほ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%BB.wav) | Speaker: Fukujinzuke
+| ja-1514300 | [LL-Q5287 (jpn)-Fukujinzuke-歩.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AD%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1490160 | [LL-Q5287 (jpn)-Fukujinzuke-病.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%97%85.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1421090 | [LL-Q5287 (jpn)-Fukujinzuke-地獄.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9C%B0%E7%8D%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1399660 | [LL-Q5287 (jpn)-Fukujinzuke-捜査.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8D%9C%E6%9F%BB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8121,6 +9009,8 @@ Recorder: 葵心 | CC0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1442100 | [LL-Q5287 (jpn)-葵心-伝説.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E4%BC%9D%E8%AA%AC.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1212470 | [LL-Q5287 (jpn)-Fukujinzuke-感染.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%84%9F%E6%9F%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1207600 | [LL-Q5287 (jpn)-Fukujinzuke-かけ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%81%91.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1197050 | [LL-Q5287 (jpn)-Fukujinzuke-画.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%94%BB.wav) | Speaker: Fukujinzuke
@@ -8130,6 +9020,10 @@ Recorder: CKali | CC0 |
 | ja-1075830 | [LL-Q5287 (jpn)-Fukujinzuke-タイ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%BF%E3%82%A4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1022880 | [LL-Q5287 (jpn)-Fukujinzuke-インターネット.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1447230 | [LL-Q5287 (jpn)-Fukujinzuke-投資.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8A%95%E8%B3%87.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1041030 | [LL-Q5287 (jpn)-Fukujinzuke-キス.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AD%E3%82%B9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1551240 | [LL-Q5287 (jpn)-Fukujinzuke-たち.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9F%E3%81%A1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8142,6 +9036,10 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1087980 | [LL-Q5287 (jpn)-Fukujinzuke-ドイツ語.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%89%E3%82%A4%E3%83%84%E8%AA%9E.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1021160 | [LL-Q5287 (jpn)-Fukujinzuke-イギリス.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A4%E3%82%AE%E3%83%AA%E3%82%B9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1059300 | [LL-Q5287 (jpn)-Fukujinzuke-シーズン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-2855797 | [LL-Q5287 (jpn)-Fukujinzuke-ホーム.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%9B%E3%83%BC%E3%83%A0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1439170 | [LL-Q5287 (jpn)-Fukujinzuke-天使.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A9%E4%BD%BF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8157,7 +9055,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1610630 | [LL-Q5287 (jpn)-Fukujinzuke-思い掛けない.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%80%9D%E3%81%84%E6%8E%9B%E3%81%91%E3%81%AA%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1272580 | [LL-Q5287 (jpn)-Fukujinzuke-交流.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%A4%E6%B5%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2243120 | [LL-Q5287 (jpn)-Fukujinzuke-相.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9B%B8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1578040 | [LL-Q5287 (jpn)-Fukujinzuke-共.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%B1.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1523110 | [LL-Q5287 (jpn)-Fukujinzuke-本日.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%AC%E6%97%A5.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1234250 | [LL-Q5287 (jpn)-Fukujinzuke-共.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%B1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1080860 | [LL-Q5287 (jpn)-Fukujinzuke-テロ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%86%E3%83%AD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8165,17 +9071,25 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1023100 | [LL-Q5287 (jpn)-Fukujinzuke-インタビュー.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1344090 | [LL-Q5287 (jpn)-Fukujinzuke-書籍.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9B%B8%E7%B1%8D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1605810 | [LL-Q5287 (jpn)-Fukujinzuke-世.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%96.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1500330 | [LL-Q5287 (jpn)-Fukujinzuke-ふく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%B5%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1206120 | [LL-Q5287 (jpn)-Fukujinzuke-角.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A7%92.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1206100 | [LL-Q5287 (jpn)-Fukujinzuke-角.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A7%92.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1165150 | [LL-Q5287 (jpn)-Fukujinzuke-一党.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%80%E5%85%9A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1561920 | [LL-Q5287 (jpn)-Fukujinzuke-和.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%92%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1412840 | [LL-Q5287 (jpn)-Fukujinzuke-台湾.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%B0%E6%B9%BE.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1291770 | [LL-Q5287 (jpn)-Fukujinzuke-ざ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%96.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1223230 | [LL-Q5287 (jpn)-Fukujinzuke-記載.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A8%98%E8%BC%89.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1205510 | [LL-Q5287 (jpn)-Fukujinzuke-核.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A0%B8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8185,9 +9099,19 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1488160 | [LL-Q5287 (jpn)-Fukujinzuke-百合.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%99%BE%E5%90%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1483520 | [LL-Q5287 (jpn)-Fukujinzuke-ひ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%B2.wav) | Speaker: Fukujinzuke
+| ja-1483520 | [LL-Q5287 (jpn)-Fukujinzuke-比.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AF%94.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1232090 | [LL-Q5287 (jpn)-Fukujinzuke-巨人.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B7%A8%E4%BA%BA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1640770 | [LL-Q5287 (jpn)-Fukujinzuke-まち.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%BE%E3%81%A1.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1579880 | [LL-Q5287 (jpn)-Fukujinzuke-十七.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%81%E4%B8%83.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1506320 | [LL-Q5287 (jpn)-Fukujinzuke-兵器.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%B5%E5%99%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1448780 | [LL-Q5287 (jpn)-Fukujinzuke-当たり.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BD%93%E3%81%9F%E3%82%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1335180 | [LL-Q5287 (jpn)-Fukujinzuke-十六.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%81%E5%85%AD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1257510 | [LL-Q5287 (jpn)-Fukujinzuke-建築家.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BB%BA%E7%AF%89%E5%AE%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8201,6 +9125,10 @@ Recorder: 葵心 | CC0 |
 Recorder: 葵心 | CC0 |
 | ja-1021360 | [LL-Q5287 (jpn)-Fukujinzuke-イタリア.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1007480 | [LL-Q5287 (jpn)-Fukujinzuke-だらけ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A0%E3%82%89%E3%81%91.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1611750 | [LL-Q5287 (jpn)-Fukujinzuke-見た目.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A6%8B%E3%81%9F%E7%9B%AE.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1596390 | [LL-Q5287 (jpn)-Fukujinzuke-掃除機.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8E%83%E9%99%A4%E6%A9%9F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1457390 | [LL-Q5287 (jpn)-Fukujinzuke-豚.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B1%9A.wav) | Speaker: Fukujinzuke
@@ -8209,8 +9137,18 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1445650 | [LL-Q5287 (jpn)-Fukujinzuke-奴隷.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A5%B4%E9%9A%B7.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1409540 | [LL-Q5287 (jpn)-Fukujinzuke-体重.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BD%93%E9%87%8D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1390600 | [LL-Q5287 (jpn)-Fukujinzuke-戦略.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%88%A6%E7%95%A5.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1349370 | [LL-Q5287 (jpn)-Fukujinzuke-床.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BA%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1034420 | [LL-Q5287 (jpn)-葵心-オタク.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E3%82%AA%E3%82%BF%E3%82%AF.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1550160 | [LL-Q5287 (jpn)-Fukujinzuke-理論.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%90%86%E8%AB%96.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1363780 | [LL-Q5287 (jpn)-Fukujinzuke-真実.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9C%9F%E5%AE%9F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1277420 | [LL-Q5287 (jpn)-Fukujinzuke-垢.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9E%A2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1235550 | [LL-Q5287 (jpn)-Fukujinzuke-きょうかい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8D%E3%82%87%E3%81%86%E3%81%8B%E3%81%84.wav) | Speaker: Fukujinzuke
@@ -8222,6 +9160,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2067560 | [LL-Q5287 (jpn)-Fukujinzuke-兵.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%B5.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1545380 | [LL-Q5287 (jpn)-Fukujinzuke-容疑.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%B9%E7%96%91.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1533570 | [LL-Q5287 (jpn)-Fukujinzuke-面白.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9D%A2%E7%99%BD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1376910 | [LL-Q5287 (jpn)-Fukujinzuke-正義.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AD%A3%E7%BE%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8237,19 +9177,29 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1483140 | [LL-Q5287 (jpn)-葵心-彼氏.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E5%BD%BC%E6%B0%8F.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1455060 | [LL-Q5287 (jpn)-Fukujinzuke-特集.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%89%B9%E9%9B%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1439090 | [LL-Q5287 (jpn)-CKali-天才.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%A4%A9%E6%89%8D.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
-| ja-1159710 | [LL-Q5287 (jpn)-Fukujinzuke-い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84.wav) | Speaker: Fukujinzuke
+| ja-1320930 | [LL-Q5287 (jpn)-Fukujinzuke-実況.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%9F%E6%B3%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1159710 | [LL-Q5287 (jpn)-Fukujinzuke-医.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8C%BB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1148230 | [LL-Q5287 (jpn)-Fukujinzuke-ロンドン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2080900 | [LL-Q5287 (jpn)-Fukujinzuke-し.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1552090 | [LL-Q5287 (jpn)-Fukujinzuke-流.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B5%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1480060 | [LL-Q5287 (jpn)-Fukujinzuke-反.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%8D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1467350 | [LL-Q5287 (jpn)-Fukujinzuke-妊娠.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A6%8A%E5%A8%A0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1432840 | [LL-Q5287 (jpn)-Fukujinzuke-通.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%80%9A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1173030 | [LL-Q5287 (jpn)-Fukujinzuke-運命.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%81%8B%E5%91%BD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1324350 | [LL-Q5287 (jpn)-Fukujinzuke-若者.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%8B%A5%E8%80%85.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1158760 | [LL-Q5287 (jpn)-Fukujinzuke-衣装.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A1%A3%E8%A3%85.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8261,18 +9211,36 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2083370 | [LL-Q5287 (jpn)-Fukujinzuke-英.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%8B%B1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1602120 | [LL-Q5287 (jpn)-Fukujinzuke-日々.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%97%A5%E3%80%85.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1448820 | [LL-Q5287 (jpn)-Fukujinzuke-当て.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BD%93%E3%81%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1277250 | [LL-Q5287 (jpn)-Fukujinzuke-こうじょう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%93%E3%81%86%E3%81%98%E3%82%87%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1254810 | [LL-Q5287 (jpn)-Fukujinzuke-結婚式.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B5%90%E5%A9%9A%E5%BC%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1236660 | [LL-Q5287 (jpn)-Fukujinzuke-恐れ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%81%90%E3%82%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1443810 | [LL-Q5287 (jpn)-Fukujinzuke-電力.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9B%BB%E5%8A%9B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1107140 | [LL-Q5287 (jpn)-Fukujinzuke-ピンク.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%94%E3%83%B3%E3%82%AF.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-2855585 | [LL-Q5287 (jpn)-Fukujinzuke-ピン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%94%E3%83%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1540940 | [LL-Q5287 (jpn)-Fukujinzuke-有.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%89.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1469660 | [LL-Q5287 (jpn)-Fukujinzuke-燃料.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%87%83%E6%96%99.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1418410 | [LL-Q5287 (jpn)-Fukujinzuke-旦那.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%97%A6%E9%82%A3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1369560 | [LL-Q5287 (jpn)-Fukujinzuke-人類学.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%BA%E9%A1%9E%E5%AD%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1334560 | [LL-Q5287 (jpn)-I JethroBT-十九.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-I_JethroBT-%E5%8D%81%E4%B9%9D.wav) | Speaker: I JethroBT
 Recorder: I JethroBT | CC BY-SA 4.0 |
+| ja-1263360 | [LL-Q5287 (jpn)-Fukujinzuke-源.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%BA%90.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1072310 | [LL-Q5287 (jpn)-Fukujinzuke-スピード.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1013640 | [LL-Q5287 (jpn)-CKali-アート.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%82%A2%E3%83%BC%E3%83%88.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1200740 | [LL-Q5287 (jpn)-Fukujinzuke-改めて.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%94%B9%E3%82%81%E3%81%A6.wav) | Speaker: Fukujinzuke
@@ -8280,6 +9248,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1164950 | [LL-Q5287 (jpn)-Fukujinzuke-一定.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%80%E5%AE%9A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1766800 | [LL-Q5287 (jpn)-Fukujinzuke-スペイン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1511350 | [LL-Q5287 (jpn)-Fukujinzuke-変態.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%89%E6%85%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1510720 | [LL-Q5287 (jpn)-Fukujinzuke-かわり.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%82%8F%E3%82%8A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8289,9 +9259,23 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-1609020 | [LL-Q5287 (jpn)-Fukujinzuke-あき.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%81%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1583840 | [LL-Q5287 (jpn)-Fukujinzuke-文書.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%96%87%E6%9B%B8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1501060 | [LL-Q5287 (jpn)-Fukujinzuke-ふくし.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%B5%E3%81%8F%E3%81%97.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1477770 | [LL-Q5287 (jpn)-Fukujinzuke-発電所.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%99%BA%E9%9B%BB%E6%89%80.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1429820 | [LL-Q5287 (jpn)-Fukujinzuke-長官.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%95%B7%E5%AE%98.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1383800 | [LL-Q5287 (jpn)-Fukujinzuke-きり.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8D%E3%82%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1298260 | [LL-Q5287 (jpn)-Fukujinzuke-さく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%95%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1243710 | [LL-Q5287 (jpn)-Fukujinzuke-九州.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B9%9D%E5%B7%9E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1333520 | [LL-Q5287 (jpn)-Fukujinzuke-週末.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%80%B1%E6%9C%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1215770 | [LL-Q5287 (jpn)-Fukujinzuke-関.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%96%A2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1001780 | [LL-Q5287 (jpn)-Fukujinzuke-お休みなさい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E4%BC%91%E3%81%BF%E3%81%AA%E3%81%95%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8303,6 +9287,8 @@ Recorder: CKali | CC0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1386960 | [LL-Q5287 (jpn)-CKali-絶望.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E7%B5%B6%E6%9C%9B.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1279870 | [LL-Q5287 (jpn)-Fukujinzuke-江戸.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B1%9F%E6%88%B8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1151470 | [LL-Q5287 (jpn)-Fukujinzuke-悪化.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%82%AA%E5%8C%96.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1015170 | [LL-Q5287 (jpn)-CKali-アクション.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3.wav) | Speaker: CKali
@@ -8311,10 +9297,16 @@ Recorder: CKali | CC0 |
 Recorder: CKali | CC0 |
 | ja-1612680 | [LL-Q5287 (jpn)-Fukujinzuke-おやすみ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%82%84%E3%81%99%E3%81%BF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1283000 | [LL-Q5287 (jpn)-Fukujinzuke-項目.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A0%85%E7%9B%AE.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1545260 | [LL-Q5287 (jpn)-Fukujinzuke-幼稚園.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B9%BC%E7%A8%9A%E5%9C%92.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-2005890 | [LL-Q5287 (jpn)-Fukujinzuke-やる気.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%84%E3%82%8B%E6%B0%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1591250 | [LL-Q5287 (jpn)-CKali-奇跡.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%A5%87%E8%B7%A1.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1247490 | [LL-Q5287 (jpn)-Fukujinzuke-群.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%BE%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1185190 | [LL-Q5287 (jpn)-Fukujinzuke-下手.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%8B%E6%89%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1181480 | [LL-Q5287 (jpn)-Fukujinzuke-王国.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%8E%8B%E5%9B%BD.wav) | Speaker: Fukujinzuke
@@ -8323,9 +9315,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: 葵心 | CC0 |
 | ja-1562600 | [LL-Q5287 (jpn)-Fukujinzuke-惑星.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%83%91%E6%98%9F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1374940 | [LL-Q5287 (jpn)-Fukujinzuke-制服.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%88%B6%E6%9C%8D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1361010 | [LL-Q5287 (jpn)-Fukujinzuke-心理学.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BF%83%E7%90%86%E5%AD%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1304260 | [LL-Q5287 (jpn)-Fukujinzuke-さん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%95%E3%82%93.wav) | Speaker: Fukujinzuke
+| ja-1304260 | [LL-Q5287 (jpn)-Fukujinzuke-酸.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%85%B8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1582030 | [LL-Q5287 (jpn)-Fukujinzuke-天皇.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A9%E7%9A%87.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1956580 | [LL-Q5287 (jpn)-Fukujinzuke-早.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%97%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1855000 | [LL-Q5287 (jpn)-Fukujinzuke-わたし.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%8F%E3%81%9F%E3%81%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8335,7 +9333,11 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1554720 | [LL-Q5287 (jpn)-葵心-領域.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E9%A0%98%E5%9F%9F.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1530380 | [LL-Q5287 (jpn)-Fukujinzuke-無線.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%84%A1%E7%B7%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1528790 | [LL-Q5287 (jpn)-Fukujinzuke-民主.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B0%91%E4%B8%BB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1403110 | [LL-Q5287 (jpn)-Fukujinzuke-像.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%83%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1308610 | [LL-Q5287 (jpn)-Fukujinzuke-市長.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B8%82%E9%95%B7.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8347,9 +9349,11 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1210620 | [LL-Q5287 (jpn)-CKali-勘違い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%8B%98%E9%81%95%E3%81%84.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1361590 | [LL-Q5287 (jpn)-Fukujinzuke-新幹線.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%96%B0%E5%B9%B9%E7%B7%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1607310 | [LL-Q5287 (jpn)-Fukujinzuke-羽.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%BE%BD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1550770 | [LL-Q5287 (jpn)-Fukujinzuke-り.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%8A.wav) | Speaker: Fukujinzuke
+| ja-1550770 | [LL-Q5287 (jpn)-Fukujinzuke-里.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%87%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1521200 | [LL-Q5287 (jpn)-Fukujinzuke-北朝鮮.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8C%97%E6%9C%9D%E9%AE%AE.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8361,13 +9365,29 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1158240 | [LL-Q5287 (jpn)-Fukujinzuke-移行.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A7%BB%E8%A1%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1297710 | [LL-Q5287 (jpn)-Fukujinzuke-作者.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BD%9C%E8%80%85.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1133790 | [LL-Q5287 (jpn)-Fukujinzuke-メニュー.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1648000 | [LL-Q5287 (jpn)-Fukujinzuke-ホームページ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1604740 | [LL-Q5287 (jpn)-Fukujinzuke-民族.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B0%91%E6%97%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1595650 | [LL-Q5287 (jpn)-Fukujinzuke-寿司.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AF%BF%E5%8F%B8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1376850 | [LL-Q5287 (jpn)-Fukujinzuke-正規.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AD%A3%E8%A6%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1352190 | [LL-Q5287 (jpn)-Fukujinzuke-上がり.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%8A%E3%81%8C%E3%82%8A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1351580 | [LL-Q5287 (jpn)-Fukujinzuke-証.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A8%BC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1286060 | [LL-Q5287 (jpn)-Fukujinzuke-告白.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%91%8A%E7%99%BD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1258220 | [LL-Q5287 (jpn)-Fukujinzuke-権力.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A8%A9%E5%8A%9B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1132460 | [LL-Q5287 (jpn)-Fukujinzuke-メイク.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%A1%E3%82%A4%E3%82%AF.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1451350 | [LL-Q5287 (jpn)-Fukujinzuke-動作.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8B%95%E4%BD%9C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1928100 | [LL-Q5287 (jpn)-Fukujinzuke-看護師.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9C%8B%E8%AD%B7%E5%B8%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8381,7 +9401,17 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1133090 | [LL-Q5287 (jpn)-Fukujinzuke-メキシコ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%A1%E3%82%AD%E3%82%B7%E3%82%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-2835063 | [LL-Q5287 (jpn)-Fukujinzuke-才.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%89%8D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1956180 | [LL-Q5287 (jpn)-Fukujinzuke-けい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%91%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1581795 | [LL-Q5287 (jpn)-Fukujinzuke-直.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9B%B4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1559790 | [LL-Q5287 (jpn)-Fukujinzuke-連邦.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%80%A3%E9%82%A6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1428420 | [LL-Q5287 (jpn)-Fukujinzuke-朝鮮.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%9D%E9%AE%AE.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1405770 | [LL-Q5287 (jpn)-Fukujinzuke-族.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%97%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1295830 | [LL-Q5287 (jpn)-Fukujinzuke-な.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8389,17 +9419,29 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1154520 | [LL-Q5287 (jpn)-Fukujinzuke-暗殺.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9A%97%E6%AE%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1025450 | [LL-Q5287 (jpn)-Fukujinzuke-ウイルス.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A6%E3%82%A4%E3%83%AB%E3%82%B9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1014210 | [LL-Q5287 (jpn)-Fukujinzuke-アイデア.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2842174 | [LL-Q5287 (jpn)-CKali-コート.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%82%B3%E3%83%BC%E3%83%88.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1582730 | [LL-Q5287 (jpn)-Fukujinzuke-乳首.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B9%B3%E9%A6%96.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1557730 | [LL-Q5287 (jpn)-Fukujinzuke-れい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%8C%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1377530 | [LL-Q5287 (jpn)-Fukujinzuke-正体.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AD%A3%E4%BD%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1072980 | [LL-Q5287 (jpn)-Fukujinzuke-スペイン語.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E8%AA%9E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-2868440 | [LL-Q5287 (jpn)-Fukujinzuke-管.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%AE%A1.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2827768 | [LL-Q5287 (jpn)-LaKoalita-奈良.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-LaKoalita-%E5%A5%88%E8%89%AF.wav) | Speaker: LaKoalita
 Recorder: LaKoalita | CC BY-SA 4.0 |
 | ja-2069220 | [LL-Q5287 (jpn)-Fukujinzuke-す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1579780 | [LL-Q5287 (jpn)-Fukujinzuke-主人.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%BB%E4%BA%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1244950 | [LL-Q5287 (jpn)-Fukujinzuke-ぐ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%90.wav) | Speaker: Fukujinzuke
+| ja-1244950 | [LL-Q5287 (jpn)-Fukujinzuke-具.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%B7.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1574470 | [LL-Q5287 (jpn)-Fukujinzuke-うどん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%86%E3%81%A9%E3%82%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8407,19 +9449,25 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-1205270 | [LL-Q5287 (jpn)-Fukujinzuke-格.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A0%BC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1128430 | [LL-Q5287 (jpn)-Fukujinzuke-マッチ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%9E%E3%83%83%E3%83%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1311640 | [LL-Q5287 (jpn)-CKali-紫.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E7%B4%AB.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
-| ja-1605845 | [LL-Q5287 (jpn)-Fukujinzuke-よう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%88%E3%81%86.wav) | Speaker: Fukujinzuke
+| ja-1605845 | [LL-Q5287 (jpn)-Fukujinzuke-陽.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%99%BD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1537760 | [LL-Q5287 (jpn)-Fukujinzuke-矢.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9F%A2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1506420 | [LL-Q5287 (jpn)-Fukujinzuke-兵士.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%B5%E5%A3%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1411420 | [LL-Q5287 (jpn)-Fukujinzuke-退職.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%80%80%E8%81%B7.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1390990 | [LL-Q5287 (jpn)-Fukujinzuke-洗濯機.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B4%97%E6%BF%AF%E6%A9%9F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1224260 | [LL-Q5287 (jpn)-Fukujinzuke-亀.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1189940 | [LL-Q5287 (jpn)-Fukujinzuke-か.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1182940 | [LL-Q5287 (jpn)-Fukujinzuke-乙.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B9%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1153340 | [LL-Q5287 (jpn)-CKali-圧力.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%9C%A7%E5%8A%9B.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
@@ -8433,9 +9481,21 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-1453800 | [LL-Q5287 (jpn)-Fukujinzuke-憧れ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%86%A7%E3%82%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1352650 | [LL-Q5287 (jpn)-Fukujinzuke-上映.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%8A%E6%98%A0.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1333460 | [LL-Q5287 (jpn)-Fukujinzuke-しゅうかん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%97%E3%82%85%E3%81%86%E3%81%8B%E3%82%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1233320 | [LL-Q5287 (jpn)-Fukujinzuke-京.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%AC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1089760 | [LL-Q5287 (jpn)-Fukujinzuke-ナイト.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%8A%E3%82%A4%E3%83%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1529880 | [LL-Q5287 (jpn)-Fukujinzuke-無限.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%84%A1%E9%99%90.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1453640 | [LL-Q5287 (jpn)-Fukujinzuke-どう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A9%E3%81%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1250390 | [LL-Q5287 (jpn)-Fukujinzuke-形態.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BD%A2%E6%85%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1201600 | [LL-Q5287 (jpn)-Fukujinzuke-海賊.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B5%B7%E8%B3%8A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1144630 | [LL-Q5287 (jpn)-CKali-レイプ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%83%AC%E3%82%A4%E3%83%97.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
@@ -8443,41 +9503,87 @@ Recorder: CKali | CC0 |
 Recorder: 葵心 | CC0 |
 | ja-1019940 | [LL-Q5287 (jpn)-Fukujinzuke-アンケート.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A2%E3%83%B3%E3%82%B1%E3%83%BC%E3%83%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1529110 | [LL-Q5287 (jpn)-Fukujinzuke-民族主義.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B0%91%E6%97%8F%E4%B8%BB%E7%BE%A9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1512240 | [LL-Q5287 (jpn)-Fukujinzuke-返信.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%BF%94%E4%BF%A1.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1502800 | [LL-Q5287 (jpn)-Fukujinzuke-物理学.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%89%A9%E7%90%86%E5%AD%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1485770 | [LL-Q5287 (jpn)-Fukujinzuke-尾.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B0%BE.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1483410 | [LL-Q5287 (jpn)-Fukujinzuke-非難.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9D%9E%E9%9B%A3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1442500 | [LL-Q5287 (jpn)-Fukujinzuke-どの.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A9%E3%81%AE.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1402550 | [LL-Q5287 (jpn)-Fukujinzuke-走行.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B5%B0%E8%A1%8C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1400560 | [LL-Q5287 (jpn)-Fukujinzuke-争い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%89%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1313910 | [LL-Q5287 (jpn)-Fukujinzuke-事項.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%8B%E9%A0%85.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1168050 | [LL-Q5287 (jpn)-Fukujinzuke-印.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%B0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1048000 | [LL-Q5287 (jpn)-葵心-ケーブル.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1376060 | [LL-Q5287 (jpn)-Fukujinzuke-政党.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%94%BF%E5%85%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1443620 | [LL-Q5287 (jpn)-Fukujinzuke-電池.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9B%BB%E6%B1%A0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1284550 | [LL-Q5287 (jpn)-Fukujinzuke-合意.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%90%88%E6%84%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1265040 | [LL-Q5287 (jpn)-Fukujinzuke-古.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%A4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1023330 | [LL-Q5287 (jpn)-Fukujinzuke-インチ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A4%E3%83%B3%E3%83%81.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1013970 | [LL-Q5287 (jpn)-葵心-アイス.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E3%82%A2%E3%82%A4%E3%82%B9.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
 | ja-1587670 | [LL-Q5287 (jpn)-Fukujinzuke-いよいよ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%82%88%E3%81%84%E3%82%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1207340 | [LL-Q5287 (jpn)-Fukujinzuke-楽器.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A5%BD%E5%99%A8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1562970 | [LL-Q5287 (jpn)-Fukujinzuke-丼.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%BC.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-2078870 | [LL-Q5287 (jpn)-Fukujinzuke-ローマ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%AD%E3%83%BC%E3%83%9E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1524650 | [LL-Q5287 (jpn)-Fukujinzuke-毎.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AF%8E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1524640 | [LL-Q5287 (jpn)-Fukujinzuke-毎.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AF%8E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1485500 | [LL-Q5287 (jpn)-Fukujinzuke-飛行士.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A3%9B%E8%A1%8C%E5%A3%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1428500 | [LL-Q5287 (jpn)-Fukujinzuke-朝日.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%9D%E6%97%A5.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1298230 | [LL-Q5287 (jpn)-Fukujinzuke-昨年.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%98%A8%E5%B9%B4.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1106620 | [LL-Q5287 (jpn)-Fukujinzuke-ピザ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%94%E3%82%B6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1076160 | [LL-Q5287 (jpn)-Fukujinzuke-タウン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%BF%E3%82%A6%E3%83%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1203380 | [LL-Q5287 (jpn)-Fukujinzuke-外科.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%96%E7%A7%91.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1534380 | [LL-Q5287 (jpn)-Fukujinzuke-網.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B6%B2.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1531620 | [LL-Q5287 (jpn)-Fukujinzuke-名称.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%90%8D%E7%A7%B0.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1494220 | [LL-Q5287 (jpn)-Fukujinzuke-不動産.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%8D%E5%8B%95%E7%94%A3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1283030 | [LL-Q5287 (jpn)-Fukujinzuke-香港.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A6%99%E6%B8%AF.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1229650 | [LL-Q5287 (jpn)-Fukujinzuke-泣き.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B3%A3%E3%81%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1158280 | [LL-Q5287 (jpn)-Fukujinzuke-移住.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A7%BB%E4%BD%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1586700 | [LL-Q5287 (jpn)-Fukujinzuke-怪しい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%80%AA%E3%81%97%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1957060 | [LL-Q5287 (jpn)-Fukujinzuke-り.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%8A.wav) | Speaker: Fukujinzuke
+| ja-1350140 | [LL-Q5287 (jpn)-Fukujinzuke-消化.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B6%88%E5%8C%96.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1504460 | [LL-Q5287 (jpn)-Fukujinzuke-分類.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%88%86%E9%A1%9E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1957060 | [LL-Q5287 (jpn)-Fukujinzuke-理.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%90%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1629570 | [LL-Q5287 (jpn)-Fukujinzuke-オレンジ色.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E8%89%B2.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1439080 | [LL-Q5287 (jpn)-Fukujinzuke-天国.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A9%E5%9B%BD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1251120 | [LL-Q5287 (jpn)-Fukujinzuke-経緯.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B5%8C%E7%B7%AF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8485,15 +9591,27 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1657390 | [LL-Q5287 (jpn)-Fukujinzuke-国際連合.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9B%BD%E9%9A%9B%E9%80%A3%E5%90%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1371120 | [LL-Q5287 (jpn)-Fukujinzuke-推奨.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8E%A8%E5%A5%A8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1327090 | [LL-Q5287 (jpn)-Fukujinzuke-もり.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%82%E3%82%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1040910 | [LL-Q5287 (jpn)-Fukujinzuke-キーボード.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1588500 | [LL-Q5287 (jpn)-Fukujinzuke-売上.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A3%B2%E4%B8%8A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1068230 | [LL-Q5287 (jpn)-Fukujinzuke-スクール.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B9%E3%82%AF%E3%83%BC%E3%83%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1424690 | [LL-Q5287 (jpn)-Fukujinzuke-中世.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%AD%E4%B8%96.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1549460 | [LL-Q5287 (jpn)-Fukujinzuke-り.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%8A.wav) | Speaker: Fukujinzuke
+| ja-1956120 | [LL-Q5287 (jpn)-Fukujinzuke-きん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8D%E3%82%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1549460 | [LL-Q5287 (jpn)-Fukujinzuke-利.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%88%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1444530 | [LL-Q5287 (jpn)-Fukujinzuke-と.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A8.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1366080 | [LL-Q5287 (jpn)-Fukujinzuke-進出.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%80%B2%E5%87%BA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1312800 | [LL-Q5287 (jpn)-Fukujinzuke-資本主義.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B3%87%E6%9C%AC%E4%B8%BB%E7%BE%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1278860 | [LL-Q5287 (jpn)-Fukujinzuke-抗議.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8A%97%E8%AD%B0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8511,9 +9629,23 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-1956390 | [LL-Q5287 (jpn)-Fukujinzuke-しゅう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%97%E3%82%85%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1585330 | [LL-Q5287 (jpn)-Fukujinzuke-大和.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A7%E5%92%8C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1560510 | [LL-Q5287 (jpn)-Fukujinzuke-労働組合.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8A%B4%E5%83%8D%E7%B5%84%E5%90%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1558420 | [LL-Q5287 (jpn)-Fukujinzuke-劣化.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8A%A3%E5%8C%96.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1467560 | [LL-Q5287 (jpn)-Fukujinzuke-認証.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%AA%8D%E8%A8%BC.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1390270 | [LL-Q5287 (jpn)-Fukujinzuke-戦車.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%88%A6%E8%BB%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1367200 | [LL-Q5287 (jpn)-CKali-人権.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E4%BA%BA%E6%A8%A9.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1174790 | [LL-Q5287 (jpn)-Fukujinzuke-えいせい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%88%E3%81%84%E3%81%9B%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1399120 | [LL-Q5287 (jpn)-Fukujinzuke-倉庫.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%80%89%E5%BA%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1453900 | [LL-Q5287 (jpn)-Fukujinzuke-瞳.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9E%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1483920 | [LL-Q5287 (jpn)-Fukujinzuke-皮膚.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9A%AE%E8%86%9A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8525,15 +9657,19 @@ Recorder: CKali | CC0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1427430 | [LL-Q5287 (jpn)-Fukujinzuke-兆.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1369820 | [LL-Q5287 (jpn)-Fukujinzuke-は.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AF.wav) | Speaker: Fukujinzuke
+| ja-1369820 | [LL-Q5287 (jpn)-Fukujinzuke-刃.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%88%83.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1339010 | [LL-Q5287 (jpn)-Fukujinzuke-出産.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%87%BA%E7%94%A3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1078270 | [LL-Q5287 (jpn)-Fukujinzuke-チョコレート.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%81%E3%83%A7%E3%82%B3%E3%83%AC%E3%83%BC%E3%83%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1180060 | [LL-Q5287 (jpn)-Fukujinzuke-応用.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BF%9C%E7%94%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1634040 | [LL-Q5287 (jpn)-Fukujinzuke-問.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%95%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1587030 | [LL-Q5287 (jpn)-Fukujinzuke-言い訳.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A8%80%E3%81%84%E8%A8%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1451160 | [LL-Q5287 (jpn)-Fukujinzuke-どう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A9%E3%81%86.wav) | Speaker: Fukujinzuke
+| ja-1451160 | [LL-Q5287 (jpn)-Fukujinzuke-動.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8B%95.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1252990 | [LL-Q5287 (jpn)-Fukujinzuke-鶏.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%B6%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8541,23 +9677,61 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: 葵心 | CC0 |
 | ja-1002770 | [LL-Q5287 (jpn)-Fukujinzuke-おしゃれ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%97%E3%82%83%E3%82%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1346740 | [LL-Q5287 (jpn)-Fukujinzuke-商業.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%95%86%E6%A5%AD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1630190 | [LL-Q5287 (jpn)-Fukujinzuke-共和.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%B1%E5%92%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1550930 | [LL-Q5287 (jpn)-Fukujinzuke-離脱.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9B%A2%E8%84%B1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1517560 | [LL-Q5287 (jpn)-Fukujinzuke-ほう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%BB%E3%81%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1481090 | [LL-Q5287 (jpn)-Fukujinzuke-反乱.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%8D%E4%B9%B1.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1446640 | [LL-Q5287 (jpn)-Fukujinzuke-とう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A8%E3%81%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1349300 | [LL-Q5287 (jpn)-Fukujinzuke-尚.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B0%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1333340 | [LL-Q5287 (jpn)-Fukujinzuke-襲撃.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A5%B2%E6%92%83.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1266850 | [LL-Q5287 (jpn)-Fukujinzuke-孤独.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AD%A4%E7%8B%AC.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1217110 | [LL-Q5287 (jpn)-Fukujinzuke-癌.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%99%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1137760 | [LL-Q5287 (jpn)-CKali-ライオン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1133180 | [LL-Q5287 (jpn)-Fukujinzuke-メス.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%A1%E3%82%B9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1124700 | [LL-Q5287 (jpn)-Fukujinzuke-ポート.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%9D%E3%83%BC%E3%83%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1031570 | [LL-Q5287 (jpn)-Fukujinzuke-オーク.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AA%E3%83%BC%E3%82%AF.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1347180 | [LL-Q5287 (jpn)-Fukujinzuke-商店.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%95%86%E5%BA%97.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1556410 | [LL-Q5287 (jpn)-Fukujinzuke-例外.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BE%8B%E5%A4%96.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1516630 | [LL-Q5287 (jpn)-Fukujinzuke-放射線.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%94%BE%E5%B0%84%E7%B7%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1455870 | [LL-Q5287 (jpn)-Fukujinzuke-独占.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%8B%AC%E5%8D%A0.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1423600 | [LL-Q5287 (jpn)-CKali-中華料理.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E4%B8%AD%E8%8F%AF%E6%96%99%E7%90%86.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1373160 | [LL-Q5287 (jpn)-Fukujinzuke-数値.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%95%B0%E5%80%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1365960 | [LL-Q5287 (jpn)-葵心-進み.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E9%80%B2%E3%81%BF.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
 | ja-1345210 | [LL-Q5287 (jpn)-Fukujinzuke-女神.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A5%B3%E7%A5%9E.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1229100 | [LL-Q5287 (jpn)-CKali-救急車.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%95%91%E6%80%A5%E8%BB%8A.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1187290 | [LL-Q5287 (jpn)-Fukujinzuke-仮.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%AE.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1141430 | [LL-Q5287 (jpn)-Fukujinzuke-リス.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%AA%E3%82%B9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1085420 | [LL-Q5287 (jpn)-Fukujinzuke-トマト.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%88%E3%83%9E%E3%83%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1077680 | [LL-Q5287 (jpn)-Fukujinzuke-チキン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%81%E3%82%AD%E3%83%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1077420 | [LL-Q5287 (jpn)-Fukujinzuke-チェーン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1021920 | [LL-Q5287 (jpn)-Fukujinzuke-イラク.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A4%E3%83%A9%E3%82%AF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8565,19 +9739,29 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1158390 | [LL-Q5287 (jpn)-Fukujinzuke-移転.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A7%BB%E8%BB%A2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1286780 | [LL-Q5287 (jpn)-Fukujinzuke-国籍.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9B%BD%E7%B1%8D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1401820 | [LL-Q5287 (jpn)-CKali-総理大臣.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E7%B7%8F%E7%90%86%E5%A4%A7%E8%87%A3.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1610760 | [LL-Q5287 (jpn)-CKali-アイスコーヒー.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E3%82%A2%E3%82%A4%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1547320 | [LL-Q5287 (jpn)-Fukujinzuke-よく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%88%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1467160 | [LL-Q5287 (jpn)-Fukujinzuke-任意.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%BB%E6%84%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1414230 | [LL-Q5287 (jpn)-Fukujinzuke-大勢.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A7%E5%8B%A2.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1361770 | [LL-Q5287 (jpn)-CKali-新型.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%96%B0%E5%9E%8B.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1321360 | [LL-Q5287 (jpn)-Fukujinzuke-実態.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%9F%E6%85%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1310450 | [LL-Q5287 (jpn)-Fukujinzuke-むね.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%80%E3%81%AD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1257740 | [LL-Q5287 (jpn)-Fukujinzuke-拳.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8B%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1257720 | [LL-Q5287 (jpn)-Fukujinzuke-懸念.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%87%B8%E5%BF%B5.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1249820 | [LL-Q5287 (jpn)-Fukujinzuke-刑務所.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%88%91%E5%8B%99%E6%89%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1246850 | [LL-Q5287 (jpn)-Fukujinzuke-熊.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%86%8A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8591,23 +9775,43 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1086880 | [LL-Q5287 (jpn)-Fukujinzuke-トルコ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%88%E3%83%AB%E3%82%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1557580 | [LL-Q5287 (jpn)-Fukujinzuke-すず.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%99%E3%81%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1501740 | [LL-Q5287 (jpn)-Fukujinzuke-仏.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1449610 | [LL-Q5287 (jpn)-Fukujinzuke-糖.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B3%96.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1449030 | [LL-Q5287 (jpn)-Fukujinzuke-当局.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BD%93%E5%B1%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1448290 | [LL-Q5287 (jpn)-Fukujinzuke-桃.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A1%83.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1221060 | [LL-Q5287 (jpn)-Fukujinzuke-機動.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A9%9F%E5%8B%95.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1187740 | [LL-Q5287 (jpn)-Fukujinzuke-仮想.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%AE%E6%83%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1109290 | [LL-Q5287 (jpn)-Fukujinzuke-フィリピン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%95%E3%82%A3%E3%83%AA%E3%83%94%E3%83%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1101520 | [LL-Q5287 (jpn)-Fukujinzuke-パスワード.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1078320 | [LL-Q5287 (jpn)-Fukujinzuke-チリ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%81%E3%83%AA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1054570 | [LL-Q5287 (jpn)-Fukujinzuke-ゴム.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B4%E3%83%A0.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1422230 | [LL-Q5287 (jpn)-CKali-竹.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E7%AB%B9.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1590550 | [LL-Q5287 (jpn)-Fukujinzuke-悲しみ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%82%B2%E3%81%97%E3%81%BF.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1541040 | [LL-Q5287 (jpn)-Fukujinzuke-ありがとうございます.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1524290 | [LL-Q5287 (jpn)-CKali-麻.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E9%BA%BB.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
-| ja-1256490 | [LL-Q5287 (jpn)-Fukujinzuke-けん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%91%E3%82%93.wav) | Speaker: Fukujinzuke
+| ja-1324360 | [LL-Q5287 (jpn)-Fukujinzuke-若手.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%8B%A5%E6%89%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1256490 | [LL-Q5287 (jpn)-Fukujinzuke-兼.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%BC.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1199120 | [LL-Q5287 (jpn)-Fukujinzuke-解体.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A7%A3%E4%BD%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1113100 | [LL-Q5287 (jpn)-Fukujinzuke-ブース.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%96%E3%83%BC%E3%82%B9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1371780 | [LL-Q5287 (jpn)-CKali-水素.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%B0%B4%E7%B4%A0.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
@@ -8615,11 +9819,15 @@ Recorder: CKali | CC0 |
 Recorder: 葵心 | CC0 |
 | ja-1604280 | [LL-Q5287 (jpn)-Fukujinzuke-まれ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%BE%E3%82%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-2844121 | [LL-Q5287 (jpn)-Fukujinzuke-ライター.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1956230 | [LL-Q5287 (jpn)-Fukujinzuke-言.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A8%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1589190 | [LL-Q5287 (jpn)-Fukujinzuke-おす.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1428390 | [LL-Q5287 (jpn)-Fukujinzuke-朝食.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%9D%E9%A3%9F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1342980 | [LL-Q5287 (jpn)-Fukujinzuke-初日.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%88%9D%E6%97%A5.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1159430 | [LL-Q5287 (jpn)-Fukujinzuke-いたい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%9F%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8627,21 +9835,37 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1099420 | [LL-Q5287 (jpn)-Fukujinzuke-バナナ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%90%E3%83%8A%E3%83%8A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1065290 | [LL-Q5287 (jpn)-Fukujinzuke-ジャズ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B8%E3%83%A3%E3%82%BA.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1578730 | [LL-Q5287 (jpn)-Fukujinzuke-こう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%93%E3%81%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1548390 | [LL-Q5287 (jpn)-Fukujinzuke-たより.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%9F%E3%82%88%E3%82%8A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1501020 | [LL-Q5287 (jpn)-Fukujinzuke-福.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A6%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1452120 | [LL-Q5287 (jpn)-Fukujinzuke-同級生.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%90%8C%E7%B4%9A%E7%94%9F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1434130 | [LL-Q5287 (jpn)-Fukujinzuke-鶴.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%B6%B4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1322270 | [LL-Q5287 (jpn)-Fukujinzuke-射精.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B0%84%E7%B2%BE.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1316230 | [LL-Q5287 (jpn)-Fukujinzuke-時刻表.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%99%82%E5%88%BB%E8%A1%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1296560 | [LL-Q5287 (jpn)-LaKoalita-在日.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-LaKoalita-%E5%9C%A8%E6%97%A5.wav) | Speaker: LaKoalita
 Recorder: LaKoalita | CC BY-SA 4.0 |
-| ja-1156160 | [LL-Q5287 (jpn)-Fukujinzuke-委託.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A7%94%E8%A8%97.wav) | Speaker: Fukujinzuke
+| ja-1280490 | [LL-Q5287 (jpn)-Fukujinzuke-皇帝.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%9A%87%E5%B8%9D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1262950 | [LL-Q5287 (jpn)-Fukujinzuke-幻想.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B9%BB%E6%83%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1261750 | [LL-Q5287 (jpn)-Fukujinzuke-原子力.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8E%9F%E5%AD%90%E5%8A%9B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1248540 | [LL-Q5287 (jpn)-Fukujinzuke-軍人.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%BB%8D%E4%BA%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1609390 | [LL-Q5287 (jpn)-Fukujinzuke-欧米.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AC%A7%E7%B1%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1002360 | [LL-Q5287 (jpn)-Fukujinzuke-おまちどおさま.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%BE%E3%81%A1%E3%81%A9%E3%81%8A%E3%81%95%E3%81%BE.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1286160 | [LL-Q5287 (jpn)-Fukujinzuke-国王.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9B%BD%E7%8E%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1391940 | [LL-Q5287 (jpn)-Fukujinzuke-羨ましい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%BE%A8%E3%81%BE%E3%81%97%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8651,11 +9875,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-1328030 | [LL-Q5287 (jpn)-CKali-手前.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%89%8B%E5%89%8D.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1524860 | [LL-Q5287 (jpn)-Fukujinzuke-枕.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9E%95.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1179760 | [LL-Q5287 (jpn)-Fukujinzuke-往復.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BE%80%E5%BE%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1567920 | [LL-Q5287 (jpn)-Fukujinzuke-曖昧.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9B%96%E6%98%A7.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1235960 | [LL-Q5287 (jpn)-Fukujinzuke-きょうかい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8D%E3%82%87%E3%81%86%E3%81%8B%E3%81%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1064980 | [LL-Q5287 (jpn)-Fukujinzuke-ジャーナリスト.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%B9%E3%83%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1336980 | [LL-Q5287 (jpn)-Fukujinzuke-重力.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%87%8D%E5%8A%9B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8663,9 +9891,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1175030 | [LL-Q5287 (jpn)-Fukujinzuke-液体.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B6%B2%E4%BD%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1076890 | [LL-Q5287 (jpn)-Fukujinzuke-ダイヤモンド.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1359940 | [LL-Q5287 (jpn)-Fukujinzuke-唇.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%94%87.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1413250 | [LL-Q5287 (jpn)-Fukujinzuke-大学院.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%A7%E5%AD%A6%E9%99%A2.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1002110 | [LL-Q5287 (jpn)-Fukujinzuke-お手伝いさん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E6%89%8B%E4%BC%9D%E3%81%84%E3%81%95%E3%82%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1337500 | [LL-Q5287 (jpn)-Fukujinzuke-祝日.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A5%9D%E6%97%A5.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1032880 | [LL-Q5287 (jpn)-Fukujinzuke-オーバーコート.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8675,15 +9909,23 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1587320 | [LL-Q5287 (jpn)-Fukujinzuke-いちいち.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%A1%E3%81%84%E3%81%A1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1096830 | [LL-Q5287 (jpn)-Fukujinzuke-ハンドル.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%8F%E3%83%B3%E3%83%89%E3%83%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1001010 | [LL-Q5287 (jpn)-Fukujinzuke-うっかり.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%86%E3%81%A3%E3%81%8B%E3%82%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1105160 | [LL-Q5287 (jpn)-Fukujinzuke-ビタミン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%93%E3%82%BF%E3%83%9F%E3%83%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1541610 | [LL-Q5287 (jpn)-Fukujinzuke-有無.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%89%E7%84%A1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1155780 | [LL-Q5287 (jpn)-Fukujinzuke-偉い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%81%89%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1536530 | [LL-Q5287 (jpn)-Fukujinzuke-夜間.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%9C%E9%96%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1548200 | [LL-Q5287 (jpn)-CKali-来日.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%9D%A5%E6%97%A5.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1154820 | [LL-Q5287 (jpn)-Fukujinzuke-案外.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A1%88%E5%A4%96.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1192940 | [LL-Q5287 (jpn)-Fukujinzuke-果実.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9E%9C%E5%AE%9F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1205740 | [LL-Q5287 (jpn)-Fukujinzuke-から.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%82%89.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8703,13 +9945,17 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1040350 | [LL-Q5287 (jpn)-葵心-ガム.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E3%82%AC%E3%83%A0.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1408280 | [LL-Q5287 (jpn)-Fukujinzuke-太鼓.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A4%AA%E9%BC%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1141870 | [LL-Q5287 (jpn)-Fukujinzuke-リットル.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%AA%E3%83%83%E3%83%88%E3%83%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1289740 | [LL-Q5287 (jpn)-Fukujinzuke-恨み.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%81%A8%E3%81%BF.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1001150 | [LL-Q5287 (jpn)-Fukujinzuke-ええと.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%88%E3%81%88%E3%81%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1370270 | [LL-Q5287 (jpn)-Fukujinzuke-す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%99.wav) | Speaker: Fukujinzuke
+| ja-1370270 | [LL-Q5287 (jpn)-Fukujinzuke-酢.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%85%A2.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1093000 | [LL-Q5287 (jpn)-Fukujinzuke-ネックレス.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%8D%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1531550 | [LL-Q5287 (jpn)-Fukujinzuke-名刺.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%90%8D%E5%88%BA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8717,6 +9963,10 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1238460 | [LL-Q5287 (jpn)-CKali-蕎麦.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E8%95%8E%E9%BA%A6.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1433560 | [LL-Q5287 (jpn)-Fukujinzuke-通訳.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%80%9A%E8%A8%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1598330 | [LL-Q5287 (jpn)-Fukujinzuke-手帳.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%89%8B%E5%B8%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1176320 | [LL-Q5287 (jpn)-Fukujinzuke-宴会.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%B4%E4%BC%9A.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1588930 | [LL-Q5287 (jpn)-Fukujinzuke-おかず.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%8B%E3%81%9A.wav) | Speaker: Fukujinzuke
@@ -8733,17 +9983,41 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1174620 | [LL-Q5287 (jpn)-Fukujinzuke-英文.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%8B%B1%E6%96%87.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1218920 | [LL-Q5287 (jpn)-Fukujinzuke-器具.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%99%A8%E5%85%B7.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1081120 | [LL-Q5287 (jpn)-葵心-テンポ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E3%83%86%E3%83%B3%E3%83%9D.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1201970 | [LL-Q5287 (jpn)-Fukujinzuke-灰色.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%81%B0%E8%89%B2.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1365190 | [LL-Q5287 (jpn)-Fukujinzuke-親指.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A6%AA%E6%8C%87.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1590950 | [LL-Q5287 (jpn)-Fukujinzuke-乾杯.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B9%BE%E6%9D%AF.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1577620 | [LL-Q5287 (jpn)-Fukujinzuke-冠.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%86%A0.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1223210 | [LL-Q5287 (jpn)-Fukujinzuke-記号.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A8%98%E5%8F%B7.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1391880 | [LL-Q5287 (jpn)-Fukujinzuke-線路.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B7%9A%E8%B7%AF.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1538020 | [LL-Q5287 (jpn)-Fukujinzuke-役所.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BD%B9%E6%89%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1118780 | [LL-Q5287 (jpn)-Fukujinzuke-ヘリコプター.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%98%E3%83%AA%E3%82%B3%E3%83%97%E3%82%BF%E3%83%BC.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1540080 | [LL-Q5287 (jpn)-Fukujinzuke-友好.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%8B%E5%A5%BD.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1196540 | [LL-Q5287 (jpn)-Fukujinzuke-蚊.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%9A%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1595120 | [LL-Q5287 (jpn)-Fukujinzuke-しん.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%97%E3%82%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1372180 | [LL-Q5287 (jpn)-Fukujinzuke-水曜.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B0%B4%E6%9B%9C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1443790 | [LL-Q5287 (jpn)-Fukujinzuke-電流.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9B%BB%E6%B5%81.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1582390 | [LL-Q5287 (jpn)-Fukujinzuke-銅.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%8A%85.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1583680 | [LL-Q5287 (jpn)-Fukujinzuke-武士.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%AD%A6%E5%A3%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1532940 | [LL-Q5287 (jpn)-Fukujinzuke-姪.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A7%AA.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2864818 | [LL-Q5287 (jpn)-Fukujinzuke-挙げる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8C%99%E3%81%92%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8759,9 +10033,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1182680 | [LL-Q5287 (jpn)-CKali-屋外.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%B1%8B%E5%A4%96.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1255110 | [LL-Q5287 (jpn)-Fukujinzuke-血圧.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A1%80%E5%9C%A7.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1098340 | [LL-Q5287 (jpn)-Fukujinzuke-バケツ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%90%E3%82%B1%E3%83%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1487380 | [LL-Q5287 (jpn)-Fukujinzuke-肘.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%82%98.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1534660 | [LL-Q5287 (jpn)-Fukujinzuke-木材.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%A8%E6%9D%90.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1612650 | [LL-Q5287 (jpn)-Fukujinzuke-あれこれ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%82%8C%E3%81%93%E3%82%8C.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8771,13 +10049,17 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1001720 | [LL-Q5287 (jpn)-Fukujinzuke-おねがいします.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%AD%E3%81%8C%E3%81%84%E3%81%97%E3%81%BE%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1261500 | [LL-Q5287 (jpn)-Fukujinzuke-げんし.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%92%E3%82%93%E3%81%97.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1473870 | [LL-Q5287 (jpn)-Fukujinzuke-売り切れ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A3%B2%E3%82%8A%E5%88%87%E3%82%8C.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1530280 | [LL-Q5287 (jpn)-Fukujinzuke-無数.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%84%A1%E6%95%B0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1400620 | [LL-Q5287 (jpn)-Fukujinzuke-争う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%89%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1382280 | [LL-Q5287 (jpn)-Fukujinzuke-惜しい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%83%9C%E3%81%97%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1195850 | [LL-Q5287 (jpn)-Fukujinzuke-かてい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%81%A6%E3%81%84.wav) | Speaker: Fukujinzuke
+| ja-1195850 | [LL-Q5287 (jpn)-Fukujinzuke-課程.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%AA%B2%E7%A8%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1153720 | [LL-Q5287 (jpn)-Fukujinzuke-安易.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%89%E6%98%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8785,8 +10067,16 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1173710 | [LL-Q5287 (jpn)-Fukujinzuke-映る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%98%A0%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1421500 | [LL-Q5287 (jpn)-Fukujinzuke-地名.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9C%B0%E5%90%8D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1434960 | [LL-Q5287 (jpn)-Fukujinzuke-停車.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%81%9C%E8%BB%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1233010 | [LL-Q5287 (jpn)-Fukujinzuke-漁師.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%BC%81%E5%B8%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1242750 | [LL-Q5287 (jpn)-CKali-金魚.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E9%87%91%E9%AD%9A.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1385350 | [LL-Q5287 (jpn)-Fukujinzuke-接する.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8E%A5%E3%81%99%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1454420 | [LL-Q5287 (jpn)-Fukujinzuke-峠.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B3%A0.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1167610 | [LL-Q5287 (jpn)-Fukujinzuke-あふれる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%81%B5%E3%82%8C%E3%82%8B.wav) | Speaker: Fukujinzuke
@@ -8794,6 +10084,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1311750 | [LL-Q5287 (jpn)-Fukujinzuke-脂.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%84%82.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1436840 | [LL-Q5287 (jpn)-Fukujinzuke-釘.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%87%98.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1460600 | [LL-Q5287 (jpn)-Fukujinzuke-南北.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%97%E5%8C%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1015310 | [LL-Q5287 (jpn)-Fukujinzuke-アクセント.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%88.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8813,9 +10105,23 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1031610 | [LL-Q5287 (jpn)-Fukujinzuke-オーケストラ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AA%E3%83%BC%E3%82%B1%E3%82%B9%E3%83%88%E3%83%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1506590 | [LL-Q5287 (jpn)-Fukujinzuke-兵隊.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%B5%E9%9A%8A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1558390 | [LL-Q5287 (jpn)-Fukujinzuke-列島.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%88%97%E5%B3%B6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1375190 | [LL-Q5287 (jpn)-Fukujinzuke-姓.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%A7%93.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1390760 | [LL-Q5287 (jpn)-Fukujinzuke-扇風機.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%89%87%E9%A2%A8%E6%A9%9F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1479230 | [LL-Q5287 (jpn)-Fukujinzuke-半径.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%8A%E5%BE%84.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1523830 | [LL-Q5287 (jpn)-Fukujinzuke-摩擦.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%91%A9%E6%93%A6.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1188850 | [LL-Q5287 (jpn)-Fukujinzuke-いつのまにか.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%84%E3%81%A4%E3%81%AE%E3%81%BE%E3%81%AB%E3%81%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1193450 | [LL-Q5287 (jpn)-Fukujinzuke-かよう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%82%88%E3%81%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1262660 | [LL-Q5287 (jpn)-Fukujinzuke-厳重.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8E%B3%E9%87%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1581330 | [LL-Q5287 (jpn)-Fukujinzuke-足跡.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B6%B3%E8%B7%A1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8829,6 +10135,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1609260 | [LL-Q5287 (jpn)-Fukujinzuke-嫌がる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AB%8C%E3%81%8C%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1202560 | [LL-Q5287 (jpn)-Fukujinzuke-開会.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%96%8B%E4%BC%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1145220 | [LL-Q5287 (jpn)-葵心-レジャー.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
 | ja-1527010 | [LL-Q5287 (jpn)-CKali-味わう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%91%B3%E3%82%8F%E3%81%86.wav) | Speaker: CKali
@@ -8837,13 +10145,37 @@ Recorder: CKali | CC0 |
 Recorder: CKali | CC0 |
 | ja-1471900 | [LL-Q5287 (jpn)-葵心-俳句.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E4%BF%B3%E5%8F%A5.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-1487830 | [LL-Q5287 (jpn)-Fukujinzuke-筆者.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%AD%86%E8%80%85.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1029760 | [LL-Q5287 (jpn)-Fukujinzuke-エプロン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A8%E3%83%97%E3%83%AD%E3%83%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1176260 | [LL-Q5287 (jpn)-Fukujinzuke-園芸.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%9C%92%E8%8A%B8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1276220 | [LL-Q5287 (jpn)-Fukujinzuke-口実.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%A3%E5%AE%9F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1336570 | [LL-Q5287 (jpn)-Fukujinzuke-重点.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%87%8D%E7%82%B9.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1460180 | [LL-Q5287 (jpn)-CKali-南極.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%8D%97%E6%A5%B5.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1477090 | [LL-Q5287 (jpn)-Fukujinzuke-はち.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AF%E3%81%A1.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1317080 | [LL-Q5287 (jpn)-Fukujinzuke-磁石.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%A3%81%E7%9F%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1443170 | [LL-Q5287 (jpn)-Fukujinzuke-電球.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%9B%BB%E7%90%83.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1216890 | [LL-Q5287 (jpn)-Fukujinzuke-含める.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%90%AB%E3%82%81%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1236230 | [LL-Q5287 (jpn)-Fukujinzuke-強気.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BC%B7%E6%B0%97.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1290310 | [LL-Q5287 (jpn)-Fukujinzuke-混ぜる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B7%B7%E3%81%9C%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1472990 | [LL-Q5287 (jpn)-Fukujinzuke-配る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%85%8D%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1379410 | [LL-Q5287 (jpn)-Fukujinzuke-生年月日.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%94%9F%E5%B9%B4%E6%9C%88%E6%97%A5.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1223120 | [LL-Q5287 (jpn)-Fukujinzuke-規律.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A6%8F%E5%BE%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1346220 | [LL-Q5287 (jpn)-Fukujinzuke-勝敗.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8B%9D%E6%95%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1412340 | [LL-Q5287 (jpn)-Fukujinzuke-代名詞.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BB%A3%E5%90%8D%E8%A9%9E.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8855,13 +10187,21 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1514460 | [LL-Q5287 (jpn)-Fukujinzuke-補う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A3%9C%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1416560 | [LL-Q5287 (jpn)-Fukujinzuke-脱線.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%84%B1%E7%B7%9A.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1264080 | [LL-Q5287 (jpn)-Fukujinzuke-言い出す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%A8%80%E3%81%84%E5%87%BA%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1590540 | [LL-Q5287 (jpn)-CKali-仮名.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E4%BB%AE%E5%90%8D.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1276110 | [LL-Q5287 (jpn)-Fukujinzuke-口紅.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%A3%E7%B4%85.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1519340 | [LL-Q5287 (jpn)-Fukujinzuke-暴れる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9A%B4%E3%82%8C%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1333400 | [LL-Q5287 (jpn)-Fukujinzuke-蹴る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B9%B4%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1260660 | [LL-Q5287 (jpn)-Fukujinzuke-顕微鏡.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%A1%95%E5%BE%AE%E9%8F%A1.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1282650 | [LL-Q5287 (jpn)-Fukujinzuke-鉱物.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%89%B1%E7%89%A9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1402640 | [LL-Q5287 (jpn)-Fukujinzuke-送り仮名.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%80%81%E3%82%8A%E4%BB%AE%E5%90%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8869,17 +10209,23 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-1519650 | [LL-Q5287 (jpn)-Fukujinzuke-望遠鏡.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%9C%9B%E9%81%A0%E9%8F%A1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1211200 | [LL-Q5287 (jpn)-Fukujinzuke-まく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%BE%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1448800 | [LL-Q5287 (jpn)-Fukujinzuke-あたりまえ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%81%9F%E3%82%8A%E3%81%BE%E3%81%88.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1267600 | [LL-Q5287 (jpn)-Fukujinzuke-胡椒.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%83%A1%E6%A4%92.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1281450 | [LL-Q5287 (jpn)-Fukujinzuke-荒い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%8D%92%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1178260 | [LL-Q5287 (jpn)-Fukujinzuke-遠足.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%81%A0%E8%B6%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1581690 | [LL-Q5287 (jpn)-Fukujinzuke-中指.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B8%AD%E6%8C%87.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1543910 | [LL-Q5287 (jpn)-CKali-余る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E4%BD%99%E3%82%8B.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
 | ja-1172710 | [LL-Q5287 (jpn)-Fukujinzuke-運河.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%81%8B%E6%B2%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1273420 | [LL-Q5287 (jpn)-Fukujinzuke-こうがい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%93%E3%81%86%E3%81%8C%E3%81%84.wav) | Speaker: Fukujinzuke
+| ja-1273420 | [LL-Q5287 (jpn)-Fukujinzuke-公害.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%85%AC%E5%AE%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1520890 | [LL-Q5287 (jpn)-CKali-北極.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E5%8C%97%E6%A5%B5.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
@@ -8895,6 +10241,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2649690 | [LL-Q5287 (jpn)-Fukujinzuke-のる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AE%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1562190 | [LL-Q5287 (jpn)-Fukujinzuke-和服.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%92%8C%E6%9C%8D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1335780 | [LL-Q5287 (jpn)-Fukujinzuke-重たい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%87%8D%E3%81%9F%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1357240 | [LL-Q5287 (jpn)-Fukujinzuke-拭く.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8B%AD%E3%81%8F.wav) | Speaker: Fukujinzuke
@@ -8905,9 +10253,15 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1021220 | [LL-Q5287 (jpn)-Fukujinzuke-イコール.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A4%E3%82%B3%E3%83%BC%E3%83%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1348170 | [LL-Q5287 (jpn)-Fukujinzuke-小指.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B0%8F%E6%8C%87.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1497690 | [LL-Q5287 (jpn)-Fukujinzuke-父母.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%88%B6%E6%AF%8D.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1414190 | [LL-Q5287 (jpn)-Fukujinzuke-おとなしい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%A8%E3%81%AA%E3%81%97%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1329770 | [LL-Q5287 (jpn)-Fukujinzuke-受取.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%97%E5%8F%96.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1436480 | [LL-Q5287 (jpn)-Fukujinzuke-梯子.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A2%AF%E5%AD%90.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1218360 | [LL-Q5287 (jpn)-Fukujinzuke-危うい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8D%B1%E3%81%86%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8916,6 +10270,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1519990 | [LL-Q5287 (jpn)-Fukujinzuke-膨らむ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%86%A8%E3%82%89%E3%82%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1200750 | [LL-Q5287 (jpn)-Fukujinzuke-改める.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%94%B9%E3%82%81%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1113650 | [LL-Q5287 (jpn)-Fukujinzuke-ブラウス.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1587970 | [LL-Q5287 (jpn)-Fukujinzuke-植木.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%A4%8D%E6%9C%A8.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8929,7 +10285,7 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2838553 | [LL-Q5287 (jpn)-Fukujinzuke-鈍い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E9%88%8D%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
-| ja-1441960 | [LL-Q5287 (jpn)-Fukujinzuke-でんき.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A7%E3%82%93%E3%81%8D.wav) | Speaker: Fukujinzuke
+| ja-1441960 | [LL-Q5287 (jpn)-Fukujinzuke-伝記.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BC%9D%E8%A8%98.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1025010 | [LL-Q5287 (jpn)-Fukujinzuke-ウール.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A6%E3%83%BC%E3%83%AB.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8937,9 +10293,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1035780 | [LL-Q5287 (jpn)-Fukujinzuke-オルガン.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%AA%E3%83%AB%E3%82%AC%E3%83%B3.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1435520 | [LL-Q5287 (jpn)-Fukujinzuke-定規.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%9A%E8%A6%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1507090 | [LL-Q5287 (jpn)-Fukujinzuke-平仮名.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%B9%B3%E4%BB%AE%E5%90%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1250430 | [LL-Q5287 (jpn)-Fukujinzuke-形容詞.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BD%A2%E5%AE%B9%E8%A9%9E.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1303400 | [LL-Q5287 (jpn)-Fukujinzuke-まく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%BE%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1588330 | [LL-Q5287 (jpn)-Fukujinzuke-映す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%98%A0%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8952,6 +10312,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1532300 | [LL-Q5287 (jpn)-Fukujinzuke-明け方.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%98%8E%E3%81%91%E6%96%B9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1179980 | [LL-Q5287 (jpn)-Fukujinzuke-応対.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BF%9C%E5%AF%BE.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1383560 | [LL-Q5287 (jpn)-Fukujinzuke-赤道.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%B5%A4%E9%81%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1158490 | [LL-Q5287 (jpn)-Fukujinzuke-緯度.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B7%AF%E5%BA%A6.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8973,13 +10335,19 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1236940 | [LL-Q5287 (jpn)-Fukujinzuke-教わる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%95%99%E3%82%8F%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1376190 | [LL-Q5287 (jpn)-Fukujinzuke-整数.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%95%B4%E6%95%B0.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1002050 | [LL-Q5287 (jpn)-Fukujinzuke-おじゃまします.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%98%E3%82%83%E3%81%BE%E3%81%97%E3%81%BE%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1497020 | [LL-Q5287 (jpn)-Fukujinzuke-しく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%97%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1983730 | [LL-Q5287 (jpn)-CKali-茶色い.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E8%8C%B6%E8%89%B2%E3%81%84.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1156890 | [LL-Q5287 (jpn)-Fukujinzuke-慰める.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%85%B0%E3%82%81%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2864817 | [LL-Q5287 (jpn)-Fukujinzuke-揚げる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%8F%9A%E3%81%92%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1565480 | [LL-Q5287 (jpn)-Fukujinzuke-嗅ぐ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%97%85%E3%81%90.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1517700 | [LL-Q5287 (jpn)-Fukujinzuke-縫う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%B8%AB%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -8994,6 +10362,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1585630 | [LL-Q5287 (jpn)-Fukujinzuke-匙.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8C%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1169720 | [LL-Q5287 (jpn)-Fukujinzuke-引力.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BC%95%E5%8A%9B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1222460 | [LL-Q5287 (jpn)-Fukujinzuke-気体.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B0%97%E4%BD%93.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1561240 | [LL-Q5287 (jpn)-Fukujinzuke-蝋燭.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%9D%8B%E7%87%AD.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -9021,6 +10391,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1309230 | [LL-Q5287 (jpn)-Fukujinzuke-思い込む.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%80%9D%E3%81%84%E8%BE%BC%E3%82%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1209630 | [LL-Q5287 (jpn)-Fukujinzuke-乾かす.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%B9%BE%E3%81%8B%E3%81%99.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-2149640 | [LL-Q5287 (jpn)-Fukujinzuke-おまたせしました.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%BE%E3%81%9F%E3%81%9B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1028990 | [LL-Q5287 (jpn)-Fukujinzuke-エチケット.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A8%E3%83%81%E3%82%B1%E3%83%83%E3%83%88.wav) | Speaker: Fukujinzuke
@@ -9039,6 +10411,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1298910 | [LL-Q5287 (jpn)-Fukujinzuke-擦る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%93%A6%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1502490 | [LL-Q5287 (jpn)-Fukujinzuke-物語る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%89%A9%E8%AA%9E%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1213470 | [LL-Q5287 (jpn)-Fukujinzuke-甘やかす.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%94%98%E3%82%84%E3%81%8B%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1586520 | [LL-Q5287 (jpn)-Fukujinzuke-宛名.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%AE%9B%E5%90%8D.wav) | Speaker: Fukujinzuke
@@ -9051,6 +10425,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1693840 | [LL-Q5287 (jpn)-Fukujinzuke-御手洗.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BE%A1%E6%89%8B%E6%B4%97.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1207730 | [LL-Q5287 (jpn)-Fukujinzuke-さく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%95%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1609310 | [LL-Q5287 (jpn)-Fukujinzuke-打ち消す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%89%93%E3%81%A1%E6%B6%88%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1277880 | [LL-Q5287 (jpn)-Fukujinzuke-こうこう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%93%E3%81%86%E3%81%93%E3%81%86.wav) | Speaker: Fukujinzuke
@@ -9059,7 +10435,11 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1515580 | [LL-Q5287 (jpn)-Fukujinzuke-あきれる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%81%8D%E3%82%8C%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1268300 | [LL-Q5287 (jpn)-Fukujinzuke-五十音.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E4%BA%94%E5%8D%81%E9%9F%B3.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1329640 | [LL-Q5287 (jpn)-Fukujinzuke-受け持つ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%97%E3%81%91%E6%8C%81%E3%81%A4.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1244050 | [LL-Q5287 (jpn)-Fukujinzuke-句読点.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%8F%A5%E8%AA%AD%E7%82%B9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1250700 | [LL-Q5287 (jpn)-Fukujinzuke-敬う.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%95%AC%E3%81%86.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -9097,9 +10477,13 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1586430 | [LL-Q5287 (jpn)-CKali-暖まる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E6%9A%96%E3%81%BE%E3%82%8B.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1598960 | [LL-Q5287 (jpn)-Fukujinzuke-とらえる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%A8%E3%82%89%E3%81%88%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1208520 | [LL-Q5287 (jpn)-Fukujinzuke-かわく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8B%E3%82%8F%E3%81%8F.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1227780 | [LL-Q5287 (jpn)-Fukujinzuke-きゅうこう.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8D%E3%82%85%E3%81%86%E3%81%93%E3%81%86.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1571170 | [LL-Q5287 (jpn)-Fukujinzuke-臍.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%87%8D.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1587180 | [LL-Q5287 (jpn)-Fukujinzuke-生け花.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E7%94%9F%E3%81%91%E8%8A%B1.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
@@ -9109,6 +10493,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1511600 | [LL-Q5287 (jpn)-葵心-片仮名.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-%E8%91%B5%E5%BF%83-%E7%89%87%E4%BB%AE%E5%90%8D.wav) | Speaker: 葵心
 Recorder: 葵心 | CC0 |
+| ja-2611890 | [LL-Q5287 (jpn)-Fukujinzuke-まく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%BE%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1278830 | [LL-Q5287 (jpn)-Fukujinzuke-あわてる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%82%8F%E3%81%A6%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1475500 | [LL-Q5287 (jpn)-Fukujinzuke-薄める.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%96%84%E3%82%81%E3%82%8B.wav) | Speaker: Fukujinzuke
@@ -9137,6 +10523,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: CKali | CC0 |
 | ja-1002030 | [LL-Q5287 (jpn)-Fukujinzuke-御辞儀.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E5%BE%A1%E8%BE%9E%E5%84%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1399760 | [LL-Q5287 (jpn)-Fukujinzuke-はく.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%AF%E3%81%8F.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1278810 | [LL-Q5287 (jpn)-Fukujinzuke-あわただしい.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%82%E3%82%8F%E3%81%9F%E3%81%A0%E3%81%97%E3%81%84.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1608720 | [LL-Q5287 (jpn)-Fukujinzuke-追い掛ける.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%BF%BD%E3%81%84%E6%8E%9B%E3%81%91%E3%82%8B.wav) | Speaker: Fukujinzuke
@@ -9147,6 +10535,8 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1604650 | [LL-Q5287 (jpn)-CKali-見慣れる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-CKali-%E8%A6%8B%E6%85%A3%E3%82%8C%E3%82%8B.wav) | Speaker: CKali
 Recorder: CKali | CC0 |
+| ja-1611640 | [LL-Q5287 (jpn)-Fukujinzuke-まとまる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%BE%E3%81%A8%E3%81%BE%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1349440 | [LL-Q5287 (jpn)-Fukujinzuke-承る.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%89%BF%E3%82%8B.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1497430 | [LL-Q5287 (jpn)-Fukujinzuke-浮ぶ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E6%B5%AE%E3%81%B6.wav) | Speaker: Fukujinzuke
@@ -9164,6 +10554,10 @@ Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1427080 | [LL-Q5287 (jpn)-Fukujinzuke-著す.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E8%91%97%E3%81%99.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1002280 | [LL-Q5287 (jpn)-Fukujinzuke-おさきに.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8A%E3%81%95%E3%81%8D%E3%81%AB.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1320390 | [LL-Q5287 (jpn)-Fukujinzuke-しめる.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%97%E3%82%81%E3%82%8B.wav) | Speaker: Fukujinzuke
+Recorder: Fukujinzuke | CC BY 4.0 |
+| ja-1373680 | [LL-Q5287 (jpn)-Fukujinzuke-すむ.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%99%E3%82%80.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
 | ja-1025690 | [LL-Q5287 (jpn)-Fukujinzuke-ウエートレス.wav](https://commons.wikimedia.org/wiki/File%3ALL-Q5287_%28jpn%29-Fukujinzuke-%E3%82%A6%E3%82%A8%E3%83%BC%E3%83%88%E3%83%AC%E3%82%B9.wav) | Speaker: Fukujinzuke
 Recorder: Fukujinzuke | CC BY 4.0 |
