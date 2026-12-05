@@ -152,6 +152,7 @@ Frases e traduções do [Tatoeba](https://tatoeba.org), licença CC BY 2.0 FR. E
 | ja | 鑑賞 | [#3400864](https://tatoeba.org/pt-br/sentences/show/3400864) | tommy_san | Edy_Wolf |
 | ja | 看板 | [#11356025](https://tatoeba.org/pt-br/sentences/show/11356025) | MrJuice | Ricardo14 |
 | ja | 冠 | [#75740](https://tatoeba.org/pt-br/sentences/show/75740) | mookeee | JGGG |
+| ja | 刻む | [#11023056](https://tatoeba.org/pt-br/sentences/show/11023056) | small_snow | Tonho |
 | ja | 行事 | [#172491](https://tatoeba.org/pt-br/sentences/show/172491) | KK_kaku_ | alvren |
 | ja | 区域 | [#84913](https://tatoeba.org/pt-br/sentences/show/84913) | — | JGGG |
 | ja | 空～ | [#79121](https://tatoeba.org/pt-br/sentences/show/79121) | — | JGGG |
@@ -810,7 +811,7 @@ Frases e traduções do [Tatoeba](https://tatoeba.org), licença CC BY 2.0 FR. E
 | de | der Lehrer | [#13456233](https://tatoeba.org/pt-br/sentences/show/13456233) | carlosalberto | carlosalberto |
 | de | die Runde | [#1105859](https://tatoeba.org/pt-br/sentences/show/1105859) | jast | alexmarcelo |
 | de | der Schluss | [#363332](https://tatoeba.org/pt-br/sentences/show/363332) | Wolf | asphodel |
-| de | die Serie | [#386965](https://tatoeba.org/pt-br/sentences/show/386965) | MUIRIEL | MUIRIEL |
+| de | die Serie | [#14141400](https://tatoeba.org/pt-br/sentences/show/14141400) | carlosalberto | carlosalberto |
 | de | total | [#1467110](https://tatoeba.org/pt-br/sentences/show/1467110) | Manfredo | iskander |
 | de | ähnlich | [#2489428](https://tatoeba.org/pt-br/sentences/show/2489428) | Pfirsichbaeumchen | carlosalberto |
 | de | die Bank | [#11217355](https://tatoeba.org/pt-br/sentences/show/11217355) | carlosalberto | carlosalberto |
