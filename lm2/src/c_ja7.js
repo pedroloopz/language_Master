@@ -1,0 +1,147 @@
+/* ===== Conteúdo v2.11 — JAPONÊS: trechos novos (N3/N2), frases mais longas ===== */
+JA_TRECHOS.push(
+{id:"ja-t-v11-01",lvl:"N3",titulo:"夏休みの宿題",frases:[
+["小学生のころ、夏休みの宿題はいつも最後の三日間でまとめてやっていました。","しょうがくせいの ころ、なつやすみの しゅくだいは いつも さいごの みっかかんで まとめて やって いました。","No primário, eu sempre fazia a lição das férias de verão toda de uma vez nos últimos três dias."],
+["特に大変だったのは絵日記で、天気を思い出すのにいつも苦労しました。","とくに たいへん だったのは えにっきで、てんきを おもいだすのに いつも くろう しました。","O mais difícil era o diário ilustrado: eu sempre sofria para lembrar como estava o tempo."],
+["母は毎年「今年こそ早めに始めなさい」と言いましたが、結局同じことの繰り返しでした。","ははは まいとし「ことしこそ はやめに はじめなさい」と いいましたが、けっきょく おなじ ことの くりかえし でした。","Todo ano minha mãe dizia 'este ano comece cedo', mas no fim era sempre a mesma coisa."],
+["大人になった今でも、締め切りの直前にならないと集中できない性格は変わっていません。","おとなに なった いまでも、しめきりの ちょくぜんに ならないと しゅうちゅう できない せいかくは かわって いません。","Mesmo adulto, meu jeito de só conseguir me concentrar às vésperas do prazo não mudou."],
+["ただ、最近は計画表を作って、少しずつ進めるように努力しています。","ただ、さいきんは けいかくひょうを つくって、すこしずつ すすめる ように どりょく して います。","Mas, ultimamente, tenho feito um cronograma e me esforçado para avançar aos poucos."]]},
+{id:"ja-t-v11-02",lvl:"N3",titulo:"新しい先生",frases:[
+["四月から、娘のクラスに大学を卒業したばかりの若い先生が来ました。","しがつから、むすめの クラスに だいがくを そつぎょう した ばかりの わかい せんせいが きました。","Desde abril, a turma da minha filha tem um professor jovem, recém-formado."],
+["最初は経験が少ないので心配でしたが、子どもたちの話をよく聞いてくれる先生でした。","さいしょは けいけんが すくないので しんぱい でしたが、こどもたちの はなしを よく きいて くれる せんせい でした。","No começo fiquei preocupado pela pouca experiência, mas ele é um professor que escuta bem as crianças."],
+["授業の後も教室に残って、わからないところを一人ずつ説明してくれるそうです。","じゅぎょうの あとも きょうしつに のこって、わからない ところを ひとりずつ せつめい して くれる そうです。","Dizem que ele fica na sala depois da aula para explicar a cada um o que não entendeu."],
+["そのおかげで、算数が苦手だった娘も、最近は宿題を楽しそうにやっています。","その おかげで、さんすうが にがて だった むすめも、さいきんは しゅくだいを たのしそうに やって います。","Graças a isso, até minha filha, que tinha dificuldade em matemática, faz a lição com prazer."],
+["いい先生かどうかは、経験の長さだけでは決まらないのだと思いました。","いい せんせいか どうかは、けいけんの ながさ だけでは きまらないのだと おもいました。","Pensei que ser bom professor não depende só do tempo de experiência."]]},
+{id:"ja-t-v11-03",lvl:"N3",titulo:"朝のコーヒー",frases:[
+["毎朝、仕事に行く前に近所の喫茶店でコーヒーを一杯飲むのが習慣です。","まいあさ、しごとに いく まえに きんじょの きっさてんで コーヒーを いっぱい のむのが しゅうかん です。","Todo dia, antes do trabalho, tenho o hábito de tomar um café no café do bairro."],
+["店のマスターは七十歳を過ぎていますが、豆を選ぶ目は誰よりも厳しいです。","みせの マスターは ななじっさいを すぎて いますが、まめを えらぶ めは だれよりも きびしい です。","O dono já passou dos setenta, mas é o mais exigente de todos na escolha dos grãos."],
+["私が来ると、何も言わなくても、いつものコーヒーを出してくれます。","わたしが くると、なにも いわなくても、いつもの コーヒーを だして くれます。","Quando chego, mesmo sem eu dizer nada, ele serve o café de sempre."],
+["その十五分間だけは、スマホも見ないで、新聞を読みながらゆっくり過ごします。","その じゅうごふんかん だけは、スマホも みないで、しんぶんを よみながら ゆっくり すごします。","Só nesses quinze minutos, nem olho o celular: fico tranquilo lendo o jornal."],
+["忙しい一日の前に、こういう静かな時間があることがありがたいです。","いそがしい いちにちの まえに、こう いう しずかな じかんが ある ことが ありがたい です。","Sou grato por ter um momento tranquilo assim antes de um dia corrido."]]},
+{id:"ja-t-v11-04",lvl:"N3",titulo:"スマホを落とした日",frases:[
+["先週、駅のホームでスマホを落として、画面が割れてしまいました。","せんしゅう、えきの ホームで スマホを おとして、がめんが われて しまいました。","Semana passada deixei o celular cair na plataforma da estação e a tela trincou."],
+["修理に出すと一週間かかると言われ、その間スマホなしで生活することになりました。","しゅうりに だすと いっしゅうかん かかると いわれ、その あいだ スマホ なしで せいかつ する ことに なりました。","Disseram que o conserto levaria uma semana, e tive de viver sem celular nesse período."],
+["最初は不安で、何度もポケットに手を入れてしまいました。","さいしょは ふあんで、なんども ポケットに てを いれて しまいました。","No começo fiquei ansioso e várias vezes pus a mão no bolso sem querer."],
+["でも三日目ぐらいから、電車の中で本を読んだり、景色を眺めたりする余裕が出てきました。","でも みっかめ ぐらいから、でんしゃの なかで ほんを よんだり、けしきを ながめたり する よゆうが でて きました。","Mas a partir do terceiro dia comecei a ter calma para ler no trem e olhar a paisagem."],
+["スマホが戻ってきた今も、週に一日は電源を切る日を作っています。","スマホが もどって きた いまも、しゅうに いちにちは でんげんを きる ひを つくって います。","Mesmo agora, com o celular de volta, reservo um dia por semana para deixá-lo desligado."]]},
+{id:"ja-t-v11-05",lvl:"N3",titulo:"ピアノを再開する",frases:[
+["子どものころ習っていたピアノを、三十歳になって再び始めることにしました。","こどもの ころ ならって いた ピアノを、さんじゅっさいに なって ふたたび はじめる ことに しました。","Aos trinta anos, decidi voltar a tocar o piano que eu estudava quando criança."],
+["指が思うように動かなくて、簡単な曲でも何度も間違えてしまいます。","ゆびが おもう ように うごかなくて、かんたんな きょくでも なんども まちがえて しまいます。","Os dedos não se mexem como eu quero, e erro várias vezes até em peças fáceis."],
+["それでも、毎晩三十分だけ練習を続けると、少しずつ音がきれいになってきました。","それでも、まいばん さんじゅっぷん だけ れんしゅうを つづけると、すこしずつ おとが きれいに なって きました。","Mesmo assim, praticando só trinta minutos toda noite, o som foi ficando mais bonito."],
+["子どものころは練習が嫌いでしたが、今は自分で選んだので楽しく感じます。","こどもの ころは れんしゅうが きらい でしたが、いまは じぶんで えらんだので たのしく かんじます。","Quando criança eu detestava treinar; agora, como fui eu que escolhi, acho divertido."],
+["いつか好きなショパンの曲を、最後まで弾けるようになりたいです。","いつか すきな ショパンの きょくを、さいごまで ひける ように なりたい です。","Quero um dia conseguir tocar até o fim a minha peça favorita de Chopin."]]},
+{id:"ja-t-v11-06",lvl:"N3",titulo:"台風の夜",frases:[
+["昨日の夜、大きな台風が私の町を通過しました。","きのうの よる、おおきな たいふうが わたしの まちを つうか しました。","Ontem à noite, um tufão forte passou pela minha cidade."],
+["夕方から風がどんどん強くなり、窓がガタガタと音を立て始めました。","ゆうがたから かぜが どんどん つよく なり、まどが ガタガタと おとを たて はじめました。","A partir do fim da tarde o vento foi ficando cada vez mais forte e as janelas começaram a chacoalhar."],
+["念のため、懐中電灯と水を用意して、早めに寝ることにしました。","ねんの ため、かいちゅう でんとうと みずを ようい して、はやめに ねる ことに しました。","Por precaução, separei lanterna e água e resolvi dormir cedo."],
+["夜中に一度停電しましたが、朝にはもう電気が戻っていました。","よなかに いちど ていでん しましたが、あさには もう でんきが もどって いました。","Faltou luz uma vez de madrugada, mas de manhã a energia já tinha voltado."],
+["外に出てみると、道には折れた枝や看板がたくさん落ちていました。","そとに でて みると、みちには おれた えだや かんばんが たくさん おちて いました。","Quando saí, a rua estava cheia de galhos quebrados e placas caídas."]]},
+{id:"ja-t-v11-07",lvl:"N3",titulo:"祖父の時計",frases:[
+["私の机の上には、祖父から受け継いだ古い腕時計が置いてあります。","わたしの つくえの うえには、そふから うけついだ ふるい うでどけいが おいて あります。","Na minha mesa há um relógio de pulso antigo que herdei do meu avô."],
+["祖父は若いころ、初めての給料でこの時計を買ったそうです。","そふは わかい ころ、はじめての きゅうりょうで この とけいを かった そうです。","Dizem que meu avô o comprou com o primeiro salário, quando era jovem."],
+["何度も修理に出しながら、五十年以上大切に使い続けていました。","なんども しゅうりに だしながら、ごじゅうねん いじょう たいせつに つかい つづけて いました。","Mandando consertar várias vezes, ele o usou com carinho por mais de cinquenta anos."],
+["今では時間が少しずれることもありますが、私には新しい時計より価値があります。","いまでは じかんが すこし ずれる ことも ありますが、わたしには あたらしい とけいより かちが あります。","Hoje às vezes ele atrasa um pouco, mas para mim vale mais que um relógio novo."],
+["物を長く大切に使うことの意味を、この時計が教えてくれている気がします。","ものを ながく たいせつに つかう ことの いみを、この とけいが おしえて くれて いる きが します。","Sinto que este relógio me ensina o valor de cuidar das coisas por muito tempo."]]},
+{id:"ja-t-v11-08",lvl:"N3",titulo:"料理教室",frases:[
+["一人暮らしを始めてから、外食ばかりで体調が悪くなってきました。","ひとりぐらしを はじめて から、がいしょく ばかりで たいちょうが わるく なって きました。","Desde que comecei a morar sozinho, só comendo fora, minha saúde começou a piorar."],
+["そこで、週に一回、近くの料理教室に通うことにしました。","そこで、しゅうに いっかい、ちかくの りょうり きょうしつに かよう ことに しました。","Então decidi frequentar uma aula de culinária perto de casa uma vez por semana."],
+["最初の授業では、だしの取り方と簡単な味噌汁の作り方を習いました。","さいしょの じゅぎょうでは、だしの とりかたと かんたんな みそしるの つくりかたを ならいました。","Na primeira aula aprendi a fazer caldo dashi e uma sopa de missô simples."],
+["家で作ってみたら、思っていたより簡単で、しかもずっとおいしかったです。","いえで つくって みたら、おもって いたより かんたんで、しかも ずっと おいしかった です。","Quando fiz em casa, foi mais fácil do que eu imaginava e muito mais gostoso."],
+["今では、週末にまとめておかずを作って、平日のお弁当にしています。","いまでは、しゅうまつに まとめて おかずを つくって、へいじつの おべんとうに して います。","Agora preparo os acompanhamentos no fim de semana e levo de marmita nos dias úteis."]]},
+{id:"ja-t-v11-09",lvl:"N3",titulo:"図書館のボランティア",frases:[
+["土曜日の午前中、近くの図書館で子どもに絵本を読むボランティアをしています。","どようびの ごぜんちゅう、ちかくの としょかんで こどもに えほんを よむ ボランティアを して います。","Aos sábados de manhã, faço voluntariado lendo livros ilustrados para crianças na biblioteca do bairro."],
+["初めは緊張して、声が小さくなってしまいました。","はじめは きんちょう して、こえが ちいさく なって しまいました。","No início fiquei nervoso e minha voz saía baixinha."],
+["でも、子どもたちが目を輝かせて聞いてくれるので、だんだん楽しくなってきました。","でも、こどもたちが めを かがやかせて きいて くれるので、だんだん たのしく なって きました。","Mas, como as crianças ouvem com os olhos brilhando, fui gostando cada vez mais."],
+["読み終わると、「もう一回！」と言われることもよくあります。","よみおわると、「もう いっかい！」と いわれる ことも よく あります。","Quando termino, muitas vezes me pedem: 'De novo!'."],
+["本を好きになるきっかけを作れたら、こんなにうれしいことはありません。","ほんを すきに なる きっかけを つくれたら、こんなに うれしい ことは ありません。","Se eu puder ser o começo do gosto delas pela leitura, nada me deixaria mais feliz."]]},
+{id:"ja-t-v11-10",lvl:"N3",titulo:"引っ越し先の町",frases:[
+["転勤で、生まれ育った東京から北海道の小さな町に引っ越しました。","てんきんで、うまれ そだった とうきょうから ほっかいどうの ちいさな まちに ひっこしました。","Por causa de uma transferência, me mudei de Tóquio, onde nasci, para uma cidadezinha de Hokkaido."],
+["冬の寒さは想像以上で、最初の年は毎朝雪かきをするのが本当につらかったです。","ふゆの さむさは そうぞう いじょうで、さいしょの としは まいあさ ゆきかきを するのが ほんとうに つらかった です。","O frio do inverno foi além do que eu imaginava; no primeiro ano, tirar neve toda manhã foi duríssimo."],
+["でも、近所の人たちが雪の日に声をかけてくれたり、野菜を分けてくれたりしました。","でも、きんじょの ひとたちが ゆきの ひに こえを かけて くれたり、やさいを わけて くれたり しました。","Mas os vizinhos vinham falar comigo nos dias de neve e dividiam verduras."],
+["東京では隣に誰が住んでいるかも知りませんでしたが、ここでは町全体が家族のようです。","とうきょうでは となりに だれが すんで いるかも しりません でしたが、ここでは まち ぜんたいが かぞくの ようです。","Em Tóquio eu nem sabia quem morava ao lado; aqui a cidade inteira parece uma família."],
+["今では、ここを離れるのが寂しいと思うほど、この町が好きになりました。","いまでは、ここを はなれるのが さびしいと おもう ほど、この まちが すきに なりました。","Hoje gosto tanto desta cidade que me dá tristeza pensar em sair daqui."]]},
+{id:"ja-t-v11-11",lvl:"N3",titulo:"ランニングを始めた理由",frases:[
+["健康診断で運動不足だと言われたのをきっかけに、ランニングを始めました。","けんこう しんだんで うんどう ぶそくだと いわれたのを きっかけに、ランニングを はじめました。","Comecei a correr depois que, no check-up, me disseram que eu era sedentário."],
+["最初は一キロ走っただけで息が苦しくなり、途中で何度も歩いてしまいました。","さいしょは いちキロ はしった だけで いきが くるしく なり、とちゅうで なんども あるいて しまいました。","No começo, só de correr um quilômetro eu ficava sem fôlego e parava para andar várias vezes."],
+["それでも、朝の涼しい時間に走ると、頭がすっきりして一日の調子がいいのです。","それでも、あさの すずしい じかんに はしると、あたまが すっきり して いちにちの ちょうしが いいのです。","Mesmo assim, correndo de manhã cedo, com o ar fresco, a cabeça fica leve e o dia rende."],
+["三か月たった今では、五キロを止まらずに走れるようになりました。","さんかげつ たった いまでは、ごキロを とまらずに はしれる ように なりました。","Agora, depois de três meses, consigo correr cinco quilômetros sem parar."],
+["来年の春には、地元のハーフマラソンに挑戦するつもりです。","らいねんの はるには、じもとの ハーフ マラソンに ちょうせん する つもりです。","Na próxima primavera, pretendo encarar a meia maratona da cidade."]]},
+{id:"ja-t-v11-12",lvl:"N3",titulo:"忘れ物の傘",frases:[
+["日本の駅の忘れ物センターには、毎日たくさんの傘が届けられます。","にほんの えきの わすれもの センターには、まいにち たくさんの かさが とどけられます。","Nos achados e perdidos das estações japonesas chegam muitos guarda-chuvas todos os dias."],
+["特に、朝は雨が降っていて、帰りは晴れている日に多いそうです。","とくに、あさは あめが ふって いて、かえりは はれて いる ひに おおい そうです。","Dizem que isso acontece principalmente nos dias em que chove de manhã e faz sol na volta."],
+["安いビニール傘の場合、持ち主が取りに来ることはほとんどありません。","やすい ビニールがさの ばあい、もちぬしが とりに くる ことは ほとんど ありません。","No caso dos guarda-chuvas baratos de plástico, o dono quase nunca vem buscar."],
+["一定の期間が過ぎた傘は、リサイクルされたり、寄付されたりします。","いってい きかんが すぎた かさは、リサイクル されたり、きふ されたり します。","Os que passam de certo prazo são reciclados ou doados."],
+["私も、気に入った傘を買ってから、忘れないように気をつけるようになりました。","わたしも、きに いった かさを かって から、わすれない ように きを つける ように なりました。","Eu também, depois de comprar um guarda-chuva de que gosto, passei a ter cuidado para não esquecer."]]},
+{id:"ja-t-v11-13",lvl:"N2",titulo:"AIと仕事",frases:[
+["ここ数年で、文章を書いたり絵を描いたりするAIが急速に広まりつつある。","ここ すうねんで、ぶんしょうを かいたり えを かいたり する エーアイが きゅうそくに ひろまりつつ ある。","Nos últimos anos, IAs que escrevem textos e desenham estão se espalhando rapidamente."],
+["便利になった反面、自分の仕事がなくなるのではないかと不安を感じる人も少なくない。","べんりに なった はんめん、じぶんの しごとが なくなるのでは ないかと ふあんを かんじる ひとも すくなく ない。","Ficou mais prático, mas, em contrapartida, não são poucos os que temem perder o emprego."],
+["しかし、AIはあくまで道具であり、何を作るかを決めるのは人間にほかならない。","しかし、エーアイは あくまで どうぐで あり、なにを つくるかを きめるのは にんげんに ほかならない。","Mas a IA é apenas uma ferramenta; quem decide o que criar é, sem dúvida, o ser humano."],
+["大切なのは、AIに任せる部分と、自分にしかできない部分を見極めることだろう。","たいせつなのは、エーアイに まかせる ぶぶんと、じぶんに しか できない ぶぶんを みきわめる ことだろう。","O importante, talvez, seja distinguir o que deixar para a IA e o que só nós podemos fazer."],
+["技術の変化を恐れるより、それをどう使うかを考えるべきではないだろうか。","ぎじゅつの へんかを おそれる より、それを どう つかうかを かんがえる べきでは ないだろうか。","Em vez de temer a mudança tecnológica, não deveríamos pensar em como usá-la?"]]},
+{id:"ja-t-v11-14",lvl:"N2",titulo:"芸術は役に立つか",frases:[
+["「音楽や絵画は、生活の役に立たない」と言う人がいる。","「おんがくや かいがは、せいかつの やくに たたない」と いう ひとが いる。","Há quem diga que música e pintura não servem para nada na vida."],
+["確かに、芸術はお腹を満たしてくれるわけでも、病気を治してくれるわけでもない。","たしかに、げいじゅつは おなかを みたして くれる わけでも、びょうきを なおして くれる わけでも ない。","De fato, a arte não enche a barriga nem cura doenças."],
+["しかし、つらいときに一曲の音楽に救われた経験を持つ人は多いのではないか。","しかし、つらい ときに いっきょくの おんがくに すくわれた けいけんを もつ ひとは おおいのでは ないか。","Mas não são muitos os que já foram salvos por uma música num momento difícil?"],
+["役に立つかどうかという基準だけで、人間の活動を測ることはできないのだ。","やくに たつか どうか という きじゅん だけで、にんげんの かつどうを はかる ことは できないのだ。","Não dá para medir a atividade humana só pelo critério de ser útil ou não."],
+["むしろ、役に立たないからこそ、芸術は人の心を自由にするのかもしれない。","むしろ、やくに たたない からこそ、げいじゅつは ひとの こころを じゆうに するのかも しれない。","Talvez seja justamente por não ser útil que a arte liberta o coração das pessoas."]]},
+{id:"ja-t-v11-15",lvl:"N2",titulo:"少子化と学校",frases:[
+["子どもの数が減るにつれて、地方では学校の統合が進んでいる。","こどもの かずが へるに つれて、ちほうでは がっこうの とうごうが すすんで いる。","À medida que o número de crianças diminui, as escolas do interior vêm sendo fundidas."],
+["統合によって設備が整う一方で、通学に一時間以上かかる子どもも出てきた。","とうごうに よって せつびが ととのう いっぽうで、つうがくに いちじかん いじょう かかる こどもも でて きた。","A fusão melhora a estrutura, mas, por outro lado, há crianças que levam mais de uma hora para chegar à escola."],
+["学校がなくなると、地域の祭りや行事を支える人も少なくなりかねない。","がっこうが なくなると、ちいきの まつりや ぎょうじを ささえる ひとも すくなく なりかねない。","Sem escola, pode diminuir também quem sustenta as festas e eventos locais."],
+["そのため、廃校を公民館やカフェとして利用する取り組みも増えている。","その ため、はいこうを こうみんかんや カフェ として りよう する とりくみも ふえて いる。","Por isso, aumentam as iniciativas de usar escolas fechadas como centros comunitários ou cafés."],
+["学校は、教育の場であるだけでなく、地域をつなぐ場でもあるのだ。","がっこうは、きょういくの ばで ある だけで なく、ちいきを つなぐ ばでも あるのだ。","A escola não é só lugar de ensino: é também o que une a comunidade."]]},
+{id:"ja-t-v11-16",lvl:"N2",titulo:"読書の習慣",frases:[
+["忙しい社会人にとって、本を読む時間を作るのは簡単ではない。","いそがしい しゃかいじんに とって、ほんを よむ じかんを つくるのは かんたんでは ない。","Para quem trabalha e vive ocupado, arranjar tempo para ler não é fácil."],
+["私も以前は「時間がないから読めない」と言い訳ばかりしていた。","わたしも いぜんは「じかんが ないから よめない」と いいわけ ばかり して いた。","Eu também vivia me desculpando: 'não tenho tempo, então não leio'."],
+["ところが、寝る前の十五分だけと決めたところ、一か月で三冊も読めたのである。","ところが、ねる まえの じゅうごふん だけと きめた ところ、いっかげつで さんさつも よめたので ある。","Porém, quando decidi ler só quinze minutos antes de dormir, consegui ler três livros num mês."],
+["大切なのは、まとまった時間を待つことではなく、短い時間を積み重ねることだ。","たいせつなのは、まとまった じかんを まつ ことでは なく、みじかい じかんを つみかさねる ことだ。","O importante não é esperar um tempo livre grande, e sim somar momentos curtos."],
+["この方法は、語学や運動など、ほかのことにも応用できるに違いない。","この ほうほうは、ごがくや うんどう など、ほかの ことにも おうよう できるに ちがいない。","Este método com certeza serve também para outras coisas, como idiomas e exercício."]]},
+{id:"ja-t-v11-17",lvl:"N2",titulo:"空き家の再生",frases:[
+["古い空き家を買い取って、自分たちで修理して住む若い夫婦が増えている。","ふるい あきやを かいとって、じぶんたちで しゅうり して すむ わかい ふうふが ふえて いる。","Aumenta o número de casais jovens que compram casas abandonadas e as reformam para morar."],
+["新築に比べて費用が安いうえに、昔ながらの木の家の温かさがあるのが魅力だという。","しんちくに くらべて ひようが やすい うえに、むかしながらの きの いえの あたたかさが あるのが みりょくだ という。","Dizem que o atrativo é o custo menor que o de uma casa nova, além do aconchego da casa de madeira tradicional."],
+["ただし、修理には予想以上に時間がかかり、途中であきらめる人もいる。","ただし、しゅうりには よそう いじょうに じかんが かかり、とちゅうで あきらめる ひとも いる。","Porém, a reforma leva mais tempo do que o previsto, e há quem desista no meio."],
+["ある夫婦は、二年にわたる工事の末に、ようやく念願のカフェを開いた。","ある ふうふは、にねんに わたる こうじの すえに、ようやく ねんがんの カフェを ひらいた。","Um casal, depois de dois anos de obra, finalmente abriu o café que tanto sonhava."],
+["空き家の問題は、見方を変えれば新しい可能性でもあるのだ。","あきやの もんだいは、みかたを かえれば あたらしい かのうせいでも あるのだ。","O problema das casas abandonadas, visto de outro ângulo, também é uma nova possibilidade."]]},
+{id:"ja-t-v11-18",lvl:"N2",titulo:"失敗を恐れない",frases:[
+["日本の学校では、間違えることを恥ずかしいと感じる子どもが多いと言われる。","にほんの がっこうでは、まちがえる ことを はずかしいと かんじる こどもが おおいと いわれる。","Diz-se que nas escolas japonesas muitas crianças sentem vergonha de errar."],
+["その結果、答えがわかっていても、手を挙げない子が少なくない。","その けっか、こたえが わかって いても、てを あげない こが すくなく ない。","Por isso, não são poucas as que não levantam a mão mesmo sabendo a resposta."],
+["しかし、間違いは学びの一部であり、むしろ成長のきっかけになるものだ。","しかし、まちがいは まなびの いちぶで あり、むしろ せいちょうの きっかけに なる ものだ。","Mas o erro faz parte do aprendizado e, na verdade, costuma ser ponto de partida para crescer."],
+["ある先生は、間違えた答えを黒板に書いて、みんなで理由を考える授業をしている。","ある せんせいは、まちがえた こたえを こくばんに かいて、みんなで りゆうを かんがえる じゅぎょうを して いる。","Um professor escreve respostas erradas na lousa e faz a turma pensar junto no porquê."],
+["そうすることで、子どもたちは失敗を恐れずに発言するようになったという。","そう する ことで、こどもたちは しっぱいを おそれずに はつげん する ように なった という。","Com isso, dizem, as crianças passaram a falar sem medo de errar."]]},
+{id:"ja-t-v11-19",lvl:"N2",titulo:"ワーグナーとバイロイト",frases:[
+["ドイツの小さな町バイロイトでは、毎年夏にワーグナーの音楽祭が開かれる。","ドイツの ちいさな まち バイロイトでは、まいとし なつに ワーグナーの おんがくさいが ひらかれる。","Na pequena cidade alemã de Bayreuth, acontece todo verão o festival de Wagner."],
+["この劇場は、ワーグナー自身の考えに基づいて設計されたものだ。","この げきじょうは、ワーグナー じしんの かんがえに もとづいて せっけい された ものだ。","Este teatro foi projetado com base nas ideias do próprio Wagner."],
+["チケットを手に入れるのは非常に難しく、十年近く待つ人もいたという。","チケットを てに いれるのは ひじょうに むずかしく、じゅうねん ちかく まつ ひとも いたと いう。","Conseguir ingresso é dificílimo; dizem que houve quem esperasse quase dez anos."],
+["座席は木でできていて決して快適とは言えないが、音の響きは世界でも有数だ。","ざせきは きで できて いて けっして かいてきとは いえないが、おとの ひびきは せかいでも ゆうすうだ。","Os assentos são de madeira e nada confortáveis, mas a acústica está entre as melhores do mundo."],
+["何時間にもわたる公演の後、観客は静かな感動を胸に、夜の町へと帰っていく。","なんじかんにも わたる こうえんの あと、かんきゃくは しずかな かんどうを むねに、よるの まちへと かえって いく。","Depois de uma récita de muitas horas, o público volta para a cidade noturna com uma emoção silenciosa no peito."]]},
+{id:"ja-t-v11-20",lvl:"N2",titulo:"外国語を学ぶ意味",frases:[
+["翻訳アプリが発達した今、外国語を学ぶ必要はないと考える人もいる。","ほんやく アプリが はったつ した いま、がいこくごを まなぶ ひつようは ないと かんがえる ひとも いる。","Com os apps de tradução tão avançados, há quem ache que não é preciso aprender línguas."],
+["確かに、旅行で道を聞いたり料理を注文したりするだけなら、アプリで十分だろう。","たしかに、りょこうで みちを きいたり りょうりを ちゅうもん したり する だけなら、アプリで じゅうぶんだろう。","De fato, para pedir informação ou comida em viagem, o app basta."],
+["しかし、言葉を学ぶことは、その国の人の考え方や感じ方に触れることでもある。","しかし、ことばを まなぶ ことは、その くにの ひとの かんがえかたや かんじかたに ふれる ことでも ある。","Mas aprender uma língua é também entrar em contato com o jeito de pensar e sentir daquele povo."],
+["例えば、日本語の「もったいない」を一語で訳せる言葉は、ほかの言語にはなかなかない。","たとえば、にほんごの「もったいない」を いちごで やくせる ことばは、ほかの げんごには なかなか ない。","Por exemplo, dificilmente outra língua tem uma palavra só que traduza 'mottainai'."],
+["外国語を身につけることは、世界を見るもう一つの目を持つことにほかならない。","がいこくごを みに つける ことは、せかいを みる もう ひとつの めを もつ ことに ほかならない。","Dominar uma língua estrangeira é, nada menos, ganhar mais um olho para ver o mundo."]]},
+{id:"ja-t-v11-21",lvl:"N2",titulo:"在来線の旅",frases:[
+["新幹線を使えば三時間で着く距離を、あえて普通列車で一日かけて旅したことがある。","しんかんせんを つかえば さんじかんで つく きょりを、あえて ふつう れっしゃで いちにち かけて たび した ことが ある。","Uma vez fiz de propósito, num dia inteiro de trem comum, um trajeto que de trem-bala leva três horas."],
+["乗り換えのたびに、知らない駅のホームで次の列車を待つ時間が不思議と楽しかった。","のりかえの たびに、しらない えきの ホームで つぎの れっしゃを まつ じかんが ふしぎと たのしかった。","A cada baldeação, esperar o próximo trem na plataforma de uma estação desconhecida era estranhamente gostoso."],
+["窓の外には田んぼや海、小さな町が次々と現れては消えていった。","まどの そとには たんぼや うみ、ちいさな まちが つぎつぎと あらわれては きえて いった。","Pela janela, arrozais, o mar e cidadezinhas apareciam e sumiam um após o outro."],
+["途中で隣に座ったおばあさんが、みかんを分けてくれたのもいい思い出だ。","とちゅうで となりに すわった おばあさんが、みかんを わけて くれたのも いい おもいでだ。","Também guardo com carinho a senhora que sentou ao meu lado e dividiu tangerinas comigo."],
+["速さだけを求めていたら、こんな景色にも出会いにも気づかなかったに違いない。","はやさ だけを もとめて いたら、こんな けしきにも であいにも きづかなかったに ちがいない。","Se eu só quisesse rapidez, com certeza não teria notado essas paisagens nem esses encontros."]]},
+{id:"ja-t-v11-22",lvl:"N2",titulo:"書くことについて",frases:[
+["何かを書こうとすると、最初の一行がなかなか出てこないことがある。","なにかを かこうと すると、さいしょの いちぎょうが なかなか でて こない ことが ある。","Às vezes, ao tentar escrever, a primeira linha simplesmente não sai."],
+["完璧な文章を書こうとするあまり、結局何も書けずに一日が終わってしまう。","かんぺきな ぶんしょうを かこうと する あまり、けっきょく なにも かけずに いちにちが おわって しまう。","De tanto querer um texto perfeito, o dia acaba sem eu ter escrito nada."],
+["ある作家は、「まずは下手でもいいから最後まで書くことだ」と言っている。","ある さっかは、「まずは へたでも いいから さいごまで かく ことだ」と いって いる。","Um escritor diz: 'Primeiro, escreva até o fim, mesmo que fique ruim'."],
+["直すのは後からいくらでもできるが、書かなかった文章は直しようがないからだ。","なおすのは あとから いくらでも できるが、かかなかった ぶんしょうは なおしようが ない からだ。","Porque corrigir dá para fazer depois quantas vezes quiser, mas o texto não escrito não tem como ser corrigido."],
+["毎日少しずつでも書き続ければ、いつかそれが一冊の本になるのかもしれない。","まいにち すこしずつでも かきつづければ、いつか それが いっさつの ほんに なるのかも しれない。","Se continuar escrevendo um pouco todo dia, talvez um dia isso vire um livro."]]},
+{id:"ja-t-v11-23",lvl:"N2",titulo:"コンビニの役割",frases:[
+["日本のコンビニは、単に物を買う場所ではなくなりつつある。","にほんの コンビニは、たんに ものを かう ばしょでは なく なりつつ ある。","As lojas de conveniência japonesas estão deixando de ser só um lugar para comprar coisas."],
+["公共料金の支払いや荷物の受け取り、コピーまで、何でもできるようになった。","こうきょう りょうきんの しはらいや にもつの うけとり、コピーまで、なんでも できる ように なった。","Agora dá para fazer de tudo: pagar contas, retirar encomendas e até tirar cópias."],
+["災害の時には、水や食料を届ける拠点としての役割も期待されている。","さいがいの ときには、みずや しょくりょうを とどける きょてん としての やくわりも きたい されて いる。","Em desastres, espera-se também que sirvam de ponto de distribuição de água e comida."],
+["その一方で、二十四時間営業を続けるための人手不足が深刻になっている。","その いっぽうで、にじゅうよじかん えいぎょうを つづける ための ひとで ぶそくが しんこくに なって いる。","Por outro lado, a falta de mão de obra para manter o funcionamento 24 horas está ficando grave."],
+["便利さの裏で誰が働いているのかを、私たちはもっと考えるべきかもしれない。","べんりさの うらで だれが はたらいて いるのかを、わたしたちは もっと かんがえる べきかも しれない。","Talvez devêssemos pensar mais em quem trabalha por trás dessa praticidade."]]},
+{id:"ja-t-v11-24",lvl:"N2",titulo:"ハリネズミを飼う",frases:[
+["最近、ペットとしてハリネズミを飼う人が増えているそうだ。","さいきん、ペット として ハリネズミを かう ひとが ふえて いる そうだ。","Dizem que, ultimamente, mais gente cria ouriços como bicho de estimação."],
+["小さくて可愛らしい反面、寒さに弱く、温度管理には気をつけなければならない。","ちいさくて かわいらしい はんめん、さむさに よわく、おんど かんりには きを つけなければ ならない。","São pequenos e graciosos, mas sensíveis ao frio, e é preciso cuidar da temperatura."],
+["また夜行性なので、昼間はほとんど寝ていて、夜になると活発に動き回る。","また やこうせい なので、ひるまは ほとんど ねて いて、よるに なると かっぱつに うごきまわる。","Além disso, são noturnos: dormem quase o dia todo e à noite ficam agitados."],
+["慣れないうちは針を立てて警戒するが、毎日触れ合ううちに少しずつ心を開いてくれる。","なれない うちは はりを たてて けいかい するが、まいにち ふれあう うちに すこしずつ こころを ひらいて くれる。","Enquanto não se acostumam, eriçam os espinhos; mas, com contato diário, vão se abrindo aos poucos."],
+["手のひらの上で安心して眠る姿を見ると、苦労も忘れてしまうという。","てのひらの うえで あんしん して ねむる すがたを みると、くろうも わすれて しまう という。","Dizem que, ao vê-los dormindo tranquilos na palma da mão, a gente esquece todo o trabalho."]]}
+);

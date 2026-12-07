@@ -1,5 +1,5 @@
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="2.8.0", SCHEMA=1;
+const APP_VERSION="2.11.0", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -72,7 +72,7 @@ function addFala(l,f){ if(C[l].fala.find(x=>x.id===f.id)) return; f.lang=l; C[l]
 const jaId=w=>"ja-w-"+w, deId=w=>"de-w-"+w.replace(/\s*\(sich\)/,"").trim();
 function buildContent(){
   JA_WORDS.forEach(a=>addWord("ja",{id:jaId(a[0]),w:a[0],r:a[1],m:a[2],src:a[3],lvl:"N3",ex:[a[4],a[5],a[6]]}));
-  DATA.jaQueue.forEach(a=>addWord("ja",{id:jaId(a[0]),w:a[0],r:a[1],m:a[2],mEn:true,src:a[3],lvl:"N3",ex:null}));
+  DATA.jaQueue.forEach(a=>addWord("ja",{id:jaId(a[0]),w:a[0],r:a[1],m:a[2],mEn:true,src:a[3],lvl:"N3",ex:(typeof JA_EX4!=="undefined"&&JA_EX4[a[0]])||null}));
   JA_GRAM.forEach(g=>addGram("ja",g)); JA_TRECHOS.forEach(t=>addTrecho("ja",t)); JA_FALA.forEach(f=>addFala("ja",f));
   DE_WORDS.forEach(a=>addWord("de",{id:deId(a[0]),w:a[0],art:a[1],pl:a[2],m:a[3],p2:a[4],aux:a[5],lvl:"A2",ex:[a[6],"",a[7]]}));
   DE_GRAM.forEach(g=>addGram("de",g)); DE_TRECHOS.forEach(t=>addTrecho("de",t)); DE_FALA.forEach(f=>addFala("de",f));

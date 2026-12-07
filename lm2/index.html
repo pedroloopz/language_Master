@@ -1157,8 +1157,755 @@ perguntas:[["Por que a acústica é especial?","A orquestra fica embaixo do palc
 perguntas:[["O que é mais importante, segundo o texto?","Manter a regularidade","Usar o app mais caro","Estudar horas por dia","Só clicar nas palavras"]]}
 );
 
+/* ===== Conteúdo v2.11 — JAPONÊS: frases para a fila do diagnóstico N3 (palavras sem exemplo do Tatoeba) ===== */
+/* palavra: [frase, kana da frase, tradução] */
+const JA_EX4 = {
+"膜":["目の表面には薄い膜があります。","めの ひょうめんには うすい まくが あります。","Na superfície do olho há uma membrana fina."],
+"注す":["機械に油を注したら、音が静かになった。","きかいに あぶらを さしたら、おとが しずかに なった。","Quando pus óleo na máquina, o barulho diminuiu."],
+"弱める":["風が強いので、エアコンを少し弱めてください。","かぜが つよいので、エアコンを すこし よわめて ください。","Está ventando forte; diminua um pouco o ar-condicionado, por favor."],
+"起源":["この祭りの起源は千年以上前にさかのぼる。","この まつりの きげんは せんねん いじょう まえに さかのぼる。","A origem deste festival remonta a mais de mil anos atrás."],
+"生やす":["兄は最近ひげを生やし始めた。","あには さいきん ひげを はやし はじめた。","Meu irmão mais velho começou a deixar a barba crescer recentemente."],
+"補償":["事故の被害者には会社から補償が支払われた。","じこの ひがいしゃには かいしゃから ほしょうが しはらわれた。","As vítimas do acidente receberam indenização da empresa."],
+"具える":["この部屋には必要な家具がすべて具えてある。","この へやには ひつような かぐが すべて そなえて ある。","Este quarto já está equipado com todos os móveis necessários."],
+"器官":["心臓は血液を送る大切な器官だ。","しんぞうは けつえきを おくる たいせつな きかんだ。","O coração é um órgão importante que bombeia o sangue."],
+"棟":["この団地は全部で五棟ある。","この だんちは ぜんぶで ごとう ある。","Este conjunto habitacional tem cinco prédios ao todo."],
+"降伏":["長い戦いの末、敵はついに降伏した。","ながい たたかいの すえ、てきは ついに こうふく した。","Depois de uma longa batalha, o inimigo finalmente se rendeu."],
+"納める":["税金は期限までに納めなければならない。","ぜいきんは きげん までに おさめなければ ならない。","Os impostos têm de ser pagos até o prazo."],
+"膳":["旅館では一人ずつお膳で食事が出された。","りょかんでは ひとりずつ おぜんで しょくじが だされた。","Na pousada, a refeição foi servida a cada um numa bandejinha."],
+"炒める":["玉ねぎを茶色になるまでよく炒めてください。","たまねぎを ちゃいろに なるまで よく いためて ください。","Refogue bem a cebola até ficar dourada."],
+"傷める":["重い荷物を持って、腰を傷めてしまった。","おもい にもつを もって、こしを いためて しまった。","Carreguei peso e acabei machucando a lombar."],
+"沖":["沖のほうに大きな船が見える。","おきの ほうに おおきな ふねが みえる。","Dá para ver um navio grande lá em alto-mar."],
+"野党":["野党は政府の新しい法案に反対している。","やとうは せいふの あたらしい ほうあんに はんたい して いる。","A oposição é contra o novo projeto de lei do governo."],
+"堀":["城の周りには深い堀がある。","しろの まわりには ふかい ほりが ある。","Em volta do castelo há um fosso profundo."],
+"グランド":["放課後、生徒たちはグランドでサッカーをしている。","ほうかご、せいとたちは グランドで サッカーを して いる。","Depois da aula, os alunos jogam futebol no campo."],
+"票":["選挙で彼女は一番多くの票を集めた。","せんきょで かのじょは いちばん おおくの ひょうを あつめた。","Na eleição, ela teve o maior número de votos."],
+"殖やす":["彼は投資で財産を殖やした。","かれは とうしで ざいさんを ふやした。","Ele aumentou o patrimônio investindo."],
+"賭ける":["彼はこの仕事に人生を賭けている。","かれは この しごとに じんせいを かけて いる。","Ele está apostando a vida neste trabalho."],
+"捲る":["彼女は黙って本のページを捲った。","かのじょは だまって ほんの ページを めくった。","Ela virou a página do livro em silêncio."],
+"綴じる":["会議の資料はファイルに綴じておいてください。","かいぎの しりょうは ファイルに とじて おいて ください。","Deixe os documentos da reunião presos na pasta, por favor."],
+"声明":["首相は事件について声明を発表した。","しゅしょうは じけんに ついて せいめいを はっぴょう した。","O primeiro-ministro divulgou um comunicado sobre o caso."],
+"契機":["留学を契機に、日本の文化に興味を持つようになった。","りゅうがくを けいきに、にほんの ぶんかに きょうみを もつ ように なった。","O intercâmbio foi o que me fez passar a me interessar pela cultura japonesa."],
+"僧":["その寺には今も十人の僧が住んでいる。","その てらには いまも じゅうにんの そうが すんで いる。","Naquele templo ainda vivem dez monges."],
+"図る":["会社は経費の削減を図っている。","かいしゃは けいひの さくげんを はかって いる。","A empresa está tentando reduzir as despesas."],
+"盛り":["夏の盛りには、外を歩くだけで汗が出る。","なつの さかりには、そとを あるく だけで あせが でる。","No auge do verão, só de andar na rua a gente sua."],
+"有機":["最近は有機野菜を選ぶ人が増えた。","さいきんは ゆうき やさいを えらぶ ひとが ふえた。","Hoje em dia aumentou o número de pessoas que escolhem verduras orgânicas."],
+"菌":["手をよく洗って、菌が広がるのを防ごう。","てを よく あらって、きんが ひろがるのを ふせごう。","Vamos lavar bem as mãos para evitar que os germes se espalhem."],
+"享受":["私たちは科学の進歩の恩恵を享受している。","わたしたちは かがくの しんぽの おんけいを きょうじゅ して いる。","Nós desfrutamos dos benefícios do progresso científico."],
+"勘定":["すみません、お勘定をお願いします。","すみません、おかんじょうを おねがい します。","Com licença, a conta, por favor."],
+"医院":["近所の医院で風邪の薬をもらった。","きんじょの いいんで かぜの くすりを もらった。","Peguei remédio para gripe na clínica do bairro."],
+"裁く":["人を裁くのは簡単ではない。","ひとを さばくのは かんたんでは ない。","Julgar as pessoas não é simples."],
+"丘陵":["町の西には緑の丘陵が広がっている。","まちの にしには みどりの きゅうりょうが ひろがって いる。","A oeste da cidade se estendem colinas verdes."],
+"蒔く":["春になったら、庭に花の種を蒔こう。","はるに なったら、にわに はなの たねを まこう。","Quando chegar a primavera, vamos semear flores no jardim."],
+"足袋":["着物を着るときは白い足袋をはく。","きものを きる ときは しろい たびを はく。","Quando se veste quimono, usam-se meias tabi brancas."],
+"童謡":["子どものころ、母がよく童謡を歌ってくれた。","こどもの ころ、ははが よく どうようを うたって くれた。","Quando eu era criança, minha mãe sempre cantava cantigas infantis para mim."],
+"異動":["四月から別の部署に異動することになった。","しがつから べつの ぶしょに いどう する ことに なった。","Fui transferido para outro setor a partir de abril."],
+"荒廃":["戦争で町はすっかり荒廃してしまった。","せんそうで まちは すっかり こうはい して しまった。","Com a guerra, a cidade ficou totalmente arruinada."],
+"精巧":["この時計は非常に精巧に作られている。","この とけいは ひじょうに せいこうに つくられて いる。","Este relógio foi feito com extrema precisão."],
+"柵":["牛が逃げないように、畑の周りに柵を作った。","うしが にげない ように、はたけの まわりに さくを つくった。","Fizemos uma cerca em volta da roça para as vacas não fugirem."],
+"刊行":["この雑誌は来月から刊行される予定だ。","この ざっしは らいげつから かんこう される よていだ。","Esta revista deve começar a ser publicada no mês que vem."],
+"馴れる":["この猫はまだ人に馴れていない。","この ねこは まだ ひとに なれて いない。","Este gato ainda não está acostumado com gente."],
+"諮る":["校長は新しい規則について職員会議に諮った。","こうちょうは あたらしい きそくに ついて しょくいん かいぎに はかった。","O diretor consultou a reunião de professores sobre a nova regra."],
+"接ぐ":["割れた皿を接着剤で接いだ。","われた さらを せっちゃくざいで ついだ。","Colei o prato quebrado com cola."],
+"辞退":["体調が悪いので、今回の役は辞退させていただきます。","たいちょうが わるいので、こんかいの やくは じたい させて いただきます。","Como não estou bem de saúde, peço licença para recusar o papel desta vez."],
+"殴る":["けんかで相手を殴ってはいけない。","けんかで あいてを なぐっては いけない。","Numa briga, não se deve bater no outro."],
+"磁気":["カードを磁石に近づけると、磁気がだめになる。","カードを じしゃくに ちかづけると、じきが だめに なる。","Se você aproxima o cartão de um ímã, a tarja magnética estraga."],
+"水洗":["この家のトイレは水洗になっている。","この いえの トイレは すいせんに なって いる。","O banheiro desta casa tem descarga."],
+"碑":["公園には戦争で亡くなった人々の碑がある。","こうえんには せんそうで なくなった ひとびとの ひが ある。","No parque há um monumento às pessoas que morreram na guerra."],
+"説く":["先生は学生たちに読書の大切さを説いた。","せんせいは がくせいたちに どくしょの たいせつさを といた。","O professor explicou aos alunos a importância da leitura."],
+"清む":["雨が上がって、空気が清んでいる。","あめが あがって、くうきが すんで いる。","A chuva parou e o ar está limpo."],
+"産む":["うちの猫が昨日、子猫を四匹産んだ。","うちの ねこが きのう、こねこを よんひき うんだ。","Nossa gata deu à luz quatro filhotes ontem."],
+"友好":["両国は友好関係を深めるために協力している。","りょうこくは ゆうこう かんけいを ふかめる ために きょうりょく して いる。","Os dois países cooperam para estreitar as relações de amizade."],
+"裂ける":["強い風で旗が裂けてしまった。","つよい かぜで はたが さけて しまった。","Com o vento forte, a bandeira rasgou."],
+"深める":["話し合いを通じて、お互いの理解を深めたい。","はなしあいを つうじて、おたがいの りかいを ふかめたい。","Quero aprofundar a compreensão mútua conversando."],
+"占める":["この国では高齢者が人口の三割を占めている。","この くにでは こうれいしゃが じんこうの さんわりを しめて いる。","Neste país, os idosos representam 30% da população."],
+"可愛らしい":["窓に可愛らしい花が飾ってある。","まどに かわいらしい はなが かざって ある。","Há flores graciosas enfeitando a janela."],
+"非行":["少年の非行を防ぐには、家庭と学校の協力が必要だ。","しょうねんの ひこうを ふせぐには、かていと がっこうの きょうりょくが ひつようだ。","Para prevenir a delinquência juvenil, é preciso a cooperação entre família e escola."],
+"決行":["雨が降っても、試合は決行される。","あめが ふっても、しあいは けっこう される。","Mesmo que chova, o jogo vai acontecer."],
+"臨む":["このホテルは海に臨んで建っている。","この ホテルは うみに のぞんで たって いる。","Este hotel fica de frente para o mar."],
+"駆ける":["子どもたちが公園を駆けていった。","こどもたちが こうえんを かけて いった。","As crianças saíram correndo pelo parque."],
+"股":["サッカーの練習で股の筋肉を痛めた。","サッカーの れんしゅうで またの きんにくを いためた。","Machuquei o músculo da coxa no treino de futebol."],
+"織る":["祖母は昔、自分で布を織っていた。","そぼは むかし、じぶんで ぬのを おって いた。","Antigamente minha avó tecia o próprio pano."],
+"採集":["夏休みに昆虫採集をするのが楽しみだった。","なつやすみに こんちゅう さいしゅうを するのが たのしみだった。","Nas férias de verão, eu adorava coletar insetos."],
+"濠":["皇居の濠の周りを走る人が多い。","こうきょの ほりの まわりを はしる ひとが おおい。","Muita gente corre em volta do fosso do Palácio Imperial."],
+"磁器":["この店では有田の磁器を売っている。","この みせでは ありたの じきを うって いる。","Esta loja vende porcelana de Arita."],
+"動揺":["突然の知らせに、彼は少し動揺していた。","とつぜんの しらせに、かれは すこし どうよう して いた。","Com a notícia repentina, ele ficou um pouco abalado."],
+"精算":["乗り越した分は、降りる駅で精算してください。","のりこした ぶんは、おりる えきで せいさん して ください。","Acerte a diferença da passagem na estação em que descer."],
+"振興":["市は観光の振興に力を入れている。","しは かんこうの しんこうに ちからを いれて いる。","A prefeitura está se empenhando em promover o turismo."],
+"季刊":["この雑誌は季刊で、年に四回出る。","この ざっしは きかんで、ねんに よんかい でる。","Esta revista é trimestral: sai quatro vezes por ano."],
+"器械":["体育館に新しい器械が入った。","たいいくかんに あたらしい きかいが はいった。","Chegaram aparelhos novos no ginásio."],
+"歓声":["ゴールが決まると、スタジアムに歓声が上がった。","ゴールが きまると、スタジアムに かんせいが あがった。","Quando saiu o gol, o estádio explodiu em gritos de alegria."],
+"申告":["税関で持ち物を申告しなければならない。","ぜいかんで もちものを しんこく しなければ ならない。","É preciso declarar os pertences na alfândega."],
+"血管":["年をとると、血管が硬くなりやすい。","としを とると、けっかんが かたく なりやすい。","Com a idade, os vasos sanguíneos tendem a endurecer."]
+};
+
+/* ===== Conteúdo v2.11 — JAPONÊS: gramática N2 (parte 1) ===== */
+JA_GRAM.push(
+{id:"ja-g-nisaishite",lvl:"N2",t:"〜に際して",m:"por ocasião de, ao (momento formal)",f:"N / V dicionário + に際して(は)",
+e:"Marca um momento importante em que algo é feito. Tom formal: avisos, discursos, documentos.",c:"Mais formal que 〜とき. Também: 〜に際し.",
+x:[["入学に際して、必要な書類を提出してください。","にゅうがくに さいして、ひつような しょるいを ていしゅつ して ください。","Na matrícula, entregue os documentos necessários."],["契約を結ぶに際して、内容をよく確認した。","けいやくを むすぶに さいして、ないようを よく かくにん した。","Ao fechar o contrato, conferi bem o conteúdo."]],
+q:[["出発＿＿＿、注意事項を説明します。",["に際して","につれて","にしては","に限って"],"しゅっぱつに さいして、ちゅうい じこうを せつめい します。","Antes da partida, vou explicar os cuidados.","Momento formal → に際して."],
+["帰国に＿＿＿、お世話になった方々に挨拶した。",["際して","対して","沿って","伴って"],"きこくに さいして、おせわに なった かたがたに あいさつ した。","Ao voltar para o meu país, cumprimentei quem me ajudou.","N + に際して."],
+["面接＿＿＿、服装に気をつけてください。",["に際しては","にとっては","にしては","にかけては"],"めんせつに さいしては、ふくそうに きを つけて ください。","Na entrevista, cuide da roupa.","に際しては = na ocasião de."]]},
+{id:"ja-g-nisakidatte",lvl:"N2",t:"〜に先立って",m:"antes de (preparando algo)",f:"N / V dicionário + に先立って / に先立ち",
+e:"Algo feito antes de um evento importante, como preparação.",c:"Mais formal que 〜前に.",
+x:[["工事に先立って、住民への説明会が開かれた。","こうじに さきだって、じゅうみんへの せつめいかいが ひらかれた。","Antes da obra, fizeram uma reunião de esclarecimento para os moradores."],["映画の公開に先立ち、試写会が行われた。","えいがの こうかいに さきだち、ししゃかいが おこなわれた。","Antes da estreia do filme, houve uma pré-estreia."]],
+q:[["試合＿＿＿、開会式が行われた。",["に先立って","に沿って","に応じて","に反して"],"しあいに さきだって、かいかいしきが おこなわれた。","Antes do jogo, houve a cerimônia de abertura.","Antes de evento → に先立って."],
+["発売に先立＿＿＿、記者会見を開く。",["ち","て","って","つ"],"はつばいに さきだち、きしゃ かいけんを ひらく。","Antes do lançamento, haverá uma coletiva.","Forma escrita: に先立ち."],
+["旅行＿＿＿、パスポートを確認しておこう。",["に先立って","にかけて","にわたって","をめぐって"],"りょこうに さきだって、パスポートを かくにん して おこう。","Antes da viagem, vamos conferir o passaporte.","Preparação antes de algo."]]},
+{id:"ja-g-kikkake",lvl:"N2",t:"〜をきっかけに / 〜を契機に",m:"a partir de, motivado por (um gatilho)",f:"N / V-た こと + をきっかけに(して)",
+e:"Um acontecimento que deu início a uma mudança. 〜を契機に é a versão formal.",c:"Diferente de 〜のために (propósito): aqui é o estopim.",
+x:[["留学をきっかけに、料理を始めた。","りゅうがくを きっかけに、りょうりを はじめた。","Comecei a cozinhar por causa do intercâmbio."],["病気をしたことをきっかけに、たばこをやめた。","びょうきを した ことを きっかけに、たばこを やめた。","Parei de fumar depois de ter ficado doente."]],
+q:[["ある映画＿＿＿、日本語に興味を持った。",["をきっかけに","に対して","によると","に関して"],"ある えいがを きっかけに、にほんごに きょうみを もった。","Um filme me fez ter interesse em japonês.","Gatilho → をきっかけに."],
+["転職を＿＿＿、引っ越すことにした。",["機に","際に","上で","末に"],"てんしょくを きに、ひっこす ことに した。","Aproveitei a troca de emprego para me mudar.","をきっかけに ≈ を機に."],
+["震災を＿＿＿に、防災意識が高まった。",["契機","目的","原因","結果"],"しんさいを けいきに、ぼうさい いしきが たかまった。","O terremoto aumentou a consciência sobre prevenção.","を契機に (formal)."]]},
+{id:"ja-g-tsuujite",lvl:"N2",t:"〜を通じて / 〜を通して",m:"por meio de; ao longo de (todo o período)",f:"N + を通じて / を通して",
+e:"Dois usos: (1) meio/intermediário: 友人を通じて知り合った; (2) período inteiro: 一年を通じて暖かい.",c:"を通して destaca mais a intenção do agente; を通じて é mais neutro.",
+x:[["友人を通じて、今の彼女と知り合った。","ゆうじんを つうじて、いまの かのじょと しりあった。","Conheci minha namorada atual por meio de um amigo."],["この島は一年を通じて暖かい。","この しまは いちねんを つうじて あたたかい。","Esta ilha é quente o ano inteiro."]],
+q:[["インターネット＿＿＿、世界中の人と話せる。",["を通じて","に沿って","に際して","をこめて"],"インターネットを つうじて、せかいじゅうの ひとと はなせる。","Pela internet dá para conversar com gente do mundo inteiro.","Meio → を通じて."],
+["この地方は四季を＿＿＿雨が多い。",["通じて","問わず","めぐって","込めて"],"この ちほうは しきを つうじて あめが おおい。","Nesta região chove muito o ano todo.","Período inteiro."],
+["経験を＿＿＿学ぶことは多い。",["通して","沿って","限って","際して"],"けいけんを とおして まなぶ ことは おおい。","Aprende-se muito pela experiência.","を通して = por meio de."]]},
+{id:"ja-g-nisotte",lvl:"N2",t:"〜に沿って",m:"ao longo de; de acordo com (plano, orientação)",f:"N + に沿って / に沿った N",
+e:"Literal: ao longo de um rio, rua. Figurado: seguindo um plano, desejo, manual.",c:"Figurado ≈ 〜に従って.",
+x:[["川に沿って桜の木が並んでいる。","かわに そって さくらの きが ならんで いる。","Há cerejeiras enfileiradas ao longo do rio."],["マニュアルに沿って作業を進めてください。","マニュアルに そって さぎょうを すすめて ください。","Faça o trabalho seguindo o manual."]],
+q:[["この道＿＿＿まっすぐ行くと、駅に出ます。",["に沿って","に対して","に関して","にとって"],"この みちに そって まっすぐ いくと、えきに でます。","Seguindo esta rua em frente, você chega à estação.","Ao longo de → に沿って."],
+["お客様の希望に＿＿＿プランを作ります。",["沿った","よる","対する","関する"],"おきゃくさまの きぼうに そった プランを つくります。","Faremos um plano conforme o desejo do cliente.","Diante de substantivo: に沿った N."],
+["計画＿＿＿準備を進める。",["に沿って","に先立って","にかけて","に反して"],"けいかくに そって じゅんびを すすめる。","Avançar nos preparativos seguindo o plano.","De acordo com o plano."]]},
+{id:"ja-g-nimotozuite",lvl:"N2",t:"〜に基づいて / 〜をもとに",m:"com base em",f:"N + に基づいて / に基づいた N · N + をもとに(して)",
+e:"に基づいて: base sólida e fiel (dados, leis, fatos). をもとに: material de partida, que pode ser modificado (romance baseado em história real).",c:"事実に基づいた話 / 実話をもとにした映画.",
+x:[["調査の結果に基づいて、計画を変更した。","ちょうさの けっかに もとづいて、けいかくを へんこう した。","Mudamos o plano com base no resultado da pesquisa."],["この小説は作者の体験をもとに書かれた。","この しょうせつは さくしゃの たいけんを もとに かかれた。","Este romance foi escrito a partir das experiências do autor."]],
+q:[["法律＿＿＿、判断する。",["に基づいて","をきっかけに","に先立って","につれて"],"ほうりつに もとづいて、はんだん する。","Julgar com base na lei.","Base fiel → に基づいて."],
+["昔話を＿＿＿、新しい劇を作った。",["もとに","通じて","問わず","めぐって"],"むかしばなしを もとに、あたらしい げきを つくった。","Criaram uma peça nova a partir de um conto antigo.","Material de partida → をもとに."],
+["データに＿＿＿説明をお願いします。",["基づいた","沿って","対して","関して"],"データに もとづいた せつめいを おねがい します。","Peço uma explicação baseada nos dados.","に基づいた + N."]]},
+{id:"ja-g-niojite",lvl:"N2",t:"〜に応じて",m:"de acordo com, conforme (varia junto)",f:"N + に応じて / に応じた N",
+e:"Algo se ajusta a uma condição que varia: nível, idade, necessidade.",c:"Ex.: 能力に応じた給料 (salário conforme a capacidade).",
+x:[["レベルに応じて、クラスを選んでください。","レベルに おうじて、クラスを えらんで ください。","Escolha a turma conforme o seu nível."],["季節に応じた料理を出す店だ。","きせつに おうじた りょうりを だす みせだ。","É um restaurante que serve pratos conforme a estação."]],
+q:[["年齢＿＿＿料金が変わる。",["に応じて","に際して","に沿って","にしては"],"ねんれいに おうじて りょうきんが かわる。","O preço muda conforme a idade.","Varia junto → に応じて."],
+["必要に＿＿＿、資料を追加します。",["応じて","比べて","限って","向けて"],"ひつように おうじて、しりょうを ついか します。","Se necessário, adiciono material.","必要に応じて = conforme a necessidade."],
+["予算に＿＿＿プランを提案する。",["応じた","伴った","通じた","際した"],"よさんに おうじた プランを ていあん する。","Propor um plano de acordo com o orçamento.","に応じた + N."]]},
+{id:"ja-g-nitomonatte",lvl:"N2",t:"〜に伴って / 〜につれて",m:"junto com, à medida que (mudança acompanha mudança)",f:"N / V dicionário + に伴って · につれて",
+e:"Uma mudança provoca outra. に伴って é mais formal e aceita fatos isolados (移転に伴い); につれて pede mudança gradual dos dois lados.",c:"Parecido com 〜とともに.",
+x:[["人口の増加に伴って、住宅が不足している。","じんこうの ぞうかに ともなって、じゅうたくが ふそく して いる。","Com o aumento da população, faltam moradias."],["時間がたつにつれて、悲しみも薄れていった。","じかんが たつに つれて、かなしみも うすれて いった。","Com o passar do tempo, a tristeza também foi diminuindo."]],
+q:[["年をとる＿＿＿、体力が落ちる。",["につれて","に際して","にかけて","をこめて"],"としを とるに つれて、たいりょくが おちる。","Com a idade, a força física cai.","Mudança gradual → につれて."],
+["事務所の移転に＿＿＿、電話番号が変わります。",["伴い","つれ","先立ち","際し"],"じむしょの いてんに ともない、でんわ ばんごうが かわります。","Com a mudança do escritório, o telefone muda.","Fato isolado formal → に伴い."],
+["上に行く＿＿＿、空気が薄くなる。",["につれて","に対して","に限って","に沿って"],"うえに いくに つれて、くうきが うすく なる。","Quanto mais alto, mais rarefeito o ar.","につれて."]]},
+{id:"ja-g-niwatatte",lvl:"N2",t:"〜にわたって / 〜にかけて",m:"por toda a extensão de / de … até (aproximado)",f:"N + にわたって · N から N + にかけて",
+e:"にわたって: cobre toda uma extensão grande (3時間にわたって, 全国にわたって). 〜から〜にかけて: faixa aproximada de tempo ou lugar.",c:"今夜から明日にかけて雨 = chuva de hoje à noite até amanhã.",
+x:[["会議は五時間にわたって続いた。","かいぎは ごじかんに わたって つづいた。","A reunião durou cinco horas inteiras."],["今夜から明日の朝にかけて、雪が降るでしょう。","こんやから あしたの あさに かけて、ゆきが ふるでしょう。","Deve nevar de hoje à noite até amanhã de manhã."]],
+q:[["十年＿＿＿研究を続けてきた。",["にわたって","に際して","に応じて","に対して"],"じゅうねんに わたって けんきゅうを つづけて きた。","Continuei a pesquisa por dez anos.","Extensão longa → にわたって."],
+["関東から東北＿＿＿、大雨が降った。",["にかけて","にわたって","について","によって"],"かんとうから とうほくに かけて、おおあめが ふった。","Choveu forte do Kanto até o Tohoku.","から〜にかけて."],
+["広い範囲に＿＿＿被害が出た。",["わたって","かけて","沿って","伴って"],"ひろい はんいに わたって ひがいが でた。","Houve estragos numa área ampla.","に + わたって."]]},
+{id:"ja-g-nikanshite",lvl:"N2",t:"〜に関して / 〜に対して",m:"a respeito de / em relação a, contra; enquanto",f:"N + に関して / に関する N · N + に対して / に対する N",
+e:"に関して ≈ について (tema, formal). に対して: alvo de uma ação/atitude (先生に対して失礼), ou contraste (兄は背が高いのに対して…).",c:"Não troque: 質問に関して (sobre a pergunta) × 質問に対して答える (responder à pergunta).",
+x:[["この件に関して、何か質問はありますか。","この けんに かんして、なにか しつもんは ありますか。","Há alguma pergunta sobre este assunto?"],["兄が静かなのに対して、弟はよく話す。","あにが しずかなのに たいして、おとうとは よく はなす。","Enquanto o mais velho é calado, o mais novo fala muito."]],
+q:[["環境問題＿＿＿レポートを書いた。",["に関する","に対する","に沿った","に応じた"],"かんきょう もんだいに かんする レポートを かいた。","Escrevi um relatório sobre problemas ambientais.","Tema → に関する."],
+["お客様＿＿＿失礼なことを言ってはいけない。",["に対して","に関して","に際して","に沿って"],"おきゃくさまに たいして しつれいな ことを いっては いけない。","Não se deve dizer grosserias ao cliente.","Alvo de atitude → に対して."],
+["都会は便利な＿＿＿、田舎は静かだ。",["のに対して","に関して","にしては","に沿って"],"とかいは べんりなのに たいして、いなかは しずかだ。","A cidade é prática, enquanto o interior é calmo.","Contraste → のに対して."]]},
+{id:"ja-g-nitotte",lvl:"N2",t:"〜にとって / 〜として",m:"para (do ponto de vista de) / como, na qualidade de",f:"N + にとって · N + として",
+e:"にとって: avaliação do ponto de vista de alguém (私にとって大切). として: papel ou qualidade (教師として働く).",c:"Não use にとって com ações: ✕私にとって賛成.",
+x:[["この写真は私にとって宝物だ。","この しゃしんは わたしに とって たからものだ。","Esta foto é um tesouro para mim."],["彼は通訳として会議に参加した。","かれは つうやく として かいぎに さんか した。","Ele participou da reunião como intérprete."]],
+q:[["子ども＿＿＿、この問題は難しすぎる。",["にとって","として","に対して","に関して"],"こどもに とって、この もんだいは むずかしすぎる。","Para uma criança, este problema é difícil demais.","Ponto de vista → にとって."],
+["趣味＿＿＿ピアノを習っている。",["として","にとって","に対して","によって"],"しゅみと して ピアノを ならって いる。","Faço aula de piano como hobby.","Qualidade/papel → として."],
+["日本人＿＿＿当たり前のことでも、外国人には珍しい。",["にとって","として","に際して","に沿って"],"にほんじんに とって あたりまえの ことでも、がいこくじんには めずらしい。","Mesmo o que é óbvio para japoneses é curioso para estrangeiros.","にとって."]]},
+{id:"ja-g-nikagirazu",lvl:"N2",t:"〜に限らず / 〜に限って",m:"não só… / justamente (quando, quem)",f:"N + に限らず · N + に限って",
+e:"に限らず: não se limita a (子どもに限らず大人も). に限って: justamente nesse caso, geralmente com azar ou surpresa (急いでいる日に限って電車が遅れる).",c:"うちの子に限って… = logo meu filho, não (ele nunca faria isso).",
+x:[["この歌は若者に限らず、お年寄りにも人気がある。","この うたは わかものに かぎらず、おとしよりにも にんきが ある。","Esta música faz sucesso não só com jovens, mas também com idosos."],["傘を忘れた日に限って、雨が降る。","かさを わすれた ひに かぎって、あめが ふる。","Justamente no dia em que esqueço o guarda-chuva, chove."]],
+q:[["週末＿＿＿、平日も混んでいる。",["に限らず","に限って","にとって","に際して"],"しゅうまつに かぎらず、へいじつも こんで いる。","Não só no fim de semana: em dia de semana também lota.","Não só → に限らず."],
+["大事な試験の日＿＿＿、寝坊してしまった。",["に限って","に限らず","に応じて","に沿って"],"だいじな しけんの ひに かぎって、ねぼう して しまった。","Justo no dia da prova importante, perdi a hora.","Azar → に限って."],
+["この店は日本料理＿＿＿、いろいろな国の料理がある。",["に限らず","に限って","として","に対して"],"この みせは にほん りょうりに かぎらず、いろいろな くにの りょうりが ある。","Este restaurante tem pratos de vários países, não só japoneses.","に限らず."]]},
+{id:"ja-g-karakoso",lvl:"N2",t:"〜からこそ / 〜からといって",m:"justamente porque / só porque… não quer dizer",f:"forma simples + からこそ · forma simples + からといって (〜わけではない / 〜とは限らない)",
+e:"からこそ enfatiza a razão (é exatamente por isso). からといって nega uma conclusão apressada e quase sempre termina em negativa.",c:"好きだからこそ厳しく言う / 高いからといっておいしいとは限らない.",
+x:[["あなたのことを思うからこそ、厳しいことを言うのです。","あなたの ことを おもう からこそ、きびしい ことを いうのです。","É justamente por pensar em você que digo coisas duras."],["日本人だからといって、敬語が完璧なわけではない。","にほんじんだ からと いって、けいごが かんぺきな わけでは ない。","Não é porque é japonês que o keigo dele é perfeito."]],
+q:[["努力した＿＿＿、合格できたのだ。",["からこそ","からといって","ものの","くせに"],"どりょく した からこそ、ごうかく できたのだ。","Foi justamente por ter se esforçado que passou.","Ênfase na razão → からこそ."],
+["お金がある＿＿＿、幸せとは限らない。",["からといって","からこそ","からには","うえに"],"おかねが ある からと いって、しあわせとは かぎらない。","Ter dinheiro não quer dizer ser feliz.","Negativa no fim → からといって."],
+["忙しい＿＿＿、連絡しないのはよくない。",["からといって","からこそ","ばかりに","ことから"],"いそがしい からと いって、れんらく しないのは よくない。","Estar ocupado não justifica não dar notícias.","からといって."]]},
+{id:"ja-g-karaniha",lvl:"N2",t:"〜からには / 〜以上(は)",m:"já que (então tem de…)",f:"V forma simples + からには / 以上(は)",
+e:"Já que algo foi decidido ou é fato, a conclusão é uma obrigação, vontade ou dedução forte: 〜なければならない, 〜つもりだ, 〜はずだ.",c:"Mais forte que 〜から. 上は também existe (formal).",
+x:[["引き受けたからには、最後までやるつもりだ。","ひきうけた からには、さいごまで やる つもりだ。","Já que aceitei, pretendo fazer até o fim."],["約束した以上、守らなければならない。","やくそく した いじょう、まもらなければ ならない。","Já que prometi, tenho de cumprir."]],
+q:[["日本に住む＿＿＿、日本語を勉強したほうがいい。",["からには","からといって","くせに","わりに"],"にほんに すむ からには、にほんごを べんきょう した ほうが いい。","Já que vai morar no Japão, é melhor estudar japonês.","Já que → からには."],
+["試合に出る＿＿＿、勝ちたい。",["以上","反面","ものの","最中"],"しあいに でる いじょう、かちたい。","Já que vou jogar, quero ganhar.","以上 = já que."],
+["学生である＿＿＿、勉強が第一だ。",["以上は","わりには","にしては","くせに"],"がくせいで ある いじょうは、べんきょうが だいいちだ。","Sendo estudante, o estudo vem em primeiro lugar.","以上は."]]},
+{id:"ja-g-ippou",lvl:"N2",t:"〜一方(で) / 〜反面",m:"por outro lado / em contrapartida",f:"forma simples (な-adj な / N である) + 一方(で) · 反面",
+e:"Dois lados de uma mesma coisa. 反面 costuma ligar vantagem × desvantagem do mesmo assunto; 一方で também mostra duas atividades paralelas.",c:"一方 sozinho no início da frase = por outro lado.",
+x:[["都会の生活は便利な反面、ストレスも多い。","とかいの せいかつは べんりな はんめん、ストレスも おおい。","A vida na cidade é prática, mas em contrapartida tem muito estresse."],["彼は会社で働く一方で、夜は大学に通っている。","かれは かいしゃで はたらく いっぽうで、よるは だいがくに かよって いる。","Ele trabalha na empresa e, paralelamente, faz faculdade à noite."]],
+q:[["この薬はよく効く＿＿＿、副作用もある。",["反面","からこそ","次第","最中"],"この くすりは よく きく はんめん、ふくさようも ある。","Este remédio é eficaz, mas tem efeitos colaterais.","Vantagem × desvantagem → 反面."],
+["輸出が増える＿＿＿、輸入は減っている。",["一方で","うえに","とたんに","ばかりか"],"ゆしゅつが ふえる いっぽうで、ゆにゅうは へって いる。","As exportações aumentam; por outro lado, as importações caem.","Contraste → 一方で."],
+["一人暮らしは自由な＿＿＿、寂しいこともある。",["反面","くせに","以上","末に"],"ひとりぐらしは じゆうな はんめん、さびしい ことも ある。","Morar sozinho é livre, mas às vezes é solitário.","な-adj + な反面."]]},
+{id:"ja-g-dokoroka",lvl:"N2",t:"〜どころか / 〜ばかりか",m:"longe de…, pelo contrário / não só… como também",f:"forma simples (な-adj / N sem だ) + どころか · ばかりか",
+e:"どころか nega o esperado e mostra o oposto ou algo muito mais extremo. ばかりか soma algo ainda maior (≈ だけでなく, mais forte).",c:"休むどころか、もっと忙しくなった.",
+x:[["薬を飲んだが、よくなるどころか、もっと悪くなった。","くすりを のんだが、よく なる どころか、もっと わるく なった。","Tomei o remédio, mas longe de melhorar, piorei."],["彼は英語ばかりか、中国語も話せる。","かれは えいご ばかりか、ちゅうごくごも はなせる。","Ele fala não só inglês, como também chinês."]],
+q:[["貯金する＿＿＿、借金が増えてしまった。",["どころか","ばかりか","うえに","反面"],"ちょきん する どころか、しゃっきんが ふえて しまった。","Longe de poupar, as dívidas aumentaram.","Oposto do esperado → どころか."],
+["彼女は歌＿＿＿、ダンスも上手だ。",["ばかりか","どころか","に限って","くせに"],"かのじょは うた ばかりか、ダンスも じょうずだ。","Ela é boa não só no canto, como também na dança.","Soma → ばかりか."],
+["漢字＿＿＿、ひらがなもまだ読めない。",["どころか","ばかりか","はもちろん","に限らず"],"かんじ どころか、ひらがなも まだ よめない。","Kanji? Nem hiragana eu leio ainda.","Nem o básico → どころか."]]},
+{id:"ja-g-mochiron",lvl:"N2",t:"〜はもちろん / 〜はともかく",m:"sem falar de… / deixando de lado…",f:"N + はもちろん(のこと) · N + はともかく(として)",
+e:"はもちろん: o óbvio e mais um (平日はもちろん、週末も働く). はともかく: põe um ponto de lado para focar no outro (味はともかく、量が多い).",c:"はさておき ≈ はともかく.",
+x:[["この公園は子どもはもちろん、大人も楽しめる。","この こうえんは こどもは もちろん、おとなも たのしめる。","Neste parque, as crianças e também os adultos se divertem."],["見た目はともかく、味はとてもいい。","みためは ともかく、あじは とても いい。","A aparência à parte, o sabor é muito bom."]],
+q:[["彼は英語＿＿＿、フランス語も話せる。",["はもちろん","はともかく","どころか","を問わず"],"かれは えいごは もちろん、フランスごも はなせる。","Ele fala inglês, claro, e francês também.","O óbvio + mais → はもちろん."],
+["値段＿＿＿、デザインが気に入らない。",["はともかく","はもちろん","ばかりか","に限って"],"ねだんは ともかく、デザインが きに いらない。","Preço à parte, não gostei do design.","Deixar de lado → はともかく."],
+["結果＿＿＿、最後まで頑張ったことが大切だ。",["はともかく","はもちろん","に応じて","に沿って"],"けっかは ともかく、さいごまで がんばった ことが たいせつだ。","Independentemente do resultado, o que importa é ter se esforçado até o fim.","はともかく."]]},
+{id:"ja-g-towazu",lvl:"N2",t:"〜を問わず / 〜もかまわず",m:"independentemente de / sem se importar com",f:"N + を問わず · N / V-の + もかまわず",
+e:"を問わず: não faz diferença (年齢を問わず, 男女を問わず). もかまわず: alguém age sem ligar para algo que deveria importar (人目もかまわず泣いた).",c:"を問わず costuma vir com pares: 昼夜を問わず.",
+x:[["このイベントは年齢を問わず、誰でも参加できる。","この イベントは ねんれいを とわず、だれでも さんか できる。","Este evento é aberto a qualquer pessoa, independentemente da idade."],["彼女は人目もかまわず、大声で泣いた。","かのじょは ひとめも かまわず、おおごえで ないた。","Ela chorou alto sem se importar com os olhares."]],
+q:[["経験＿＿＿、やる気のある人を募集しています。",["を問わず","もかまわず","に限って","にしては"],"けいけんを とわず、やるきの ある ひとを ぼしゅう して います。","Procuramos pessoas motivadas, com ou sem experiência.","Não faz diferença → を問わず."],
+["彼は雨に濡れるの＿＿＿、走り続けた。",["もかまわず","を問わず","はともかく","に沿って"],"かれは あめに ぬれるのも かまわず、はしりつづけた。","Ele continuou correndo sem ligar para a chuva.","Sem se importar → もかまわず."],
+["この店は昼夜を＿＿＿営業している。",["問わず","かまわず","通じて","めぐって"],"この みせは ちゅうやを とわず えいぎょう して いる。","Esta loja funciona dia e noite.","昼夜を問わず."]]},
+{id:"ja-g-monono",lvl:"N2",t:"〜ものの / 〜くせに",m:"embora / apesar de (com crítica)",f:"forma simples + ものの · forma simples (な-adj な / N の) + くせに",
+e:"ものの: concessão neutra e escrita — o resultado esperado não vem. くせに: crítica ou irritação com alguém (sabe, mas não faz).",c:"くせに não se usa sobre si mesmo em tom neutro.",
+x:[["車の免許は取ったものの、まだ一度も運転していない。","くるまの めんきょは とった ものの、まだ いちども うんてん して いない。","Embora eu tenha tirado a carteira, ainda não dirigi nenhuma vez."],["知っているくせに、教えてくれない。","しって いる くせに、おしえて くれない。","Ele sabe, mas não me conta."]],
+q:[["本を買った＿＿＿、忙しくて読んでいない。",["ものの","くせに","からには","以上"],"ほんを かった ものの、いそがしくて よんで いない。","Comprei o livro, mas, ocupado, não li.","Concessão neutra → ものの."],
+["自分ではできない＿＿＿、人には文句ばかり言う。",["くせに","ものの","うえに","一方で"],"じぶんでは できない くせに、ひとには もんく ばかり いう。","Não consegue fazer, e vive reclamando dos outros.","Crítica → くせに."],
+["子ども＿＿＿、生意気なことを言うな。",["のくせに","ものの","なのに対して","にとって"],"こどもの くせに、なまいきな ことを いうな。","Você é criança, não fale com essa insolência.","N + のくせに."]]},
+{id:"ja-g-warini",lvl:"N2",t:"〜わりに(は) / 〜にしては",m:"para (alguém/algo que é…), considerando",f:"forma simples (な-adj な / N の) + わりに · forma simples / N + にしては",
+e:"O resultado foge do esperado para aquela condição. わりに aceita graus (年のわりに); にしては costuma tratar de um fato concreto (初めてにしては上手).",c:"にしては não vai com adjetivos de grau: ✕若いにしては.",
+x:[["この店は値段のわりにおいしい。","この みせは ねだんの わりに おいしい。","Este restaurante é gostoso pelo preço."],["初めて作ったにしては、よくできている。","はじめて つくった に しては、よく できて いる。","Para quem fez pela primeira vez, ficou bom."]],
+q:[["彼は年の＿＿＿若く見える。",["わりに","にしては","くせに","ものの"],"かれは としの わりに わかく みえる。","Ele parece jovem para a idade.","Grau → わりに."],
+["日本に十年住んでいる＿＿＿、日本語が下手だ。",["にしては","わりに","からには","ばかりか"],"にほんに じゅうねん すんで いる に しては、にほんごが へただ。","Para quem mora há dez anos no Japão, o japonês dele é fraco.","Fato concreto → にしては."],
+["よく勉強した＿＿＿、点数が低かった。",["わりには","以上は","からこそ","どころか"],"よく べんきょう した わりには、てんすうが ひくかった。","Para quem estudou tanto, a nota foi baixa.","わりには."]]},
+{id:"ja-g-kotokara",lvl:"N2",t:"〜ことから",m:"por (causa / origem de nome ou dedução)",f:"forma simples (な-adj な・である / N である) + ことから",
+e:"Explica de onde veio uma conclusão ou um nome, com base num fato observado.",c:"Comum para explicar nomes: 〜ことから〜と呼ばれる.",
+x:[["富士山が見えることから、この坂は富士見坂と呼ばれている。","ふじさんが みえる ことから、この さかは ふじみざかと よばれて いる。","Como dá para ver o Monte Fuji, esta ladeira se chama Fujimizaka."],["道がぬれていることから、夜中に雨が降ったとわかる。","みちが ぬれて いる ことから、よなかに あめが ふったと わかる。","Pela rua molhada, dá para saber que choveu de madrugada."]],
+q:[["形が星に似ている＿＿＿、この名前がついた。",["ことから","ものの","くせに","どころか"],"かたちが ほしに にて いる ことから、この なまえが ついた。","Recebeu esse nome por ter forma de estrela.","Origem de nome → ことから."],
+["電気がついている＿＿＿、誰かいるようだ。",["ことから","からといって","わりに","ばかりか"],"でんきが ついて いる ことから、だれか いる ようだ。","Como a luz está acesa, parece que tem alguém.","Dedução → ことから."],
+["この川は水がきれいである＿＿＿、蛍が多い。",["ことから","からには","うえに","反面"],"この かわは みずが きれいで ある ことから、ほたるが おおい。","Como a água deste rio é limpa, há muitos vaga-lumes.","N/な-adj である + ことから."]]},
+{id:"ja-g-monoda",lvl:"N2",t:"〜ものだ / 〜ことだ",m:"é natural que… · costumava… / o melhor é…",f:"V dicionário + ものだ (natureza) · V-た + ものだ (lembrança) · V dicionário / ない + ことだ (conselho)",
+e:"ものだ: verdade geral (人は変わるものだ) ou nostalgia (よく遊んだものだ). ことだ: conselho direto do falante (早く寝ることだ).",c:"ものではない = não se deve (人の悪口を言うものではない).",
+x:[["子どものころ、この川でよく泳いだものだ。","こどもの ころ、この かわで よく およいだ ものだ。","Quando criança, eu nadava muito neste rio."],["合格したければ、毎日練習することだ。","ごうかく したければ、まいにち れんしゅう する ことだ。","Se quer passar, o negócio é praticar todo dia."]],
+q:[["時間がたつのは早い＿＿＿。",["ものだ","ことだ","わけだ","はずだ"],"じかんが たつのは はやい ものだ。","Como o tempo passa rápido.","Verdade geral → ものだ."],
+["風邪を治したいなら、ゆっくり休む＿＿＿。",["ことだ","ものだ","ところだ","ばかりだ"],"かぜを なおしたいなら、ゆっくり やすむ ことだ。","Se quer sarar do resfriado, descanse bem.","Conselho → ことだ."],
+["人の手紙を勝手に読む＿＿＿ではない。",["もの","こと","わけ","はず"],"ひとの てがみを かってに よむ ものでは ない。","Não se lê a carta dos outros sem permissão.","ものではない = não se deve."]]},
+{id:"ja-g-kaneru",lvl:"N2",t:"〜かねる / 〜かねない",m:"não posso (educado) / é capaz de (algo ruim)",f:"V-ます + かねる · V-ます + かねない",
+e:"かねる: recusa educada, 'difícil para mim' (お答えしかねます). かねない: risco de algo ruim acontecer (事故を起こしかねない).",c:"Cuidado: かねない é positivo na forma, mas indica perigo.",
+x:[["申し訳ありませんが、そのご質問にはお答えしかねます。","もうしわけ ありませんが、その ごしつもんには おこたえ しかねます。","Sinto muito, mas não posso responder a essa pergunta."],["そんなにスピードを出したら、事故を起こしかねない。","そんなに スピードを だしたら、じこを おこしかねない。","Correndo desse jeito, você pode causar um acidente."]],
+q:[["その条件では、賛成し＿＿＿。",["かねます","かねません","がちです","っこない"],"その じょうけんでは、さんせい しかねます。","Nessas condições, não posso concordar.","Recusa educada → かねる."],
+["寝不足で運転すると、居眠りし＿＿＿。",["かねない","かねる","がたい","つつある"],"ねぶそくで うんてん すると、いねむり しかねない。","Dirigir sem dormir pode te fazer cochilar.","Risco → かねない."],
+["彼ならそんなうそもつき＿＿＿。",["かねない","かねる","ようがない","っこない"],"かれなら そんな うそも つきかねない。","Ele é bem capaz de contar uma mentira dessas.","かねない."]]},
+{id:"ja-g-youganai",lvl:"N2",t:"〜ようがない / 〜っこない",m:"não há como / de jeito nenhum (coloquial)",f:"V-ます + ようがない · V-ます + っこない",
+e:"ようがない: não existe meio de fazer (連絡のしようがない). っこない: negação forte e coloquial de possibilidade (できっこない).",c:"する → しようがない (também 'não tem jeito').",
+x:[["住所がわからないので、手紙の出しようがない。","じゅうしょが わからないので、てがみの だしようが ない。","Como não sei o endereço, não há como mandar a carta."],["こんな難しい問題、子どもに解けっこないよ。","こんな むずかしい もんだい、こどもに とけっこないよ。","Uma criança jamais resolve um problema difícil desses."]],
+q:[["電話番号を知らないから、連絡し＿＿＿。",["ようがない","っこない","かねない","がちだ"],"でんわ ばんごうを しらないから、れんらく しようが ない。","Não sei o telefone, então não tem como entrar em contato.","Sem meio → ようがない."],
+["一日で千ページなんて読め＿＿＿。",["っこない","ようがない","かねない","つつある"],"いちにちで せんページ なんて よめっこない。","Ler mil páginas num dia? Impossível.","Coloquial forte → っこない."],
+["壊れてしまったものは直し＿＿＿。",["ようがない","かねる","がちだ","ずにはいられない"],"こわれて しまった ものは なおしようが ない。","O que quebrou não tem conserto.","ようがない."]]},
+{id:"ja-g-shikanai",lvl:"N2",t:"〜しかない / 〜ほかない",m:"não há outra opção senão",f:"V dicionário + しかない / ほかない / よりほかない",
+e:"A única saída possível; tom de resignação ou decisão.",c:"ほかない é mais formal.",
+x:[["終電に乗り遅れたので、タクシーで帰るしかない。","しゅうでんに のりおくれたので、タクシーで かえる しか ない。","Perdi o último trem; só me resta voltar de táxi."],["誰も手伝ってくれないなら、自分でやるほかない。","だれも てつだって くれないなら、じぶんで やる ほか ない。","Se ninguém me ajuda, não há outro jeito senão fazer eu mesmo."]],
+q:[["バスがないから、歩いて行く＿＿＿。",["しかない","ことはない","わけではない","ものの"],"バスが ないから、あるいて いく しか ない。","Não tem ônibus; só resta ir a pé.","Única opção → しかない."],
+["ここまで来たら、やる＿＿＿。",["ほかない","かねる","がちだ","っぽい"],"ここまで きたら、やる ほか ない。","Chegando até aqui, só resta fazer.","ほかない."],
+["お金がないので、旅行はあきらめる＿＿＿。",["よりほかない","ようになる","ことにする","ばかりだ"],"おかねが ないので、りょこうは あきらめる より ほか ない。","Sem dinheiro, não há o que fazer senão desistir da viagem.","よりほかない."]]}
+);
+
+/* ===== Conteúdo v2.11 — JAPONÊS: gramática N2 (parte 2) ===== */
+JA_GRAM.push(
+{id:"ja-g-tetamaranai",lvl:"N2",t:"〜てたまらない / 〜てならない",m:"muito, insuportavelmente (sentimento)",f:"い-adj くて / な-adj で / V-て + たまらない · ならない",
+e:"Sentimento ou sensação forte que não dá para segurar. てならない é mais escrito e combina com sentimentos espontâneos (気がしてならない).",c:"Sujeito em geral é 'eu'.",
+x:[["今日は暑くてたまらない。","きょうは あつくて たまらない。","Hoje está um calor insuportável."],["何か悪いことが起こる気がしてならない。","なにか わるい ことが おこる きが して ならない。","Não consigo parar de sentir que algo ruim vai acontecer."]],
+q:[["彼女に会いたくて＿＿＿。",["たまらない","ならない","しかない","ようがない"],"かのじょに あいたくて たまらない。","Estou louco para vê-la.","Sentimento forte → てたまらない."],
+["将来のことが心配で＿＿＿。",["ならない","かねない","っこない","ほかない"],"しょうらいの ことが しんぱいで ならない。","Não consigo deixar de me preocupar com o futuro.","てならない."],
+["歯が痛＿＿＿たまらない。",["くて","いで","かって","くに"],"はが いたくて たまらない。","O dente dói demais.","い-adj → くて."]]},
+{id:"ja-g-zuniha",lvl:"N2",t:"〜ずにはいられない",m:"não consigo deixar de…",f:"V-ない (sem ない) + ずにはいられない · する → せずには",
+e:"Impulso impossível de segurar: rir, chorar, comentar.",c:"Mais coloquial: 〜ないではいられない.",
+x:[["その映画を見て、泣かずにはいられなかった。","その えいがを みて、なかずには いられなかった。","Vendo aquele filme, não consegui deixar de chorar."],["彼の話を聞くと、笑わずにはいられない。","かれの はなしを きくと、わらわずには いられない。","Ouvindo as histórias dele, não dá para não rir."]],
+q:[["かわいい子犬を見ると、触ら＿＿＿。",["ずにはいられない","ないことはない","ざるを得ない","かねない"],"かわいい こいぬを みると、さわらずには いられない。","Vendo um filhotinho fofo, não resisto a tocar.","Impulso → ずにはいられない."],
+["その不公平な話を聞いて、抗議＿＿＿いられなかった。",["せずには","しずには","するずには","さずには"],"その ふこうへいな はなしを きいて、こうぎ せずには いられなかった。","Ouvindo aquela injustiça, não pude deixar de protestar.","する → せずには."],
+["結果が気になって、確認せずには＿＿＿。",["いられない","ならない","かねる","しかない"],"けっかが きに なって、かくにん せずには いられない。","Fico tão curioso com o resultado que não resisto a conferir.","ずには + いられない."]]},
+{id:"ja-g-shidai",lvl:"N2",t:"〜次第",m:"assim que; depende de",f:"V-ます + 次第 (assim que) · N + 次第だ / 次第で (depende de)",
+e:"(1) Assim que algo acontecer, faço outra coisa — tom educado, futuro (決まり次第連絡します). (2) Depende de: 結果はあなた次第だ.",c:"Uso (1) não serve para passado: ✕着き次第電話した.",
+x:[["詳しいことがわかり次第、お知らせします。","くわしい ことが わかり しだい、おしらせ します。","Assim que soubermos os detalhes, avisaremos."],["成功するかどうかは、努力次第だ。","せいこう するか どうかは、どりょく しだいだ。","Ter sucesso ou não depende do esforço."]],
+q:[["準備ができ＿＿＿、出発しましょう。",["次第","とたん","最中","末に"],"じゅんびが でき しだい、しゅっぱつ しましょう。","Assim que estiver pronto, vamos sair.","Assim que (futuro) → 次第."],
+["行くかどうかは天気＿＿＿だ。",["次第","最中","うえ","向き"],"いくか どうかは てんき しだいだ。","Ir ou não depende do tempo.","Depende de → 次第だ."],
+["空港に着き次第、＿＿＿。",["電話します","電話しました","電話していました","電話したところです"],"くうこうに つき しだい、でんわ します。","Assim que chegar ao aeroporto, telefono.","次第 + ação futura."]]},
+{id:"ja-g-totan",lvl:"N2",t:"〜たとたん(に) / 〜か〜ないかのうちに",m:"no exato momento em que / mal… e já",f:"V-た + とたん(に) · V dicionário/た + か + V-ない + かのうちに",
+e:"とたん: logo depois, algo inesperado acontece (não é intenção do falante). か〜ないかのうちに: duas ações quase simultâneas.",c:"✕家に帰ったとたん、シャワーを浴びよう (intenção não cabe).",
+x:[["立ち上がったとたん、めまいがした。","たちあがった とたん、めまいが した。","No instante em que me levantei, fiquei tonto."],["ベルが鳴るか鳴らないかのうちに、学生たちは教室を出た。","ベルが なるか ならないかの うちに、がくせいたちは きょうしつを でた。","Mal o sinal tocou, os alunos saíram da sala."]],
+q:[["窓を開けた＿＿＿、虫が入ってきた。",["とたん","次第","最中","うえで"],"まどを あけた とたん、むしが はいって きた。","Mal abri a janela, entrou um inseto.","Inesperado logo após → とたん."],
+["横になるか＿＿＿かのうちに、眠ってしまった。",["ならない","なった","なる","なれ"],"よこに なるか ならないかの うちに、ねむって しまった。","Mal deitei, já dormi.","か + ない + かのうちに."],
+["彼は家に着いた＿＿＿、倒れてしまった。",["とたんに","次第","うちに","以上"],"かれは いえに ついた とたんに、たおれて しまった。","Ele desabou assim que chegou em casa.","とたんに."]]},
+{id:"ja-g-saichuu",lvl:"N2",t:"〜最中(に)",m:"bem no meio de",f:"N の / V-ている + 最中(に)",
+e:"Algo interrompe uma ação no seu ponto alto.",c:"Mais enfático que 〜中に.",
+x:[["会議の最中に、電話が鳴った。","かいぎの さいちゅうに、でんわが なった。","Bem no meio da reunião, o telefone tocou."],["料理をしている最中に、停電した。","りょうりを して いる さいちゅうに、ていでん した。","Faltou luz bem enquanto eu cozinhava."]],
+q:[["試合の＿＿＿、雨が降り出した。",["最中に","とたんに","次第","末に"],"しあいの さいちゅうに、あめが ふりだした。","Começou a chover no meio do jogo.","N の最中に."],
+["勉強している＿＿＿に、友だちが来た。",["最中","とたん","以上","反面"],"べんきょう して いる さいちゅうに、ともだちが きた。","Um amigo chegou bem enquanto eu estudava.","V-ている + 最中."],
+["発表の最中に、パソコンが＿＿＿。",["止まった","止まろう","止まるつもりだ","止めたい"],"はっぴょうの さいちゅうに、パソコンが とまった。","O computador travou no meio da apresentação.","Interrupção concreta."]]},
+{id:"ja-g-ueni",lvl:"N2",t:"〜うえ(に)",m:"além de (soma do mesmo tipo)",f:"forma simples (な-adj な / N の・である) + うえ(に)",
+e:"Acrescenta outra coisa na mesma direção (bom + bom, ruim + ruim).",c:"Diferente de 〜上で (depois de / no processo de).",
+x:[["この部屋は広いうえに、家賃も安い。","この へやは ひろい うえに、やちんも やすい。","Este apartamento é amplo e, além disso, o aluguel é barato."],["道に迷ったうえ、雨にも降られた。","みちに まよった うえ、あめにも ふられた。","Além de me perder, ainda peguei chuva."]],
+q:[["彼は頭がいい＿＿＿、性格もいい。",["うえに","反面","くせに","わりに"],"かれは あたまが いい うえに、せいかくも いい。","Ele é inteligente e, além disso, tem bom caráter.","Soma → うえに."],
+["この店は高い＿＿＿、サービスも悪い。",["うえに","一方で","からこそ","にしては"],"この みせは たかい うえに、サービスも わるい。","Esta loja é cara e, ainda por cima, o atendimento é ruim.","Ruim + ruim."],
+["彼女は親切な＿＿＿、とても明るい。",["うえに","うえで","ものの","以上"],"かのじょは しんせつな うえに、とても あかるい。","Ela é gentil e, além disso, muito alegre.","な-adj + なうえに."]]},
+{id:"ja-g-osore",lvl:"N2",t:"〜おそれがある",m:"há risco de (algo ruim)",f:"V dicionário / N の + おそれがある",
+e:"Formal: notícias, avisos. Sempre para algo negativo.",c:"台風が上陸するおそれがある.",
+x:[["大雨で川が氾濫するおそれがある。","おおあめで かわが はんらん する おそれが ある。","Com a chuva forte, há risco de o rio transbordar."],["この薬は眠くなるおそれがあります。","この くすりは ねむく なる おそれが あります。","Este remédio pode causar sono."]],
+q:[["今夜は大雪になる＿＿＿。",["おそれがある","ことはない","わけではない","ものだ"],"こんやは おおゆきに なる おそれが ある。","Há risco de nevasca hoje à noite.","Risco → おそれがある."],
+["この地域は津波の＿＿＿がある。",["おそれ","はず","わけ","つもり"],"この ちいきは つなみの おそれが ある。","Esta região tem risco de tsunami.","N の + おそれがある."],
+["放っておくと、病気が悪化する＿＿＿があります。",["おそれ","はず","わけ","もの"],"ほうって おくと、びょうきが あっか する おそれが あります。","Se deixar como está, a doença pode piorar.","おそれがあります."]]},
+{id:"ja-g-tsutsuaru",lvl:"N2",t:"〜つつある",m:"estar em processo de (mudança gradual)",f:"V-ます + つつある",
+e:"Mudança em andamento, tom escrito/jornalístico.",c:"≈ 〜ている (processo), mas mais formal.",
+x:[["地球の気温は上がりつつある。","ちきゅうの きおんは あがりつつ ある。","A temperatura da Terra está subindo."],["景気は回復しつつある。","けいきは かいふく しつつ ある。","A economia está se recuperando."]],
+q:[["日本の人口は減り＿＿＿。",["つつある","かねない","がちだ","っこない"],"にほんの じんこうは へりつつ ある。","A população japonesa está diminuindo.","Processo → つつある."],
+["状況は少しずつ変わり＿＿＿ある。",["つつ","ながら","たり","ても"],"じょうきょうは すこしずつ かわりつつ ある。","A situação está mudando pouco a pouco.","V-ます + つつある."],
+["新しい技術が広まり＿＿＿。",["つつある","ようがない","しかない","ずにはいられない"],"あたらしい ぎじゅつが ひろまりつつ ある。","A nova tecnologia está se espalhando.","つつある."]]},
+{id:"ja-g-ppoi",lvl:"N2",t:"〜っぽい / 〜げ",m:"parecido com, com jeito de / aparenta (sentimento)",f:"N / V-ます / い-adj (sem い) + っぽい · い-adj (sem い) / な-adj + げ",
+e:"っぽい: coloquial, tendência ou aparência (子どもっぽい, 忘れっぽい, 白っぽい). げ: sentimento que se nota no rosto (寂しげ, 楽しげ), mais escrito.",c:"忘れっぽい = esquecido (tendência).",
+x:[["彼は大人なのに、考え方が子どもっぽい。","かれは おとななのに、かんがえかたが こどもっぽい。","Ele é adulto, mas pensa como criança."],["彼女は寂しげな顔で窓の外を見ていた。","かのじょは さびしげな かおで まどの そとを みて いた。","Ela olhava pela janela com um ar solitário."]],
+q:[["最近、忘れ＿＿＿なった。",["っぽく","げに","がちに","らしく"],"さいきん、わすれっぽく なった。","Ultimamente fiquei esquecido.","V-ます + っぽい."],
+["子どもたちは楽し＿＿＿に遊んでいる。",["げ","っぽい","がち","気味"],"こどもたちは たのしげに あそんで いる。","As crianças brincam com ar alegre.","Sentimento visível → げ."],
+["この服は少し安＿＿＿見える。",["っぽく","げに","がちに","さに"],"この ふくは すこし やすっぽく みえる。","Esta roupa parece meio barata.","安っぽい."]]},
+{id:"ja-g-muke",lvl:"N2",t:"〜向け / 〜向き",m:"feito para (público) / adequado para",f:"N + 向け(の) · N + 向き(の / だ)",
+e:"向け: produzido de propósito para um público (子ども向けの本). 向き: por natureza combina com (この部屋は南向き; 初心者向きのコース).",c:"Também 向き = direção (南向き).",
+x:[["これは外国人向けの日本語の新聞だ。","これは がいこくじん むけの にほんごの しんぶんだ。","Este é um jornal em japonês feito para estrangeiros."],["この仕事は細かい作業が好きな人向きだ。","この しごとは こまかい さぎょうが すきな ひと むきだ。","Este trabalho combina com quem gosta de tarefas minuciosas."]],
+q:[["これは高齢者＿＿＿に作られたスマホだ。",["向け","向き","げ","っぽい"],"これは こうれいしゃ むけに つくられた スマホだ。","Este celular foi feito para idosos.","Feito para → 向け."],
+["この料理は辛くないので、子ども＿＿＿だ。",["向き","向け","次第","最中"],"この りょうりは からく ないので、こども むきだ。","Este prato não é apimentado, então é adequado para crianças.","Adequado por natureza → 向き."],
+["初心者＿＿＿の講座を探している。",["向け","げ","がち","以上"],"しょしんしゃ むけの こうざを さがして いる。","Procuro um curso para iniciantes.","向けの + N."]]},
+{id:"ja-g-womegutte",lvl:"N2",t:"〜をめぐって",m:"em torno de (disputa, debate)",f:"N + をめぐって / をめぐる N",
+e:"Tema central de uma discussão, conflito ou polêmica com várias partes.",c:"Mais forte que について: implica debate.",
+x:[["新しい空港の建設をめぐって、住民の意見が分かれている。","あたらしい くうこうの けんせつを めぐって、じゅうみんの いけんが わかれて いる。","As opiniões dos moradores estão divididas sobre a construção do novo aeroporto."],["遺産をめぐる争いが続いている。","いさんを めぐる あらそいが つづいて いる。","Continua a disputa pela herança."]],
+q:[["その法案＿＿＿、国会で激しい議論があった。",["をめぐって","をこめて","を通じて","をもとに"],"その ほうあんを めぐって、こっかいで はげしい ぎろんが あった。","Houve debate acalorado no parlamento em torno daquele projeto de lei.","Debate → をめぐって."],
+["土地を＿＿＿トラブルが起きた。",["めぐる","こめた","問わず","通じた"],"とちを めぐる トラブルが おきた。","Houve um problema em torno do terreno.","をめぐる + N."],
+["給料＿＿＿、会社と組合が対立している。",["をめぐって","に限って","に沿って","にとって"],"きゅうりょうを めぐって、かいしゃと くみあいが たいりつ して いる。","Empresa e sindicato estão em conflito por causa dos salários.","をめぐって."]]},
+{id:"ja-g-wokomete",lvl:"N2",t:"〜をこめて",m:"com (sentimento posto em algo)",f:"N + をこめて / をこめた N",
+e:"Pôr amor, gratidão, desejo numa ação ou objeto.",c:"愛をこめて = com amor.",
+x:[["感謝の気持ちをこめて、手紙を書いた。","かんしゃの きもちを こめて、てがみを かいた。","Escrevi uma carta com gratidão."],["母が心をこめて作った料理だ。","ははが こころを こめて つくった りょうりだ。","É uma comida que minha mãe fez com carinho."]],
+q:[["平和への願い＿＿＿、鶴を折った。",["をこめて","をめぐって","を問わず","を通じて"],"へいわへの ねがいを こめて、つるを おった。","Dobrei garças com um desejo de paz.","Sentimento → をこめて."],
+["心を＿＿＿歌います。",["こめて","めぐって","問わず","かまわず"],"こころを こめて うたいます。","Vou cantar de coração.","心をこめて."],
+["愛を＿＿＿プレゼント。",["こめた","めぐる","通じた","問わない"],"あいを こめた プレゼント。","Um presente dado com amor.","をこめた + N."]]},
+{id:"ja-g-ageku",lvl:"N2",t:"〜あげく / 〜末に",m:"no fim (depois de muito) — resultado ruim / após muito esforço",f:"V-た / N の + あげく(に) · V-た / N の + 末(に)",
+e:"Depois de um processo longo. あげく quase sempre traz resultado ruim ou frustrante; 末に é neutro e combina com esforço (苦労の末に成功した).",c:"さんざん〜たあげく é muito comum.",
+x:[["さんざん迷ったあげく、何も買わなかった。","さんざん まよった あげく、なにも かわなかった。","Depois de hesitar muito, acabei não comprando nada."],["長い話し合いの末に、ようやく結論が出た。","ながい はなしあいの すえに、ようやく けつろんが でた。","Depois de uma longa discussão, finalmente chegou-se a uma conclusão."]],
+q:[["彼は友だちと口論した＿＿＿、けんかになった。",["あげく","次第","とたん","最中"],"かれは ともだちと こうろん した あげく、けんかに なった。","Depois de discutir com o amigo, acabou brigando.","Resultado ruim → あげく."],
+["何年もの研究の＿＿＿、新しい薬が完成した。",["末に","あげく","最中に","うえに"],"なんねんもの けんきゅうの すえに、あたらしい くすりが かんせい した。","Depois de anos de pesquisa, o novo remédio ficou pronto.","Esforço → 末に."],
+["よく考えた＿＿＿、留学することに決めた。",["末","わりに","以上","反面"],"よく かんがえた すえ、りゅうがく する ことに きめた。","Depois de pensar muito, decidi fazer intercâmbio.","末 = depois de muito."]]},
+{id:"ja-g-ppanashi",lvl:"N2",t:"〜っぱなし / 〜きり",m:"deixar (do jeito que está) / só, desde então",f:"V-ます + っぱなし · V-た + きり / N + きり",
+e:"っぱなし: algo fica no estado em que foi deixado, com crítica (電気をつけっぱなし). きり: limite (二人きり) ou 'desde então nada' (出かけたきり帰ってこない).",c:"立ちっぱなし = em pé o tempo todo.",
+x:[["テレビをつけっぱなしで寝てしまった。","テレビを つけっぱなしで ねて しまった。","Dormi com a TV ligada."],["彼は朝出かけたきり、まだ帰ってこない。","かれは あさ でかけた きり、まだ かえって こない。","Ele saiu de manhã e até agora não voltou."]],
+q:[["窓を開け＿＿＿にしないでください。",["っぱなし","きり","がち","っぽい"],"まどを あけっぱなしに しないで ください。","Não deixe a janela aberta.","Deixado assim → っぱなし."],
+["彼とは去年会った＿＿＿、連絡していない。",["きり","っぱなし","とたん","次第"],"かれとは きょねん あった きり、れんらく して いない。","Desde que o vi no ano passado, não nos falamos mais.","Desde então nada → きり."],
+["一日中立ち＿＿＿で、足が痛い。",["っぱなし","きり","げ","向き"],"いちにちじゅう たちっぱなしで、あしが いたい。","Fiquei em pé o dia todo, e meus pés doem.","立ちっぱなし."]]},
+{id:"ja-g-toiuyori",lvl:"N2",t:"〜というより",m:"mais do que (melhor dizendo)",f:"forma simples (N / な-adj sem だ) + というより(むしろ)",
+e:"Corrige uma descrição por outra mais exata.",c:"Muitas vezes com むしろ.",
+x:[["今日は暖かいというより、暑いくらいだ。","きょうは あたたかい というより、あついくらいだ。","Hoje, mais do que quente, está calor de verdade."],["彼は友だちというより、家族のような存在だ。","かれは ともだち というより、かぞくの ような そんざいだ。","Ele é mais família do que amigo."]],
+q:[["この部屋は静か＿＿＿、寂しい。",["というより","にしては","わりに","からこそ"],"この へやは しずか というより、さびしい。","Este quarto, mais do que silencioso, é solitário.","Correção → というより."],
+["彼の話は説明というより、むしろ＿＿＿だ。",["言い訳","説明","質問","答え"],"かれの はなしは せつめい というより、むしろ いいわけだ。","O que ele disse é mais desculpa do que explicação.","というより〜むしろ."],
+["これは趣味＿＿＿、もう仕事だ。",["というより","として","にとって","に限って"],"これは しゅみ というより、もう しごとだ。","Isto já é mais trabalho do que hobby.","というより."]]},
+{id:"ja-g-nihokanaranai",lvl:"N2",t:"〜にほかならない",m:"não é outra coisa senão, é exatamente",f:"N + にほかならない · 〜から + にほかならない",
+e:"Afirmação enfática e formal: a verdadeira razão ou natureza é esta.",c:"成功したのは努力の結果にほかならない.",
+x:[["彼が成功したのは、毎日の努力の結果にほかならない。","かれが せいこう したのは、まいにちの どりょくの けっかに ほかならない。","O sucesso dele não é outra coisa senão o resultado do esforço diário."],["親が厳しいのは、子どもを愛しているからにほかならない。","おやが きびしいのは、こどもを あいして いるから に ほかならない。","Os pais são rígidos justamente porque amam os filhos."]],
+q:[["この成功はみんなの協力の結果＿＿＿。",["にほかならない","しかない","ことはない","ものではない"],"この せいこうは みんなの きょうりょくの けっかに ほかならない。","Este sucesso é exatamente fruto da cooperação de todos.","Ênfase formal → にほかならない."],
+["彼が怒ったのは、君を心配している＿＿＿にほかならない。",["から","ので","ため","のに"],"かれが おこったのは、きみを しんぱい して いるからに ほかならない。","Ele ficou bravo justamente porque se preocupa com você.","から + にほかならない."],
+["教育とは、人を育てること＿＿＿。",["にほかならない","にすぎない","に限って","に際して"],"きょういくとは、ひとを そだてる ことに ほかならない。","Educação é nada menos que formar pessoas.","にほかならない."]]},
+{id:"ja-g-naikotohanai",lvl:"N2",t:"〜ないことはない / 〜ないこともない",m:"não é que não… (dá, mas com ressalva)",f:"V-ない / い-adj くない + ことはない · こともない",
+e:"Possibilidade fraca ou concordância morna: dá para fazer, mas…",c:"Diferente de 〜ことはない (não precisa).",
+x:[["納豆は食べられないことはないが、あまり好きではない。","なっとうは たべられない ことは ないが、あまり すきでは ない。","Não é que eu não consiga comer natto, mas não gosto muito."],["急げば、間に合わないこともない。","いそげば、まにあわない ことも ない。","Se correr, não é impossível chegar a tempo."]],
+q:[["お酒は飲め＿＿＿が、すぐ顔が赤くなる。",["ないことはない","ないわけにはいかない","ずにはいられない","っこない"],"おさけは のめない ことは ないが、すぐ かおが あかく なる。","Não é que eu não beba, mas fico vermelho rápido.","Ressalva → ないことはない."],
+["この問題は難しいが、わから＿＿＿。",["ないこともない","ないことだ","ずにいる","ようがない"],"この もんだいは むずかしいが、わからない ことも ない。","O problema é difícil, mas não é que eu não entenda.","ないこともない."],
+["そんなに心配する＿＿＿。",["ことはない","ないことはない","ものだ","ずにはいられない"],"そんなに しんぱい する ことは ない。","Não precisa se preocupar tanto.","Contraste: ことはない = não precisa."]]}
+);
+
+/* ===== Conteúdo v2.11 — JAPONÊS: trechos novos (N3/N2), frases mais longas ===== */
+JA_TRECHOS.push(
+{id:"ja-t-v11-01",lvl:"N3",titulo:"夏休みの宿題",frases:[
+["小学生のころ、夏休みの宿題はいつも最後の三日間でまとめてやっていました。","しょうがくせいの ころ、なつやすみの しゅくだいは いつも さいごの みっかかんで まとめて やって いました。","No primário, eu sempre fazia a lição das férias de verão toda de uma vez nos últimos três dias."],
+["特に大変だったのは絵日記で、天気を思い出すのにいつも苦労しました。","とくに たいへん だったのは えにっきで、てんきを おもいだすのに いつも くろう しました。","O mais difícil era o diário ilustrado: eu sempre sofria para lembrar como estava o tempo."],
+["母は毎年「今年こそ早めに始めなさい」と言いましたが、結局同じことの繰り返しでした。","ははは まいとし「ことしこそ はやめに はじめなさい」と いいましたが、けっきょく おなじ ことの くりかえし でした。","Todo ano minha mãe dizia 'este ano comece cedo', mas no fim era sempre a mesma coisa."],
+["大人になった今でも、締め切りの直前にならないと集中できない性格は変わっていません。","おとなに なった いまでも、しめきりの ちょくぜんに ならないと しゅうちゅう できない せいかくは かわって いません。","Mesmo adulto, meu jeito de só conseguir me concentrar às vésperas do prazo não mudou."],
+["ただ、最近は計画表を作って、少しずつ進めるように努力しています。","ただ、さいきんは けいかくひょうを つくって、すこしずつ すすめる ように どりょく して います。","Mas, ultimamente, tenho feito um cronograma e me esforçado para avançar aos poucos."]]},
+{id:"ja-t-v11-02",lvl:"N3",titulo:"新しい先生",frases:[
+["四月から、娘のクラスに大学を卒業したばかりの若い先生が来ました。","しがつから、むすめの クラスに だいがくを そつぎょう した ばかりの わかい せんせいが きました。","Desde abril, a turma da minha filha tem um professor jovem, recém-formado."],
+["最初は経験が少ないので心配でしたが、子どもたちの話をよく聞いてくれる先生でした。","さいしょは けいけんが すくないので しんぱい でしたが、こどもたちの はなしを よく きいて くれる せんせい でした。","No começo fiquei preocupado pela pouca experiência, mas ele é um professor que escuta bem as crianças."],
+["授業の後も教室に残って、わからないところを一人ずつ説明してくれるそうです。","じゅぎょうの あとも きょうしつに のこって、わからない ところを ひとりずつ せつめい して くれる そうです。","Dizem que ele fica na sala depois da aula para explicar a cada um o que não entendeu."],
+["そのおかげで、算数が苦手だった娘も、最近は宿題を楽しそうにやっています。","その おかげで、さんすうが にがて だった むすめも、さいきんは しゅくだいを たのしそうに やって います。","Graças a isso, até minha filha, que tinha dificuldade em matemática, faz a lição com prazer."],
+["いい先生かどうかは、経験の長さだけでは決まらないのだと思いました。","いい せんせいか どうかは、けいけんの ながさ だけでは きまらないのだと おもいました。","Pensei que ser bom professor não depende só do tempo de experiência."]]},
+{id:"ja-t-v11-03",lvl:"N3",titulo:"朝のコーヒー",frases:[
+["毎朝、仕事に行く前に近所の喫茶店でコーヒーを一杯飲むのが習慣です。","まいあさ、しごとに いく まえに きんじょの きっさてんで コーヒーを いっぱい のむのが しゅうかん です。","Todo dia, antes do trabalho, tenho o hábito de tomar um café no café do bairro."],
+["店のマスターは七十歳を過ぎていますが、豆を選ぶ目は誰よりも厳しいです。","みせの マスターは ななじっさいを すぎて いますが、まめを えらぶ めは だれよりも きびしい です。","O dono já passou dos setenta, mas é o mais exigente de todos na escolha dos grãos."],
+["私が来ると、何も言わなくても、いつものコーヒーを出してくれます。","わたしが くると、なにも いわなくても、いつもの コーヒーを だして くれます。","Quando chego, mesmo sem eu dizer nada, ele serve o café de sempre."],
+["その十五分間だけは、スマホも見ないで、新聞を読みながらゆっくり過ごします。","その じゅうごふんかん だけは、スマホも みないで、しんぶんを よみながら ゆっくり すごします。","Só nesses quinze minutos, nem olho o celular: fico tranquilo lendo o jornal."],
+["忙しい一日の前に、こういう静かな時間があることがありがたいです。","いそがしい いちにちの まえに、こう いう しずかな じかんが ある ことが ありがたい です。","Sou grato por ter um momento tranquilo assim antes de um dia corrido."]]},
+{id:"ja-t-v11-04",lvl:"N3",titulo:"スマホを落とした日",frases:[
+["先週、駅のホームでスマホを落として、画面が割れてしまいました。","せんしゅう、えきの ホームで スマホを おとして、がめんが われて しまいました。","Semana passada deixei o celular cair na plataforma da estação e a tela trincou."],
+["修理に出すと一週間かかると言われ、その間スマホなしで生活することになりました。","しゅうりに だすと いっしゅうかん かかると いわれ、その あいだ スマホ なしで せいかつ する ことに なりました。","Disseram que o conserto levaria uma semana, e tive de viver sem celular nesse período."],
+["最初は不安で、何度もポケットに手を入れてしまいました。","さいしょは ふあんで、なんども ポケットに てを いれて しまいました。","No começo fiquei ansioso e várias vezes pus a mão no bolso sem querer."],
+["でも三日目ぐらいから、電車の中で本を読んだり、景色を眺めたりする余裕が出てきました。","でも みっかめ ぐらいから、でんしゃの なかで ほんを よんだり、けしきを ながめたり する よゆうが でて きました。","Mas a partir do terceiro dia comecei a ter calma para ler no trem e olhar a paisagem."],
+["スマホが戻ってきた今も、週に一日は電源を切る日を作っています。","スマホが もどって きた いまも、しゅうに いちにちは でんげんを きる ひを つくって います。","Mesmo agora, com o celular de volta, reservo um dia por semana para deixá-lo desligado."]]},
+{id:"ja-t-v11-05",lvl:"N3",titulo:"ピアノを再開する",frases:[
+["子どものころ習っていたピアノを、三十歳になって再び始めることにしました。","こどもの ころ ならって いた ピアノを、さんじゅっさいに なって ふたたび はじめる ことに しました。","Aos trinta anos, decidi voltar a tocar o piano que eu estudava quando criança."],
+["指が思うように動かなくて、簡単な曲でも何度も間違えてしまいます。","ゆびが おもう ように うごかなくて、かんたんな きょくでも なんども まちがえて しまいます。","Os dedos não se mexem como eu quero, e erro várias vezes até em peças fáceis."],
+["それでも、毎晩三十分だけ練習を続けると、少しずつ音がきれいになってきました。","それでも、まいばん さんじゅっぷん だけ れんしゅうを つづけると、すこしずつ おとが きれいに なって きました。","Mesmo assim, praticando só trinta minutos toda noite, o som foi ficando mais bonito."],
+["子どものころは練習が嫌いでしたが、今は自分で選んだので楽しく感じます。","こどもの ころは れんしゅうが きらい でしたが、いまは じぶんで えらんだので たのしく かんじます。","Quando criança eu detestava treinar; agora, como fui eu que escolhi, acho divertido."],
+["いつか好きなショパンの曲を、最後まで弾けるようになりたいです。","いつか すきな ショパンの きょくを、さいごまで ひける ように なりたい です。","Quero um dia conseguir tocar até o fim a minha peça favorita de Chopin."]]},
+{id:"ja-t-v11-06",lvl:"N3",titulo:"台風の夜",frases:[
+["昨日の夜、大きな台風が私の町を通過しました。","きのうの よる、おおきな たいふうが わたしの まちを つうか しました。","Ontem à noite, um tufão forte passou pela minha cidade."],
+["夕方から風がどんどん強くなり、窓がガタガタと音を立て始めました。","ゆうがたから かぜが どんどん つよく なり、まどが ガタガタと おとを たて はじめました。","A partir do fim da tarde o vento foi ficando cada vez mais forte e as janelas começaram a chacoalhar."],
+["念のため、懐中電灯と水を用意して、早めに寝ることにしました。","ねんの ため、かいちゅう でんとうと みずを ようい して、はやめに ねる ことに しました。","Por precaução, separei lanterna e água e resolvi dormir cedo."],
+["夜中に一度停電しましたが、朝にはもう電気が戻っていました。","よなかに いちど ていでん しましたが、あさには もう でんきが もどって いました。","Faltou luz uma vez de madrugada, mas de manhã a energia já tinha voltado."],
+["外に出てみると、道には折れた枝や看板がたくさん落ちていました。","そとに でて みると、みちには おれた えだや かんばんが たくさん おちて いました。","Quando saí, a rua estava cheia de galhos quebrados e placas caídas."]]},
+{id:"ja-t-v11-07",lvl:"N3",titulo:"祖父の時計",frases:[
+["私の机の上には、祖父から受け継いだ古い腕時計が置いてあります。","わたしの つくえの うえには、そふから うけついだ ふるい うでどけいが おいて あります。","Na minha mesa há um relógio de pulso antigo que herdei do meu avô."],
+["祖父は若いころ、初めての給料でこの時計を買ったそうです。","そふは わかい ころ、はじめての きゅうりょうで この とけいを かった そうです。","Dizem que meu avô o comprou com o primeiro salário, quando era jovem."],
+["何度も修理に出しながら、五十年以上大切に使い続けていました。","なんども しゅうりに だしながら、ごじゅうねん いじょう たいせつに つかい つづけて いました。","Mandando consertar várias vezes, ele o usou com carinho por mais de cinquenta anos."],
+["今では時間が少しずれることもありますが、私には新しい時計より価値があります。","いまでは じかんが すこし ずれる ことも ありますが、わたしには あたらしい とけいより かちが あります。","Hoje às vezes ele atrasa um pouco, mas para mim vale mais que um relógio novo."],
+["物を長く大切に使うことの意味を、この時計が教えてくれている気がします。","ものを ながく たいせつに つかう ことの いみを、この とけいが おしえて くれて いる きが します。","Sinto que este relógio me ensina o valor de cuidar das coisas por muito tempo."]]},
+{id:"ja-t-v11-08",lvl:"N3",titulo:"料理教室",frases:[
+["一人暮らしを始めてから、外食ばかりで体調が悪くなってきました。","ひとりぐらしを はじめて から、がいしょく ばかりで たいちょうが わるく なって きました。","Desde que comecei a morar sozinho, só comendo fora, minha saúde começou a piorar."],
+["そこで、週に一回、近くの料理教室に通うことにしました。","そこで、しゅうに いっかい、ちかくの りょうり きょうしつに かよう ことに しました。","Então decidi frequentar uma aula de culinária perto de casa uma vez por semana."],
+["最初の授業では、だしの取り方と簡単な味噌汁の作り方を習いました。","さいしょの じゅぎょうでは、だしの とりかたと かんたんな みそしるの つくりかたを ならいました。","Na primeira aula aprendi a fazer caldo dashi e uma sopa de missô simples."],
+["家で作ってみたら、思っていたより簡単で、しかもずっとおいしかったです。","いえで つくって みたら、おもって いたより かんたんで、しかも ずっと おいしかった です。","Quando fiz em casa, foi mais fácil do que eu imaginava e muito mais gostoso."],
+["今では、週末にまとめておかずを作って、平日のお弁当にしています。","いまでは、しゅうまつに まとめて おかずを つくって、へいじつの おべんとうに して います。","Agora preparo os acompanhamentos no fim de semana e levo de marmita nos dias úteis."]]},
+{id:"ja-t-v11-09",lvl:"N3",titulo:"図書館のボランティア",frases:[
+["土曜日の午前中、近くの図書館で子どもに絵本を読むボランティアをしています。","どようびの ごぜんちゅう、ちかくの としょかんで こどもに えほんを よむ ボランティアを して います。","Aos sábados de manhã, faço voluntariado lendo livros ilustrados para crianças na biblioteca do bairro."],
+["初めは緊張して、声が小さくなってしまいました。","はじめは きんちょう して、こえが ちいさく なって しまいました。","No início fiquei nervoso e minha voz saía baixinha."],
+["でも、子どもたちが目を輝かせて聞いてくれるので、だんだん楽しくなってきました。","でも、こどもたちが めを かがやかせて きいて くれるので、だんだん たのしく なって きました。","Mas, como as crianças ouvem com os olhos brilhando, fui gostando cada vez mais."],
+["読み終わると、「もう一回！」と言われることもよくあります。","よみおわると、「もう いっかい！」と いわれる ことも よく あります。","Quando termino, muitas vezes me pedem: 'De novo!'."],
+["本を好きになるきっかけを作れたら、こんなにうれしいことはありません。","ほんを すきに なる きっかけを つくれたら、こんなに うれしい ことは ありません。","Se eu puder ser o começo do gosto delas pela leitura, nada me deixaria mais feliz."]]},
+{id:"ja-t-v11-10",lvl:"N3",titulo:"引っ越し先の町",frases:[
+["転勤で、生まれ育った東京から北海道の小さな町に引っ越しました。","てんきんで、うまれ そだった とうきょうから ほっかいどうの ちいさな まちに ひっこしました。","Por causa de uma transferência, me mudei de Tóquio, onde nasci, para uma cidadezinha de Hokkaido."],
+["冬の寒さは想像以上で、最初の年は毎朝雪かきをするのが本当につらかったです。","ふゆの さむさは そうぞう いじょうで、さいしょの としは まいあさ ゆきかきを するのが ほんとうに つらかった です。","O frio do inverno foi além do que eu imaginava; no primeiro ano, tirar neve toda manhã foi duríssimo."],
+["でも、近所の人たちが雪の日に声をかけてくれたり、野菜を分けてくれたりしました。","でも、きんじょの ひとたちが ゆきの ひに こえを かけて くれたり、やさいを わけて くれたり しました。","Mas os vizinhos vinham falar comigo nos dias de neve e dividiam verduras."],
+["東京では隣に誰が住んでいるかも知りませんでしたが、ここでは町全体が家族のようです。","とうきょうでは となりに だれが すんで いるかも しりません でしたが、ここでは まち ぜんたいが かぞくの ようです。","Em Tóquio eu nem sabia quem morava ao lado; aqui a cidade inteira parece uma família."],
+["今では、ここを離れるのが寂しいと思うほど、この町が好きになりました。","いまでは、ここを はなれるのが さびしいと おもう ほど、この まちが すきに なりました。","Hoje gosto tanto desta cidade que me dá tristeza pensar em sair daqui."]]},
+{id:"ja-t-v11-11",lvl:"N3",titulo:"ランニングを始めた理由",frases:[
+["健康診断で運動不足だと言われたのをきっかけに、ランニングを始めました。","けんこう しんだんで うんどう ぶそくだと いわれたのを きっかけに、ランニングを はじめました。","Comecei a correr depois que, no check-up, me disseram que eu era sedentário."],
+["最初は一キロ走っただけで息が苦しくなり、途中で何度も歩いてしまいました。","さいしょは いちキロ はしった だけで いきが くるしく なり、とちゅうで なんども あるいて しまいました。","No começo, só de correr um quilômetro eu ficava sem fôlego e parava para andar várias vezes."],
+["それでも、朝の涼しい時間に走ると、頭がすっきりして一日の調子がいいのです。","それでも、あさの すずしい じかんに はしると、あたまが すっきり して いちにちの ちょうしが いいのです。","Mesmo assim, correndo de manhã cedo, com o ar fresco, a cabeça fica leve e o dia rende."],
+["三か月たった今では、五キロを止まらずに走れるようになりました。","さんかげつ たった いまでは、ごキロを とまらずに はしれる ように なりました。","Agora, depois de três meses, consigo correr cinco quilômetros sem parar."],
+["来年の春には、地元のハーフマラソンに挑戦するつもりです。","らいねんの はるには、じもとの ハーフ マラソンに ちょうせん する つもりです。","Na próxima primavera, pretendo encarar a meia maratona da cidade."]]},
+{id:"ja-t-v11-12",lvl:"N3",titulo:"忘れ物の傘",frases:[
+["日本の駅の忘れ物センターには、毎日たくさんの傘が届けられます。","にほんの えきの わすれもの センターには、まいにち たくさんの かさが とどけられます。","Nos achados e perdidos das estações japonesas chegam muitos guarda-chuvas todos os dias."],
+["特に、朝は雨が降っていて、帰りは晴れている日に多いそうです。","とくに、あさは あめが ふって いて、かえりは はれて いる ひに おおい そうです。","Dizem que isso acontece principalmente nos dias em que chove de manhã e faz sol na volta."],
+["安いビニール傘の場合、持ち主が取りに来ることはほとんどありません。","やすい ビニールがさの ばあい、もちぬしが とりに くる ことは ほとんど ありません。","No caso dos guarda-chuvas baratos de plástico, o dono quase nunca vem buscar."],
+["一定の期間が過ぎた傘は、リサイクルされたり、寄付されたりします。","いってい きかんが すぎた かさは、リサイクル されたり、きふ されたり します。","Os que passam de certo prazo são reciclados ou doados."],
+["私も、気に入った傘を買ってから、忘れないように気をつけるようになりました。","わたしも、きに いった かさを かって から、わすれない ように きを つける ように なりました。","Eu também, depois de comprar um guarda-chuva de que gosto, passei a ter cuidado para não esquecer."]]},
+{id:"ja-t-v11-13",lvl:"N2",titulo:"AIと仕事",frases:[
+["ここ数年で、文章を書いたり絵を描いたりするAIが急速に広まりつつある。","ここ すうねんで、ぶんしょうを かいたり えを かいたり する エーアイが きゅうそくに ひろまりつつ ある。","Nos últimos anos, IAs que escrevem textos e desenham estão se espalhando rapidamente."],
+["便利になった反面、自分の仕事がなくなるのではないかと不安を感じる人も少なくない。","べんりに なった はんめん、じぶんの しごとが なくなるのでは ないかと ふあんを かんじる ひとも すくなく ない。","Ficou mais prático, mas, em contrapartida, não são poucos os que temem perder o emprego."],
+["しかし、AIはあくまで道具であり、何を作るかを決めるのは人間にほかならない。","しかし、エーアイは あくまで どうぐで あり、なにを つくるかを きめるのは にんげんに ほかならない。","Mas a IA é apenas uma ferramenta; quem decide o que criar é, sem dúvida, o ser humano."],
+["大切なのは、AIに任せる部分と、自分にしかできない部分を見極めることだろう。","たいせつなのは、エーアイに まかせる ぶぶんと、じぶんに しか できない ぶぶんを みきわめる ことだろう。","O importante, talvez, seja distinguir o que deixar para a IA e o que só nós podemos fazer."],
+["技術の変化を恐れるより、それをどう使うかを考えるべきではないだろうか。","ぎじゅつの へんかを おそれる より、それを どう つかうかを かんがえる べきでは ないだろうか。","Em vez de temer a mudança tecnológica, não deveríamos pensar em como usá-la?"]]},
+{id:"ja-t-v11-14",lvl:"N2",titulo:"芸術は役に立つか",frases:[
+["「音楽や絵画は、生活の役に立たない」と言う人がいる。","「おんがくや かいがは、せいかつの やくに たたない」と いう ひとが いる。","Há quem diga que música e pintura não servem para nada na vida."],
+["確かに、芸術はお腹を満たしてくれるわけでも、病気を治してくれるわけでもない。","たしかに、げいじゅつは おなかを みたして くれる わけでも、びょうきを なおして くれる わけでも ない。","De fato, a arte não enche a barriga nem cura doenças."],
+["しかし、つらいときに一曲の音楽に救われた経験を持つ人は多いのではないか。","しかし、つらい ときに いっきょくの おんがくに すくわれた けいけんを もつ ひとは おおいのでは ないか。","Mas não são muitos os que já foram salvos por uma música num momento difícil?"],
+["役に立つかどうかという基準だけで、人間の活動を測ることはできないのだ。","やくに たつか どうか という きじゅん だけで、にんげんの かつどうを はかる ことは できないのだ。","Não dá para medir a atividade humana só pelo critério de ser útil ou não."],
+["むしろ、役に立たないからこそ、芸術は人の心を自由にするのかもしれない。","むしろ、やくに たたない からこそ、げいじゅつは ひとの こころを じゆうに するのかも しれない。","Talvez seja justamente por não ser útil que a arte liberta o coração das pessoas."]]},
+{id:"ja-t-v11-15",lvl:"N2",titulo:"少子化と学校",frases:[
+["子どもの数が減るにつれて、地方では学校の統合が進んでいる。","こどもの かずが へるに つれて、ちほうでは がっこうの とうごうが すすんで いる。","À medida que o número de crianças diminui, as escolas do interior vêm sendo fundidas."],
+["統合によって設備が整う一方で、通学に一時間以上かかる子どもも出てきた。","とうごうに よって せつびが ととのう いっぽうで、つうがくに いちじかん いじょう かかる こどもも でて きた。","A fusão melhora a estrutura, mas, por outro lado, há crianças que levam mais de uma hora para chegar à escola."],
+["学校がなくなると、地域の祭りや行事を支える人も少なくなりかねない。","がっこうが なくなると、ちいきの まつりや ぎょうじを ささえる ひとも すくなく なりかねない。","Sem escola, pode diminuir também quem sustenta as festas e eventos locais."],
+["そのため、廃校を公民館やカフェとして利用する取り組みも増えている。","その ため、はいこうを こうみんかんや カフェ として りよう する とりくみも ふえて いる。","Por isso, aumentam as iniciativas de usar escolas fechadas como centros comunitários ou cafés."],
+["学校は、教育の場であるだけでなく、地域をつなぐ場でもあるのだ。","がっこうは、きょういくの ばで ある だけで なく、ちいきを つなぐ ばでも あるのだ。","A escola não é só lugar de ensino: é também o que une a comunidade."]]},
+{id:"ja-t-v11-16",lvl:"N2",titulo:"読書の習慣",frases:[
+["忙しい社会人にとって、本を読む時間を作るのは簡単ではない。","いそがしい しゃかいじんに とって、ほんを よむ じかんを つくるのは かんたんでは ない。","Para quem trabalha e vive ocupado, arranjar tempo para ler não é fácil."],
+["私も以前は「時間がないから読めない」と言い訳ばかりしていた。","わたしも いぜんは「じかんが ないから よめない」と いいわけ ばかり して いた。","Eu também vivia me desculpando: 'não tenho tempo, então não leio'."],
+["ところが、寝る前の十五分だけと決めたところ、一か月で三冊も読めたのである。","ところが、ねる まえの じゅうごふん だけと きめた ところ、いっかげつで さんさつも よめたので ある。","Porém, quando decidi ler só quinze minutos antes de dormir, consegui ler três livros num mês."],
+["大切なのは、まとまった時間を待つことではなく、短い時間を積み重ねることだ。","たいせつなのは、まとまった じかんを まつ ことでは なく、みじかい じかんを つみかさねる ことだ。","O importante não é esperar um tempo livre grande, e sim somar momentos curtos."],
+["この方法は、語学や運動など、ほかのことにも応用できるに違いない。","この ほうほうは、ごがくや うんどう など、ほかの ことにも おうよう できるに ちがいない。","Este método com certeza serve também para outras coisas, como idiomas e exercício."]]},
+{id:"ja-t-v11-17",lvl:"N2",titulo:"空き家の再生",frases:[
+["古い空き家を買い取って、自分たちで修理して住む若い夫婦が増えている。","ふるい あきやを かいとって、じぶんたちで しゅうり して すむ わかい ふうふが ふえて いる。","Aumenta o número de casais jovens que compram casas abandonadas e as reformam para morar."],
+["新築に比べて費用が安いうえに、昔ながらの木の家の温かさがあるのが魅力だという。","しんちくに くらべて ひようが やすい うえに、むかしながらの きの いえの あたたかさが あるのが みりょくだ という。","Dizem que o atrativo é o custo menor que o de uma casa nova, além do aconchego da casa de madeira tradicional."],
+["ただし、修理には予想以上に時間がかかり、途中であきらめる人もいる。","ただし、しゅうりには よそう いじょうに じかんが かかり、とちゅうで あきらめる ひとも いる。","Porém, a reforma leva mais tempo do que o previsto, e há quem desista no meio."],
+["ある夫婦は、二年にわたる工事の末に、ようやく念願のカフェを開いた。","ある ふうふは、にねんに わたる こうじの すえに、ようやく ねんがんの カフェを ひらいた。","Um casal, depois de dois anos de obra, finalmente abriu o café que tanto sonhava."],
+["空き家の問題は、見方を変えれば新しい可能性でもあるのだ。","あきやの もんだいは、みかたを かえれば あたらしい かのうせいでも あるのだ。","O problema das casas abandonadas, visto de outro ângulo, também é uma nova possibilidade."]]},
+{id:"ja-t-v11-18",lvl:"N2",titulo:"失敗を恐れない",frases:[
+["日本の学校では、間違えることを恥ずかしいと感じる子どもが多いと言われる。","にほんの がっこうでは、まちがえる ことを はずかしいと かんじる こどもが おおいと いわれる。","Diz-se que nas escolas japonesas muitas crianças sentem vergonha de errar."],
+["その結果、答えがわかっていても、手を挙げない子が少なくない。","その けっか、こたえが わかって いても、てを あげない こが すくなく ない。","Por isso, não são poucas as que não levantam a mão mesmo sabendo a resposta."],
+["しかし、間違いは学びの一部であり、むしろ成長のきっかけになるものだ。","しかし、まちがいは まなびの いちぶで あり、むしろ せいちょうの きっかけに なる ものだ。","Mas o erro faz parte do aprendizado e, na verdade, costuma ser ponto de partida para crescer."],
+["ある先生は、間違えた答えを黒板に書いて、みんなで理由を考える授業をしている。","ある せんせいは、まちがえた こたえを こくばんに かいて、みんなで りゆうを かんがえる じゅぎょうを して いる。","Um professor escreve respostas erradas na lousa e faz a turma pensar junto no porquê."],
+["そうすることで、子どもたちは失敗を恐れずに発言するようになったという。","そう する ことで、こどもたちは しっぱいを おそれずに はつげん する ように なった という。","Com isso, dizem, as crianças passaram a falar sem medo de errar."]]},
+{id:"ja-t-v11-19",lvl:"N2",titulo:"ワーグナーとバイロイト",frases:[
+["ドイツの小さな町バイロイトでは、毎年夏にワーグナーの音楽祭が開かれる。","ドイツの ちいさな まち バイロイトでは、まいとし なつに ワーグナーの おんがくさいが ひらかれる。","Na pequena cidade alemã de Bayreuth, acontece todo verão o festival de Wagner."],
+["この劇場は、ワーグナー自身の考えに基づいて設計されたものだ。","この げきじょうは、ワーグナー じしんの かんがえに もとづいて せっけい された ものだ。","Este teatro foi projetado com base nas ideias do próprio Wagner."],
+["チケットを手に入れるのは非常に難しく、十年近く待つ人もいたという。","チケットを てに いれるのは ひじょうに むずかしく、じゅうねん ちかく まつ ひとも いたと いう。","Conseguir ingresso é dificílimo; dizem que houve quem esperasse quase dez anos."],
+["座席は木でできていて決して快適とは言えないが、音の響きは世界でも有数だ。","ざせきは きで できて いて けっして かいてきとは いえないが、おとの ひびきは せかいでも ゆうすうだ。","Os assentos são de madeira e nada confortáveis, mas a acústica está entre as melhores do mundo."],
+["何時間にもわたる公演の後、観客は静かな感動を胸に、夜の町へと帰っていく。","なんじかんにも わたる こうえんの あと、かんきゃくは しずかな かんどうを むねに、よるの まちへと かえって いく。","Depois de uma récita de muitas horas, o público volta para a cidade noturna com uma emoção silenciosa no peito."]]},
+{id:"ja-t-v11-20",lvl:"N2",titulo:"外国語を学ぶ意味",frases:[
+["翻訳アプリが発達した今、外国語を学ぶ必要はないと考える人もいる。","ほんやく アプリが はったつ した いま、がいこくごを まなぶ ひつようは ないと かんがえる ひとも いる。","Com os apps de tradução tão avançados, há quem ache que não é preciso aprender línguas."],
+["確かに、旅行で道を聞いたり料理を注文したりするだけなら、アプリで十分だろう。","たしかに、りょこうで みちを きいたり りょうりを ちゅうもん したり する だけなら、アプリで じゅうぶんだろう。","De fato, para pedir informação ou comida em viagem, o app basta."],
+["しかし、言葉を学ぶことは、その国の人の考え方や感じ方に触れることでもある。","しかし、ことばを まなぶ ことは、その くにの ひとの かんがえかたや かんじかたに ふれる ことでも ある。","Mas aprender uma língua é também entrar em contato com o jeito de pensar e sentir daquele povo."],
+["例えば、日本語の「もったいない」を一語で訳せる言葉は、ほかの言語にはなかなかない。","たとえば、にほんごの「もったいない」を いちごで やくせる ことばは、ほかの げんごには なかなか ない。","Por exemplo, dificilmente outra língua tem uma palavra só que traduza 'mottainai'."],
+["外国語を身につけることは、世界を見るもう一つの目を持つことにほかならない。","がいこくごを みに つける ことは、せかいを みる もう ひとつの めを もつ ことに ほかならない。","Dominar uma língua estrangeira é, nada menos, ganhar mais um olho para ver o mundo."]]},
+{id:"ja-t-v11-21",lvl:"N2",titulo:"在来線の旅",frases:[
+["新幹線を使えば三時間で着く距離を、あえて普通列車で一日かけて旅したことがある。","しんかんせんを つかえば さんじかんで つく きょりを、あえて ふつう れっしゃで いちにち かけて たび した ことが ある。","Uma vez fiz de propósito, num dia inteiro de trem comum, um trajeto que de trem-bala leva três horas."],
+["乗り換えのたびに、知らない駅のホームで次の列車を待つ時間が不思議と楽しかった。","のりかえの たびに、しらない えきの ホームで つぎの れっしゃを まつ じかんが ふしぎと たのしかった。","A cada baldeação, esperar o próximo trem na plataforma de uma estação desconhecida era estranhamente gostoso."],
+["窓の外には田んぼや海、小さな町が次々と現れては消えていった。","まどの そとには たんぼや うみ、ちいさな まちが つぎつぎと あらわれては きえて いった。","Pela janela, arrozais, o mar e cidadezinhas apareciam e sumiam um após o outro."],
+["途中で隣に座ったおばあさんが、みかんを分けてくれたのもいい思い出だ。","とちゅうで となりに すわった おばあさんが、みかんを わけて くれたのも いい おもいでだ。","Também guardo com carinho a senhora que sentou ao meu lado e dividiu tangerinas comigo."],
+["速さだけを求めていたら、こんな景色にも出会いにも気づかなかったに違いない。","はやさ だけを もとめて いたら、こんな けしきにも であいにも きづかなかったに ちがいない。","Se eu só quisesse rapidez, com certeza não teria notado essas paisagens nem esses encontros."]]},
+{id:"ja-t-v11-22",lvl:"N2",titulo:"書くことについて",frases:[
+["何かを書こうとすると、最初の一行がなかなか出てこないことがある。","なにかを かこうと すると、さいしょの いちぎょうが なかなか でて こない ことが ある。","Às vezes, ao tentar escrever, a primeira linha simplesmente não sai."],
+["完璧な文章を書こうとするあまり、結局何も書けずに一日が終わってしまう。","かんぺきな ぶんしょうを かこうと する あまり、けっきょく なにも かけずに いちにちが おわって しまう。","De tanto querer um texto perfeito, o dia acaba sem eu ter escrito nada."],
+["ある作家は、「まずは下手でもいいから最後まで書くことだ」と言っている。","ある さっかは、「まずは へたでも いいから さいごまで かく ことだ」と いって いる。","Um escritor diz: 'Primeiro, escreva até o fim, mesmo que fique ruim'."],
+["直すのは後からいくらでもできるが、書かなかった文章は直しようがないからだ。","なおすのは あとから いくらでも できるが、かかなかった ぶんしょうは なおしようが ない からだ。","Porque corrigir dá para fazer depois quantas vezes quiser, mas o texto não escrito não tem como ser corrigido."],
+["毎日少しずつでも書き続ければ、いつかそれが一冊の本になるのかもしれない。","まいにち すこしずつでも かきつづければ、いつか それが いっさつの ほんに なるのかも しれない。","Se continuar escrevendo um pouco todo dia, talvez um dia isso vire um livro."]]},
+{id:"ja-t-v11-23",lvl:"N2",titulo:"コンビニの役割",frases:[
+["日本のコンビニは、単に物を買う場所ではなくなりつつある。","にほんの コンビニは、たんに ものを かう ばしょでは なく なりつつ ある。","As lojas de conveniência japonesas estão deixando de ser só um lugar para comprar coisas."],
+["公共料金の支払いや荷物の受け取り、コピーまで、何でもできるようになった。","こうきょう りょうきんの しはらいや にもつの うけとり、コピーまで、なんでも できる ように なった。","Agora dá para fazer de tudo: pagar contas, retirar encomendas e até tirar cópias."],
+["災害の時には、水や食料を届ける拠点としての役割も期待されている。","さいがいの ときには、みずや しょくりょうを とどける きょてん としての やくわりも きたい されて いる。","Em desastres, espera-se também que sirvam de ponto de distribuição de água e comida."],
+["その一方で、二十四時間営業を続けるための人手不足が深刻になっている。","その いっぽうで、にじゅうよじかん えいぎょうを つづける ための ひとで ぶそくが しんこくに なって いる。","Por outro lado, a falta de mão de obra para manter o funcionamento 24 horas está ficando grave."],
+["便利さの裏で誰が働いているのかを、私たちはもっと考えるべきかもしれない。","べんりさの うらで だれが はたらいて いるのかを、わたしたちは もっと かんがえる べきかも しれない。","Talvez devêssemos pensar mais em quem trabalha por trás dessa praticidade."]]},
+{id:"ja-t-v11-24",lvl:"N2",titulo:"ハリネズミを飼う",frases:[
+["最近、ペットとしてハリネズミを飼う人が増えているそうだ。","さいきん、ペット として ハリネズミを かう ひとが ふえて いる そうだ。","Dizem que, ultimamente, mais gente cria ouriços como bicho de estimação."],
+["小さくて可愛らしい反面、寒さに弱く、温度管理には気をつけなければならない。","ちいさくて かわいらしい はんめん、さむさに よわく、おんど かんりには きを つけなければ ならない。","São pequenos e graciosos, mas sensíveis ao frio, e é preciso cuidar da temperatura."],
+["また夜行性なので、昼間はほとんど寝ていて、夜になると活発に動き回る。","また やこうせい なので、ひるまは ほとんど ねて いて、よるに なると かっぱつに うごきまわる。","Além disso, são noturnos: dormem quase o dia todo e à noite ficam agitados."],
+["慣れないうちは針を立てて警戒するが、毎日触れ合ううちに少しずつ心を開いてくれる。","なれない うちは はりを たてて けいかい するが、まいにち ふれあう うちに すこしずつ こころを ひらいて くれる。","Enquanto não se acostumam, eriçam os espinhos; mas, com contato diário, vão se abrindo aos poucos."],
+["手のひらの上で安心して眠る姿を見ると、苦労も忘れてしまうという。","てのひらの うえで あんしん して ねむる すがたを みると、くろうも わすれて しまう という。","Dizem que, ao vê-los dormindo tranquilos na palma da mão, a gente esquece todo o trabalho."]]}
+);
+
+/* ===== Conteúdo v2.11 — ALEMÃO: palavras, gramática e trechos novos (A2 → B1) ===== */
+/* palavra: [palavra, artigo, plural, significado, Partizip II, auxiliar, frase, tradução] */
+DE_WORDS.push(
+["Zukunft","die","","futuro","","","In Zukunft möchte ich mehr Zeit mit meiner Familie verbringen.","No futuro, quero passar mais tempo com minha família."],
+["Gesellschaft","die","Gesellschaften","sociedade; empresa","","","Die Schule spielt in unserer Gesellschaft eine wichtige Rolle.","A escola tem um papel importante na nossa sociedade."],
+["Entwicklung","die","Entwicklungen","desenvolvimento","","","Die Entwicklung der Stadt hat in den letzten Jahren stark zugenommen.","O desenvolvimento da cidade aumentou muito nos últimos anos."],
+["Bedeutung","die","Bedeutungen","significado; importância","","","Kannst du mir die Bedeutung dieses Wortes erklären?","Você pode me explicar o significado desta palavra?"],
+["Verantwortung","die","","responsabilidade","","","Als Lehrer trägt man viel Verantwortung für die Kinder.","Como professor, a gente tem muita responsabilidade pelas crianças."],
+["Beziehung","die","Beziehungen","relação, relacionamento","","","Meine Beziehung zu meinen Kollegen ist sehr gut.","Minha relação com os colegas é muito boa."],
+["Unterricht","der","","aula, ensino","","","Der Unterricht beginnt jeden Morgen um halb acht.","A aula começa toda manhã às sete e meia."],
+["Prüfung","die","Prüfungen","prova, exame","","","Ich muss mich gut auf die Prüfung vorbereiten.","Preciso me preparar bem para a prova."],
+["Ergebnis","das","Ergebnisse","resultado","","","Das Ergebnis der Prüfung war besser als erwartet.","O resultado da prova foi melhor do que o esperado."],
+["Ziel","das","Ziele","objetivo, meta","","","Mein Ziel ist es, im nächsten Jahr Deutsch fließend zu sprechen.","Minha meta é falar alemão fluentemente no ano que vem."],
+["Möglichkeit","die","Möglichkeiten","possibilidade","","","Gibt es eine Möglichkeit, den Termin zu verschieben?","Existe a possibilidade de adiar o compromisso?"],
+["Gewohnheit","die","Gewohnheiten","hábito","","","Jeden Abend zu lesen ist eine gute Gewohnheit.","Ler toda noite é um bom hábito."],
+["Geduld","die","","paciência","","","Beim Sprachenlernen braucht man viel Geduld.","Para aprender línguas é preciso muita paciência."],
+["Angst","die","Ängste","medo","","","Viele Menschen haben Angst, Fehler zu machen.","Muita gente tem medo de errar."],
+["Hoffnung","die","Hoffnungen","esperança","","","Ich habe die Hoffnung noch nicht aufgegeben.","Ainda não perdi a esperança."],
+["Grund","der","Gründe","motivo, razão","","","Aus welchem Grund bist du gestern nicht gekommen?","Por que motivo você não veio ontem?"],
+["Vorteil","der","Vorteile","vantagem","","","Ein Vorteil der Stadt sind die vielen Parks.","Uma vantagem da cidade são os muitos parques."],
+["Nachteil","der","Nachteile","desvantagem","","","Der Nachteil dieser Wohnung ist der Lärm von der Straße.","A desvantagem deste apartamento é o barulho da rua."],
+["Ausstellung","die","Ausstellungen","exposição","","","Im Museum gibt es eine neue Ausstellung über Romantik.","No museu há uma exposição nova sobre o Romantismo."],
+["Gedicht","das","Gedichte","poema","","","Im Unterricht haben wir ein Gedicht von Goethe gelesen.","Na aula lemos um poema de Goethe."],
+["Eindruck","der","Eindrücke","impressão","","","Die neue Kollegin hat einen sehr guten Eindruck gemacht.","A nova colega causou uma ótima impressão."],
+["Gespräch","das","Gespräche","conversa","","","Nach dem Gespräch mit dem Chef war ich erleichtert.","Depois da conversa com o chefe, fiquei aliviado."],
+["Ruhe","die","","calma, sossego","","","Am Wochenende brauche ich einfach meine Ruhe.","No fim de semana eu só preciso de sossego."],
+["Erlebnis","das","Erlebnisse","vivência, experiência marcante","","","Das Konzert war ein unvergessliches Erlebnis.","O concerto foi uma experiência inesquecível."],
+["Überraschung","die","Überraschungen","surpresa","","","Zum Geburtstag hat sie eine Überraschung für ihn vorbereitet.","Ela preparou uma surpresa para o aniversário dele."],
+["Aufgabe","die","Aufgaben","tarefa","","","Heute habe ich noch viele Aufgaben zu erledigen.","Hoje ainda tenho muitas tarefas para resolver."],
+["Kenntnis","die","Kenntnisse","conhecimento","","","Für diese Stelle braucht man gute Deutschkenntnisse.","Para esta vaga é preciso ter bons conhecimentos de alemão."],
+["Bewerbung","die","Bewerbungen","candidatura","","","Ich habe meine Bewerbung gestern per E-Mail geschickt.","Mandei minha candidatura ontem por e-mail."],
+["Gehalt","das","Gehälter","salário","","","Das Gehalt wird am Ende des Monats überwiesen.","O salário é depositado no fim do mês."],
+["Feierabend","der","","fim do expediente","","","Nach dem Feierabend gehe ich oft spazieren.","Depois do expediente, costumo dar uma volta."],
+["erklären","","","explicar","erklärt","haben","Kannst du mir bitte noch einmal die Regel erklären?","Você pode me explicar a regra mais uma vez, por favor?"],
+["verstehen","","","entender","verstanden","haben","Ich habe den Film ohne Untertitel fast ganz verstanden.","Entendi quase o filme todo sem legendas."],
+["entwickeln","","","desenvolver","entwickelt","haben","Die Firma hat eine neue App entwickelt.","A empresa desenvolveu um aplicativo novo."],
+["beschreiben","","","descrever","beschrieben","haben","Beschreiben Sie bitte Ihre Wohnung.","Descreva seu apartamento, por favor."],
+["vergleichen","","","comparar","verglichen","haben","Man sollte die Preise vergleichen, bevor man etwas kauft.","Vale comparar os preços antes de comprar algo."],
+["überzeugen","","","convencer","überzeugt","haben","Seine Argumente haben mich nicht überzeugt.","Os argumentos dele não me convenceram."],
+["gewöhnen (sich)","","","acostumar-se","gewöhnt","haben","Ich habe mich schnell an das kalte Wetter gewöhnt.","Me acostumei rápido com o tempo frio."],
+["kümmern (sich)","","","cuidar de","gekümmert","haben","Wer kümmert sich um die Igel, wenn du verreist?","Quem cuida dos ouriços quando você viaja?"],
+["freuen (sich)","","","alegrar-se","gefreut","haben","Ich freue mich schon auf die Ferien.","Já estou ansioso pelas férias."],
+["teilnehmen","","","participar","teilgenommen","haben","Nächste Woche nehme ich an einem Workshop teil.","Na semana que vem participo de um workshop."],
+["aufhören","","","parar (de fazer algo)","aufgehört","haben","Er hat endlich aufgehört zu rauchen.","Ele finalmente parou de fumar."],
+["anfangen","","","começar","angefangen","haben","Wann fängt das Konzert an?","Quando começa o concerto?"],
+["verabreden (sich)","","","marcar encontro","verabredet","haben","Wir haben uns für Samstag im Café verabredet.","Marcamos de nos encontrar no café no sábado."],
+["wachsen","","","crescer","gewachsen","sein","Die Stadt ist in den letzten Jahren stark gewachsen.","A cidade cresceu muito nos últimos anos."],
+["passieren","","","acontecer","passiert","sein","Was ist gestern Abend passiert?","O que aconteceu ontem à noite?"],
+["bleiben","","","ficar, permanecer","geblieben","sein","Wegen des Regens sind wir zu Hause geblieben.","Por causa da chuva, ficamos em casa."],
+["schaffen","","","conseguir (dar conta)","geschafft","haben","Wir haben es geschafft, pünktlich anzukommen.","Conseguimos chegar no horário."],
+["selbstständig","","","independente, autônomo","","","Die Schüler sollen lernen, selbstständig zu arbeiten.","Os alunos devem aprender a trabalhar de forma autônoma."],
+["anstrengend","","","cansativo, puxado","","","Die Woche vor den Ferien war sehr anstrengend.","A semana antes das férias foi muito puxada."],
+["zufrieden","","","satisfeito","","","Mit dem Ergebnis bin ich sehr zufrieden.","Estou muito satisfeito com o resultado."],
+["neugierig","","","curioso","","","Kinder sind von Natur aus neugierig.","Crianças são curiosas por natureza."],
+["deutlich","","","claro, nítido","","","Bitte sprechen Sie etwas lauter und deutlicher.","Por favor, fale um pouco mais alto e mais claro."],
+["ehemalig","","","antigo, ex-","","","Gestern habe ich einen ehemaligen Schüler getroffen.","Ontem encontrei um ex-aluno."],
+["trotzdem","","","mesmo assim","","","Es hat geregnet, trotzdem sind wir spazieren gegangen.","Choveu; mesmo assim saímos para caminhar."],
+["allerdings","","","porém, no entanto","","","Das Hotel war schön, allerdings ziemlich teuer.","O hotel era bonito, mas bem caro."]
+);
+
+DE_GRAM.push(
+{id:"de-g-futur",lvl:"A2",t:"Futur I: werden + Infinitiv",m:"futuro; suposição",f:"werden (conjugado) … + Infinitiv no fim",
+e:"Na fala, o futuro costuma ir no presente com uma expressão de tempo (Morgen fahre ich…). O Futur I aparece para promessa, previsão ou suposição (Er wird krank sein = deve estar doente).",c:"ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.",
+x:[["Ich werde dich nie vergessen.","","Nunca vou te esquecer."],["Er ist nicht da. Er wird wohl noch im Büro sein.","","Ele não está. Deve estar ainda no escritório."]],
+q:[["Morgen ___ es regnen.",["wird","werdet","werde","wirst"],"","Amanhã vai chover.","es → wird."],
+["Ich werde nächstes Jahr nach Deutschland ___.",["fliegen","fliege","geflogen","fliegt"],"","Ano que vem vou voar para a Alemanha.","Infinitivo no fim."],
+["___ du mir helfen?",["Wirst","Wird","Werde","Werdet"],"","Você vai me ajudar?","du → wirst."]]},
+{id:"de-g-konj2verg",lvl:"B1",t:"Konjunktiv II der Vergangenheit",m:"teria / se tivesse… (irreal no passado)",f:"hätte / wäre + Partizip II",
+e:"Fala de algo que não aconteceu: arrependimento ou hipótese no passado. Verbos com sein no Perfekt → wäre; os outros → hätte.",c:"Mit Modalverb: Ich hätte früher kommen sollen.",
+x:[["Wenn ich mehr gelernt hätte, hätte ich die Prüfung bestanden.","","Se eu tivesse estudado mais, teria passado na prova."],["Ich wäre gern mitgekommen, aber ich war krank.","","Eu teria ido junto com prazer, mas estava doente."]],
+q:[["Wenn du angerufen ___, wäre ich gekommen.",["hättest","wärest","würdest","hattest"],"","Se você tivesse ligado, eu teria vindo.","anrufen → haben → hättest."],
+["Wenn wir den Bus nicht verpasst hätten, ___ wir pünktlich angekommen.",["wären","hätten","würden","waren"],"","Se não tivéssemos perdido o ônibus, teríamos chegado na hora.","ankommen → sein → wären."],
+["Ich ___ das nicht sagen sollen.",["hätte","wäre","würde","habe"],"","Eu não devia ter dito isso.","Modal: hätte … sollen."]]},
+{id:"de-g-passivmodal",lvl:"B1",t:"Passiv mit Modalverb",m:"deve/pode ser feito",f:"Modalverb + Partizip II + werden (no fim)",
+e:"Comum em regras e avisos: Das Formular muss ausgefüllt werden.",c:"Na oração subordinada: …, dass das Formular ausgefüllt werden muss.",
+x:[["Die Hausaufgaben müssen bis Freitag abgegeben werden.","","A lição tem de ser entregue até sexta."],["Hier darf nicht geraucht werden.","","Aqui não é permitido fumar."]],
+q:[["Das Fenster muss repariert ___.",["werden","wird","worden","geworden"],"","A janela tem de ser consertada.","Modal + Partizip + werden."],
+["Der Brief kann morgen ___ werden.",["geschickt","schicken","schickt","geschickten"],"","A carta pode ser enviada amanhã.","Partizip II antes de werden."],
+["Ich weiß, dass das Problem schnell gelöst werden ___.",["muss","müssen","musste werden","wird müssen"],"","Sei que o problema tem de ser resolvido rápido.","Subordinada: verbo conjugado no fim."]]},
+{id:"de-g-ndekl",lvl:"B1",t:"n-Deklination",m:"substantivos masculinos que ganham -n/-en",f:"der Kollege → den/dem/des Kollegen · der Student → den Studenten",
+e:"Alguns masculinos (pessoas e animais, muitos terminados em -e, -ent, -ist, -and) recebem -(e)n em todos os casos menos o nominativo singular.",c:"der Herr → den Herrn; der Nachbar → den Nachbarn; der Mensch → den Menschen.",
+x:[["Ich habe gestern einen Kollegen getroffen.","","Ontem encontrei um colega."],["Kannst du dem Studenten helfen?","","Você pode ajudar o estudante?"]],
+q:[["Ich frage den ___.",["Nachbarn","Nachbar","Nachbare","Nachbars"],"","Pergunto ao vizinho.","n-Deklination: den Nachbarn."],
+["Das ist das Auto des ___.",["Präsidenten","Präsident","Präsidents","Präsidente"],"","Este é o carro do presidente.","Genitivo: des Präsidenten."],
+["Wir sprechen mit dem ___ Müller.",["Herrn","Herr","Herren","Herrs"],"","Falamos com o senhor Müller.","der Herr → dem Herrn."]]},
+{id:"de-g-lassen",lvl:"B1",t:"lassen + Infinitiv",m:"mandar fazer; deixar",f:"lassen + … + Infinitiv no fim · Perfekt: hat … machen lassen",
+e:"Dois sentidos: mandar alguém fazer (Ich lasse mein Auto reparieren) ou permitir (Lass mich schlafen!).",c:"No Perfekt, lassen fica no infinitivo: Ich habe mir die Haare schneiden lassen.",
+x:[["Ich lasse meine Brille reparieren.","","Vou mandar consertar meus óculos."],["Meine Eltern ließen mich nie lange fernsehen.","","Meus pais nunca me deixavam ver TV por muito tempo."]],
+q:[["Ich habe mir die Haare schneiden ___.",["lassen","gelassen","lasse","ließ"],"","Cortei o cabelo (no cabeleireiro).","Perfekt com infinitivo duplo."],
+["___ mich bitte in Ruhe!",["Lass","Lässt","Lasse","Gelassen"],"","Me deixe em paz, por favor!","Imperativo: Lass."],
+["Er lässt sein Auto in der Werkstatt ___.",["waschen","gewaschen","wäscht","zu waschen"],"","Ele manda lavar o carro na oficina.","lassen + infinitivo sem zu."]]},
+{id:"de-g-jedesto",lvl:"B1",t:"je … desto / umso",m:"quanto mais…, mais…",f:"je + comparativo … verbo no fim, desto + comparativo + verbo + sujeito",
+e:"A primeira parte é subordinada (verbo no fim); a segunda começa com desto/umso + comparativo e o verbo vem logo em seguida.",c:"Je früher, desto besser.",
+x:[["Je mehr ich übe, desto besser spreche ich.","","Quanto mais pratico, melhor falo."],["Je älter man wird, umso wichtiger wird die Gesundheit.","","Quanto mais velho a gente fica, mais importante fica a saúde."]],
+q:[["Je länger ich in Deutschland wohne, desto besser ___ ich die Kultur.",["verstehe","verstehen","verstanden","versteht"],"","Quanto mais tempo moro na Alemanha, melhor entendo a cultura.","desto + comp. + verbo."],
+["Je ___ das Wetter ist, desto mehr Leute gehen in den Park.",["schöner","schön","am schönsten","schönste"],"","Quanto mais bonito o tempo, mais gente vai ao parque.","Comparativo."],
+["Je mehr du schläfst, ___ müder bist du.",["desto","dann","so","als"],"","Quanto mais você dorme, mais cansado fica.","je … desto."]]},
+{id:"de-g-doppel",lvl:"B1",t:"Doppelkonnektoren",m:"tanto…quanto, nem…nem, ou…ou, não só…mas também",f:"sowohl … als auch · weder … noch · entweder … oder · nicht nur … sondern auch · zwar … aber",
+e:"Pares que ligam duas ideias. weder … noch já é negativo: não use nicht junto.",c:"zwar … aber = é verdade que…, mas…",
+x:[["Ich spreche sowohl Japanisch als auch Deutsch.","","Falo tanto japonês quanto alemão."],["Er hat weder Zeit noch Geld.","","Ele não tem nem tempo nem dinheiro."]],
+q:[["Wir fahren ___ mit dem Bus oder mit dem Zug.",["entweder","weder","sowohl","zwar"],"","Vamos ou de ônibus ou de trem.","entweder … oder."],
+["Sie ist nicht nur klug, ___ auch sehr freundlich.",["sondern","aber","oder","noch"],"","Ela não só é inteligente, como também muito simpática.","nicht nur … sondern auch."],
+["Das Hotel war ___ teuer, aber sehr schön.",["zwar","weder","entweder","sowohl"],"","O hotel era caro, é verdade, mas muito bonito.","zwar … aber."]]},
+{id:"de-g-damit",lvl:"B1",t:"damit × um … zu",m:"para que / para (finalidade)",f:"um … zu + Infinitiv (mesmo sujeito) · damit + oração (sujeitos diferentes, ou à escolha)",
+e:"Com o mesmo sujeito nas duas partes, prefira um … zu. Com sujeitos diferentes, só damit funciona.",c:"Ich lerne, um die Prüfung zu bestehen. / Ich erkläre es langsam, damit du es verstehst.",
+x:[["Ich stehe früh auf, um Sport zu machen.","","Acordo cedo para fazer exercício."],["Ich spreche langsam, damit alle mich verstehen.","","Falo devagar para que todos me entendam."]],
+q:[["Ich spare Geld, ___ ein Auto zu kaufen.",["um","damit","dass","weil"],"","Economizo para comprar um carro.","Mesmo sujeito → um … zu."],
+["Die Mutter liest vor, ___ das Kind einschläft.",["damit","um","zu","ob"],"","A mãe lê em voz alta para que a criança durma.","Sujeitos diferentes → damit."],
+["Er trainiert jeden Tag, um fit ___ bleiben.",["zu","damit","um","dass"],"","Ele treina todo dia para continuar em forma.","um … zu + infinitivo."]]},
+{id:"de-g-ohnezu",lvl:"B1",t:"ohne … zu / statt … zu",m:"sem (fazer) / em vez de (fazer)",f:"ohne / (an)statt … zu + Infinitiv · com sujeitos diferentes: ohne dass / statt dass",
+e:"Mostram a ação que não acontece ou que foi trocada por outra.",c:"Er ging, ohne sich zu verabschieden.",
+x:[["Er ist gegangen, ohne Tschüss zu sagen.","","Ele foi embora sem dizer tchau."],["Statt zu lernen, hat sie den ganzen Tag ferngesehen.","","Em vez de estudar, ela viu TV o dia inteiro."]],
+q:[["Sie hat das Buch gekauft, ___ es vorher zu lesen.",["ohne","statt","um","damit"],"","Ela comprou o livro sem ler antes.","ohne … zu."],
+["___ mit dem Auto zu fahren, nehme ich das Fahrrad.",["Statt","Ohne","Um","Damit"],"","Em vez de ir de carro, vou de bicicleta.","statt … zu."],
+["Er hat den Raum verlassen, ohne dass ihn jemand ___.",["gesehen hat","zu sehen","sehen","gesehen"],"","Ele saiu da sala sem que ninguém o visse.","Sujeitos diferentes → ohne dass."]]},
+{id:"de-g-partizipadj",lvl:"B1",t:"Partizip I e II como adjetivo",m:"o … que está fazendo / que foi feito",f:"Partizip I: Infinitiv + d (das weinende Kind) · Partizip II (das gekochte Ei) + terminação de adjetivo",
+e:"Partizip I = ação em andamento, sentido ativo. Partizip II = ação concluída, normalmente passiva.",c:"die steigenden Preise (preços subindo) × die gestiegenen Preise (preços que subiram).",
+x:[["Das schlafende Baby darf man nicht wecken.","","Não se deve acordar o bebê que está dormindo."],["Ich habe ein gebrauchtes Fahrrad gekauft.","","Comprei uma bicicleta usada."]],
+q:[["Wir hörten ein ___ Kind.",["weinendes","geweintes","weinen","weinte"],"","Ouvimos uma criança chorando.","Em andamento → Partizip I."],
+["Die ___ Fenster müssen geputzt werden.",["schmutzigen","schmutzende","geschmutzten","schmutzig"],"","As janelas sujas precisam ser limpas.","Adjetivo com terminação."],
+["Ich esse gern ___ Eier.",["gekochte","kochende","kochen","gekocht"],"","Gosto de comer ovos cozidos.","Concluída → Partizip II + -e."]]},
+{id:"de-g-temporal",lvl:"B1",t:"bevor, seitdem, bis, sobald, während",m:"conectores de tempo",f:"conector + … verbo no fim",
+e:"bevor = antes que; seitdem = desde que; bis = até que; sobald = assim que; während = enquanto.",c:"während também é preposição com genitivo: während des Urlaubs.",
+x:[["Seitdem ich jeden Tag lese, schlafe ich besser.","","Desde que leio todo dia, durmo melhor."],["Sobald ich zu Hause bin, rufe ich dich an.","","Assim que eu chegar em casa, te ligo."]],
+q:[["Ich putze mir die Zähne, ___ ich ins Bett gehe.",["bevor","seitdem","sobald","bis"],"","Escovo os dentes antes de deitar.","Antes → bevor."],
+["Warte hier, ___ ich zurückkomme.",["bis","seitdem","während","bevor"],"","Espere aqui até eu voltar.","Até que → bis."],
+["___ er kocht, hört er Musik.",["Während","Bis","Bevor","Seitdem"],"","Enquanto cozinha, ele ouve música.","Simultâneo → während."]]},
+{id:"de-g-indem",lvl:"B1",t:"indem / dadurch, dass",m:"fazendo (modo, meio)",f:"…, indem + verbo no fim",
+e:"Responde 'como?': explica o meio pelo qual algo é alcançado.",c:"Man lernt eine Sprache, indem man sie benutzt.",
+x:[["Man kann Energie sparen, indem man das Licht ausmacht.","","Dá para economizar energia apagando a luz."],["Er hat Deutsch gelernt, indem er jeden Tag Nachrichten gehört hat.","","Ele aprendeu alemão ouvindo notícias todo dia."]],
+q:[["Ich entspanne mich, ___ ich spazieren gehe.",["indem","damit","obwohl","bevor"],"","Eu relaxo caminhando.","Meio → indem."],
+["Du verbesserst deine Aussprache, indem du laut ___.",["liest","lesen","zu lesen","gelesen"],"","Você melhora a pronúncia lendo em voz alta.","Verbo conjugado no fim."],
+["Wie hast du so schnell gelernt? – ___ ich jeden Tag geübt habe.",["Indem","Damit","Obwohl","Ob"],"","Como você aprendeu tão rápido? – Praticando todo dia.","Indem."]]},
+{id:"de-g-genitivpraep",lvl:"B1",t:"innerhalb, außerhalb, statt, laut",m:"preposições com genitivo",f:"innerhalb / außerhalb / (an)statt / aufgrund + Genitiv · laut + Dativ ou Genitiv",
+e:"Típicas de textos formais e avisos. innerhalb = dentro de (tempo ou lugar).",c:"innerhalb einer Woche = no prazo de uma semana.",
+x:[["Bitte bezahlen Sie die Rechnung innerhalb einer Woche.","","Pague a conta no prazo de uma semana, por favor."],["Aufgrund des Wetters fällt das Spiel aus.","","Por causa do tempo, o jogo foi cancelado."]],
+q:[["Wir wohnen ___ der Stadt.",["außerhalb","innerhalb von","statt","laut"],"","Moramos fora da cidade.","Fora de → außerhalb + Gen."],
+["___ eines Kaffees trinke ich heute Tee.",["Statt","Innerhalb","Außerhalb","Aufgrund"],"","Em vez de café, hoje tomo chá.","statt + Gen."],
+["Aufgrund ___ Streiks fahren keine Züge.",["des","dem","den","der"],"","Por causa da greve, não há trens.","der Streik → des Streiks."]]},
+{id:"de-g-verbenkasus",lvl:"B1",t:"Dativ + Akkusativ na mesma frase",m:"ordem: pessoa (Dat.) antes da coisa (Akk.)",f:"Ich gebe dem Kind das Buch · com pronome Akk.: Ich gebe es dem Kind",
+e:"Com dois substantivos: dativo antes do acusativo. Com pronomes: acusativo antes do dativo (es ihm).",c:"Ich schenke ihr Blumen / Ich schenke sie ihr.",
+x:[["Ich habe meinem Bruder mein altes Handy gegeben.","","Dei meu celular antigo para o meu irmão."],["Kannst du es mir erklären?","","Você pode me explicar isso?"]],
+q:[["Ich zeige ___ das Foto.",["dir","dich","du","dein"],"","Te mostro a foto.","Pessoa no dativo."],
+["Das Buch? Ich gebe ___ morgen.",["es dir","dir es","dich es","es dich"],"","O livro? Te dou amanhã.","Pronomes: Akk. antes do Dat."],
+["Er erzählt ___ Kindern eine Geschichte.",["den","die","dem","der"],"","Ele conta uma história para as crianças.","Dativo plural: den Kindern."]]}
+);
+
+DE_TRECHOS.push(
+{id:"de-t-v11-01",lvl:"A2",titulo:"Mein Arbeitstag",frases:[
+["Ich bin Lehrer und arbeite an einer Grundschule in Brasília.","","Sou professor e trabalho numa escola de ensino fundamental em Brasília."],
+["Morgens stehe ich um sechs Uhr auf und trinke schnell einen Kaffee.","","De manhã, levanto às seis e tomo um café rápido."],
+["Der Unterricht beginnt um halb acht, aber ich bin meistens schon um sieben in der Schule.","","A aula começa às sete e meia, mas geralmente já estou na escola às sete."],
+["In der Pause spreche ich mit meinen Kollegen über die Schüler und plane die nächsten Stunden.","","No intervalo, converso com os colegas sobre os alunos e planejo as próximas aulas."],
+["Nach dem Feierabend bin ich oft müde, aber ich lese trotzdem noch ein bisschen.","","Depois do expediente costumo estar cansado, mas mesmo assim ainda leio um pouco."]]},
+{id:"de-t-v11-02",lvl:"A2",titulo:"Ein Abend im Restaurant",frases:[
+["Gestern war ich mit meiner Freundin in einem kleinen italienischen Restaurant.","","Ontem fui com minha namorada a um pequeno restaurante italiano."],
+["Wir hatten keinen Tisch reserviert, deshalb mussten wir eine halbe Stunde warten.","","Não tínhamos reservado mesa, então tivemos de esperar meia hora."],
+["Ich habe eine Pizza mit Pilzen bestellt, und sie hat Nudeln mit Tomatensoße genommen.","","Pedi uma pizza de cogumelos, e ela escolheu macarrão ao molho de tomate."],
+["Das Essen war lecker, aber die Rechnung war leider ziemlich hoch.","","A comida estava gostosa, mas a conta, infelizmente, veio bem alta."],
+["Trotzdem wollen wir bald wiederkommen, weil die Atmosphäre so gemütlich war.","","Mesmo assim queremos voltar logo, porque o ambiente era muito aconchegante."]]},
+{id:"de-t-v11-03",lvl:"A2",titulo:"Der Umzug",frases:[
+["Letzten Monat bin ich in eine neue Wohnung umgezogen.","","No mês passado me mudei para um apartamento novo."],
+["Meine Freunde haben mir geholfen, die schweren Möbel zu tragen.","","Meus amigos me ajudaram a carregar os móveis pesados."],
+["Die Wohnung liegt im dritten Stock, und leider gibt es keinen Aufzug.","","O apartamento fica no terceiro andar e, infelizmente, não tem elevador."],
+["Am Abend waren wir alle total erschöpft, also haben wir Pizza bestellt.","","À noite estávamos todos exaustos, então pedimos pizza."],
+["Jetzt fehlen nur noch ein paar Lampen und Bilder an den Wänden.","","Agora só faltam algumas luminárias e quadros nas paredes."]]},
+{id:"de-t-v11-04",lvl:"A2",titulo:"Krank im Bett",frases:[
+["Seit drei Tagen habe ich Fieber und Halsschmerzen.","","Há três dias estou com febre e dor de garganta."],
+["Ich bin zum Arzt gegangen, und er hat mir gesagt, dass ich viel schlafen und trinken soll.","","Fui ao médico, e ele me disse que devo dormir e beber muito líquido."],
+["Er hat mich für eine Woche krankgeschrieben.","","Ele me deu atestado de uma semana."],
+["Meine Mutter bringt mir jeden Tag eine warme Suppe vorbei.","","Minha mãe me traz uma sopa quente todo dia."],
+["Ich hoffe, dass ich bis Montag wieder gesund bin, weil ich viel zu tun habe.","","Espero estar bom até segunda, porque tenho muita coisa para fazer."]]},
+{id:"de-t-v11-05",lvl:"A2",titulo:"Mit dem Zug nach Berlin",frases:[
+["Am Freitag sind wir mit dem Zug von München nach Berlin gefahren.","","Na sexta fomos de trem de Munique a Berlim."],
+["Die Fahrt hat ungefähr vier Stunden gedauert.","","A viagem durou umas quatro horas."],
+["Leider hatte der Zug eine halbe Stunde Verspätung, aber wir hatten zum Glück keinen Anschluss.","","Infelizmente o trem atrasou meia hora, mas, por sorte, não tínhamos conexão."],
+["Unterwegs haben wir Karten gespielt und aus dem Fenster geschaut.","","No caminho jogamos cartas e olhamos pela janela."],
+["In Berlin hat uns ein alter Freund am Bahnhof abgeholt.","","Em Berlim, um velho amigo nos buscou na estação."]]},
+{id:"de-t-v11-06",lvl:"A2",titulo:"Mein Lieblingsort",frases:[
+["Mein Lieblingsort in der Stadt ist ein kleiner Park in der Nähe meiner Wohnung.","","Meu lugar favorito na cidade é um parquinho perto de casa."],
+["Dort gibt es einen Teich mit Enten und viele alte Bäume.","","Lá tem um laguinho com patos e muitas árvores antigas."],
+["Am Sonntagmorgen ist es dort ganz ruhig, und ich kann in Ruhe lesen.","","No domingo de manhã é bem tranquilo, e posso ler em paz."],
+["Manchmal treffe ich dort Nachbarn, die mit ihren Hunden spazieren gehen.","","Às vezes encontro lá vizinhos passeando com os cachorros."],
+["Für mich ist dieser Park wie eine kleine Insel mitten in der Stadt.","","Para mim, esse parque é como uma ilhazinha no meio da cidade."]]},
+{id:"de-t-v11-07",lvl:"A2",titulo:"Weihnachten in Deutschland",frases:[
+["In Deutschland beginnt die Weihnachtszeit schon Ende November mit dem Advent.","","Na Alemanha, a época de Natal já começa no fim de novembro, com o Advento."],
+["In vielen Städten gibt es dann Weihnachtsmärkte, wo man Glühwein trinkt und Lebkuchen isst.","","Muitas cidades têm então mercados de Natal, onde se toma vinho quente e se come pão de mel."],
+["Die Geschenke bekommt man meistens schon am Abend des 24. Dezember.","","Geralmente os presentes são abertos já na noite de 24 de dezembro."],
+["Viele Familien essen an diesem Abend etwas Einfaches, zum Beispiel Würstchen mit Kartoffelsalat.","","Muitas famílias comem algo simples nessa noite, como salsichas com salada de batata."],
+["Für mich klingt das gemütlich, besonders wenn es draußen schneit.","","Para mim isso soa aconchegante, principalmente quando neva lá fora."]]},
+{id:"de-t-v11-08",lvl:"A2",titulo:"Ein neues Hobby",frases:[
+["Seit ein paar Wochen lerne ich, Gitarre zu spielen.","","Há algumas semanas estou aprendendo a tocar violão."],
+["Ein Freund hat mir seine alte Gitarre geschenkt, weil er sie nicht mehr braucht.","","Um amigo me deu o violão velho dele, porque não precisa mais."],
+["Am Anfang haben mir die Finger sehr wehgetan.","","No começo, os dedos doíam muito."],
+["Jetzt kann ich schon drei einfache Lieder spielen, wenn auch noch langsam.","","Agora já sei tocar três músicas simples, ainda que devagar."],
+["Ich übe jeden Abend eine halbe Stunde, und das macht mir wirklich Spaß.","","Pratico meia hora toda noite, e isso me diverte de verdade."]]},
+{id:"de-t-v11-09",lvl:"B1",titulo:"Lesen in der digitalen Zeit",frases:[
+["Viele Menschen lesen heute mehr als früher, allerdings meistens kurze Texte auf dem Handy.","","Muita gente lê hoje mais do que antes, só que, em geral, textos curtos no celular."],
+["Lange Romane zu lesen fällt dagegen immer mehr Leuten schwer.","","Já ler romances longos fica difícil para cada vez mais pessoas."],
+["Experten meinen, dass unsere Konzentration durch ständige Benachrichtigungen leidet.","","Especialistas dizem que nossa concentração sofre com as notificações constantes."],
+["Deshalb empfehlen sie, beim Lesen das Handy in einen anderen Raum zu legen.","","Por isso recomendam deixar o celular em outro cômodo durante a leitura."],
+["Je regelmäßiger man liest, desto leichter fällt es, sich wieder auf ein Buch einzulassen.","","Quanto mais regularmente se lê, mais fácil fica voltar a mergulhar num livro."]]},
+{id:"de-t-v11-10",lvl:"B1",titulo:"Schule ohne Noten?",frases:[
+["In einigen deutschen Schulen bekommen die Kinder in den ersten Jahren keine Noten.","","Em algumas escolas alemãs, as crianças não recebem notas nos primeiros anos."],
+["Stattdessen schreiben die Lehrer ausführliche Berichte über die Entwicklung jedes Kindes.","","Em vez disso, os professores escrevem relatórios detalhados sobre o desenvolvimento de cada criança."],
+["Befürworter sagen, dass die Kinder so ohne Angst und mit mehr Neugier lernen.","","Os defensores dizem que assim as crianças aprendem sem medo e com mais curiosidade."],
+["Kritiker befürchten dagegen, dass Eltern dadurch weniger genau wissen, wo ihr Kind steht.","","Os críticos, por outro lado, temem que os pais fiquem sem saber direito em que nível o filho está."],
+["Die Diskussion zeigt, wie schwierig es ist, Leistung gerecht zu bewerten.","","O debate mostra como é difícil avaliar o desempenho com justiça."]]},
+{id:"de-t-v11-11",lvl:"B1",titulo:"Caspar David Friedrich",frases:[
+["Caspar David Friedrich ist einer der bekanntesten Maler der deutschen Romantik.","","Caspar David Friedrich é um dos pintores mais conhecidos do Romantismo alemão."],
+["Auf seinen Bildern sieht man oft einsame Menschen, die von hinten in eine weite Landschaft blicken.","","Nos quadros dele, muitas vezes se veem pessoas solitárias olhando de costas para uma paisagem vasta."],
+["Nebel, Berge und das Meer stehen bei ihm für die Größe der Natur und die Kleinheit des Menschen.","","Neblina, montanhas e mar representam para ele a grandeza da natureza e a pequenez do homem."],
+["Zu seinen Lebzeiten wurde er zunächst gefeiert, später aber fast vergessen.","","Em vida, ele foi primeiro celebrado, mas depois quase esquecido."],
+["Erst im zwanzigsten Jahrhundert hat man die Bedeutung seiner Werke wiederentdeckt.","","Só no século XX a importância das obras dele foi redescoberta."]]},
+{id:"de-t-v11-12",lvl:"B1",titulo:"Die Mülltrennung",frases:[
+["In Deutschland wird der Müll sehr genau getrennt.","","Na Alemanha, o lixo é separado com muito cuidado."],
+["Papier kommt in die blaue Tonne, Verpackungen aus Plastik in die gelbe und Essensreste in die braune.","","Papel vai na lixeira azul, embalagens de plástico na amarela e restos de comida na marrom."],
+["Glas bringt man zu großen Containern, die nach Farben sortiert sind.","","O vidro é levado a grandes contêineres separados por cor."],
+["Für Ausländer ist das System am Anfang oft verwirrend, aber man gewöhnt sich schnell daran.","","Para estrangeiros, o sistema costuma confundir no começo, mas a gente se acostuma rápido."],
+["Wer den Müll falsch trennt, bekommt manchmal sogar einen Zettel von den Nachbarn.","","Quem separa errado às vezes até recebe um bilhete dos vizinhos."]]},
+{id:"de-t-v11-13",lvl:"B1",titulo:"Auswandern",frases:[
+["Immer mehr junge Menschen überlegen, in ein anderes Land auszuwandern.","","Cada vez mais jovens pensam em emigrar para outro país."],
+["Gründe dafür sind oft bessere Gehälter, mehr Sicherheit oder einfach der Wunsch nach etwas Neuem.","","Os motivos costumam ser salários melhores, mais segurança ou simplesmente o desejo de algo novo."],
+["Allerdings unterschätzen viele, wie lange es dauert, sich in einer fremden Kultur zu Hause zu fühlen.","","Porém, muitos subestimam quanto tempo leva para se sentir em casa numa cultura estranha."],
+["Die Sprache ist dabei der wichtigste Schlüssel, denn ohne sie bleibt man immer ein Gast.","","A língua é a chave mais importante, pois sem ela a gente é sempre visita."],
+["Wer sich gut vorbereitet, hat deutlich bessere Chancen, im neuen Land glücklich zu werden.","","Quem se prepara bem tem chances bem maiores de ser feliz no país novo."]]},
+{id:"de-t-v11-14",lvl:"B1",titulo:"Ein Brief an mich selbst",frases:[
+["Liebe Zukunft, wenn du diesen Brief liest, sind schon fünf Jahre vergangen.","","Querido futuro, quando você ler esta carta, já terão se passado cinco anos."],
+["Ich hoffe, dass du endlich fließend Deutsch sprichst und das Buch geschrieben hast, von dem wir so oft geträumt haben.","","Espero que você enfim fale alemão fluentemente e tenha escrito o livro com que tanto sonhamos."],
+["Falls nicht, ist das auch in Ordnung, solange du nicht aufgegeben hast.","","Se não, tudo bem também, desde que você não tenha desistido."],
+["Denk daran, dass jeder kleine Schritt zählt, auch wenn man ihn kaum bemerkt.","","Lembre-se de que cada pequeno passo conta, mesmo que quase não se perceba."],
+["Und vergiss nicht, ab und zu stehen zu bleiben und zu genießen, was du schon erreicht hast.","","E não esqueça de, de vez em quando, parar e aproveitar o que você já conquistou."]]},
+{id:"de-t-v11-15",lvl:"B1",titulo:"Beethovens neunte Sinfonie",frases:[
+["Als Beethoven seine neunte Sinfonie komponierte, war er bereits fast völlig taub.","","Quando Beethoven compôs a Nona Sinfonia, já estava quase completamente surdo."],
+["Bei der Uraufführung 1824 in Wien stand er mit auf der Bühne, konnte den Applaus aber nicht hören.","","Na estreia, em 1824 em Viena, ele estava no palco, mas não conseguia ouvir os aplausos."],
+["Erst als eine Sängerin ihn umdrehte, sah er das begeisterte Publikum.","","Só quando uma cantora o virou é que ele viu o público entusiasmado."],
+["Der letzte Satz mit Schillers Text „An die Freude“ ist heute die Hymne der Europäischen Union.","","O último movimento, com o texto 'Ode à Alegria' de Schiller, é hoje o hino da União Europeia."],
+["Die Geschichte zeigt, dass große Kunst manchmal gerade aus großen Schwierigkeiten entsteht.","","A história mostra que a grande arte às vezes nasce justamente de grandes dificuldades."]]},
+{id:"de-t-v11-16",lvl:"B1",titulo:"Freiwillig länger arbeiten?",frases:[
+["In vielen Ländern wird darüber diskutiert, ob Menschen länger arbeiten sollten.","","Em muitos países se discute se as pessoas deveriam trabalhar por mais tempo."],
+["Weil die Bevölkerung immer älter wird, fehlt es in vielen Berufen an Fachkräften.","","Como a população está envelhecendo, faltam profissionais qualificados em muitas áreas."],
+["Manche Rentner arbeiten gern weiter, weil sie sich gebraucht fühlen wollen.","","Alguns aposentados gostam de continuar trabalhando porque querem se sentir úteis."],
+["Andere sind nach vierzig Jahren im Beruf einfach erschöpft und freuen sich auf die Ruhe.","","Outros, depois de quarenta anos de profissão, estão simplesmente exaustos e querem sossego."],
+["Eine flexible Lösung, bei der jeder selbst entscheiden kann, wäre wohl für alle am besten.","","Uma solução flexível, em que cada um pudesse decidir, provavelmente seria melhor para todos."]]},
+{id:"de-t-v11-17",lvl:"B1",titulo:"Warum wir Geschichten erzählen",frases:[
+["Seit es Menschen gibt, erzählen sie sich Geschichten.","","Desde que existem seres humanos, eles contam histórias uns aos outros."],
+["Früher saß man am Feuer, heute sitzt man vor dem Bildschirm, aber das Bedürfnis ist dasselbe geblieben.","","Antes se sentava em volta da fogueira, hoje diante da tela, mas a necessidade continua a mesma."],
+["Geschichten helfen uns, die Welt zu verstehen und uns in andere hineinzuversetzen.","","As histórias nos ajudam a entender o mundo e a nos colocar no lugar dos outros."],
+["Psychologen haben herausgefunden, dass wir uns Informationen besser merken, wenn sie in einer Geschichte stecken.","","Psicólogos descobriram que lembramos melhor de informações quando elas estão dentro de uma história."],
+["Vielleicht ist das der Grund, warum gute Lehrer oft auch gute Erzähler sind.","","Talvez seja por isso que bons professores muitas vezes também são bons contadores de histórias."]]},
+{id:"de-t-v11-18",lvl:"B1",titulo:"Ein Tag ohne Auto",frases:[
+["Einmal im Jahr bleibt das Stadtzentrum unserer Stadt für einen ganzen Tag autofrei.","","Uma vez por ano, o centro da nossa cidade fica um dia inteiro sem carros."],
+["Statt Staus und Lärm sieht man dann Kinder auf Fahrrädern und Familien beim Picknick.","","Em vez de engarrafamentos e barulho, aparecem crianças de bicicleta e famílias fazendo piquenique."],
+["Die Geschäfte stellen Tische auf die Straße, und Musiker spielen an jeder Ecke.","","As lojas põem mesas na rua, e há músicos tocando em cada esquina."],
+["Natürlich beschweren sich einige Autofahrer, weil sie große Umwege fahren müssen.","","Claro que alguns motoristas reclamam, porque têm de fazer grandes desvios."],
+["Trotzdem fragen sich viele am Ende des Tages, warum es nicht öfter so sein kann.","","Mesmo assim, no fim do dia, muita gente se pergunta por que não pode ser assim mais vezes."]]}
+);
+
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="2.8.0", SCHEMA=1;
+const APP_VERSION="2.11.0", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -1231,7 +1978,7 @@ function addFala(l,f){ if(C[l].fala.find(x=>x.id===f.id)) return; f.lang=l; C[l]
 const jaId=w=>"ja-w-"+w, deId=w=>"de-w-"+w.replace(/\s*\(sich\)/,"").trim();
 function buildContent(){
   JA_WORDS.forEach(a=>addWord("ja",{id:jaId(a[0]),w:a[0],r:a[1],m:a[2],src:a[3],lvl:"N3",ex:[a[4],a[5],a[6]]}));
-  DATA.jaQueue.forEach(a=>addWord("ja",{id:jaId(a[0]),w:a[0],r:a[1],m:a[2],mEn:true,src:a[3],lvl:"N3",ex:null}));
+  DATA.jaQueue.forEach(a=>addWord("ja",{id:jaId(a[0]),w:a[0],r:a[1],m:a[2],mEn:true,src:a[3],lvl:"N3",ex:(typeof JA_EX4!=="undefined"&&JA_EX4[a[0]])||null}));
   JA_GRAM.forEach(g=>addGram("ja",g)); JA_TRECHOS.forEach(t=>addTrecho("ja",t)); JA_FALA.forEach(f=>addFala("ja",f));
   DE_WORDS.forEach(a=>addWord("de",{id:deId(a[0]),w:a[0],art:a[1],pl:a[2],m:a[3],p2:a[4],aux:a[5],lvl:"A2",ex:[a[6],"",a[7]]}));
   DE_GRAM.forEach(g=>addGram("de",g)); DE_TRECHOS.forEach(t=>addTrecho("de",t)); DE_FALA.forEach(f=>addFala("de",f));
@@ -1890,7 +2637,7 @@ function updateClock(){
   ring.setAttribute("stroke-dashoffset",String(100-100*elapsed/total));
 }
 function startPomo(){
-  if((S.hist[TODAY()]&&((S.hist[TODAY()].ja||{}).pomo||0)+((S.hist[TODAY()].de||{}).pomo||0))>=3){ toast("Limite de 3 pomodoros por dia: o que você estudou fixa melhor com intervalo."); return; }
+  if((S.hist[TODAY()]&&((S.hist[TODAY()].ja||{}).pomo||0)+((S.hist[TODAY()].de||{}).pomo||0))>=6){ toast("Limite de 6 pomodoros por dia: faça pausas e alterne japonês, alemão e o livro."); return; }
   P.running=true; P.plan=P.short?PLAN_SHORT:PLAN_FULL; P.idx=0; P.paused=false; P.left=P.plan[0].min*60000; P.last=Date.now();
   document.body.classList.add("running"); newSess(L(),P.short?"curto":"completo");
   clearInterval(P.iv); P.iv=setInterval(tick,250); TAB="hoje"; render(); showBlock();
@@ -1918,7 +2665,8 @@ function afterSeq(box,r,title){ box.innerHTML=""; const perf=r.no===0&&r.ok>=3;
   if(perf) try{ fanfarra("perfeito"); }catch(e){}
   if(P.running&&P.wantNext) setTimeout(()=>{ if(P.running&&P.wantNext&&document.body.contains(box)) nextBlock(false); },1500); }
 function blockRev(box){
-  const l=L(), due=dueList(l), list=due.slice(0,30);
+  const l=L(), due=dueList(l), er=errosDoPomodoro(l,5), list=[...er,...due.filter(x=>!er.includes(x))].slice(0,30);
+  if(er.length) box.append(h("p",{class:"small",text:"🩹 Este pomodoro começa pelo banco de erros ("+er.length+")."}));
   if(!list.length){ box.append(h("div",{class:"card stack"},h("p",{text:"Nenhuma revisão vencida. Pode seguir."}),nextBtn())); return; }
   box.append(h("p",{class:"small muted",text:list.length+" item(ns) vencido(s)"+(due.length>30?" · outros "+(due.length-30)+" ficam para a aba Revisar":"")+"."}));
   runSeq(box,list.map(reviewStep),r=>{ addDay(l,{rev:r.ok+r.no}); afterSeq(box,r,"Revisões feitas"); },{requeue:true});
@@ -2031,7 +2779,7 @@ function renderHoje(m){
     mottoCard(),
     dl!==l?h("div",{class:"tip small"},"Hoje é dia de "+(dl==="ja"?"日本語":"Deutsch")+". ",h("button",{class:"linkbtn",text:"Trocar",onclick:()=>setLang(dl)})):null));
   if(!STORAGE_OK) m.append(h("div",{class:"warnbox",text:"Este ambiente não está guardando o seu progresso. Exporte o backup no fim de cada sessão (aba Progresso)."}));
-  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Novo: ▶ acertou? o app segue sozinho depois do áudio; 🎵 o som do acerto sobe a cada acerto seguido, com marcos de 🔥 5, 10, 20; 🏆 comemoração quando as metas do dia fecham; ✨ bloco perfeito; ⏰ o tempo do bloco não corta mais o trecho no meio — o shadowing sempre acontece. Seu progresso tem backup automático todo dia no próprio celular."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
+  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Para as férias: até 6 pomodoros por dia; 50 pontos de gramática N2; 24 trechos novos em japonês e 18 em alemão; frases para todas as palavras da sua fila N3; 🎯 Simulado e 📓 Diário de 3 frases (aba Praticar); ⏱ horas de estudo (aba Progresso); no 2º, 4º e 6º pomodoro a revisão começa pelo banco de erros. Seu progresso foi mantido."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
   const pw=h("div",{class:"pomo-wrap"},pomoCard()); m.append(pw);
   const stage=h("div",{id:"stage",class:"stack"}); m.append(stage);
   if(!P.running){
@@ -2187,6 +2935,8 @@ function renderPraticar(m){
     tile("🩹 Banco de erros","Treino com o que você errou",errTrain),
     tile("📝 Ditado","Ouça a frase e escreva",ditadoTreino),
     tile("✍️ Produção","Do significado à palavra: escrever ou falar",producaoTreino),
+    tile("🎯 Simulado","20 questões para medir a evolução",simulado),
+    tile("📓 Diário de 3 frases","Escreva e copie para o Claude corrigir",diario),
     tile("🏯 Mundo 3D","11 ambientes: explore e ache objetos",mundo3d),
     tile("⚡ Catálogo","Blitz: N2 e alemão A1–B1",catalogMenu)),box);
 }
@@ -2218,6 +2968,7 @@ function renderRevisar(m){
 function renderProgresso(m){
   const l=L(); m.append(sechead("Progresso","進"));
   m.append(rivalsCard());
+  m.append(horasCard()); { const sc=simuladosCard(l); if(sc) m.append(sc); }
   const n3=C.ja.words.filter(v=>v.lvl==="N3"); const jaKnown=DATA.jaKnown.length+n3.filter(isKnown).length;
   const days=Object.keys(S.hist), mins=days.reduce((a,d)=>a+((S.hist[d].ja||{}).min||0)+((S.hist[d].de||{}).min||0),0), sh=days.reduce((a,d)=>a+((S.hist[d].ja||{}).sh||0)+((S.hist[d].de||{}).sh||0),0);
   m.append(h("div",{class:"stats"},h("div",{class:"stat"},h("b",{text:fmt(l==="ja"?jaKnown:C.de.words.filter(isKnown).length)}),h("span",{text:l==="ja"?"palavras sabidas (N5–N3)":"palavras sabidas"})),h("div",{class:"stat"},h("b",{text:fmt(mins)}),h("span",{text:"minutos"})),h("div",{class:"stat"},h("b",{text:streak()}),h("span",{text:"dias seguidos"})),h("div",{class:"stat"},h("b",{text:fmt(sh)}),h("span",{text:"repetições de shadowing"}))));
@@ -3293,6 +4044,105 @@ function avisoTempo(){ fanfarra("tempo"); toast("⏰ Tempo do bloco: termine o q
 /* metas do dia: comemora uma vez por dia e por idioma */
 function checaMetas(l){ try{ const g=metasDoDia(l); if(!g.every(x=>x[1]>=x[2])) return; S.metasFeitas=S.metasFeitas||{}; const k=TODAY()+":"+l; if(S.metasFeitas[k]) return;
   S.metasFeitas[k]=1; save(); setTimeout(()=>{ fanfarra("metas"); confetti(120); toast("🏆 Metas de hoje completas ("+(l==="ja"?"日本語":"Deutsch")+")! お疲れさま / Gut gemacht!",5000); },600); }catch(e){} }
+
+/* ===== v2.11 — Férias: simulado, horas de estudo, diário de 3 frases, banco de erros no pomodoro ===== */
+
+/* ---------- horas de estudo ---------- */
+const FERIAS_INI="2026-12-21";
+function minutosDe(l,filtro){ return Object.keys(S.hist).filter(d=>!filtro||filtro(d)).reduce((a,d)=>a+((S.hist[d][l]||{}).min||0),0); }
+function hm(min){ min=Math.round(min); const hh=Math.floor(min/60), mm=min%60; return hh?(hh+" h "+(mm?pad(mm)+" min":"")):(mm+" min"); }
+function horasCard(){
+  const wk=weekKey(), noFerias=d=>d>=FERIAS_INI, naSemana=d=>weekKey(d)===wk;
+  const linha=(rot,l)=>h("tr",{},h("td",{text:rot}),h("td",{text:hm(minutosDe(l,naSemana))}),h("td",{text:hm(minutosDe(l,noFerias))}),h("td",{text:hm(minutosDe(l))}));
+  const pomHoje=((S.hist[TODAY()]||{}).ja||{}).pomo||0, pomHojeDe=((S.hist[TODAY()]||{}).de||{}).pomo||0;
+  return h("div",{class:"card stack"},h("h3",{text:"⏱ Horas de estudo"}),
+    h("table",{class:"tabela-horas",style:"width:100%;border-collapse:collapse;text-align:left"},
+      h("tr",{},h("th",{text:""}),h("th",{text:"Semana"}),h("th",{text:"Férias (desde 21/12)"}),h("th",{text:"Total"})),
+      linha("🇯🇵 Japonês","ja"),linha("🇩🇪 Alemão","de")),
+    h("p",{class:"small muted",text:"Hoje: "+pomHoje+" pomodoro(s) de japonês e "+pomHojeDe+" de alemão (limite: 6 no dia)."}));
+}
+
+/* ---------- simulado ---------- */
+const SIM_N={gram:8,voc:8,esc:4};
+function simItens(l){
+  const out=[];
+  const gramLvl=l==="ja"?["N3","N2"]:["A2","B1"];
+  const qs=[]; C[l].gram.filter(g=>gramLvl.includes(g.lvl)).forEach(g=>(g.q||[]).forEach(q=>qs.push([g,q])));
+  shuffle(qs).slice(0,SIM_N.gram).forEach(([g,q])=>out.push({tipo:"gram",g,q}));
+  const ws=shuffle(C[l].words.filter(v=>v.m&&v.w));
+  ws.slice(0,SIM_N.voc).forEach(v=>out.push({tipo:"voc",v}));
+  ws.slice(SIM_N.voc,SIM_N.voc+SIM_N.esc).forEach(v=>out.push({tipo:"esc",v}));
+  return out;
+}
+function simPasso(l,it,parcial){ return done=>{
+  const card=h("div",{class:"card ex-card"});
+  const fim=ok=>{ parcial[it.tipo][ok?0:1]++; card.append(contBtn(()=>done(ok))); };
+  if(it.tipo==="gram"){
+    const [s,opts,kana,pt]=it.q, parts=s.split(BLANK), full=parts.join(opts[0]);
+    card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:"Simulado · gramática"})),
+      h("div",{class:"prompt",lang:l},parts[0],h("span",{style:"display:inline-block;min-width:3em;border-bottom:2px solid var(--accent)",text:" "}),parts[1]||""),
+      mcBlock(opts,0,ok=>{ card.append(h("div",{class:"small",lang:l,text:full}),l==="ja"&&kana?h("div",{class:"kana small",text:kana}):null,h("div",{class:"pt small",text:pt})); fim(ok); },{lang:l}));
+  } else {
+    const v=it.v, opts=[v.m,...distractors(l,v,"m",3)];
+    const ouvir=it.tipo==="esc";
+    card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:ouvir?"Simulado · escuta":"Simulado · vocabulário"})),
+      ouvir?h("button",{class:"btn",type:"button",text:"🔊 Ouvir de novo",onclick:()=>speak(v.w,l)}):h("div",{class:"prompt",lang:l,text:v.w}),
+      mcBlock(opts,0,ok=>{ card.append(h("div",{lang:l,text:v.w+(v.r&&v.r!==v.w?" · "+v.r:"")})); fim(ok); }));
+    if(ouvir) setTimeout(()=>speak(v.w,l),300);
+  }
+  return card; }; }
+function simulado(box){
+  const l=L(), itens=simItens(l);
+  S.simulados=S.simulados||{ja:[],de:[]}; S.simulados[l]=S.simulados[l]||[];
+  const hist=S.simulados[l];
+  box.append(h("div",{class:"card stack"},h("h3",{text:"🎯 Simulado "+(l==="ja"?"(N3 → N2)":"(A2 → B1)")}),
+    h("p",{class:"small",text:"20 questões: 8 de gramática, 8 de vocabulário e 4 de escuta. Não mexe na sua revisão espaçada. Faça no 1º dia das férias e repita toda semana para ver a evolução."}),
+    hist.length?h("p",{class:"small muted",text:"Último: "+hist[hist.length-1].pct+"% em "+brDate(hist[hist.length-1].d)+"."}):null));
+  const run=h("div",{class:"stack"}); box.append(run);
+  const parcial={gram:[0,0],voc:[0,0],esc:[0,0]};
+  runSeq(run,itens.map(it=>simPasso(l,it,parcial)),r=>{
+    const pct=Math.round(100*r.ok/Math.max(1,r.ok+r.no)), p=k=>Math.round(100*parcial[k][0]/Math.max(1,parcial[k][0]+parcial[k][1]));
+    hist.push({d:TODAY(),pct,gram:p("gram"),voc:p("voc"),esc:p("esc")}); save();
+    run.append(h("div",{class:"card stack"},h("h3",{text:"Resultado: "+pct+"%"+(pct>=80?" · ✨ Ótimo!":"")}),
+      h("p",{text:"Gramática "+p("gram")+"% · Vocabulário "+p("voc")+"% · Escuta "+p("esc")+"%"}),
+      h("p",{class:"small muted",text:pct>=80?"Nível firme. Pode acelerar o conteúdo novo.":pct>=60?"Bom caminho. Foque no ponto mais baixo nos próximos pomodoros.":"Base ainda frágil: priorize revisão e banco de erros."})));
+    if(pct>=80) try{ fanfarra("perfeito"); }catch(e){}
+  },{ateOFim:true});
+}
+function simuladosCard(l){
+  const hist=((S.simulados||{})[l])||[]; if(!hist.length) return null;
+  return h("div",{class:"card stack"},h("h3",{text:"🎯 Simulados"}),
+    ...hist.slice(-8).map(x=>h("div",{class:"meter"},h("span",{text:brDate(x.d)}),h("div",{class:"bar"},h("i",{style:`width:${x.pct}%;background:var(--accent)`})),h("span",{class:"v",text:x.pct+"%"}))),
+    h("p",{class:"tiny muted",text:"G = gramática, V = vocabulário, E = escuta · último: G "+hist[hist.length-1].gram+"% · V "+hist[hist.length-1].voc+"% · E "+hist[hist.length-1].esc+"%"}));
+}
+
+/* ---------- diário de 3 frases ---------- */
+function copiar(txt){ try{ navigator.clipboard.writeText(txt).then(()=>toast("Copiado! Cole no Claude para corrigir."),()=>copyFallback(txt)); }catch(e){ copyFallback(txt); } }
+function copyFallback(txt){ const ta=h("textarea",{style:"width:100%;height:40vh"}); ta.value=txt;
+  const box=h("div",{class:"card stack",style:"position:fixed;inset:10% 4%;z-index:70;overflow:auto"},h("b",{text:"Copie o texto abaixo (segure e selecione tudo)"}),ta,h("button",{class:"btn primary",text:"Fechar",onclick:()=>box.remove()}));
+  document.body.append(box); ta.select(); }
+function diario(box){
+  const l=L(); S.diario=S.diario||{ja:[],de:[]}; S.diario[l]=S.diario[l]||[];
+  const lista=S.diario[l], hoje=lista.find(x=>x.d===TODAY());
+  const ta=h("textarea",{lang:l,rows:"5",style:"width:100%;font-size:1.05rem",placeholder:l==="ja"?"今日は…（3文で、今日あったことを書いてみよう）":"Heute habe ich … (3 Sätze über deinen Tag)"});
+  if(hoje) ta.value=hoje.t;
+  ta.oninput=()=>{ const x=lista.find(y=>y.d===TODAY()); if(x) x.t=ta.value; else lista.push({d:TODAY(),t:ta.value}); save(); };
+  const pedido=()=>(l==="ja"?"Corrija meu japonês (nível N3→N2). Mostre a versão corrigida com furigana, explique cada erro em português e sugira uma forma mais natural:\n\n":"Corrija meu alemão (nível A2→B1). Mostre a versão corrigida, explique cada erro em português e sugira uma forma mais natural:\n\n")+ta.value;
+  box.append(h("div",{class:"card stack"},h("h3",{text:"📓 Diário de 3 frases"}),
+    h("p",{class:"small",text:"Escreva 3 frases sobre o seu dia. Use uma gramática que você estudou hoje. Depois toque em copiar e cole no Claude para receber a correção."}),
+    ta,h("div",{class:"row"},
+      h("button",{class:"btn primary",type:"button",text:"📋 Copiar para corrigir",onclick:()=>{ if(!ta.value.trim()){ toast("Escreva pelo menos uma frase."); return; } addDay(l,{xp:hoje?0:10}); copiar(pedido()); }}),
+      h("span",{class:"small muted",text:lista.filter(x=>x.t&&x.t.trim()).length+" dia(s) escritos"}))));
+  const ant=lista.filter(x=>x.d!==TODAY()&&x.t&&x.t.trim()).slice(-5).reverse();
+  if(ant.length) box.append(h("div",{class:"card stack"},h("h3",{text:"Dias anteriores"}),...ant.map(x=>h("div",{},h("div",{class:"tiny muted",text:brDate(x.d)}),h("div",{lang:l,text:x.t})))));
+}
+
+/* ---------- banco de erros dentro do pomodoro ---------- */
+function errosDoPomodoro(l,n){
+  const feitos=((S.hist[TODAY()]||{})[l]||{}).pomo||0;
+  if(feitos%2!==1) return [];   // 2º, 4º e 6º pomodoro do dia no idioma
+  return [...new Set(S.errs.filter(e=>e.lang===l).map(e=>e.id))].map(id=>C[l].byId[id]).filter(Boolean).slice(0,n||5);
+}
 
 
 </script>
