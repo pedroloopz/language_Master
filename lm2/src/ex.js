@@ -3,7 +3,8 @@ let SESS=null; // sessão do pomodoro em andamento
 function newSess(l,plan){ SESS={lang:l,plan,ok:0,no:0,xp:0,newWords:[],errs:[],sh:0,notes:[],skill:{esc:[0,0],voc:[0,0],gram:[0,0],fala:[0,0]},start:Date.now()}; }
 let COMBO=0;
 function tally(l,skill,ok,xp){
-  COMBO=ok?COMBO+1:0; xp=((xp!=null?xp:(ok?5:1))+(COMBO>=5?2:0))*(typeof evMult==="function"?evMult(skill):1);
+  COMBO=ok?COMBO+1:0; const bonus=(ok&&REV_BONUS)?3:0; REV_BONUS=false;
+  xp=((xp!=null?xp:(ok?5:1))+bonus+(COMBO>=5?2:0))*(typeof evMult==="function"?evMult(skill):1);
   addDay(l,{[ok?"ok":"no"]:1, xp}); try{ xpFly(xp,COMBO); chime(ok,COMBO); vibra(ok); if(ok&&COMBO>=5&&COMBO%5===0) marcoCombo(COMBO); }catch(e){}
   if(SESS&&SESS.lang===l){ SESS[ok?"ok":"no"]++; SESS.xp+=xp; SESS.skill[skill][ok?0:1]++; }
   const b=S.evalBuf[l]||(S.evalBuf[l]={esc:[0,0],voc:[0,0],gram:[0,0],fala:[0,0],notes:[]});
@@ -64,7 +65,7 @@ function vxMeaning(v,done,o){ // vê/ouve a palavra → significado
   o=o||{}; const l=v.lang, opts=[v.m,...distractors(l,v,"m",3)];
   const card=h("div",{class:"card ex-card"});
   let tb=null;
-  const grid=mcBlock(opts,0,(ok,ans)=>{ tb&&tb.stop(); if(!o.pre) { const it=grade(v,ok,{wrong:ans,right:v.m,ponto:"palavra "+v.w}); if(ok) errHit(v); tally(l,"voc",ok); }
+  const grid=mcBlock(opts,0,(ok,ans)=>{ tb&&tb.stop(); if(!o.pre) { const it=grade(v,ok,{wrong:ans,right:v.m,ponto:"palavra "+v.w,rec:true}); if(ok) errHit(v); tally(l,"voc",ok,ok?3:1); }
     card.append(feedback(ok,ok?"Certo":"Era: "+v.m, exampleBox(v)), contBtn(()=>done(ok),null,ok)); o.after&&o.after(ok); });
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:o.pre?"Teste rápido":"Palavra"}),h("span",{text:o.pre?"Escolha o significado (6 s)":"O que significa?"}),h("span",{class:"spacer"}),audioBtn(sayW(v),l)),
     wordHead(v));
@@ -75,7 +76,7 @@ function vxListen(v,done){ // só áudio → significado
   const l=v.lang, opts=[v.m,...distractors(l,v,"m",3)];
   const card=h("div",{class:"card ex-card"}); let plays=0;
   const say=()=>{ plays++; speak(sayW(v),l,{rate:plays>2?.75:null}); };
-  const grid=mcBlock(opts,0,(ok,ans)=>{ grade(v,ok,{wrong:ans,right:v.m,ponto:"escuta da palavra "+v.w}); if(ok) errHit(v); tally(l,"voc",ok);
+  const grid=mcBlock(opts,0,(ok,ans)=>{ grade(v,ok,{wrong:ans,right:v.m,ponto:"escuta da palavra "+v.w,rec:true}); if(ok) errHit(v); tally(l,"voc",ok,ok?3:1);
     card.append(feedback(ok,ok?"Certo":"Era:",wordHead(v),h("b",{text:v.m})),contBtn(()=>done(ok),null,ok)); });
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s4",text:"Só áudio"}),h("span",{text:"Ouça e escolha o significado"})),
     h("div",{class:"prompt center"},h("div",{class:"row"},h("button",{class:"btn primary",text:"▶ Ouvir",onclick:say}),h("button",{class:"btn",text:"Devagar",onclick:()=>speak(sayW(v),l,{rate:.7})}))),grid);
@@ -84,7 +85,7 @@ function vxListen(v,done){ // só áudio → significado
 function vxReverse(v,done){ // significado → palavra
   const l=v.lang, opts=[v.w,...distractors(l,v,"w",3)];
   const card=h("div",{class:"card ex-card"});
-  const grid=mcBlock(opts,0,(ok,ans)=>{ grade(v,ok,{wrong:ans,right:v.w,ponto:"palavra "+v.w}); if(ok) errHit(v); tally(l,"voc",ok); speak(sayW(v),l);
+  const grid=mcBlock(opts,0,(ok,ans)=>{ grade(v,ok,{wrong:ans,right:v.w,ponto:"palavra "+v.w,rec:true}); if(ok) errHit(v); tally(l,"voc",ok,ok?3:1); speak(sayW(v),l);
     card.append(feedback(ok,ok?"Certo":"Era: "+v.w, l==="ja"&&v.r?h("div",{class:"kana",text:v.r}):null, exampleBox(v)),contBtn(()=>done(ok),null,ok)); },{lang:l});
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:"Palavra"}),h("span",{text:"Qual é a palavra?"})),h("div",{class:"prompt center"},h("b",{text:v.m})),grid);
   return card;
@@ -113,8 +114,14 @@ function vocabStep(v){ const it=S.items[v.id]||{st:1};
 function learnWord(v,box,onDone){
   const l=v.lang; box.innerHTML="";
   box.append(vxMeaning(v,ok=>{
-    if(ok){ introduce(v, v.src==="v"?3:2); grade(v,true,{easy:true}); // pulou: já sabia
-      if(SESS){ SESS.newWords.push(v); } addDay(l,{neu:1}); onDone(true); return; }
+    if(ok){ // v2.12: reconheceu → agora prova escrevendo; só pula se acertar a escrita
+      box.innerHTML=""; introduce(v, v.src==="v"?3:2);
+      box.append(h("p",{class:"small",text:"Reconheceu! Para pular, escreva a palavra (reconhecer não é saber)."}));
+      box.append(vxType(v,ok2=>{ if(ok2){ if(SESS) SESS.newWords.push(v); addDay(l,{neu:1}); onDone(true); } else ensina(); }));
+      return; }
+    ensina();
+  },{pre:true}));
+  function ensina(){
     box.innerHTML="";
     const card=h("div",{class:"card ex-card"},
       h("div",{class:"ex-meta"},h("span",{class:"chip s1",text:"Palavra nova"}),h("span",{class:"spacer"}),audioBtn(sayW(v),l)),
@@ -123,7 +130,7 @@ function learnWord(v,box,onDone){
         box.innerHTML=""; box.append((Math.random()<.5?vxListen:vxReverse)(v,ok2=>onDone(ok2))); },"Entendi → testar"));
     box.append(card); speak(sayW(v),l);
     if(v.ex) setTimeout(()=>speak(v.ex[0],l),1400);
-  },{pre:true}));
+  }
 }
 
 /* ----- gramática ----- */

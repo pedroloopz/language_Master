@@ -1,5 +1,5 @@
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="2.11.0", SCHEMA=1;
+const APP_VERSION="2.12.0", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -150,11 +150,15 @@ function schedule(it, rating){
   it.due=addDays(today, it.intervalo);
 }
 /* ===================== fim do FSRS ===================== */
+let REV_BONUS=false;
 function grade(v,ok,info){
   const it=ensure(v.id);
   if(!it.st){ it.st=1; it.intro=TODAY(); it.S=0; }
-  if(it.S>0 && it.due<=TODAY() && it.ultRev!==TODAY() && typeof logRet==="function") logRet(v,ok);   // revisão de verdade (vencida)
-  schedule(it, !ok?1:(info&&info.easy?4:3));          // FSRS decide o dia da volta
+  const revDeVerdade=it.S>0 && it.due<=TODAY() && it.ultRev!==TODAY();
+  if(revDeVerdade && typeof logRet==="function") logRet(v,ok);   // revisão de verdade (vencida)
+  REV_BONUS=revDeVerdade && ok;                                   // v2.12: acerto em revisão atrasada vale +3 XP
+  // v2.12: só reconhecer (múltipla escolha) vale no máximo "Difícil"; escrever/falar vale "Fácil"
+  schedule(it, !ok?1:(info&&info.easy?4:info&&info.rec?2:3));     // FSRS decide o dia da volta
   if(ok){ it.ok++; it.st=Math.min(8,it.st+1); it.lastOk=TODAY(); }
   else { it.no++; if(it.st>=3) it.lapses++; it.st=Math.max(1,it.st-2);
     if(info) logErr(v,info); }
@@ -226,7 +230,18 @@ function escParams(lv){
   if(lv<=8) return {rate:lv===7?1:1.15,frases:8,cov:.95,kana:"none"};
   return {rate:lv===9?1.15:1.3,frases:10,cov:.95,kana:"none"};
 }
-const newPerDay=l=>(S.newOverride&&S.newOverride[l]!=null)?S.newOverride[l]:Math.min(15,4+S.skills[l].voc);
+/* v2.12 (relatório de pesquisa): palavras novas por idioma — rotina 4/dia, férias 6/dia (máx. 8 mesmo com ajuste manual).
+   Trava por tempo de revisão: se a revisão de ontem ou a de hoje passar do limite, zero palavras novas. */
+const SEG_POR_REV=7;
+const emFerias=()=>typeof FERIAS_INI!=="undefined" && TODAY()>=FERIAS_INI && TODAY()<=FERIAS_FIM;
+const limiteRevMin=()=>emFerias()?12:8;
+const newPerDay=l=>(S.newOverride&&S.newOverride[l]!=null)?Math.min(8,S.newOverride[l]):(emFerias()?6:4);
+function revMin(l,quando){ const n=quando==="ontem"?(((S.hist[addDays(TODAY(),-1)]||{})[l]||{}).rev||0):dueList(l).length; return n*SEG_POR_REV/60; }
+function travaNovas(l){ const lim=limiteRevMin(), o=revMin(l,"ontem"), h0=revMin(l,"hoje");
+  if(h0>lim) return "As revisões de hoje levam ~"+Math.round(h0)+" min (limite "+lim+"): hoje sem palavras novas. Revisões primeiro.";
+  if(o>lim) return "Ontem a revisão passou de "+lim+" min (~"+Math.round(o)+"): hoje sem palavras novas, para a fila não crescer.";
+  return null; }
+const novasHoje=l=>travaNovas(l)?0:newPerDay(l);
 
 /* ---------------- texto: normalização e cobertura ---------------- */
 const kata2hira=s=>s.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60));

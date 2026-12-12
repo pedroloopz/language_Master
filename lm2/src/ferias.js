@@ -1,7 +1,7 @@
 /* ===== v2.11 — Férias: simulado, horas de estudo, diário de 3 frases, banco de erros no pomodoro ===== */
 
 /* ---------- horas de estudo ---------- */
-const FERIAS_INI="2026-12-21";
+const FERIAS_INI="2026-12-21", FERIAS_FIM="2027-01-31";
 function minutosDe(l,filtro){ return Object.keys(S.hist).filter(d=>!filtro||filtro(d)).reduce((a,d)=>a+((S.hist[d][l]||{}).min||0),0); }
 function hm(min){ min=Math.round(min); const hh=Math.floor(min/60), mm=min%60; return hh?(hh+" h "+(mm?pad(mm)+" min":"")):(mm+" min"); }
 function horasCard(){

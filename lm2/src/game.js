@@ -86,7 +86,7 @@ function howToPlay(){
    ["✅","XP só com acerto","Cada resposta certa dá XP; erro dá um pouco (tentar conta). Acertos seguidos fazem combo 🔥 e dão bônus. Não há botão de “fácil”: a palavra só sobe de estágio (1→8) quando você acerta."],
    ["🗺","Jornada","Cada pomodoro concluído avança uma estação (Tóquio → Sapporo, Berlim → München). Em cada parada aparece uma frase sobre o lugar, com áudio."],
    ["👹","Chefões","Na última estação mora o chefão: o exame do nível (85% para vencer). Enquanto ele não cair, a rota não continua."],
-   ["🏆","Liga semanal (em Progresso)","Kenji, Lena e a Sombra (você da semana passada +5%) disputam XP de segunda a domingo. Em 1º lugar você sobe de divisão (Bronze → 名人); em último, desce."],
+   ["🏆","Liga semanal (em Progresso)","Kenji, Lena e a Sombra (você de 4 semanas atrás +10%) disputam XP de segunda a domingo. Em 1º lugar você sobe de divisão (Bronze → 名人); em último, desce."],
    ["🎯","Missões e conquistas","3 missões por dia e 1 por semana. As conquistas (🏅) dão +30 XP. A cada 7 dias seguidos você ganha um amuleto 🧿 que protege a sequência num dia perdido."],
    ["⚡","Catálogo Blitz","Em Praticar: deslize → sei, ↑ vago, ← não sei. Palavras falsas tiram 50 pts e quebram o combo; checagens surpresa conferem se você sabe mesmo. O que você não souber entra na sua fila."],
    ["🧠","Conhecimento vivo","Em Progresso você vê quantas palavras sabe em cada nível (N5–N2, A1–B1). Sobe sozinho quando uma palavra chega ao estágio 5. Para medir um nível novo, use o Catálogo ⚡ (amostra de 50)."],

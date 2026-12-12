@@ -40,3 +40,39 @@ function reteste(box,l){ const pool=retestPool(l), its=shuffle(pool).slice(0,20)
     ()=>{ S.reteste=S.reteste||{}; S.reteste[mesKey()+":"+l]={d:TODAY(),n,ok}; save();
       run.append(h("div",{class:"card"},h("p",{text:"Seu ✅ vale "+Math.round(100*ok/Math.max(1,n))+"% ("+ok+"/"+n+"). As que você errou foram para a fila de estudo, e a estimativa do catálogo foi recalculada."}),h("button",{class:"btn",text:"Voltar",onclick:render}))); });
 }
+
+/* ===================== v2.12: re-teste cego semanal + calibração (relatório de pesquisa, §8) =====================
+   20 palavras que o app já considera sabidas há 14+ dias, sem aviso. Antes da resposta: "quão certo você está?".
+   O acerto é a retenção real; certeza × acerto mostra a ilusão de saber. Erro volta para a revisão (FSRS). */
+const CONF=[["c","Tenho certeza"],["a","Acho que sei"],["x","Chute"]];
+function cegoPool(l){ const t=TODAY(); return C[l].words.filter(v=>{ const it=S.items[v.id]; return it&&it.st>=4&&it.intro&&dayDiff(it.intro,t)>=14&&v.m; }); }
+const cegoKey=l=>weekKey()+":"+l;
+function calibracao(l){ const a=((S.calib||{})[l])||[], out={}; CONF.forEach(([k])=>{ const xs=a.filter(x=>x[0]===k); out[k]={n:xs.length,p:xs.length?xs.filter(x=>x[1]).length/xs.length:null}; }); return out; }
+function retCegoHome(l){
+  const feito=(S.retCego||{})[cegoKey(l)], pool=cegoPool(l), cal=calibracao(l).c;
+  const ult=Object.keys(S.retCego||{}).filter(k=>k.endsWith(":"+l)).sort().pop(), u=ult&&S.retCego[ult];
+  const linha=u?"Retenção real: "+Math.round(100*u.ok/Math.max(1,u.n))+"% ("+u.ok+"/"+u.n+", "+brDate(u.d)+")"+(cal.n>=5?" · com 'certeza' você acerta "+Math.round(100*cal.p)+"%":""):"Ainda sem re-teste cego neste idioma.";
+  if(!feito&&pool.length<10) return u?h("div",{class:"card"},h("span",{class:"eyebrow",text:"🪞 Re-teste cego"}),h("p",{class:"small",text:linha})):null;
+  return h("div",{class:"card stack"},h("span",{class:"eyebrow",text:"🪞 Re-teste cego da semana"}),h("p",{class:"small",text:linha}),
+    feito?h("div",{class:"tiny muted",text:"Feito esta semana. O próximo libera na segunda."}):
+      h("button",{class:"btn",text:"Fazer agora (20 palavras, ~4 min)",onclick:e=>{ const box=e.target.closest(".card"); box.innerHTML=""; retesteCego(box,l); }}));
+}
+function retesteCego(box,l){
+  const its=shuffle(cegoPool(l)).slice(0,20); S.calib=S.calib||{ja:[],de:[]}; S.calib[l]=S.calib[l]||[];
+  box.append(h("h3",{text:"🪞 Re-teste cego"}),h("p",{class:"small",text:"Palavras que o app acha que você sabe. Primeiro diga quão certo você está, depois responda. Não conta XP: é só medida."}));
+  const run=h("div",{class:"stack"}); box.append(run); let ok=0,n=0;
+  runSeq(run,its.map(v=>d=>{ const card=h("div",{class:"card ex-card"}); let conf=null;
+      const opts=[v.m,...distractors(l,v,"m",3)];
+      const mc=mcBlock(opts,0,(good,ans)=>{ n++; if(good) ok++; S.calib[l].push([conf,good?1:0]); if(S.calib[l].length>400) S.calib[l].splice(0,S.calib[l].length-400);
+        if(!good){ grade(v,false,{wrong:ans,right:v.m,ponto:"re-teste cego "+v.w}); } save();
+        card.append(feedback(good,good?"Certo":"Era: "+v.m),contBtn(()=>d(good),null,good)); });
+      mc.style.display="none";
+      const confRow=h("div",{class:"row"},...CONF.map(([k,t])=>h("button",{class:"btn",text:t,onclick:()=>{ conf=k; confRow.remove(); mc.style.display=""; }})));
+      card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s6",text:"Re-teste cego"}),h("span",{class:"spacer"}),audioBtn(sayW(v),l)),wordHead(v),h("p",{class:"small muted",text:"Quão certo você está do significado?"}),confRow,mc);
+      return card; }),
+    ()=>{ S.retCego=S.retCego||{}; S.retCego[cegoKey(l)]={d:TODAY(),n,ok}; save(); const c=calibracao(l);
+      run.append(h("div",{class:"card stack"},h("h3",{text:"Retenção real: "+Math.round(100*ok/Math.max(1,n))+"%"}),
+        h("p",{class:"small",text:CONF.map(([k,t])=>t+": "+(c[k].p==null?"—":Math.round(100*c[k].p)+"% de acerto ("+c[k].n+")")).join(" · ")}),
+        h("p",{class:"small muted",text:ok/Math.max(1,n)>=.85?"Perto da meta de 90%: o que o app chama de sabido, você sabe.":"Abaixo da meta: as erradas voltaram para a revisão. Se 'Tenho certeza' acerta menos de 90%, desconfie da sensação de saber."}),
+        h("button",{class:"btn",text:"Voltar",onclick:render}))); },{ateOFim:true});
+}

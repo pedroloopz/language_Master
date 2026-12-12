@@ -24,11 +24,17 @@ function render(){
 const sechead=(t,jp)=>h("div",{class:"sechead"},h("span",{class:"jp",text:jp}),h("h1",{text:t}));
 
 /* ---------------- pomodoro ---------------- */
-const PLAN_FULL=[{id:"rev",name:"Revisão",min:3},{id:"new",name:"Palavras novas",min:6},{id:"esc",name:"Escuta ativa",min:8},{id:"gram",name:"Gramática em uso",min:5},{id:"fecha",name:"Fechamento",min:3}];
+/* v2.12 (relatório de pesquisa): mais revisão e escuta, produção protegida; gramática e produção se alternam (dia/pomodoro) */
+const PLAN_PROD=[{id:"rev",name:"Revisão",min:6},{id:"new",name:"Palavras novas",min:4},{id:"esc",name:"Escuta ativa",min:9},{id:"prod",name:"Produção",min:4},{id:"fecha",name:"Fechamento",min:2}];
+const PLAN_GRAM=[{id:"rev",name:"Revisão",min:6},{id:"new",name:"Palavras novas",min:4},{id:"esc",name:"Escuta ativa",min:9},{id:"gram",name:"Gramática em uso",min:4},{id:"fecha",name:"Fechamento",min:2}];
+function diaDeGramatica(){ const l=S.lang||"ja"; const feitos=((S.hist[TODAY()]||{})[l]||{}).pomo||0; return (Number(TODAY().slice(8))+feitos)%2===0; }
+let PLAN_FULL=PLAN_PROD;
+function planoDoDia(){ PLAN_FULL=diaDeGramatica()?PLAN_GRAM:PLAN_PROD; return PLAN_FULL; }
 const PLAN_SHORT=[{id:"rev",name:"Revisão",min:3},{id:"new",name:"Palavras novas",min:3},{id:"esc",name:"Escuta",min:4}];
 const P={running:false,plan:PLAN_FULL,idx:0,blockEnd:0,paused:false,left:0,iv:null,short:false};
 let POMO_EL=null, STAGE_EL=null;
 function pomoCard(){
+  if(!P.running) planoDoDia();
   const plan=P.running?P.plan:(P.short?PLAN_SHORT:PLAN_FULL);
   const total=plan.reduce((a,b)=>a+b.min,0)*60;
   const svg=`<svg viewBox="0 0 120 120"><circle class="bg" cx="60" cy="60" r="50"/><circle class="dry" cx="60" cy="60" r="55" stroke-dasharray="300 46"/><circle class="ring" id="ring" cx="60" cy="60" r="50" pathLength="100" stroke-dasharray="100 100" stroke-dashoffset="100"/>${(()=>{let acc=0,s="";plan.forEach((b,i)=>{ if(i===0){acc+=b.min;return;} const a=(acc/(total/60))*2*Math.PI; s+=`<line class="tick" x1="${60+44*Math.cos(a)}" y1="${60+44*Math.sin(a)}" x2="${60+56*Math.cos(a)}" y2="${60+56*Math.sin(a)}"/>`; acc+=b.min;}); return s;})()}</svg>`;
@@ -52,7 +58,7 @@ function updateClock(){
 }
 function startPomo(){
   if((S.hist[TODAY()]&&((S.hist[TODAY()].ja||{}).pomo||0)+((S.hist[TODAY()].de||{}).pomo||0))>=6){ toast("Limite de 6 pomodoros por dia: faça pausas e alterne japonês, alemão e o livro."); return; }
-  P.running=true; P.plan=P.short?PLAN_SHORT:PLAN_FULL; P.idx=0; P.paused=false; P.left=P.plan[0].min*60000; P.last=Date.now();
+  planoDoDia(); P.running=true; P.plan=P.short?PLAN_SHORT:PLAN_FULL; P.idx=0; P.paused=false; P.left=P.plan[0].min*60000; P.last=Date.now();
   document.body.classList.add("running"); newSess(L(),P.short?"curto":"completo");
   clearInterval(P.iv); P.iv=setInterval(tick,250); TAB="hoje"; render(); showBlock();
 }
@@ -71,7 +77,7 @@ function showBlock(){
   const st=$("#stage"); if(!st) return; st.innerHTML=""; STAGE_EL=st; const b=P.plan[P.idx];
   st.append(h("div",{class:"row"},h("h2",{text:b.name}),h("span",{class:"spacer"}),h("span",{class:"small muted",text:b.min+" min"})));
   const box=h("div",{class:"stack"}); st.append(box);
-  ({rev:blockRev,new:blockNew,esc:blockEsc,gram:blockGram,fecha:blockFecha})[b.id](box);
+  ({rev:blockRev,new:blockNew,esc:blockEsc,gram:blockGram,prod:blockProd,fecha:blockFecha})[b.id](box);
 }
 const nextBtn=()=>h("button",{class:"btn primary",text:"Próximo bloco",onclick:()=>nextBlock(true)});
 function afterSeq(box,r,title){ box.innerHTML=""; const perf=r.no===0&&r.ok>=3;
@@ -88,7 +94,10 @@ function blockRev(box){
 function blockNew(box){
   const l=L(), backlog=dueList(l).length;
   if(l==="de" && !S.deDiagDone){ box.append(h("div",{class:"card stack"},h("h3",{text:"Antes: diagnóstico do alemão"}),h("p",{text:"Ainda não sabemos seu nível em alemão. Faça o diagnóstico (Praticar → Catálogo ⚡ → Alemão) para o app ensinar no nível certo. Por hoje, seguimos com palavras A2."}))); }
-  let n=P.short?4:newPerDay(l); if(backlog>60){ box.append(h("div",{class:"tip",text:"Mais de 60 revisões vencidas: hoje sem palavras novas. Faça a aba Revisar."})); box.append(nextBtn()); return; }
+  const trava=travaNovas(l);
+  let n=P.short?Math.min(4,novasHoje(l)):novasHoje(l); if(backlog>60||trava){ box.append(h("div",{class:"tip",text:trava||"Mais de 60 revisões vencidas: hoje sem palavras novas. Faça a aba Revisar."})); box.append(nextBtn()); return; }
+  const jaHoje=dayRec(l).neu||0; n=P.short?n:Math.max(0,n-jaHoje);
+  if(!n){ box.append(h("div",{class:"card stack"},h("p",{text:"Palavras novas de hoje já feitas ("+jaHoje+"). Mais que isso vira fila de revisão daqui a 1–2 meses."}),nextBtn())); return; }
   const list=newQueue(l).slice(0,n);
   if(!list.length){ box.append(h("div",{class:"card stack"},h("p",{text:"A fila de palavras acabou! Peça o próximo pacote ao Gemini (aba Progresso)."}),nextBtn())); return; }
   box.append(h("p",{class:"small muted",text:"Hoje: "+list.length+" palavra(s). Primeiro um teste rápido de 6 s: se você já souber, ela pula etapas."}));
@@ -118,12 +127,23 @@ function blockGram(box){
     const q=g.q[g.q.length-1]; const s=h("div"); pre.append(s); s.append(gxMC(g,q,()=>lesson(),"Chute")); }
   else lesson();
 }
+/* v2.12: produção protegida — escrever palavras recentes de memória + falar frases (o elo fraco do app) */
+function blockProd(box){
+  const l=L(), recentes=[...(SESS?SESS.newWords:[]),...shuffle(C[l].words.filter(v=>{ const it=S.items[v.id]; return it&&it.st>=2&&it.st<6; }))];
+  const escrever=[...new Set(recentes)].slice(0,2), falar=falaItems(l).slice(0,2);
+  box.append(h("p",{class:"small muted",text:"Tirar da memória, não reconhecer: escreva "+escrever.length+" palavra(s) e diga "+falar.length+" frase(s) em voz alta."}));
+  const passos=escrever.map(v=>d=>vxType(v,d)).concat(falar.map(it=>d=>exFala(l,it,d)));
+  if(!passos.length){ box.append(nextBtn()); return; }
+  runSeq(box,passos,r=>afterSeq(box,r,"Produção feita"));
+}
+/* v2.12: fechamento = até 3 itens do banco de erros (escrevendo) + relâmpago das novas de hoje */
 function blockFecha(box){
-  const l=L(), items=(SESS?SESS.newWords:[]).slice(0,8);
+  const l=L(), novas=(SESS?SESS.newWords:[]).slice(0,5);
+  const erros=[...new Set(S.errs.filter(e=>e.lang===l).map(e=>e.id))].map(id=>C[l].byId[id]).filter(v=>v&&v.kind==="w"&&!novas.includes(v)).slice(0,3);
   const fin=()=>{ box.innerHTML=""; endPomo(false); };
-  if(!items.length){ fin(); return; }
-  box.append(h("p",{class:"small muted",text:"Relâmpago: uma pergunta por item de hoje."}));
-  runSeq(box,shuffle(items).map(v=>d=>(Math.random()<.5?vxListen(v,d):vxReverse(v,d))),fin);
+  if(!novas.length&&!erros.length){ fin(); return; }
+  box.append(h("p",{class:"small muted",text:"Relâmpago: "+(erros.length?erros.length+" do banco de erros e ":"")+novas.length+" palavra(s) de hoje."}));
+  runSeq(box,erros.map(v=>d=>vxType(v,d)).concat(shuffle(novas).map(v=>d=>(Math.random()<.5?vxListen(v,d):vxReverse(v,d)))),fin);
 }
 function endPomo(early){
   stopAudio(); clearInterval(P.iv); const wasRunning=P.running; P.running=false; document.body.classList.remove("running");
@@ -179,29 +199,31 @@ function professor(l){
 
 /* ---------------- HOJE ---------------- */
 function metasDoDia(l){ const r=dayRec(l), due=dueList(l).length;
-  return [["Revisões em dia",due===0?1:0,1,due?due+" vencidas":"✓"],["Palavras novas",Math.min(r.neu,newPerDay(l)),newPerDay(l)],["1 trecho de escuta",Math.min(r.esc,1),1],["Shadowing (10 rep.)",Math.min(r.sh,10),10],["1 exercício de fala",Math.min(r.fala,1),1]]; }
+  return [["Revisões em dia",due===0?1:0,1,due?due+" vencidas":"✓"],["Palavras novas",Math.min(r.neu,novasHoje(l)),novasHoje(l),novasHoje(l)?null:"travado (revisões)"],["1 trecho de escuta",Math.min(r.esc,1),1],["Shadowing (10 rep.)",Math.min(r.sh,10),10],["1 exercício de fala",Math.min(r.fala,1),1]]; }
 function goalsCard(){ const l=L(), goals=metasDoDia(l);
   return h("div",{class:"card stack"},h("h3",{text:"Metas de hoje"}),...goals.map(([t,a,n,lab])=>h("div",{class:"goal"+(a>=n?" done":"")},h("span",{class:"mark",text:a>=n?"✓":""}),h("span",{class:"gt",text:t}),h("span",{class:"gp",text:lab||a+"/"+n}))));
 }
 function renderHoje(m){
-  const l=L(), dl=dayLang();
+  const l=L();
   const now=new Date(), t21=new Date(); t21.setHours(21,0,0,0); const diff=t21-now;
   const cd=diff>0?"Faltam "+Math.floor(diff/3600000)+"h"+pad(Math.floor(diff%3600000/60000))+" para as 21:00":"Hora do pomodoro 🍅";
   m.append(h("div",{class:"stack hide-running"},h("span",{class:"eyebrow",text:new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"long"})}),
     h("div",{class:"row"},h("h1",{style:"font-size:1.9rem",text:"Olá, Pedro"}),h("span",{class:"spacer"}),h("button",{class:"btn small",text:"❓ Como jogar",onclick:howToPlay})),h("div",{class:"small muted",text:cd}),
     backupCard(),
     mottoCard(),
-    dl!==l?h("div",{class:"tip small"},"Hoje é dia de "+(dl==="ja"?"日本語":"Deutsch")+". ",h("button",{class:"linkbtn",text:"Trocar",onclick:()=>setLang(dl)})):null));
+    (()=>{ const o=l==="ja"?"de":"ja", pm=x=>(((S.hist[TODAY()]||{})[x]||{}).pomo||0); // v2.12: os dois idiomas todo dia
+      return pm(l)>0&&pm(o)===0?h("div",{class:"tip small"},"Falta o pomodoro de "+(o==="ja"?"日本語":"Deutsch")+" hoje. ",h("button",{class:"linkbtn",text:"Trocar",onclick:()=>setLang(o)})):null; })()));
   if(!STORAGE_OK) m.append(h("div",{class:"warnbox",text:"Este ambiente não está guardando o seu progresso. Exporte o backup no fim de cada sessão (aba Progresso)."}));
-  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Para as férias: até 6 pomodoros por dia; 50 pontos de gramática N2; 24 trechos novos em japonês e 18 em alemão; frases para todas as palavras da sua fila N3; 🎯 Simulado e 📓 Diário de 3 frases (aba Praticar); ⏱ horas de estudo (aba Progresso); no 2º, 4º e 6º pomodoro a revisão começa pelo banco de erros. Seu progresso foi mantido."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
+  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Ajustes do relatório de pesquisa: pomodoro com Revisão 6' · Novas 4' · Escuta 9' · Produção ou Gramática 4' (alternam) · Fechamento 2'. Palavras novas: 4 por idioma por dia (6 nas férias), com trava se a revisão passar de 8 min (12 nas férias). Para pular uma palavra nova é preciso escrevê-la. Múltipla escolha agenda a revisão mais cedo e dá menos XP; escrever, falar e acertar revisão atrasada dão mais. 🪞 Re-teste cego semanal com 'quão certo você está?' na tela inicial. A Sombra da liga agora é você de 4 semanas atrás. Seu progresso foi mantido."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
   const pw=h("div",{class:"pomo-wrap"},pomoCard()); m.append(pw);
   const stage=h("div",{id:"stage",class:"stack"}); m.append(stage);
   if(!P.running){
     const nq=newQueue(l), due=dueList(l).length;
     stage.append(h("div",{class:"card stack"},h("span",{class:"eyebrow",text:P.short?"Sessão curta":"Seu pomodoro de hoje"}),
-      h("div",{class:"row small"},h("span",{class:"chip"+(due?" s2":""),text:due?due+" revisões":"sem revisões vencidas"}),h("span",{class:"chip",text:Math.min(nq.length,newPerDay(l))+" palavras novas"}),h("span",{class:"chip",text:"escuta nível "+S.skills[l].esc})),
+      h("div",{class:"row small"},h("span",{class:"chip"+(due?" s2":""),text:due?due+" revisões":"sem revisões vencidas"}),h("span",{class:"chip",text:Math.min(nq.length,novasHoje(l))+" palavras novas"}),h("span",{class:"chip",text:"escuta nível "+S.skills[l].esc})),
       (()=>{ const g=weakGram(l)||nextGram(l); return g?h("div",{},h("div",{class:"small muted",text:"Gramática de hoje"}),h("div",{lang:l,style:"font-family:var(--display);font-size:1.4rem;font-weight:800",text:g.t}),h("div",{class:"small",text:g.m})):null; })()));
   }
+  if(typeof retCegoHome==="function"){ const rc=retCegoHome(l); if(rc) m.append(h("div",{class:"hide-running stack"},rc)); }
   m.append(h("div",{class:"hide-running stack"},h("div",{class:"card"},h("span",{class:"eyebrow",text:"Sugestão do professor"}),h("p",{style:"margin-top:6px",text:professor(l)}))));
   if(!document.body.classList.contains("dex")) m.append(h("div",{class:"hide-running stack"},goalsCard(),knowledgeCard(true),journeyCard()));
   if(P.running) showBlock();
@@ -246,7 +268,7 @@ function rivals(wk,fracOverride){
   wk=wk||weekKey(); const seed=Number(wk.replace(/-/g,"")), base=rivalBase(wk);
   const frac=fracOverride!=null?fracOverride:Math.min(1,(dayDiff(wk,TODAY())+new Date().getHours()/24)/7);
   const list=RIVALS.map((r,i)=>({n:r.n,c:r.c,d:r.d,xp:Math.round(base*7*r.f*frac*(.92+.16*seeded(seed+i)))}));
-  list.push({n:"Sombra",c:"#545C66",d:"você da semana passada +5%",xp:Math.round(myWeekXP(addDays(wk,-7))*1.05*frac)});
+  list.push({n:"Sombra",c:"#545C66",d:"você de 4 semanas atrás +10%",xp:Math.round(myWeekXP(addDays(wk,-28))*1.10*frac)});
   list.push({n:"Você",me:true,xp:myWeekXP(wk)});
   return list.sort((a,b)=>b.xp-a.xp);
 }
