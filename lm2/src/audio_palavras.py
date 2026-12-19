@@ -1,7 +1,7 @@
 """Áudio das palavras do Language Master 2, cortado da Release mais nova do workflow gerar.
 
 Roda no GitHub Actions (workflow lm2-audio-palavras), sozinho depois de cada `gerar` e à mão.
-Palavras: catálogo + fila (lm2/src/alvos.json) e objetos do Mundo 3D (lm2/src/w3d.js).
+Palavras: catálogo + fila (lm2/src/alvos.json).
 Para cada palavra com áudio na Release, guarda um clipe em lm2/audio/<lingua>/<hash>.mp3.
 Só corta de novo quando a gravação mudou (outro autor/tipo) ou quando a palavra é nova;
 o registro fica em lm2/src/audio_fontes.json. Atualiza lm2/dados/audio.json {"ja:palavra": "audio/ja/x.mp3"}
@@ -37,10 +37,6 @@ def palavras():
     """[(lingua, chave, busca, leitura)]"""
     alvos = json.loads((LM2 / "src" / "alvos.json").read_text(encoding="utf-8"))
     out = [("ja", k, t, "") for k, t in alvos["ja"]] + [("de", k, t, "") for k, t in alvos["de"]]
-    w3d = (LM2 / "src" / "w3d.js").read_text(encoding="utf-8")
-    for o in re.findall(r'\["[^"]+","([^"]+)","([^"]+)","((?:der|die|das) [^"]+)","[^"]+",\d\]', w3d):
-        out.append(("ja", o[0], o[0], o[1]))
-        out.append(("de", o[2], dlimpa(o[2]), ""))
     return out
 
 

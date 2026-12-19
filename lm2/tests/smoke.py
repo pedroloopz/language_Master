@@ -1,7 +1,7 @@
 """Teste do Language Master 2 num Chrome sem tela (roda no GitHub Actions a cada mudança em lm2/).
 
 Abre o app servido de lm2/ (python -m http.server), com voz simulada (tests/mock.js), em tela de celular e de DeX,
-e percorre: pomodoro em japonês e em alemão, catálogo do alemão, blocos de Praticar, produção, chefão, revisar,
+e percorre: pomodoro em japonês e em alemão, blocos de Praticar, produção, Jogo (expedição), chefão,
 trilha, progresso e backup. Falha se algum caminho travar ou se aparecer erro de JavaScript.
 Uso: (em lm2/) python -m http.server 8766 &  python tests/smoke.py
 """
@@ -65,63 +65,44 @@ async def tela(br, vp, nome):
         confere(await conduz(pg, "Pomodoro concluído"), f"{nome}: pomodoro {l} até o fim")
         n = await pg.evaluate("window.__speaks.length + window.__clips.length")
         confere(n > 5, f"{nome}: áudio tocou no pomodoro {l} ({n} vezes)")
-    # catálogo do alemão
-    await pg.evaluate("setLang('de'); TAB='praticar'; render()")
-    await pg.locator('button.card:has-text("Catálogo")').click(); await pg.wait_for_timeout(300)
-    confere(await pg.locator('button:has-text("Amostra (50)")').count() == 4, f"{nome}: catálogo com 4 níveis")
-    await pg.locator('button:has-text("Amostra (50)")').nth(1).click(); await pg.wait_for_timeout(300)
-    for k in range(140):
-        mc = pg.locator("#bzMC button")
-        if await mc.count() and await mc.first.is_visible():
-            await mc.first.click(); await pg.wait_for_timeout(200); continue
-        if not await pg.locator(".bans .bk").is_visible():
-            break
-        await pg.click(".bans .bk" if k % 4 else ".bans .bu"); await pg.wait_for_timeout(200)
-    confere(await pg.evaluate("!!S.catalog.deA1 && S.catalog.deA1.sampDone"), f"{nome}: amostra do alemão A1 concluída")
-    if await pg.locator('#bzRes button:has-text("Voltar")').count():
-        await pg.click('#bzRes button:has-text("Voltar")')
     # Praticar: cada bloco abre
     for t in ("🎧 Maratona", "🗣 Shadowing", "🎙 Fala", "📖 Leitura", "🩹 Banco de erros", "✍️ Produção", "📝 Ditado"):
         await pg.evaluate("document.body.classList.remove('bz-on'); TAB='praticar'; render()")
         await pg.locator(f'button.card:has-text("{t}")').click(); await pg.wait_for_timeout(400)
-    # Mundo 3D: abre cada ambiente e joga uma partida de "Achar" no alemão (acertando objeto e artigo)
-    await pg.evaluate("setLang('de'); TAB='praticar'; render()")
-    await pg.locator('button.card:has-text("🏯 Mundo 3D")').click(); await pg.wait_for_timeout(200)
-    n = await pg.locator(".w3d-card").count()
-    for i in range(n):
-        await pg.locator(".w3d-card").nth(i).click(); await pg.wait_for_timeout(250)
-        await pg.click('button:has-text("← Ambientes")'); await pg.wait_for_timeout(150)
-    await pg.locator(".w3d-card").first.click(); await pg.wait_for_timeout(200)
-    for _ in range(40):
-        if await pg.locator(".w3d-cv").count() and not await pg.locator(".w3d-carga").count():
-            break
-        await pg.wait_for_timeout(500)
-    confere(await pg.locator(".w3d-cv").count() == 1, f"{nome}: Mundo 3D com modelos (WebGL) montado")
-    await pg.evaluate("document.querySelectorAll('.w3d-obj')[0].click()"); await pg.wait_for_timeout(600)
-    foto = await pg.evaluate("(()=>{ const i=document.querySelector('.w3d-info .foto img'); return i ? i.complete && i.naturalWidth : 0 })()")
-    confere(foto > 0, f"{nome}: foto real do objeto aparece no cartão ({foto}px)")
-    await pg.click('button:has-text("Achar 👀")'); await pg.wait_for_timeout(300)
-    for _ in range(12):
-        if not await pg.evaluate("G3.on"):
-            break
-        await pg.evaluate("document.querySelectorAll('.w3d-obj')[G3.q[G3.qi]].click()"); await pg.wait_for_timeout(150)
-        art = await pg.evaluate("G3.cur()[3].split(' ')[0]")
-        await pg.locator(f'.w3d-info button:text-is("{art}")').click(); await pg.wait_for_timeout(1000)
-    fim = await pg.locator(".w3d-info h3").all_inner_texts()
-    # modo Ação (colocações)
-    await pg.click('button:has-text("Ação 🔗")'); await pg.wait_for_timeout(300)
-    for _ in range(12):
-        if not await pg.evaluate("G3.on"):
-            break
-        await pg.evaluate("document.querySelectorAll('.w3d-obj')[G3.q[G3.qi]].click()"); await pg.wait_for_timeout(1800)
-    acao = await pg.locator(".w3d-info h3").all_inner_texts()
-    confere(any("pontos" in t for t in acao), f"{nome}: Mundo 3D modo Ação até o fim {acao}")
-    confere(n == 11 and any("pontos" in t for t in fim), f"{nome}: Mundo 3D ({n} ambientes) e partida até o fim {fim}")
+    # Jogo: expedição até o fim (vitória, derrota ou área limpa)
+    await pg.evaluate("""(()=>{ setLang('ja'); C.ja.words.slice(0,10).forEach((v,i)=>{ const it=ensure(v.id); it.st=2+i%4; it.S=3; it.D=5; it.ultRev=addDays(TODAY(),-5); it.due=addDays(TODAY(),-1); }); save(); selectTab('jogo'); })()""")
+    await pg.wait_for_timeout(300)
+    confere(await pg.locator("canvas.rpg-cv").count() == 1, f"{nome}: Jogo abre com a cena em pixel art")
+    await pg.click('button:has-text("Começar expedição")'); await pg.wait_for_timeout(500)
+    fimJogo = False
+    for _ in range(400):
+        if await pg.locator('#main h2:has-text("Fim da expedição")').count():
+            fimJogo = True; break
+        try:
+            b = pg.locator('#main button:has-text("Agora não")')
+            if await b.count():
+                await b.click(timeout=3000); await pg.wait_for_timeout(100); continue
+            o = pg.locator("#main .opt:not([disabled]) >> visible=true")
+            if await o.count():
+                await o.first.click(timeout=3000); await pg.wait_for_timeout(80); continue
+            i = pg.locator("#main input[type=text]:not([disabled]) >> visible=true")
+            if await i.count():
+                await i.fill("x", timeout=3000); await i.press("Enter"); await pg.wait_for_timeout(80); continue
+            b = pg.locator("#main .btn.primary:not([disabled]) >> visible=true")
+            if await b.count():
+                await b.last.click(timeout=3000); await pg.wait_for_timeout(120)
+            else:
+                await pg.wait_for_timeout(250)
+        except Exception:
+            await pg.wait_for_timeout(200)  # a tela mudou no meio do clique: tenta de novo
+    confere(fimJogo, f"{nome}: expedição do Jogo até o fim")
+    confere(await pg.evaluate("S.rpg.runs.ja.length>=1 && S.rpg.runs.ja[0].ok+S.rpg.runs.ja[0].no>0"), f"{nome}: expedição registrada (fantasma da semana que vem)")
+    await pg.click('button:has-text("Voltar ao acampamento")'); await pg.wait_for_timeout(200)
     # chefão, abas
-    await pg.evaluate("setLang('ja'); S.journey.ja=11; TAB='hoje'; render()"); await pg.wait_for_timeout(200)
-    await pg.click('button:has-text("Enfrentar o chefão")')
+    await pg.evaluate("setLang('ja'); TAB='trilha'; trilhaSeg='gram'; render()"); await pg.wait_for_timeout(200)
+    await pg.locator('button:has-text("Exame do nível")').first.click()
     await conduz(pg, "Chefão", maxk=40, sel="#main")
-    for t in ("revisar", "trilha", "progresso", "hoje"):
+    for t in ("jogo", "trilha", "progresso", "hoje"):
         await pg.evaluate(f"selectTab('{t}')"); await pg.wait_for_timeout(250)
     # FSRS marcou o dia da próxima revisão
     confere(await pg.evaluate("Object.values(S.items).some(it=>it.S>0 && it.due>TODAY())"), f"{nome}: FSRS agendou revisões")
@@ -158,4 +139,5 @@ async def main():
     sys.exit(1 if falhas else 0)
 
 
-asyncio.run(main())
+if __name__ == "__main__":
+    asyncio.run(main())

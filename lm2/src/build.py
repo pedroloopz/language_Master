@@ -1,6 +1,6 @@
 import os
 css=open('style.css',encoding='utf-8').read()
-js=''.join(open(f,encoding='utf-8').read()+'\n' for f in ['data.js','decat.js','audiomap.js','c_ja.js','c_de.js','c_ja2.js','c_ja3.js','c_de2.js','c_de3.js','c_ja4.js','c_ja5.js','c_ja6.js','c_ja7.js','c_de4.js','core.js','ex.js','blitz.js','app.js','game.js','game3.js','game4.js','w3d.js','w3d_acao.js','w3d3d_data.js','w3d3d.js','ditado.js','painel.js','game5.js','ferias.js'])
+js=''.join(open(f,encoding='utf-8').read()+'\n' for f in ['data.js','decat.js','audiomap.js','c_ja.js','c_de.js','c_ja2.js','c_ja3.js','c_de2.js','c_de3.js','c_ja4.js','c_ja5.js','c_ja6.js','c_ja7.js','c_de4.js','core.js','ex.js','catalogo.js','app.js','game.js','game3.js','game4.js','ditado.js','painel.js','game5.js','ferias.js','rpg_spr.js','rpg.js'])
 html=f'''<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -13,7 +13,6 @@ html=f'''<!DOCTYPE html>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>{css}</style></head>
 <body class="lang-ja">
-<canvas id="bzSky"></canvas>
 <div class="app">
   <aside class="side" aria-label="Menu"><div class="brand" style="font-size:1.35rem">Language Master<small>日本語 · Deutsch</small></div><div class="switch" role="group" aria-label="Idioma"></div><nav class="sidenav" data-tabs role="tablist"></nav><div class="rank" id="rankSide"></div><div class="seigaiha" aria-hidden="true"></div></aside>
   <header class="topbar"><div class="seal"></div><div class="brand">Language Master<small id="today"></small></div><div class="switch" role="group" aria-label="Idioma"></div></header>

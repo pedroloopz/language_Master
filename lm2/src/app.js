@@ -1,6 +1,6 @@
 /* ===================== interface ===================== */
 let TAB="hoje";
-const TABS=[["hoje","今","Hoje"],["trilha","道","Trilha"],["praticar","練","Praticar"],["revisar","復","Revisar"],["progresso","進","Progresso"]];
+const TABS=[["hoje","今","Hoje"],["trilha","道","Trilha"],["praticar","練","Praticar"],["jogo","戦","Jogo"],["progresso","進","Progresso"]];
 const L=()=>S.lang;
 function setLang(l){ S.lang=l; document.body.classList.toggle("lang-de",l==="de"); document.body.classList.toggle("lang-ja",l==="ja"); $$(".switch button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===l))); save(); if(!P.running) render(); refreshChrome(); }
 function dayLang(){ const d=new Date().getDay(); return S.settings.dayRule.de.includes(d)?"de":"ja"; }
@@ -18,7 +18,7 @@ function refreshChrome(){
 function streak(){ let n=0; let d=TODAY(); const has=x=>{ const r=S.hist[x]; return (r&&((r.ja&&r.ja.pomo)||(r.de&&r.de.pomo)))||(S.frozen||[]).includes(x); }; if(!has(d)) d=addDays(d,-1); while(has(d)){ n++; d=addDays(d,-1);} return n; }
 function render(){
   const m=$("#main"); stopAudio(); m.innerHTML="";
-  ({hoje:renderHoje,trilha:renderTrilha,praticar:renderPraticar,revisar:renderRevisar,progresso:renderProgresso})[TAB](m);
+  ({hoje:renderHoje,trilha:renderTrilha,praticar:renderPraticar,jogo:renderJogo,progresso:renderProgresso})[TAB](m);
   renderRail(); refreshChrome();
 }
 const sechead=(t,jp)=>h("div",{class:"sechead"},h("span",{class:"jp",text:jp}),h("h1",{text:t}));
@@ -88,14 +88,14 @@ function blockRev(box){
   const l=L(), due=dueList(l), er=errosDoPomodoro(l,5), list=[...er,...due.filter(x=>!er.includes(x))].slice(0,30);
   if(er.length) box.append(h("p",{class:"small",text:"🩹 Este pomodoro começa pelo banco de erros ("+er.length+")."}));
   if(!list.length){ box.append(h("div",{class:"card stack"},h("p",{text:"Nenhuma revisão vencida. Pode seguir."}),nextBtn())); return; }
-  box.append(h("p",{class:"small muted",text:list.length+" item(ns) vencido(s)"+(due.length>30?" · outros "+(due.length-30)+" ficam para a aba Revisar":"")+"."}));
+  box.append(h("p",{class:"small muted",text:list.length+" item(ns) vencido(s)"+(due.length>30?" · outros "+(due.length-30)+" ficam para o Jogo":"")+"."}));
   runSeq(box,list.map(reviewStep),r=>{ addDay(l,{rev:r.ok+r.no}); afterSeq(box,r,"Revisões feitas"); },{requeue:true});
 }
 function blockNew(box){
   const l=L(), backlog=dueList(l).length;
-  if(l==="de" && !S.deDiagDone){ box.append(h("div",{class:"card stack"},h("h3",{text:"Antes: diagnóstico do alemão"}),h("p",{text:"Ainda não sabemos seu nível em alemão. Faça o diagnóstico (Praticar → Catálogo ⚡ → Alemão) para o app ensinar no nível certo. Por hoje, seguimos com palavras A2."}))); }
+  if(l==="de" && !S.deDiagDone){ box.append(h("div",{class:"card stack"},h("h3",{text:"Antes: diagnóstico do alemão"}),h("p",{text:"Ainda não sabemos seu nível em alemão. Por enquanto seguimos com palavras A2; o nível sobe sozinho conforme você acerta."}))); }
   const trava=travaNovas(l);
-  let n=P.short?Math.min(4,novasHoje(l)):novasHoje(l); if(backlog>60||trava){ box.append(h("div",{class:"tip",text:trava||"Mais de 60 revisões vencidas: hoje sem palavras novas. Faça a aba Revisar."})); box.append(nextBtn()); return; }
+  let n=P.short?Math.min(4,novasHoje(l)):novasHoje(l); if(backlog>60||trava){ box.append(h("div",{class:"tip",text:trava||"Mais de 60 revisões vencidas: hoje sem palavras novas. Faça as batalhas no Jogo."})); box.append(nextBtn()); return; }
   const jaHoje=dayRec(l).neu||0; n=P.short?n:Math.max(0,n-jaHoje);
   if(!n){ box.append(h("div",{class:"card stack"},h("p",{text:"Palavras novas de hoje já feitas ("+jaHoje+"). Mais que isso vira fila de revisão daqui a 1–2 meses."}),nextBtn())); return; }
   const list=newQueue(l).slice(0,n);
@@ -150,9 +150,9 @@ function endPomo(early){
   if(!wasRunning||!SESS) { render(); return; }
   const l=SESS.lang, mins=Math.round((Date.now()-SESS.start)/60000);
   const counted=!early||mins>=8;
-  let JR=null; if(counted){ addDay(l,{pomo:1,min:mins,xp:15}); JR=advanceJourney(l); awardAmulet(); S.sessionsN[l]=(S.sessionsN[l]||0)+1; evaluateSkills(l); rotateBackup(); }
+  if(counted){ addDay(l,{pomo:1,min:mins,xp:15}); awardAmulet(); S.sessionsN[l]=(S.sessionsN[l]||0)+1; evaluateSkills(l); rotateBackup(); }
   const s=SESS; SESS=null; save(); TAB="hoje"; render();
-  const st=$("#stage"); if(st){ st.innerHTML=""; st.append(summaryCard(s,counted)); if(JR) st.append(stationCard(l,JR.blocked?JR.pos:JR.pos,JR.blocked)); }
+  const st=$("#stage"); if(st){ st.innerHTML=""; st.append(summaryCard(s,counted)); }
 }
 function summaryCard(s,counted){
   const l=s.lang, tomorrow=Object.values(S.items).filter(it=>it.due===addDays(TODAY(),1)).length;
@@ -160,7 +160,7 @@ function summaryCard(s,counted){
   return h("div",{class:"card stack"},h("h2",{text:counted?"Pomodoro concluído 🎉":"Sessão encerrada"}),counted?h("p",{style:"font-weight:700;color:var(--accent)",text:pick(CHEER)}):null,
     h("div",{class:"stats"},h("div",{class:"stat"},h("b",{text:s.ok}),h("span",{text:"acertos"})),h("div",{class:"stat"},h("b",{text:s.no}),h("span",{text:"erros"})),h("div",{class:"stat"},h("b",{text:s.newWords.length}),h("span",{text:"palavras novas"})),h("div",{class:"stat"},h("b",{text:s.sh}),h("span",{text:"shadowing"}))),
     s.newWords.length?h("p",{lang:l},"Novas: ",s.newWords.map(v=>v.w).join(l==="ja"?"、":", ")):null,
-    counted?h("p",{class:"small",text:"🗺 Jornada atualizada (veja a estação abaixo)."}):h("p",{class:"small muted",text:"Sessões com menos de 8 minutos não contam para a jornada."}),
+    counted?null:h("p",{class:"small muted",text:"Sessões com menos de 8 minutos não contam para a sequência."}),
     h("p",{class:"small muted",text:"Amanhã: "+tomorrow+" item(ns) para revisar."}),
     h("div",{class:"tip",text:"Professor: "+professor(l)}));
 }
@@ -187,13 +187,11 @@ function professor(l){
   const lastFala=Object.keys(S.hist).filter(d=>S.hist[d][l]&&S.hist[d][l].fala).sort().pop();
   if(due>60) return "Hoje sem palavras novas: só revisão e escuta, até a fila baixar ("+due+" vencidas).";
   if(ll.length===3&&ll.every(x=>x.p1==="pouco")) return "3 trechos seguidos com 'pouco' na 1ª passada. Vamos baixar a escuta para 0,9× por uma semana.";
-  if(lee.length) return "A palavra "+lee[0].w+" já caiu 3 vezes. Crie um gancho de memória para ela na aba Revisar.";
+  if(lee.length) return "A palavra "+lee[0].w+" já caiu 3 vezes. Crie um gancho para ela no Jogo › Bestiário.";
   if(g3) return "O ponto "+C[l].byId[g3[0]].t+" errou 3 vezes esta semana. Faça o treino do banco de erros.";
   if(!lastOther||dayDiff(lastOther,TODAY())>4) return "O "+LANGNAME[other]+" está esperando: amanhã é dia de "+(other==="ja"?"日本語":"Deutsch")+".";
   if(ll.length>=3&&ll.every(x=>x.p3==="tudo"&&x.check)&&S.skills[l].esc<10) return "Escuta muito boa! Teste 1,15× nas passadas e trechos mais longos.";
   if(!lastFala||dayDiff(lastFala,TODAY())>7) return "Faz tempo sem exercício de fala. Que tal 2 minutos em Praticar → Fala?";
-  if(l==="de"&&!S.deDiagDone) return "Meça o seu alemão: Praticar › Catálogo ⚡ › Alemão A1 (amostra de 50). O app ajusta o nível sozinho.";
-  if(!(S.catalog.n2&&S.catalog.n2.sampDone)&&l==="ja") return "Quando quiser, faça a amostra do N2 no Catálogo ⚡: o app passa a medir o seu N2 também.";
   return "Siga o ritmo: o pomodoro diário às 21:00 é o que mais faz diferença.";
 }
 
@@ -214,7 +212,7 @@ function renderHoje(m){
     (()=>{ const o=l==="ja"?"de":"ja", pm=x=>(((S.hist[TODAY()]||{})[x]||{}).pomo||0); // v2.12: os dois idiomas todo dia
       return pm(l)>0&&pm(o)===0?h("div",{class:"tip small"},"Falta o pomodoro de "+(o==="ja"?"日本語":"Deutsch")+" hoje. ",h("button",{class:"linkbtn",text:"Trocar",onclick:()=>setLang(o)})):null; })()));
   if(!STORAGE_OK) m.append(h("div",{class:"warnbox",text:"Este ambiente não está guardando o seu progresso. Exporte o backup no fim de cada sessão (aba Progresso)."}));
-  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Ajustes do relatório de pesquisa: pomodoro com Revisão 6' · Novas 4' · Escuta 9' · Produção ou Gramática 4' (alternam) · Fechamento 2'. Palavras novas: 4 por idioma por dia (6 nas férias), com trava se a revisão passar de 8 min (12 nas férias). Para pular uma palavra nova é preciso escrevê-la. Múltipla escolha agenda a revisão mais cedo e dá menos XP; escrever, falar e acertar revisão atrasada dão mais. 🪞 Re-teste cego semanal com 'quão certo você está?' na tela inicial. A Sombra da liga agora é você de 4 semanas atrás. Seu progresso foi mantido."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
+  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"⚔️ Nova aba Jogo: a revisão e as palavras novas viraram uma expedição RPG em pixel art. Cada inimigo carrega uma palavra; acertar é golpe, escrever é golpe crítico, errar tira vida. Sanguessugas viram chefões e o seu rival é você de uma semana atrás. Para não ficar repetido, saíram o Mundo 3D, o Catálogo ⚡ Blitz, a Jornada (estações, álbum e duelo) e a aba Revisar (o Bestiário com os ganchos está no Jogo). Seu progresso foi mantido."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
   const pw=h("div",{class:"pomo-wrap"},pomoCard()); m.append(pw);
   const stage=h("div",{id:"stage",class:"stack"}); m.append(stage);
   if(!P.running){
@@ -225,40 +223,11 @@ function renderHoje(m){
   }
   if(typeof retCegoHome==="function"){ const rc=retCegoHome(l); if(rc) m.append(h("div",{class:"hide-running stack"},rc)); }
   m.append(h("div",{class:"hide-running stack"},h("div",{class:"card"},h("span",{class:"eyebrow",text:"Sugestão do professor"}),h("p",{style:"margin-top:6px",text:professor(l)}))));
-  if(!document.body.classList.contains("dex")) m.append(h("div",{class:"hide-running stack"},goalsCard(),knowledgeCard(true),journeyCard()));
+  if(!document.body.classList.contains("dex")) m.append(h("div",{class:"hide-running stack"},goalsCard(),knowledgeCard(true)));
   if(P.running) showBlock();
 }
 
-/* ---------------- JORNADA, RIVAIS E MISSÕES ---------------- */
-const ROUTE={ja:["東京","横浜","鎌倉","富士山","名古屋","京都","奈良","大阪","神戸","広島","福岡","札幌"],de:["Berlin","Potsdam","Leipzig","Dresden","Bayreuth","Nürnberg","Heidelberg","Köln","Hamburg","München"]};
-const BOSS={ja:"N3",de:"B1"};
-function journeyCard(){
-  const l=L(), r=ROUTE[l], j=S.journey[l]||0, lap=Math.floor(j/r.length), pos=j%r.length;
-  const W=600, H=200, pts=r.map((_,i)=>{ const x=30+i*(W-60)/(r.length-1); const y=H*.62+Math.sin(i*1.3)*H*.18; return [x,y]; });
-  const path="M"+pts.map(p=>p.join(",")).join(" L");
-  const col=l==="ja"?"#BE3A22":"#98650C";
-  const hills=l==="ja"?`<path d="M0 150 L80 80 L140 140 L230 40 L300 130 L380 90 L460 140 L540 60 L600 120 L600 200 L0 200Z" fill="rgba(60,70,110,.25)"/><path d="M200 70 L230 40 L260 70Z" fill="#fff" opacity=".8"/>`:`<path d="M0 160 Q120 100 240 150 T480 140 T600 120 L600 200 L0 200Z" fill="rgba(60,90,60,.25)"/>`;
-  const svg=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${hills}
-   <path d="${path}" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" transform="translate(0,4)"/>
-   <path d="${path}" fill="none" stroke="#fffdf7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-   <path d="${path}" fill="none" stroke="${col}" stroke-width="3" stroke-dasharray="6 7"/>
-   ${pts.map((p,i)=>`<g><circle cx="${p[0]}" cy="${p[1]}" r="${i===r.length-1?11:7}" fill="${i<pos||(lap>0)?col:"#fffdf7"}" stroke="${col}" stroke-width="2.5"/>${i===r.length-1?`<text x="${p[0]}" y="${p[1]+4}" font-size="11" text-anchor="middle" fill="#fff">👹</text>`:""}<text x="${p[0]}" y="${p[1]-14}" font-size="12" text-anchor="middle" fill="#1B1E24" font-weight="700">${r[i]}</text></g>`).join("")}
-   <g transform="translate(${pts[pos][0]},${pts[pos][1]-4})"><ellipse cx="0" cy="10" rx="10" ry="3" fill="rgba(0,0,0,.25)"/><circle cx="0" cy="-6" r="9" fill="${col}" stroke="#fff" stroke-width="2.5"/><text x="0" y="-2" font-size="10" text-anchor="middle" fill="#fff" font-weight="800">P</text></g></svg>`;
-  const bl=bossLevel(l), boss=S.bosses[l+"-"+bl], blocked=pos===r.length-1&&!bossPassed(l);
-  return h("div",{class:"card stack"},h("h3",{text:"Jornada "+(l==="ja"?"pelo Japão":"pela Alemanha")}),
-    h("div",{class:"journey"},h("div",{class:"plane",html:svg}),h("div",{class:"cap",text:"📍 "+r[pos]+(lap?" · volta "+(lap+1):"")})),
-    h("div",{class:"small muted",text:"Cada pomodoro concluído = 1 estação. No fim da rota, o chefão é o exame "+bl+(boss&&boss.passou?" (vencido ✓ em "+brDate(boss.d)+")":"")+"."}),
-    h("button",{class:"btn small",text:"📖 Álbum ("+Math.min(r.length,j+1)+"/"+r.length+")",onclick:()=>albumView(l)}),
-    blocked?h("button",{class:"btn primary",text:"👹 Enfrentar o chefão "+bl,onclick:()=>{ TAB="trilha"; trilhaSeg="gram"; render(); bossExam($("#main"),l,bl); }}):null,
-    missionsBox());
-}
-function missionsBox(){
-  const l=L(), r=dayRec(l), due=dueList(l).length;
-  const ms=[["Concluir 1 pomodoro",r.pomo>=1],["Acertar 15 perguntas",r.ok>=15],["Escuta: 1 trecho em 3 passadas",r.esc>=1]];
-  const wk=weekKey(), wkPomo=Object.keys(S.hist).filter(d=>weekKey(d)===wk).reduce((a,d)=>a+((S.hist[d].ja||{}).pomo||0)+((S.hist[d].de||{}).pomo||0),0);
-  return h("div",{class:"stack",style:"gap:6px"},h("div",{class:"small",style:"font-weight:700",text:"Missões do dia"}),...ms.map(([t,d])=>h("div",{class:"mission"+(d?" done":"")},h("span",{class:"mk",text:d?"✓":""}),h("span",{text:t}))),
-    h("div",{class:"mission"+(wkPomo>=5?" done":"")},h("span",{class:"mk",text:wkPomo>=5?"✓":""}),h("span",{text:"Semanal: 5 pomodoros ("+Math.min(wkPomo,5)+"/5)"})));
-}
+/* ---------------- RIVAIS (liga semanal) ---------------- */
 const DIVS=["Bronze","Prata","Ouro","Platina","名人 Meijin"];
 function seeded(n){ let x=Math.sin(n)*10000; return x-Math.floor(x); }
 function myWeekXP(wk){ return Object.keys(S.hist).filter(d=>weekKey(d)===wk).reduce((a,d)=>a+xpOf(d),0); }
@@ -294,7 +263,7 @@ function rivalsCard(){
 function renderRail(){
   const r=$("#rail"); if(!r) return; r.innerHTML="";
   if(!document.body.classList.contains("dex")) return;
-  r.append(goalsCard(),knowledgeCard(true),journeyCard());
+  r.append(goalsCard(),knowledgeCard(true));
 }
 function placePomo(){}
 
@@ -342,7 +311,7 @@ function bossExam(m,l,lvl){
   const draw=()=>{ hearts.textContent="❤️".repeat(Math.max(0,lives))+"🖤".repeat(3-Math.max(0,lives)); hp.style.width=(100*(steps.length-hits)/steps.length)+"%"; };
   const box=h("div",{class:"stack"}); m.append(h("button",{class:"btn ghost",text:"← Desistir",onclick:render}),head,box); draw();
   const end=win=>{ box.innerHTML=""; const pct=Math.round(100*ok/Math.max(1,i)); const prev=S.bosses[l+"-"+lvl]||{};
-    S.bosses[l+"-"+lvl]={passou:win||prev.passou,nota:pct,d:TODAY(),lap:Math.floor((S.journey[l]||0)/ROUTE[l].length),tent:(prev.tent||0)+1};
+    S.bosses[l+"-"+lvl]={passou:win||prev.passou,nota:pct,d:TODAY(),tent:(prev.tent||0)+1};
     if(win){ addDay(l,{xp:100}); setTimeout(()=>confetti(120),200); } save(); try{ navigator.vibrate&&navigator.vibrate(win?[60,40,60,40,120]:200); }catch(e){}
     box.append(h("div",{class:"card stack",style:"text-align:center"},h("div",{style:"font-size:3rem",text:win?"🏯":"💀"}),h("h2",{text:win?"合格! Chefão "+lvl+" vencido":"O chefão venceu desta vez"}),
       h("p",{text:win?"+100 XP. A rota da jornada está liberada.":"Você chegou a "+hits+" de "+steps.length+" golpes. Os erros foram para a revisão; tente de novo em alguns dias."}),h("button",{class:"btn primary",text:"Voltar",onclick:render}))); };
@@ -372,9 +341,7 @@ function renderPraticar(m){
     tile("📝 Ditado","Ouça a frase e escreva",ditadoTreino),
     tile("✍️ Produção","Do significado à palavra: escrever ou falar",producaoTreino),
     tile("🎯 Simulado","20 questões para medir a evolução",simulado),
-    tile("📓 Diário de 3 frases","Escreva e copie para o Claude corrigir",diario),
-    tile("🏯 Mundo 3D","11 ambientes: explore e ache objetos",mundo3d),
-    tile("⚡ Catálogo","Blitz: N2 e alemão A1–B1",catalogMenu)),box);
+    tile("📓 Diário de 3 frases","Escreva e copie para o Claude corrigir",diario)),box);
 }
 function maratona(box){ const l=L(); let t0=Date.now(), tot={ok:0,no:0,tr:0}; const stat=h("p",{class:"small muted"}); const run=h("div",{class:"stack"}); box.append(h("div",{class:"card stack"},h("h3",{text:"Maratona de escuta"}),stat),run);
   const upd=()=>stat.textContent="⏱ "+Math.floor((Date.now()-t0)/60000)+" min · "+tot.ok+" certas · "+tot.no+" erradas · "+tot.tr+" trecho(s)";
@@ -386,19 +353,6 @@ function errTrain(box){ const l=L(); const ids=[...new Set(S.errs.filter(e=>e.la
   if(!ids.length){ box.append(h("div",{class:"card",text:"Sem erros guardados. Ótimo sinal!"})); return; }
   box.append(h("div",{class:"card stack"},h("h3",{text:"Banco de erros"}),h("ul",{class:"errlist"},...S.errs.filter(e=>e.lang===l).slice(0,12).map(e=>h("li",{},h("s",{class:"muted",lang:l,text:e.erro}),h("br"),h("b",{lang:l,text:e.certo}),h("div",{class:"tiny muted",text:e.ponto+" · acertos depois: "+e.acertos+"/3"}))))));
   const run=h("div",{class:"stack"}); box.append(run); runSeq(run,ids.map(reviewStep),r=>run.append(h("p",{text:"Treino: "+r.ok+" certo(s), "+r.no+" erro(s). Um erro sai do banco após 3 acertos em dias diferentes."})),{requeue:true}); }
-
-/* ---------------- REVISAR ---------------- */
-function renderRevisar(m){
-  const l=L(), due=dueList(l); m.append(sechead("Revisar","復"));
-  const box=h("div",{class:"stack"});
-  m.append(h("div",{class:"card stack"},h("h3",{text:due.length?due.length+" item(ns) para revisar hoje":"Nada vencido hoje ✓"}),
-    due.length?h("button",{class:"btn primary",text:"Revisar agora",onclick:()=>{ box.innerHTML=""; runSeq(box,due.slice(0,60).map(reviewStep),r=>{ addDay(l,{rev:r.ok+r.no}); box.innerHTML=""; box.append(h("div",{class:"card",text:"Revisão feita: "+r.ok+" certo(s), "+r.no+" erro(s)."})); refreshChrome(); },{requeue:true}); }}):null),box);
-  const lee=leeches(l);
-  m.append(h("div",{class:"card stack"},h("h3",{text:"Sanguessugas ("+lee.length+")"}),h("p",{class:"small muted",text:"Itens esquecidos 3 vezes ou mais. Repetir não resolve; um gancho resolve: uma palavra em português com som parecido + uma cena absurda com o significado (método da palavra-chave)."}),
-    ...lee.map(v=>{ const it=S.items[v.id]; const ta=h("textarea",{rows:"2",placeholder:"Seu gancho…",value:it.mnemo||""});
-      return h("div",{class:"stack",style:"gap:6px;border-top:1px solid var(--line);padding-top:8px"},h("div",{class:"row"},h("b",{lang:l,style:"font-size:1.2rem",text:v.w}),v.r?h("span",{class:"kana",text:v.r}):null,h("span",{text:"= "+v.m}),h("span",{class:"spacer"}),audioBtn(sayW(v),l)),ta,
-        h("div",{class:"row"},h("button",{class:"btn small",text:"Salvar gancho",onclick:()=>{ it.mnemo=ta.value.trim(); save(); toast("Gancho salvo"); }}),null)); })));
-}
 
 /* ---------------- PROGRESSO ---------------- */
 function renderProgresso(m){
@@ -417,7 +371,7 @@ function renderProgresso(m){
       h("div",{class:"meter"},h("span",{text:"N4"}),h("div",{class:"bar"},h("i",{style:"width:98%;background:var(--ok)"})),h("span",{class:"v",text:"~98%"})),
       h("div",{class:"meter"},h("span",{text:"N3"}),h("div",{class:"bar"},h("i",{style:`width:${100*(1707+kn)/2078}%;background:var(--ok)`})),h("span",{class:"v",text:Math.round(100*(1707+kn)/2078)+"%"})),
       catMeter("n2","N2")));
-  } else m.append(h("div",{class:"card stack"},h("h3",{text:"Alemão"}),S.deDiagDone?catMeter("de","A1–B1"):h("p",{text:"Diagnóstico ainda não feito: Praticar → Catálogo ⚡ → Alemão."})));
+  } else m.append(h("div",{class:"card stack"},h("h3",{text:"Alemão"}),S.deDiagDone?catMeter("de","A1–B1"):h("p",{class:"small muted",text:"Sem diagnóstico do alemão: o app usa o que você acerta no Jogo e no pomodoro."})));
   // mapa de calor
   const heat=h("div",{class:"days"}); const start=addDays(weekKey(),-13*7);
   for(let i=0;i<14*7;i++){ const d=addDays(start,i), r=S.hist[d]||{}; const ja=r.ja&&r.ja.pomo, de=r.de&&r.de.pomo; heat.append(h("span",{class:"day"+(ja&&de?" both":ja?" ja":de?" de":""),title:brDate(d)})); }
@@ -439,11 +393,9 @@ function settingsCard(){
     sel("Tema",S.settings.theme,[["auto","automático (escuro à noite)"],["light","claro"],["dark","escuro"]],v=>{ S.settings.theme=v; save(); applyTheme(); }),
     sel("Avançar sozinho quando acertar",S.settings.autoNext===false?"nao":"sim",[["sim","sim (depois do áudio)"],["nao","não, eu toco em Continuar"]],v=>{ S.settings.autoNext=v==="sim"; save(); }),
     sel("Vibrar ao acertar/errar",S.settings.vibra===false?"nao":"sim",[["sim","sim"],["nao","não"]],v=>{ S.settings.vibra=v==="sim"; save(); }),
-    sel("Mundo 3D",S.settings.w3dSimples?"simples":"3d",[["3d","3D completo (modelos, luz e sombra)"],["simples","simples (celular lento)"]],v=>{ S.settings.w3dSimples=v==="simples"; save(); }),
     sel("Leitura em kana",S.settings.kana===false?"off":"on",[["on","sempre visível"],["off","escondida (toque para ver)"]],v=>{ S.settings.kana=v==="on"; save(); applyKana(); }),
     sel("Modo DeX",S.settings.dex,[["auto","automático (tela larga + mouse)"],["on","sempre"],["off","nunca"]],v=>{ S.settings.dex=v; save(); applyDex(); render(); }),
     sel("Dias de alemão",S.settings.dayRule.de.join(","),[["2,4,6","ter/qui/sáb (padrão)"],["1,3,5","seg/qua/sex"],["6,0","fim de semana"],["","nenhum (só japonês)"]],v=>{ const de=v?v.split(",").map(Number):[]; S.settings.dayRule={de,ja:[0,1,2,3,4,5,6].filter(d=>!de.includes(d))}; save(); render(); }),
-    h("label",{class:"row small"},h("input",{type:"checkbox",checked:S.settings.blitzTheme,onchange:e=>{ S.settings.blitzTheme=e.target.checked; save(); }}),"Tema anime no Blitz"),
     vs("ja"),vs("de"), h("div",{class:"tiny muted",text:"Language Master "+APP_VERSION+" · dados v"+SCHEMA}));
 }
 function exportBackup(){ S.lastBackup=TODAY(); save(); const txt=JSON.stringify(S); toast("💾 Backup baixado (pasta Downloads)."); try{ const a=h("a",{href:URL.createObjectURL(new Blob([txt],{type:"application/json"})),download:"language-master-backup-"+TODAY()+".json"}); document.body.append(a); a.click(); a.remove(); }catch(e){ copyText(txt); } }
@@ -462,7 +414,6 @@ function importBox(kind){
 /* ---------------- teclado (DeX) ---------------- */
 document.addEventListener("keydown",e=>{
   if(e.target.matches("input,textarea,select")) return;
-  if(document.body.classList.contains("bz-on")) return;
   const n=Number(e.key); if(n>=1&&n<=4){ const bs=$$(".opt[data-k]:not(:disabled)"); const b=bs.find(x=>x.dataset.k===e.key); if(b){ b.click(); e.preventDefault(); } return; }
   if(e.key===" "||e.key==="r"||e.key==="R"){ if(LAST_AUDIO){ LAST_AUDIO(); e.preventDefault(); } return; }
   if(e.key==="s"||e.key==="S"){ const b=$$("button").find(x=>x.textContent==="Devagar"); b&&b.click(); return; }
@@ -473,7 +424,7 @@ document.addEventListener("keydown",e=>{
 function boot(){
   loadState(); if(S.lastBak!==TODAY()&&Object.keys(S.items||{}).length){ rotateBackup(); S.lastBak=TODAY(); } buildContent(); buildAudioIndex(); applyTheme(); applyDex(); applyKana(); persistStorage(); loadExtra(); setInterval(applyTheme,600000);
   try{ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",applyTheme); matchMedia("(min-width: 980px) and (pointer: fine)").addEventListener("change",()=>{ const was=document.body.classList.contains("dex"); applyDex(); if(was!==document.body.classList.contains("dex")) render(); }); }catch(e){}
-  const navs=$$("[data-tabs]"); navs.forEach(nv=>TABS.forEach(([k,ic,t])=>nv.append(h("button",{role:"tab","data-tab":k,"aria-selected":String(k===TAB),onclick:()=>selectTab(k)},h("span",{class:"ic",text:ic}),h("span",{text:t}),k==="revisar"?h("span",{class:"badge dueBadge",hidden:true,text:"0"}):null))));
+  const navs=$$("[data-tabs]"); navs.forEach(nv=>TABS.forEach(([k,ic,t])=>nv.append(h("button",{role:"tab","data-tab":k,"aria-selected":String(k===TAB),onclick:()=>selectTab(k)},h("span",{class:"ic",text:ic}),h("span",{text:t}),k==="jogo"?h("span",{class:"badge dueBadge",hidden:true,text:"0"}):null))));
   $$(".switch").forEach(sw=>["ja","de"].forEach(l=>sw.append(h("button",{type:"button","data-lang":l,"aria-pressed":"false",text:l==="ja"?"日本語":"Deutsch",onclick:()=>{ if(P.running){ toast("Termine ou encerre o pomodoro antes de trocar o idioma."); return; } setLang(l); }}))));
   if(S.loads===1) S.lang=dayLang();
   setLang(S.lang); autoFreeze(); lastRank=rankOf(S.xp||0).lv; save();

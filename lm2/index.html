@@ -206,60 +206,13 @@ input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 4px var(-
 details summary{cursor:pointer;font-weight:700;padding:4px 0}
 .unit{border-top:1px solid var(--line);padding:12px 0}
 .unit:first-of-type{border-top:0}
-/* jornada 2.5D */
-.journey{position:relative;border-radius:16px;overflow:hidden;height:210px;perspective:600px;background:linear-gradient(180deg,#F6D7B8 0%,#F3C8C0 45%,#C9D6E6 100%)}
-:root[data-theme=dark] .journey{background:linear-gradient(180deg,#1C2340 0%,#3A2A4A 55%,#1A2536 100%)}
-body.lang-de .journey{background:linear-gradient(180deg,#E8E2C8 0%,#D8E3C9 50%,#B9CBB4 100%)}
-:root[data-theme=dark] body.lang-de .journey{background:linear-gradient(180deg,#1B2530 0%,#223325 60%,#16221A 100%)}
-.journey .layer{position:absolute;left:-5%;right:-5%;bottom:0;transition:transform .8s}
-.journey .plane{position:absolute;inset:0;transform:rotateX(38deg) translateY(18px);transform-origin:50% 100%}
-.journey svg{width:100%;height:100%;overflow:visible}
-.journey .cap{position:absolute;left:10px;top:8px;font-family:var(--display);font-weight:800;color:#1B1E24;text-shadow:0 1px 0 rgba(255,255,255,.6);font-size:.95rem}
-:root[data-theme=dark] .journey .cap{color:#EEF1F5;text-shadow:none}
 .rival{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center;padding:6px 0}
 .rival .av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:800;color:#fff}
 .rival.me .av{background:var(--accent)}
 .rival .pbar{height:6px;background:var(--sunk);border-radius:999px;overflow:hidden;margin-top:4px}
 .rival .pbar i{display:block;height:100%}
-.mission{display:flex;gap:10px;align-items:center;font-size:.92rem}
-.mission .mk{width:22px;height:22px;border-radius:6px;border:1.5px solid var(--line);display:grid;place-items:center;font-size:.75rem;flex:none}
-.mission.done .mk{background:var(--ok);border-color:var(--ok);color:#fff}
-.mission.done span{color:var(--muted);text-decoration:line-through}
-/* Blitz (catálogo) */
-#blitz{display:none;user-select:none;-webkit-user-select:none}
-body.bz-on{background:linear-gradient(180deg,#1a1036 0%,#3b1a5c 38%,#c2477f 75%,#ffb07a 100%) fixed}
-body.bz-on.plain{background:var(--bg)}
-#bzSky{position:fixed;inset:0;pointer-events:none;display:none;z-index:0}
-body.bz-on:not(.plain) #bzSky{display:block}
-body.bz-on .app>*:not(.main){display:none!important}
-body.bz-on .app{display:block!important}
-body.bz-on .main{position:relative;z-index:1;max-width:560px}
-.bhud{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin-bottom:6px;color:#fff}
-body.bz-on.plain .bhud{color:var(--ink)}
-.bscore{font-size:24px;font-weight:800;font-style:italic;text-shadow:0 0 8px #ff4fa0,2px 2px 0 #2a1a3d}
-.bcombo{color:#ffe14d;font-weight:800;font-style:italic;font-size:19px;text-shadow:2px 2px 0 #2a1a3d}
-.btime{height:10px;background:rgba(255,255,255,.2);border:2px solid #2a1a3d;border-radius:5px;overflow:hidden;margin-bottom:10px}
-.btime i{display:block;height:100%;background:linear-gradient(90deg,#4ff0ff,#ff4fa0)}
-.stage{position:relative;height:300px;touch-action:none}
-.swc{position:absolute;inset:0;background:#fffdf7 radial-gradient(circle,rgba(27,18,54,.08) 1.2px,transparent 1.4px) 0 0/10px 10px;color:#1b1236;border:4px solid #1b1236;border-radius:16px;box-shadow:8px 8px 0 #1b1236;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:800;font-size:54px;text-align:center;padding:10px;word-break:break-word;will-change:transform}
-.swc .hint{position:absolute;top:14px;font-size:18px;font-family:var(--body);font-weight:800;font-style:italic;padding:4px 10px;border-radius:8px;opacity:0;border:3px solid;background:#fff}
-.swc .hk{right:14px;color:#2f8f5b}.swc .hu{left:14px;color:#c4473a}.swc .hv{left:50%;transform:translateX(-50%);color:#c99a12}
-.bans{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:12px}
-.bans button{padding:16px 4px;font-size:15px;font-weight:800;border:3px solid #1b1236;border-radius:12px;box-shadow:4px 4px 0 #1b1236;color:#1b1236}
-.bans .bk{background:#7dffb3}.bans .bv{background:#ffe14d}.bans .bu{background:#ff8fa8}
-.bans button:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #1b1236}
-.blast{min-height:40px;text-align:center;color:#fff;font-weight:600;margin-top:12px;text-shadow:1px 1px 0 #2a1a3d}
-body.bz-on.plain .blast{color:var(--ink);text-shadow:none}
-.bmc{position:absolute;inset:0;background:#fffdf7;color:#1b1236;border:4px solid #1b1236;border-radius:16px;box-shadow:8px 8px 0 #1b1236;padding:12px;display:none;flex-direction:column;justify-content:center;gap:6px}
-.bmc button{text-align:left;padding:9px 10px;border:2px solid #1b1236;border-radius:10px;background:#fff;color:#1b1236}
-.ono{position:absolute;font-family:var(--display);font-weight:900;font-size:50px;color:#ffe14d;-webkit-text-stroke:5px #1b1236;paint-order:stroke fill;text-shadow:5px 5px 0 #1b1236;pointer-events:none;z-index:5;animation:ono .8s cubic-bezier(.2,1.6,.4,1) forwards;white-space:nowrap}
-@keyframes ono{0%{opacity:0;transform:scale(.3) rotate(var(--r))}25%{opacity:1;transform:scale(1.15) rotate(var(--r))}70%{opacity:1;transform:scale(1) rotate(var(--r))}100%{opacity:0;transform:scale(1.1) translateY(-30px) rotate(var(--r))}}
-.pop{position:absolute;left:50%;top:40%;transform:translateX(-50%);font-weight:900;font-style:italic;font-size:26px;pointer-events:none;-webkit-text-stroke:3px #1b1236;paint-order:stroke fill;animation:up .7s ease-out forwards}
-@keyframes up{from{opacity:1;transform:translate(-50%,0)}to{opacity:0;transform:translate(-50%,-60px)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
-.bhud .btn{background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.45)}
-body.bz-on.plain .bhud .btn{color:var(--ink);background:var(--surface);border-color:var(--line)}
 
 .xpfly{position:fixed;right:16px;bottom:96px;z-index:65;font-family:var(--display);font-weight:800;color:var(--accent);background:var(--surface);border:1px solid var(--hair);box-shadow:var(--shadow);padding:4px 10px;border-radius:999px;animation:xpup .9s ease-out forwards;pointer-events:none}
 @keyframes xpup{from{opacity:0;transform:translateY(10px)}20%{opacity:1}to{opacity:0;transform:translateY(-30px)}}
@@ -284,45 +237,6 @@ body.nokana .kana{transition:filter .2s}
 .kitsu{display:block;animation:kitsuBob 3.2s ease-in-out infinite;transform-origin:50% 90%}
 @keyframes kitsuBob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-4px) rotate(2deg)}}
 @media (prefers-reduced-motion: reduce){.kitsu{animation:none}}
-/* ---- Mundo 3D ---- */
-.w3d{position:relative;height:min(58vh,480px);min-height:300px;perspective:1000px;perspective-origin:50% 30%;overflow:hidden;border-radius:18px;
-  background:radial-gradient(120% 80% at 50% 0%,color-mix(in srgb,var(--wall) 70%,#fff),color-mix(in srgb,var(--acc) 35%,#1a1530));touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
-.w3d.sky{background:linear-gradient(#8fc8f0,#cfe8f7 55%,color-mix(in srgb,var(--floor) 60%,#fff))}
-.w3d:active{cursor:grabbing}
-.w3d-cam{position:absolute;left:50%;top:60%;transform-style:preserve-3d;transform:scale(var(--sc,1)) rotateX(-24deg) rotateY(var(--yaw,0deg))}
-.w3d-room{transform-style:preserve-3d}
-.w3d-floor{position:absolute;width:600px;height:600px;left:-300px;top:-300px;transform:rotateX(90deg);border-radius:6px;
-  background:repeating-linear-gradient(90deg,transparent 0 58px,rgba(0,0,0,.08) 58px 60px),repeating-linear-gradient(0deg,transparent 0 58px,rgba(0,0,0,.08) 58px 60px),var(--floor);box-shadow:0 0 0 6px color-mix(in srgb,var(--floor) 70%,#000)}
-.w3d-wall{position:absolute;width:600px;height:260px;left:-300px;top:-260px;backface-visibility:hidden;
-  background:linear-gradient(180deg,color-mix(in srgb,var(--wall) 85%,#fff),var(--wall) 70%,color-mix(in srgb,var(--acc) 30%,var(--wall)) 70%,color-mix(in srgb,var(--acc) 30%,var(--wall)))}
-.w3d-wall .w3d-win{position:absolute;left:38%;top:16%;width:24%;height:38%;border:6px solid color-mix(in srgb,var(--acc) 60%,#fff);border-radius:4px;background:linear-gradient(#bfe3ff,#eef8ff)}
-.w3d-wall.far{height:420px;top:-420px;background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.25));}
-.w3d-obj{position:absolute;left:0;top:0;padding:0;border:0;background:none;cursor:pointer;transform-style:preserve-3d;display:flex;flex-direction:column;align-items:center;gap:2px;
-  transform:translate3d(var(--x),var(--y),var(--z)) rotateY(calc(-1 * var(--yaw,0deg))) rotateX(24deg) translate(-50%,-100%)}
-.w3d-obj .e{font-size:64px;line-height:1;filter:drop-shadow(0 6px 4px rgba(0,0,0,.35));transition:transform .2s}
-.w3d-obj.l2 .e{font-size:54px}
-.w3d-obj .lab{font:700 19px/1.3 var(--body,system-ui);color:#1b1b1b;background:rgba(255,255,255,.92);border-radius:8px;padding:1px 7px;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.25)}
-.w3d-obj .lab:empty{display:none}
-.w3d-obj:hover .e,.w3d-obj:focus-visible .e{transform:scale(1.12)}
-.w3d-obj.sel .e{animation:w3dHop .5s ease}
-.w3d-obj.hint .e{animation:w3dGlow 1s ease-in-out infinite}
-.w3d-obj.bad .e{animation:w3dShake .4s}
-@keyframes w3dHop{40%{transform:translateY(-18px) scale(1.25)}100%{transform:none}}
-@keyframes w3dGlow{50%{transform:scale(1.25);filter:drop-shadow(0 0 14px #ffd23f)}}
-@keyframes w3dShake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
-.w3d-rot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:6px 0}
-.w3d-bar{gap:6px;flex-wrap:wrap}
-.w3d-info{min-height:96px}
-.w3d-prompt{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0}
-.w3d-hud{gap:12px}
-.w3d-card{text-align:left;cursor:pointer;border-top:4px solid var(--acc)}
-.w3d-card .big{font-size:2.2rem;display:block}
-body.dex .w3d{height:min(66vh,620px)}
-@media (prefers-reduced-motion: reduce){.w3d-obj .e{animation:none!important}}
-.foto{margin:8px 0 0;display:flex;flex-direction:column;gap:4px}
-.foto img{width:100%;max-height:200px;object-fit:contain;border-radius:12px;background:#fff}
-.foto figcaption{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-body.dex .foto img{max-height:240px}
 .dt-diff{font-size:1.15rem;line-height:1.8;word-break:break-word}
 .dt-ok{color:var(--ok)}
 .dt-no{color:#d23b3b;text-decoration:underline wavy;text-underline-offset:4px}
@@ -331,24 +245,40 @@ textarea[lang]{width:100%;font-size:1.05rem;padding:10px;border-radius:12px;bord
 .kbar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
 .kbar i{display:block;width:100%;background:var(--accent);border-radius:6px 6px 2px 2px;min-height:4px}
 .kbar span{margin-top:2px;opacity:.7}
-/* Mundo 3D de verdade */
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.sr .w3d-obj{transform:none!important;position:static!important}
-.w3d3 .w3d-cv{position:absolute;inset:0;width:100%!important;height:100%!important;display:block;touch-action:pan-y;cursor:grab}
-.w3d3 .w3d-cv:active{cursor:grabbing}
-.w3d-labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
-.w3d-lab3{position:absolute;left:0;top:0;display:none;font:700 15px/1.25 var(--body,system-ui);color:#1b1b1b;background:rgba(255,255,255,.94);border-radius:8px;padding:2px 8px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.3)}
-.w3d-carga{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.5);animation:w3dPisca 1.2s ease-in-out infinite}
-@keyframes w3dPisca{50%{opacity:.45}}
 /* avanço automático: o botão enche antes de seguir */
 .btn.auto{position:relative;overflow:hidden}
 .btn.auto.enchendo::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:rgba(255,255,255,.75);transform-origin:left;animation:encher .9s linear forwards}
 @keyframes encher{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion: reduce){.btn.auto.enchendo::after{animation:none}}
 .sh-linha.now{background:color-mix(in srgb,var(--accent) 14%,transparent);border-radius:10px;padding-left:8px!important;transition:background .3s}
+
+/* v3.0 — Jogo (RPG em pixel art) */
+.rpg{--rpg-bg:#15122a;--rpg-ink:#f4efe2}
+.rpg-stage{position:relative;border-radius:14px;overflow:hidden;background:#120e2e;border:3px solid #1b1726;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.rpg-cv{display:block;width:100%;aspect-ratio:16/9;image-rendering:pixelated;image-rendering:crisp-edges}
+.rpg-titulo{position:absolute;left:10px;top:8px;display:flex;flex-direction:column;color:#f4efe2;text-shadow:2px 2px 0 #1b1726;font-family:var(--display)}
+.rpg-titulo b{font-size:1.15rem;font-weight:800}.rpg-titulo span{font-size:.8rem;font-family:var(--body)}
+.rpg-hud{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.rpg-vida{display:flex;align-items:center;gap:6px;flex:1 1 150px;font-weight:800}
+.rpg-vida span{color:#e0503a}
+.rpg-bar{flex:1;height:12px;background:#1b1726;border-radius:3px;padding:2px;box-shadow:inset 0 0 0 1px #3a3456}
+.rpg-bar i{display:block;height:100%;border-radius:2px;transition:width .35s steps(6)}
+.rpg-pill{font-size:.82rem;font-weight:800;padding:3px 9px;border-radius:6px;background:#1b1726;color:#f4efe2;border:2px solid #3a3456}
+.rpg-pill.fogo{color:#ffd84a;border-color:#a8641a}.rpg-pill.ok{color:#7ff0a8;border-color:#2f7a4a}
+.rpg-tag{position:absolute;right:8px;top:8px;font-size:.78rem;font-weight:800;padding:3px 8px;border-radius:6px;background:rgba(27,23,38,.82);color:#f4efe2;border:2px solid #3a3456;max-width:60%}
+.rpg-tag:empty{display:none}
+.rpg-tag.chefe{border-color:#e0503a;color:#ffb0a0}.rpg-tag.novo{border-color:#ffd84a;color:#ffe9a0}
+.rpg-fx{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.rpg-num{position:absolute;transform:translate(-50%,0);font-family:var(--display);font-weight:900;font-size:1.25rem;color:#fff;text-shadow:2px 2px 0 #1b1726,-1px -1px 0 #1b1726;white-space:nowrap;animation:rpgSobe 1s ease-out forwards}
+.rpg-num.crit{color:#ffd84a;font-size:1.5rem}.rpg-num.dano{color:#ff6a5a}.rpg-num.cura{color:#7ff0a8}.rpg-num.chefe{color:#ff6a5a;font-size:1.9rem}
+@keyframes rpgSobe{0%{opacity:0;transform:translate(-50%,8px) scale(.7)}15%{opacity:1;transform:translate(-50%,0) scale(1.15)}100%{opacity:0;transform:translate(-50%,-34px) scale(1)}}
+.rpg-port{width:64px;height:76px;display:grid;place-items:center;background:#1b1726;border-radius:10px;border:2px solid #3a3456}
+.rpg-port-cv{width:48px;height:57px;image-rendering:pixelated}
+.rpg-bencao .opt{display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+body.dex .rpg-stage{max-width:760px}
 </style></head>
 <body class="lang-ja">
-<canvas id="bzSky"></canvas>
 <div class="app">
   <aside class="side" aria-label="Menu"><div class="brand" style="font-size:1.35rem">Language Master<small>日本語 · Deutsch</small></div><div class="switch" role="group" aria-label="Idioma"></div><nav class="sidenav" data-tabs role="tablist"></nav><div class="rank" id="rankSide"></div><div class="seigaiha" aria-hidden="true"></div></aside>
   <header class="topbar"><div class="seal"></div><div class="brand">Language Master<small id="today"></small></div><div class="switch" role="group" aria-label="Idioma"></div></header>
@@ -1905,7 +1835,7 @@ DE_TRECHOS.push(
 );
 
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="2.12.0", SCHEMA=1;
+const APP_VERSION="3.0.0", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -2471,7 +2401,7 @@ function exFala(l,item,done){
 }
 function falaItems(l){ const out=[]; C[l].fala.forEach(f=>{ out.push(f.modelo); }); pickLong(l,4).forEach(s=>out.push([s.text,s.kana,s.pt])); return shuffle(out); }
 
-/* ===================== Catálogo ⚡ (amostra + Blitz) ===================== */
+/* ===================== Catálogo (dados): amostras já feitas do N2 e do alemão A1–B1 (o Blitz saiu na v3.0; os dados ficam para medir o conhecimento) ===================== */
 const CAT={
   n2:{lang:"ja",title:"Japonês N2",items:()=>DATA.n2.map(a=>({w:a[0],r:a[1],m:a[2],lvl:"N2"})),fakes:()=>DATA.n2fake,sample:50,nfake:8},
   deA1:{lang:"de",title:"Alemão A1",items:()=>DE_CAT.lists.A1.map(a=>({w:a[0],m:a[1],lvl:"A1"})),fakes:()=>DE_CAT.fakes,sample:50,nfake:8},
@@ -2486,15 +2416,6 @@ function catStats(k){
   const acc=cn>=5?cc/cn:(cc+1)/(cn+1), rate=seen?Math.min(1,kk/seen*acc):null;
   return {N:items.length,k:kk,v,u,seen,cc,cn,pf,pn,rate};
 }
-function catalogMenu(box){
-  box.append(h("div",{class:"card stack"},h("h3",{text:"Catálogo ⚡"}),h("p",{class:"small",text:"O mesmo teste que você fez no japonês: sei / vago / não sei, com palavras falsas e checagens. Mede o vocabulário que falta medir (N2 e alemão A1, A2, B1; significados em inglês). Primeiro a amostra; depois a varredura no modo Blitz (deslize: → sei, ↑ vago, ← não sei). Palavras 🟡 e ❌ vão direto para a sua fila de estudo."})));
-  Object.keys(CAT).forEach(k=>{ const st=catStats(k), c=catState(k);
-    box.append(h("div",{class:"card stack"},h("div",{class:"row"},h("h3",{text:CAT[k].title}),h("span",{class:"spacer"}),h("span",{class:"small muted",text:fmt(st.N)+" palavras"})),
-      h("div",{class:"small",text:st.seen?`vistas ${st.seen} · ✅ ${st.k} · 🟡 ${st.v} · ❌ ${st.u} · checagens ${st.cc}/${st.cn} · falsas marcadas ✅ ${st.pf}/${st.pn}`:"ainda não avaliado"}),
-      st.rate!=null?h("div",{class:"meter"},h("span",{text:"estimativa"}),h("div",{class:"bar"},h("i",{style:`width:${st.rate*100}%;background:var(--accent)`})),h("span",{class:"v",text:"~"+Math.round(st.rate*100)+"%"})):null,
-      h("div",{class:"row"},h("button",{class:"btn primary",disabled:c.sampDone,text:c.sampDone?"Amostra feita":"Amostra (50)",onclick:()=>startBlitz(k,"samp")}),
-        h("button",{class:"btn",disabled:st.seen>=st.N,text:"⚡ Blitz"+(st.seen&&st.seen<st.N?" ("+fmt(st.N-st.seen)+" restantes)":""),onclick:()=>startBlitz(k,"sweep")})))); });
-}
 function catToQueue(k,i,a){
   const it=catItems(k)[i], l=CAT[k].lang; const st=a==="v"?"v":"u";
   let v; if(l==="ja") v={id:jaId(it.w),lang:"ja",w:it.w,r:it.r||it.w,m:it.m,mEn:true,src:st,lvl:it.lvl,ex:null};
@@ -2502,113 +2423,10 @@ function catToQueue(k,i,a){
   v.catKey=it.w; const e=exFor(l,it.w); if(e){ v.ex=e.ex; v.exEn=e.exEn; }
   if(!C[l].byId[v.id]){ addWord(l,Object.assign({},v)); S.extraWords=(S.extraWords||[]).concat([v]); S.order[l].push(v.id); JA_INDEX=null; }
 }
-/* ---- tela do Blitz ---- */
-const BZ={};
-function startBlitz(k,mode){
-  const c=catState(k), items=catItems(k), fakes=CAT[k].fakes(), cfg=CAT[k];
-  let q;
-  if(mode==="samp"){ const idx=shuffle([...items.keys()].filter(i=>!c.ans[i])).slice(0,cfg.sample); q=shuffle(idx.map(i=>({t:"w",i})).concat(shuffle([...fakes.keys()]).slice(0,cfg.nfake).map(i=>({t:"p",i})))); }
-  else { const rest=shuffle([...items.keys()].filter(i=>!c.ans[i])).map(i=>({t:"w",i})); let ps=shuffle([...fakes.keys()]); q=[]; rest.forEach((it,n)=>{ q.push(it); if(n%12===11&&ps.length) q.push({t:"p",i:ps.pop()}); }); }
-  if(!q.length){ toast("Nada a avaliar aqui."); return; }
-  Object.assign(BZ,{k,mode,q,qi:0,score:0,combo:0,n:0,cnt:{k:0,v:0,u:0},fakeHit:0,fakeOk:0,left:mode==="sweep"?60000:null,running:false,paused:false,busy:false,l:cfg.lang});
-  document.body.classList.add("bz-on"); document.body.classList.toggle("plain",!S.settings.blitzTheme);
-  const m=$("#main"); m.innerHTML="";
-  m.append(h("div",{id:"blitz",style:"display:block"},
-    h("div",{class:"bhud"},h("button",{class:"btn small",text:"✕",onclick:()=>bzEnd(false)}),h("span",{class:"bscore",id:"bzScore",text:"0 pts"}),h("span",{class:"bcombo",id:"bzCombo"}),h("button",{class:"btn small",id:"bzSnd",text:S.settings.autoAudio?"🔊":"🔇",onclick:e=>{ S.settings.autoAudio=!S.settings.autoAudio; e.target.textContent=S.settings.autoAudio?"🔊":"🔇"; save(); }})),
-    mode==="sweep"?h("div",{class:"btime"},h("i",{id:"bzTime",style:"width:100%"})):h("div",{class:"small",style:"color:#fff;margin-bottom:8px",text:"Amostra: sem relógio. Responda com calma."}),
-    h("div",{id:"bzPlay"},h("div",{class:"stage",id:"bzStage"},h("div",{class:"swc",id:"bzCard"},h("span",{class:"hint hu",text:"NÃO SEI"}),h("span",{class:"hint hv",text:"VAGO"}),h("span",{class:"hint hk",text:"SEI"}),h("span",{id:"bzWord"})),h("div",{class:"bmc",id:"bzMC"})),
-      h("div",{class:"bans"},h("button",{class:"bu",text:"👈 Não sei",onclick:()=>bzAnswer("u")}),h("button",{class:"bv",text:"👆 Vago",onclick:()=>bzAnswer("v")}),h("button",{class:"bk",text:"Sei 👉",onclick:()=>bzAnswer("k")})),
-      h("div",{class:"blast",id:"bzLast",text:mode==="sweep"?"O tempo começa no primeiro gesto.":"Só ✅ se souber o significado antes de pensar nos kanji separados."}),h("div",{class:"blast tiny",id:"bzProg"})),
-    h("div",{id:"bzRes",class:"card stack",hidden:true})));
-  skyStart(); bzWire(); bzShow(); bzRender();
-}
-const bzMult=()=>Math.min(5,1+Math.floor(BZ.combo/8));
-function bzText(it){ return it.t==="w"?catItems(BZ.k)[it.i].w:CAT[BZ.k].fakes()[it.i]; }
-function bzShow(){ if(!$("#bzWord")){ BZ.running=false; return; } const it=BZ.q[BZ.qi]; if(!it){ bzEnd(true); return; } const t=bzText(it), card=$("#bzCard");
-  $("#bzWord").textContent=t; card.style.fontSize=t.length>10?"30px":t.length>6?"38px":t.length>4?"46px":"54px";
-  card.style.transition="none"; card.style.transform="none"; card.style.opacity=1; card.querySelectorAll(".hint").forEach(x=>x.style.opacity=0);
-  if(S.settings.autoAudio){ const w=it.t==="w"?catItems(BZ.k)[it.i]:null; speak(w&&w.r?w.r:t,BZ.l,{rate:1.6}); } }
-function bzRender(){ if(!$("#bzScore")){ BZ.running=false; return; } const st=catStats(BZ.k); $("#bzScore").textContent=BZ.score.toLocaleString("pt-BR")+" pts"; $("#bzCombo").textContent=BZ.combo>=3?"🔥 "+BZ.combo+" · ×"+bzMult():"";
-  const tm=$("#bzTime"); if(tm) tm.style.width=(100*BZ.left/60000)+"%"; $("#bzProg").textContent=CAT[BZ.k].title+": "+fmt(st.seen)+" / "+fmt(st.N)+" · nesta rodada: "+BZ.n; }
-function bzTick(){ if(!BZ.running||!$("#bzScore")) return; const now=performance.now(); if(!BZ.paused&&BZ.left!=null){ BZ.left-=now-BZ.t0; if(BZ.left<=0){ BZ.left=0; bzRender(); bzEnd(false); return; } } BZ.t0=now; bzRender(); requestAnimationFrame(bzTick); }
-function bzStartClock(){ if(BZ.running) return; BZ.running=true; BZ.t0=performance.now(); requestAnimationFrame(bzTick); }
-function pop(t,c){ const p=h("div",{class:"pop",style:"color:"+c,text:t}); $("#bzStage").append(p); setTimeout(()=>p.remove(),700); }
-const ONO={good:["キラッ!","ドン!","バーン!"],level:["連撃!!","すごい!!","無双!!"],fake:["ガーン!","ドカーン!"]};
-function ono(kind){ if(!S.settings.blitzTheme) return; const o=h("div",{class:"ono",text:pick(ONO[kind]),style:`left:${10+Math.random()*40}%;top:${5+Math.random()*45}%;--r:${Math.round(Math.random()*30-15)}deg;${kind==="fake"?"color:#ff4f6d":""}`}); $("#bzStage").append(o); setTimeout(()=>o.remove(),800); }
-function bzBreak(){ if(BZ.combo>=3) try{ navigator.vibrate&&navigator.vibrate(120); }catch(e){} BZ.combo=0; const s=$("#bzStage"); s.animate([{transform:"translateX(-8px)"},{transform:"translateX(7px)"},{transform:"none"}],{duration:280}); }
-function bzAnswer(a){
-  if(BZ.busy) return; const it=BZ.q[BZ.qi]; if(!it) return; bzStartClock(); BZ.busy=true;
-  const c=catState(BZ.k), card=$("#bzCard"); const dx=a==="k"?420:a==="u"?-420:0, dy=a==="v"?-420:0;
-  card.style.transition="transform .18s ease-out,opacity .18s"; card.style.transform=`translate(${dx}px,${dy}px) rotate(${dx/20}deg)`; card.style.opacity=0;
-  BZ.n++;
-  if(it.t==="p"){ c.ps[it.i]=a; const f=CAT[BZ.k].fakes()[it.i];
-    if(a==="k"){ BZ.fakeHit++; BZ.score=Math.max(0,BZ.score-50); bzBreak(); ono("fake"); pop("−50","#ff4f6d"); $("#bzLast").textContent="💥 "+f+" era FALSA"+(BZ.l==="ja"?" (a real é "+[...f].reverse().join("")+")":""); }
-    else { BZ.fakeOk++; BZ.combo++; const g=25*bzMult(); BZ.score+=g; ono("good"); pop("+"+g+" 🕵️","#7dffb3"); $("#bzLast").textContent="🕵️ Pegou! "+f+" era falsa."; }
-    save(); return setTimeout(bzNext,190); }
-  const w=catItems(BZ.k)[it.i]; c.ans[it.i]=a; BZ.cnt[a]++; if(a!=="k") catToQueue(BZ.k,it.i,a); save();
-  const m0=bzMult(); BZ.combo++; const g=10*bzMult(); BZ.score+=g; pop("+"+g,a==="k"?"#7dffb3":a==="v"?"#ffe14d":"#ff8fa8");
-  if(bzMult()>m0) ono("level"); else if(BZ.combo%5===0) ono("good");
-  $("#bzLast").textContent=w.w+(w.r&&w.r!==w.w?" 【"+w.r+"】":"")+" — "+w.m;
-  if(a==="k"&&Math.random()<1/3) return setTimeout(()=>bzMC(it,w),190);
-  setTimeout(bzNext,190);
-}
-function bzNext(){ BZ.qi++; BZ.busy=false; bzShow(); bzRender(); }
-function bzMC(it,w){
-  BZ.paused=true; const items=catItems(BZ.k); const opts=[w.m]; let g=0; while(opts.length<4&&g++<200){ const m=pick(items).m; if(!opts.includes(m)) opts.push(m); }
-  const box=$("#bzMC"); box.innerHTML=""; box.style.display="flex"; const sh=shuffle(opts);
-  const tb=h("div",{class:"timerline"},h("i")); box.append(h("b",{style:"text-align:center;color:#c2477f",text:"⚡ Checagem surpresa"}),h("div",{style:"text-align:center;font-family:var(--display);font-size:32px;font-weight:800",text:w.w}),tb);
-  let done=false; const t0=performance.now();
-  const fin=ok=>{ if(done) return; done=true; box.style.display="none"; BZ.paused=false; BZ.t0=performance.now(); const c=catState(BZ.k); c.chk[it.i]=ok?1:0;
-    if(ok){ const b=30*bzMult(); BZ.score+=b; pop("+"+b+" ✔","#7dffb3"); } else { c.ans[it.i]="v"; BZ.cnt.k--; BZ.cnt.v++; catToQueue(BZ.k,it.i,"v"); BZ.score=Math.max(0,BZ.score-20); bzBreak(); pop("−20","#ff4f6d"); $("#bzLast").textContent="✘ "+w.w+" = "+w.m+" → 🟡"; }
-    save(); bzNext(); };
-  sh.forEach((o,n)=>box.append(h("button",{text:(n+1)+". "+o,onclick:()=>fin(o===w.m)})));
-  const bar=()=>{ if(done) return; const r=1-(performance.now()-t0)/4000; tb.firstChild.style.width=Math.max(0,r*100)+"%"; if(r<=0) fin(false); else requestAnimationFrame(bar); }; requestAnimationFrame(bar);
-}
-function bzEnd(finished){
-  BZ.running=false; BZ.busy=true; stopAudio(); const c=catState(BZ.k), st=catStats(BZ.k);
-  if(BZ.mode==="samp"&&(finished||BZ.qi>=BZ.q.length)){ c.sampDone=true; }
-  c.est=st.rate; const rec=BZ.score>(c.best||0), recW=BZ.n>(c.bestW||0); if(rec) c.best=BZ.score; if(recW) c.bestW=BZ.n;
-  if(BZ.l==="de") updateDeLevel();
-  if(BZ.n>0) addDay(BZ.l,{xp:Math.min(60,Math.round(BZ.score/40))});
-  save(); $("#bzPlay").hidden=true; $(".btime")&&($(".btime").hidden=true);
-  const r=$("#bzRes"); r.hidden=false; r.style.cssText="background:#fffdf7;color:#1b1236;border:4px solid #1b1236;box-shadow:8px 8px 0 #1b1236";
-  r.append(h("div",{style:"font-family:var(--display);font-weight:900;font-size:28px;color:#ff4fa0;font-style:italic",text:finished?"クリア!! 🏁":"RESULT ⚡"}),
-    h("div",{style:"font-size:36px;font-weight:800",text:BZ.score.toLocaleString("pt-BR")+" pts "+(rec?"🏆":"")}),
-    h("div",{text:BZ.n+" palavras · ✅ "+BZ.cnt.k+" · 🟡 "+BZ.cnt.v+" · ❌ "+BZ.cnt.u}),
-    h("div",{class:"small",text:"🕵️ falsas pegas: "+BZ.fakeOk+" · 💥 caiu em falsas: "+BZ.fakeHit}),
-    h("div",{class:"small",text:CAT[BZ.k].title+": "+fmt(st.seen)+" / "+fmt(st.N)+" · estimativa ~"+Math.round((st.rate||0)*100)+"%"}),
-    BZ.l==="de"?h("div",{class:"small",text:"Alemão: nível de vocabulário agora "+S.skills.de.voc+"/10 (atualiza a cada rodada)."}):null,
-    h("div",{class:"row"},BZ.mode==="sweep"&&st.seen<st.N?h("button",{class:"btn primary",text:"⚡ Mais uma rodada",onclick:()=>startBlitz(BZ.k,"sweep")}):null,h("button",{class:"btn",text:"Voltar",onclick:bzExit})));
-}
-function bzExit(){ document.body.classList.remove("bz-on","plain"); SKY.on=false; TAB="praticar"; render(); }
-function bzWire(){
-  const card=$("#bzCard"); let sx=0,sy=0,drag=false;
-  card.addEventListener("pointerdown",e=>{ if(BZ.busy) return; drag=true; sx=e.clientX; sy=e.clientY; card.style.transition="none"; try{card.setPointerCapture(e.pointerId);}catch(_){} });
-  card.addEventListener("pointermove",e=>{ if(!drag) return; const dx=e.clientX-sx, dy=e.clientY-sy; card.style.transform=`translate(${dx}px,${Math.min(0,dy)}px) rotate(${dx/18}deg)`;
-    const [hu,hv,hk]=card.querySelectorAll(".hint"); hk.style.opacity=Math.max(0,Math.min(1,dx/90)); hu.style.opacity=Math.max(0,Math.min(1,-dx/90)); hv.style.opacity=Math.abs(dx)<60?Math.max(0,Math.min(1,-dy/90)):0; });
-  const up=e=>{ if(!drag) return; drag=false; const dx=e.clientX-sx, dy=e.clientY-sy;
-    if(dy<-80&&Math.abs(dx)<70) bzAnswer("v"); else if(dx>80) bzAnswer("k"); else if(dx<-80) bzAnswer("u"); else { card.style.transition="transform .15s"; card.style.transform="none"; card.querySelectorAll(".hint").forEach(x=>x.style.opacity=0); } };
-  card.addEventListener("pointerup",up); card.addEventListener("pointercancel",up);
-}
-document.addEventListener("keydown",e=>{ if(!document.body.classList.contains("bz-on")||BZ.busy) return;
-  if($("#bzMC").style.display==="flex"){ const n=Number(e.key); if(n>=1&&n<=4){ const b=$$("#bzMC button")[n-1]; b&&b.click(); } return; }
-  if(e.key==="ArrowRight") bzAnswer("k"); else if(e.key==="ArrowLeft") bzAnswer("u"); else if(e.key==="ArrowUp") bzAnswer("v"); });
-/* céu com pétalas */
-const SKY={c:null,x:null,p:[],s:[],on:false};
-function skyStart(){ if(!S.settings.blitzTheme) return; SKY.c=$("#bzSky"); try{ SKY.x=SKY.c.getContext("2d"); }catch(e){} if(!SKY.x) return;
-  const rs=()=>{ const r=devicePixelRatio||1; SKY.c.width=innerWidth*r; SKY.c.height=innerHeight*r; SKY.x.setTransform(r,0,0,r,0,0); }; rs(); addEventListener("resize",rs);
-  const petal=rand=>({x:Math.random()*innerWidth,y:rand?Math.random()*innerHeight:-20,s:6+Math.random()*7,vy:.5+Math.random(),vx:.3+Math.random()*.8,a:Math.random()*6,va:(Math.random()-.5)*.06,w:Math.random()*6});
-  SKY.p=Array.from({length:24},()=>petal(true)); SKY.s=Array.from({length:36},()=>({x:Math.random(),y:Math.random()*.5,r:Math.random()*1.4+.3,t:Math.random()*6}));
-  SKY.petal=petal; if(!SKY.on){ SKY.on=true; requestAnimationFrame(skyLoop); } }
-function skyLoop(){ if(!SKY.on) return; const x=SKY.x,W=innerWidth,H=innerHeight; x.clearRect(0,0,W,H); const boost=1+Math.min(4,(BZ.combo||0)/8);
-  for(const s of SKY.s){ s.t+=.03; x.globalAlpha=.4+.4*Math.sin(s.t); x.fillStyle="#fff"; x.beginPath(); x.arc(s.x*W,s.y*H,s.r,0,7); x.fill(); }
-  x.globalAlpha=.85; for(const p of SKY.p){ p.w+=.03; p.y+=p.vy*boost; p.x+=(p.vx+Math.sin(p.w)*.6)*boost; p.a+=p.va; if(p.y>H+20||p.x>W+20) Object.assign(p,SKY.petal(false));
-    x.save(); x.translate(p.x,p.y); x.rotate(p.a); x.scale(1,.6+.4*Math.abs(Math.sin(p.w))); x.fillStyle="#ffc4dd"; x.beginPath(); x.moveTo(0,-p.s); x.quadraticCurveTo(p.s,-p.s*.2,0,p.s); x.quadraticCurveTo(-p.s,-p.s*.2,0,-p.s); x.fill(); x.restore(); }
-  x.globalAlpha=1; requestAnimationFrame(skyLoop); }
 
 /* ===================== interface ===================== */
 let TAB="hoje";
-const TABS=[["hoje","今","Hoje"],["trilha","道","Trilha"],["praticar","練","Praticar"],["revisar","復","Revisar"],["progresso","進","Progresso"]];
+const TABS=[["hoje","今","Hoje"],["trilha","道","Trilha"],["praticar","練","Praticar"],["jogo","戦","Jogo"],["progresso","進","Progresso"]];
 const L=()=>S.lang;
 function setLang(l){ S.lang=l; document.body.classList.toggle("lang-de",l==="de"); document.body.classList.toggle("lang-ja",l==="ja"); $$(".switch button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===l))); save(); if(!P.running) render(); refreshChrome(); }
 function dayLang(){ const d=new Date().getDay(); return S.settings.dayRule.de.includes(d)?"de":"ja"; }
@@ -2626,7 +2444,7 @@ function refreshChrome(){
 function streak(){ let n=0; let d=TODAY(); const has=x=>{ const r=S.hist[x]; return (r&&((r.ja&&r.ja.pomo)||(r.de&&r.de.pomo)))||(S.frozen||[]).includes(x); }; if(!has(d)) d=addDays(d,-1); while(has(d)){ n++; d=addDays(d,-1);} return n; }
 function render(){
   const m=$("#main"); stopAudio(); m.innerHTML="";
-  ({hoje:renderHoje,trilha:renderTrilha,praticar:renderPraticar,revisar:renderRevisar,progresso:renderProgresso})[TAB](m);
+  ({hoje:renderHoje,trilha:renderTrilha,praticar:renderPraticar,jogo:renderJogo,progresso:renderProgresso})[TAB](m);
   renderRail(); refreshChrome();
 }
 const sechead=(t,jp)=>h("div",{class:"sechead"},h("span",{class:"jp",text:jp}),h("h1",{text:t}));
@@ -2696,14 +2514,14 @@ function blockRev(box){
   const l=L(), due=dueList(l), er=errosDoPomodoro(l,5), list=[...er,...due.filter(x=>!er.includes(x))].slice(0,30);
   if(er.length) box.append(h("p",{class:"small",text:"🩹 Este pomodoro começa pelo banco de erros ("+er.length+")."}));
   if(!list.length){ box.append(h("div",{class:"card stack"},h("p",{text:"Nenhuma revisão vencida. Pode seguir."}),nextBtn())); return; }
-  box.append(h("p",{class:"small muted",text:list.length+" item(ns) vencido(s)"+(due.length>30?" · outros "+(due.length-30)+" ficam para a aba Revisar":"")+"."}));
+  box.append(h("p",{class:"small muted",text:list.length+" item(ns) vencido(s)"+(due.length>30?" · outros "+(due.length-30)+" ficam para o Jogo":"")+"."}));
   runSeq(box,list.map(reviewStep),r=>{ addDay(l,{rev:r.ok+r.no}); afterSeq(box,r,"Revisões feitas"); },{requeue:true});
 }
 function blockNew(box){
   const l=L(), backlog=dueList(l).length;
-  if(l==="de" && !S.deDiagDone){ box.append(h("div",{class:"card stack"},h("h3",{text:"Antes: diagnóstico do alemão"}),h("p",{text:"Ainda não sabemos seu nível em alemão. Faça o diagnóstico (Praticar → Catálogo ⚡ → Alemão) para o app ensinar no nível certo. Por hoje, seguimos com palavras A2."}))); }
+  if(l==="de" && !S.deDiagDone){ box.append(h("div",{class:"card stack"},h("h3",{text:"Antes: diagnóstico do alemão"}),h("p",{text:"Ainda não sabemos seu nível em alemão. Por enquanto seguimos com palavras A2; o nível sobe sozinho conforme você acerta."}))); }
   const trava=travaNovas(l);
-  let n=P.short?Math.min(4,novasHoje(l)):novasHoje(l); if(backlog>60||trava){ box.append(h("div",{class:"tip",text:trava||"Mais de 60 revisões vencidas: hoje sem palavras novas. Faça a aba Revisar."})); box.append(nextBtn()); return; }
+  let n=P.short?Math.min(4,novasHoje(l)):novasHoje(l); if(backlog>60||trava){ box.append(h("div",{class:"tip",text:trava||"Mais de 60 revisões vencidas: hoje sem palavras novas. Faça as batalhas no Jogo."})); box.append(nextBtn()); return; }
   const jaHoje=dayRec(l).neu||0; n=P.short?n:Math.max(0,n-jaHoje);
   if(!n){ box.append(h("div",{class:"card stack"},h("p",{text:"Palavras novas de hoje já feitas ("+jaHoje+"). Mais que isso vira fila de revisão daqui a 1–2 meses."}),nextBtn())); return; }
   const list=newQueue(l).slice(0,n);
@@ -2758,9 +2576,9 @@ function endPomo(early){
   if(!wasRunning||!SESS) { render(); return; }
   const l=SESS.lang, mins=Math.round((Date.now()-SESS.start)/60000);
   const counted=!early||mins>=8;
-  let JR=null; if(counted){ addDay(l,{pomo:1,min:mins,xp:15}); JR=advanceJourney(l); awardAmulet(); S.sessionsN[l]=(S.sessionsN[l]||0)+1; evaluateSkills(l); rotateBackup(); }
+  if(counted){ addDay(l,{pomo:1,min:mins,xp:15}); awardAmulet(); S.sessionsN[l]=(S.sessionsN[l]||0)+1; evaluateSkills(l); rotateBackup(); }
   const s=SESS; SESS=null; save(); TAB="hoje"; render();
-  const st=$("#stage"); if(st){ st.innerHTML=""; st.append(summaryCard(s,counted)); if(JR) st.append(stationCard(l,JR.blocked?JR.pos:JR.pos,JR.blocked)); }
+  const st=$("#stage"); if(st){ st.innerHTML=""; st.append(summaryCard(s,counted)); }
 }
 function summaryCard(s,counted){
   const l=s.lang, tomorrow=Object.values(S.items).filter(it=>it.due===addDays(TODAY(),1)).length;
@@ -2768,7 +2586,7 @@ function summaryCard(s,counted){
   return h("div",{class:"card stack"},h("h2",{text:counted?"Pomodoro concluído 🎉":"Sessão encerrada"}),counted?h("p",{style:"font-weight:700;color:var(--accent)",text:pick(CHEER)}):null,
     h("div",{class:"stats"},h("div",{class:"stat"},h("b",{text:s.ok}),h("span",{text:"acertos"})),h("div",{class:"stat"},h("b",{text:s.no}),h("span",{text:"erros"})),h("div",{class:"stat"},h("b",{text:s.newWords.length}),h("span",{text:"palavras novas"})),h("div",{class:"stat"},h("b",{text:s.sh}),h("span",{text:"shadowing"}))),
     s.newWords.length?h("p",{lang:l},"Novas: ",s.newWords.map(v=>v.w).join(l==="ja"?"、":", ")):null,
-    counted?h("p",{class:"small",text:"🗺 Jornada atualizada (veja a estação abaixo)."}):h("p",{class:"small muted",text:"Sessões com menos de 8 minutos não contam para a jornada."}),
+    counted?null:h("p",{class:"small muted",text:"Sessões com menos de 8 minutos não contam para a sequência."}),
     h("p",{class:"small muted",text:"Amanhã: "+tomorrow+" item(ns) para revisar."}),
     h("div",{class:"tip",text:"Professor: "+professor(l)}));
 }
@@ -2795,13 +2613,11 @@ function professor(l){
   const lastFala=Object.keys(S.hist).filter(d=>S.hist[d][l]&&S.hist[d][l].fala).sort().pop();
   if(due>60) return "Hoje sem palavras novas: só revisão e escuta, até a fila baixar ("+due+" vencidas).";
   if(ll.length===3&&ll.every(x=>x.p1==="pouco")) return "3 trechos seguidos com 'pouco' na 1ª passada. Vamos baixar a escuta para 0,9× por uma semana.";
-  if(lee.length) return "A palavra "+lee[0].w+" já caiu 3 vezes. Crie um gancho de memória para ela na aba Revisar.";
+  if(lee.length) return "A palavra "+lee[0].w+" já caiu 3 vezes. Crie um gancho para ela no Jogo › Bestiário.";
   if(g3) return "O ponto "+C[l].byId[g3[0]].t+" errou 3 vezes esta semana. Faça o treino do banco de erros.";
   if(!lastOther||dayDiff(lastOther,TODAY())>4) return "O "+LANGNAME[other]+" está esperando: amanhã é dia de "+(other==="ja"?"日本語":"Deutsch")+".";
   if(ll.length>=3&&ll.every(x=>x.p3==="tudo"&&x.check)&&S.skills[l].esc<10) return "Escuta muito boa! Teste 1,15× nas passadas e trechos mais longos.";
   if(!lastFala||dayDiff(lastFala,TODAY())>7) return "Faz tempo sem exercício de fala. Que tal 2 minutos em Praticar → Fala?";
-  if(l==="de"&&!S.deDiagDone) return "Meça o seu alemão: Praticar › Catálogo ⚡ › Alemão A1 (amostra de 50). O app ajusta o nível sozinho.";
-  if(!(S.catalog.n2&&S.catalog.n2.sampDone)&&l==="ja") return "Quando quiser, faça a amostra do N2 no Catálogo ⚡: o app passa a medir o seu N2 também.";
   return "Siga o ritmo: o pomodoro diário às 21:00 é o que mais faz diferença.";
 }
 
@@ -2822,7 +2638,7 @@ function renderHoje(m){
     (()=>{ const o=l==="ja"?"de":"ja", pm=x=>(((S.hist[TODAY()]||{})[x]||{}).pomo||0); // v2.12: os dois idiomas todo dia
       return pm(l)>0&&pm(o)===0?h("div",{class:"tip small"},"Falta o pomodoro de "+(o==="ja"?"日本語":"Deutsch")+" hoje. ",h("button",{class:"linkbtn",text:"Trocar",onclick:()=>setLang(o)})):null; })()));
   if(!STORAGE_OK) m.append(h("div",{class:"warnbox",text:"Este ambiente não está guardando o seu progresso. Exporte o backup no fim de cada sessão (aba Progresso)."}));
-  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"Ajustes do relatório de pesquisa: pomodoro com Revisão 6' · Novas 4' · Escuta 9' · Produção ou Gramática 4' (alternam) · Fechamento 2'. Palavras novas: 4 por idioma por dia (6 nas férias), com trava se a revisão passar de 8 min (12 nas férias). Para pular uma palavra nova é preciso escrevê-la. Múltipla escolha agenda a revisão mais cedo e dá menos XP; escrever, falar e acertar revisão atrasada dão mais. 🪞 Re-teste cego semanal com 'quão certo você está?' na tela inicial. A Sombra da liga agora é você de 4 semanas atrás. Seu progresso foi mantido."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
+  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"⚔️ Nova aba Jogo: a revisão e as palavras novas viraram uma expedição RPG em pixel art. Cada inimigo carrega uma palavra; acertar é golpe, escrever é golpe crítico, errar tira vida. Sanguessugas viram chefões e o seu rival é você de uma semana atrás. Para não ficar repetido, saíram o Mundo 3D, o Catálogo ⚡ Blitz, a Jornada (estações, álbum e duelo) e a aba Revisar (o Bestiário com os ganchos está no Jogo). Seu progresso foi mantido."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
   const pw=h("div",{class:"pomo-wrap"},pomoCard()); m.append(pw);
   const stage=h("div",{id:"stage",class:"stack"}); m.append(stage);
   if(!P.running){
@@ -2833,40 +2649,11 @@ function renderHoje(m){
   }
   if(typeof retCegoHome==="function"){ const rc=retCegoHome(l); if(rc) m.append(h("div",{class:"hide-running stack"},rc)); }
   m.append(h("div",{class:"hide-running stack"},h("div",{class:"card"},h("span",{class:"eyebrow",text:"Sugestão do professor"}),h("p",{style:"margin-top:6px",text:professor(l)}))));
-  if(!document.body.classList.contains("dex")) m.append(h("div",{class:"hide-running stack"},goalsCard(),knowledgeCard(true),journeyCard()));
+  if(!document.body.classList.contains("dex")) m.append(h("div",{class:"hide-running stack"},goalsCard(),knowledgeCard(true)));
   if(P.running) showBlock();
 }
 
-/* ---------------- JORNADA, RIVAIS E MISSÕES ---------------- */
-const ROUTE={ja:["東京","横浜","鎌倉","富士山","名古屋","京都","奈良","大阪","神戸","広島","福岡","札幌"],de:["Berlin","Potsdam","Leipzig","Dresden","Bayreuth","Nürnberg","Heidelberg","Köln","Hamburg","München"]};
-const BOSS={ja:"N3",de:"B1"};
-function journeyCard(){
-  const l=L(), r=ROUTE[l], j=S.journey[l]||0, lap=Math.floor(j/r.length), pos=j%r.length;
-  const W=600, H=200, pts=r.map((_,i)=>{ const x=30+i*(W-60)/(r.length-1); const y=H*.62+Math.sin(i*1.3)*H*.18; return [x,y]; });
-  const path="M"+pts.map(p=>p.join(",")).join(" L");
-  const col=l==="ja"?"#BE3A22":"#98650C";
-  const hills=l==="ja"?`<path d="M0 150 L80 80 L140 140 L230 40 L300 130 L380 90 L460 140 L540 60 L600 120 L600 200 L0 200Z" fill="rgba(60,70,110,.25)"/><path d="M200 70 L230 40 L260 70Z" fill="#fff" opacity=".8"/>`:`<path d="M0 160 Q120 100 240 150 T480 140 T600 120 L600 200 L0 200Z" fill="rgba(60,90,60,.25)"/>`;
-  const svg=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${hills}
-   <path d="${path}" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" transform="translate(0,4)"/>
-   <path d="${path}" fill="none" stroke="#fffdf7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-   <path d="${path}" fill="none" stroke="${col}" stroke-width="3" stroke-dasharray="6 7"/>
-   ${pts.map((p,i)=>`<g><circle cx="${p[0]}" cy="${p[1]}" r="${i===r.length-1?11:7}" fill="${i<pos||(lap>0)?col:"#fffdf7"}" stroke="${col}" stroke-width="2.5"/>${i===r.length-1?`<text x="${p[0]}" y="${p[1]+4}" font-size="11" text-anchor="middle" fill="#fff">👹</text>`:""}<text x="${p[0]}" y="${p[1]-14}" font-size="12" text-anchor="middle" fill="#1B1E24" font-weight="700">${r[i]}</text></g>`).join("")}
-   <g transform="translate(${pts[pos][0]},${pts[pos][1]-4})"><ellipse cx="0" cy="10" rx="10" ry="3" fill="rgba(0,0,0,.25)"/><circle cx="0" cy="-6" r="9" fill="${col}" stroke="#fff" stroke-width="2.5"/><text x="0" y="-2" font-size="10" text-anchor="middle" fill="#fff" font-weight="800">P</text></g></svg>`;
-  const bl=bossLevel(l), boss=S.bosses[l+"-"+bl], blocked=pos===r.length-1&&!bossPassed(l);
-  return h("div",{class:"card stack"},h("h3",{text:"Jornada "+(l==="ja"?"pelo Japão":"pela Alemanha")}),
-    h("div",{class:"journey"},h("div",{class:"plane",html:svg}),h("div",{class:"cap",text:"📍 "+r[pos]+(lap?" · volta "+(lap+1):"")})),
-    h("div",{class:"small muted",text:"Cada pomodoro concluído = 1 estação. No fim da rota, o chefão é o exame "+bl+(boss&&boss.passou?" (vencido ✓ em "+brDate(boss.d)+")":"")+"."}),
-    h("button",{class:"btn small",text:"📖 Álbum ("+Math.min(r.length,j+1)+"/"+r.length+")",onclick:()=>albumView(l)}),
-    blocked?h("button",{class:"btn primary",text:"👹 Enfrentar o chefão "+bl,onclick:()=>{ TAB="trilha"; trilhaSeg="gram"; render(); bossExam($("#main"),l,bl); }}):null,
-    missionsBox());
-}
-function missionsBox(){
-  const l=L(), r=dayRec(l), due=dueList(l).length;
-  const ms=[["Concluir 1 pomodoro",r.pomo>=1],["Acertar 15 perguntas",r.ok>=15],["Escuta: 1 trecho em 3 passadas",r.esc>=1]];
-  const wk=weekKey(), wkPomo=Object.keys(S.hist).filter(d=>weekKey(d)===wk).reduce((a,d)=>a+((S.hist[d].ja||{}).pomo||0)+((S.hist[d].de||{}).pomo||0),0);
-  return h("div",{class:"stack",style:"gap:6px"},h("div",{class:"small",style:"font-weight:700",text:"Missões do dia"}),...ms.map(([t,d])=>h("div",{class:"mission"+(d?" done":"")},h("span",{class:"mk",text:d?"✓":""}),h("span",{text:t}))),
-    h("div",{class:"mission"+(wkPomo>=5?" done":"")},h("span",{class:"mk",text:wkPomo>=5?"✓":""}),h("span",{text:"Semanal: 5 pomodoros ("+Math.min(wkPomo,5)+"/5)"})));
-}
+/* ---------------- RIVAIS (liga semanal) ---------------- */
 const DIVS=["Bronze","Prata","Ouro","Platina","名人 Meijin"];
 function seeded(n){ let x=Math.sin(n)*10000; return x-Math.floor(x); }
 function myWeekXP(wk){ return Object.keys(S.hist).filter(d=>weekKey(d)===wk).reduce((a,d)=>a+xpOf(d),0); }
@@ -2902,7 +2689,7 @@ function rivalsCard(){
 function renderRail(){
   const r=$("#rail"); if(!r) return; r.innerHTML="";
   if(!document.body.classList.contains("dex")) return;
-  r.append(goalsCard(),knowledgeCard(true),journeyCard());
+  r.append(goalsCard(),knowledgeCard(true));
 }
 function placePomo(){}
 
@@ -2950,7 +2737,7 @@ function bossExam(m,l,lvl){
   const draw=()=>{ hearts.textContent="❤️".repeat(Math.max(0,lives))+"🖤".repeat(3-Math.max(0,lives)); hp.style.width=(100*(steps.length-hits)/steps.length)+"%"; };
   const box=h("div",{class:"stack"}); m.append(h("button",{class:"btn ghost",text:"← Desistir",onclick:render}),head,box); draw();
   const end=win=>{ box.innerHTML=""; const pct=Math.round(100*ok/Math.max(1,i)); const prev=S.bosses[l+"-"+lvl]||{};
-    S.bosses[l+"-"+lvl]={passou:win||prev.passou,nota:pct,d:TODAY(),lap:Math.floor((S.journey[l]||0)/ROUTE[l].length),tent:(prev.tent||0)+1};
+    S.bosses[l+"-"+lvl]={passou:win||prev.passou,nota:pct,d:TODAY(),tent:(prev.tent||0)+1};
     if(win){ addDay(l,{xp:100}); setTimeout(()=>confetti(120),200); } save(); try{ navigator.vibrate&&navigator.vibrate(win?[60,40,60,40,120]:200); }catch(e){}
     box.append(h("div",{class:"card stack",style:"text-align:center"},h("div",{style:"font-size:3rem",text:win?"🏯":"💀"}),h("h2",{text:win?"合格! Chefão "+lvl+" vencido":"O chefão venceu desta vez"}),
       h("p",{text:win?"+100 XP. A rota da jornada está liberada.":"Você chegou a "+hits+" de "+steps.length+" golpes. Os erros foram para a revisão; tente de novo em alguns dias."}),h("button",{class:"btn primary",text:"Voltar",onclick:render}))); };
@@ -2980,9 +2767,7 @@ function renderPraticar(m){
     tile("📝 Ditado","Ouça a frase e escreva",ditadoTreino),
     tile("✍️ Produção","Do significado à palavra: escrever ou falar",producaoTreino),
     tile("🎯 Simulado","20 questões para medir a evolução",simulado),
-    tile("📓 Diário de 3 frases","Escreva e copie para o Claude corrigir",diario),
-    tile("🏯 Mundo 3D","11 ambientes: explore e ache objetos",mundo3d),
-    tile("⚡ Catálogo","Blitz: N2 e alemão A1–B1",catalogMenu)),box);
+    tile("📓 Diário de 3 frases","Escreva e copie para o Claude corrigir",diario)),box);
 }
 function maratona(box){ const l=L(); let t0=Date.now(), tot={ok:0,no:0,tr:0}; const stat=h("p",{class:"small muted"}); const run=h("div",{class:"stack"}); box.append(h("div",{class:"card stack"},h("h3",{text:"Maratona de escuta"}),stat),run);
   const upd=()=>stat.textContent="⏱ "+Math.floor((Date.now()-t0)/60000)+" min · "+tot.ok+" certas · "+tot.no+" erradas · "+tot.tr+" trecho(s)";
@@ -2994,19 +2779,6 @@ function errTrain(box){ const l=L(); const ids=[...new Set(S.errs.filter(e=>e.la
   if(!ids.length){ box.append(h("div",{class:"card",text:"Sem erros guardados. Ótimo sinal!"})); return; }
   box.append(h("div",{class:"card stack"},h("h3",{text:"Banco de erros"}),h("ul",{class:"errlist"},...S.errs.filter(e=>e.lang===l).slice(0,12).map(e=>h("li",{},h("s",{class:"muted",lang:l,text:e.erro}),h("br"),h("b",{lang:l,text:e.certo}),h("div",{class:"tiny muted",text:e.ponto+" · acertos depois: "+e.acertos+"/3"}))))));
   const run=h("div",{class:"stack"}); box.append(run); runSeq(run,ids.map(reviewStep),r=>run.append(h("p",{text:"Treino: "+r.ok+" certo(s), "+r.no+" erro(s). Um erro sai do banco após 3 acertos em dias diferentes."})),{requeue:true}); }
-
-/* ---------------- REVISAR ---------------- */
-function renderRevisar(m){
-  const l=L(), due=dueList(l); m.append(sechead("Revisar","復"));
-  const box=h("div",{class:"stack"});
-  m.append(h("div",{class:"card stack"},h("h3",{text:due.length?due.length+" item(ns) para revisar hoje":"Nada vencido hoje ✓"}),
-    due.length?h("button",{class:"btn primary",text:"Revisar agora",onclick:()=>{ box.innerHTML=""; runSeq(box,due.slice(0,60).map(reviewStep),r=>{ addDay(l,{rev:r.ok+r.no}); box.innerHTML=""; box.append(h("div",{class:"card",text:"Revisão feita: "+r.ok+" certo(s), "+r.no+" erro(s)."})); refreshChrome(); },{requeue:true}); }}):null),box);
-  const lee=leeches(l);
-  m.append(h("div",{class:"card stack"},h("h3",{text:"Sanguessugas ("+lee.length+")"}),h("p",{class:"small muted",text:"Itens esquecidos 3 vezes ou mais. Repetir não resolve; um gancho resolve: uma palavra em português com som parecido + uma cena absurda com o significado (método da palavra-chave)."}),
-    ...lee.map(v=>{ const it=S.items[v.id]; const ta=h("textarea",{rows:"2",placeholder:"Seu gancho…",value:it.mnemo||""});
-      return h("div",{class:"stack",style:"gap:6px;border-top:1px solid var(--line);padding-top:8px"},h("div",{class:"row"},h("b",{lang:l,style:"font-size:1.2rem",text:v.w}),v.r?h("span",{class:"kana",text:v.r}):null,h("span",{text:"= "+v.m}),h("span",{class:"spacer"}),audioBtn(sayW(v),l)),ta,
-        h("div",{class:"row"},h("button",{class:"btn small",text:"Salvar gancho",onclick:()=>{ it.mnemo=ta.value.trim(); save(); toast("Gancho salvo"); }}),null)); })));
-}
 
 /* ---------------- PROGRESSO ---------------- */
 function renderProgresso(m){
@@ -3025,7 +2797,7 @@ function renderProgresso(m){
       h("div",{class:"meter"},h("span",{text:"N4"}),h("div",{class:"bar"},h("i",{style:"width:98%;background:var(--ok)"})),h("span",{class:"v",text:"~98%"})),
       h("div",{class:"meter"},h("span",{text:"N3"}),h("div",{class:"bar"},h("i",{style:`width:${100*(1707+kn)/2078}%;background:var(--ok)`})),h("span",{class:"v",text:Math.round(100*(1707+kn)/2078)+"%"})),
       catMeter("n2","N2")));
-  } else m.append(h("div",{class:"card stack"},h("h3",{text:"Alemão"}),S.deDiagDone?catMeter("de","A1–B1"):h("p",{text:"Diagnóstico ainda não feito: Praticar → Catálogo ⚡ → Alemão."})));
+  } else m.append(h("div",{class:"card stack"},h("h3",{text:"Alemão"}),S.deDiagDone?catMeter("de","A1–B1"):h("p",{class:"small muted",text:"Sem diagnóstico do alemão: o app usa o que você acerta no Jogo e no pomodoro."})));
   // mapa de calor
   const heat=h("div",{class:"days"}); const start=addDays(weekKey(),-13*7);
   for(let i=0;i<14*7;i++){ const d=addDays(start,i), r=S.hist[d]||{}; const ja=r.ja&&r.ja.pomo, de=r.de&&r.de.pomo; heat.append(h("span",{class:"day"+(ja&&de?" both":ja?" ja":de?" de":""),title:brDate(d)})); }
@@ -3047,11 +2819,9 @@ function settingsCard(){
     sel("Tema",S.settings.theme,[["auto","automático (escuro à noite)"],["light","claro"],["dark","escuro"]],v=>{ S.settings.theme=v; save(); applyTheme(); }),
     sel("Avançar sozinho quando acertar",S.settings.autoNext===false?"nao":"sim",[["sim","sim (depois do áudio)"],["nao","não, eu toco em Continuar"]],v=>{ S.settings.autoNext=v==="sim"; save(); }),
     sel("Vibrar ao acertar/errar",S.settings.vibra===false?"nao":"sim",[["sim","sim"],["nao","não"]],v=>{ S.settings.vibra=v==="sim"; save(); }),
-    sel("Mundo 3D",S.settings.w3dSimples?"simples":"3d",[["3d","3D completo (modelos, luz e sombra)"],["simples","simples (celular lento)"]],v=>{ S.settings.w3dSimples=v==="simples"; save(); }),
     sel("Leitura em kana",S.settings.kana===false?"off":"on",[["on","sempre visível"],["off","escondida (toque para ver)"]],v=>{ S.settings.kana=v==="on"; save(); applyKana(); }),
     sel("Modo DeX",S.settings.dex,[["auto","automático (tela larga + mouse)"],["on","sempre"],["off","nunca"]],v=>{ S.settings.dex=v; save(); applyDex(); render(); }),
     sel("Dias de alemão",S.settings.dayRule.de.join(","),[["2,4,6","ter/qui/sáb (padrão)"],["1,3,5","seg/qua/sex"],["6,0","fim de semana"],["","nenhum (só japonês)"]],v=>{ const de=v?v.split(",").map(Number):[]; S.settings.dayRule={de,ja:[0,1,2,3,4,5,6].filter(d=>!de.includes(d))}; save(); render(); }),
-    h("label",{class:"row small"},h("input",{type:"checkbox",checked:S.settings.blitzTheme,onchange:e=>{ S.settings.blitzTheme=e.target.checked; save(); }}),"Tema anime no Blitz"),
     vs("ja"),vs("de"), h("div",{class:"tiny muted",text:"Language Master "+APP_VERSION+" · dados v"+SCHEMA}));
 }
 function exportBackup(){ S.lastBackup=TODAY(); save(); const txt=JSON.stringify(S); toast("💾 Backup baixado (pasta Downloads)."); try{ const a=h("a",{href:URL.createObjectURL(new Blob([txt],{type:"application/json"})),download:"language-master-backup-"+TODAY()+".json"}); document.body.append(a); a.click(); a.remove(); }catch(e){ copyText(txt); } }
@@ -3070,7 +2840,6 @@ function importBox(kind){
 /* ---------------- teclado (DeX) ---------------- */
 document.addEventListener("keydown",e=>{
   if(e.target.matches("input,textarea,select")) return;
-  if(document.body.classList.contains("bz-on")) return;
   const n=Number(e.key); if(n>=1&&n<=4){ const bs=$$(".opt[data-k]:not(:disabled)"); const b=bs.find(x=>x.dataset.k===e.key); if(b){ b.click(); e.preventDefault(); } return; }
   if(e.key===" "||e.key==="r"||e.key==="R"){ if(LAST_AUDIO){ LAST_AUDIO(); e.preventDefault(); } return; }
   if(e.key==="s"||e.key==="S"){ const b=$$("button").find(x=>x.textContent==="Devagar"); b&&b.click(); return; }
@@ -3081,7 +2850,7 @@ document.addEventListener("keydown",e=>{
 function boot(){
   loadState(); if(S.lastBak!==TODAY()&&Object.keys(S.items||{}).length){ rotateBackup(); S.lastBak=TODAY(); } buildContent(); buildAudioIndex(); applyTheme(); applyDex(); applyKana(); persistStorage(); loadExtra(); setInterval(applyTheme,600000);
   try{ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",applyTheme); matchMedia("(min-width: 980px) and (pointer: fine)").addEventListener("change",()=>{ const was=document.body.classList.contains("dex"); applyDex(); if(was!==document.body.classList.contains("dex")) render(); }); }catch(e){}
-  const navs=$$("[data-tabs]"); navs.forEach(nv=>TABS.forEach(([k,ic,t])=>nv.append(h("button",{role:"tab","data-tab":k,"aria-selected":String(k===TAB),onclick:()=>selectTab(k)},h("span",{class:"ic",text:ic}),h("span",{text:t}),k==="revisar"?h("span",{class:"badge dueBadge",hidden:true,text:"0"}):null))));
+  const navs=$$("[data-tabs]"); navs.forEach(nv=>TABS.forEach(([k,ic,t])=>nv.append(h("button",{role:"tab","data-tab":k,"aria-selected":String(k===TAB),onclick:()=>selectTab(k)},h("span",{class:"ic",text:ic}),h("span",{text:t}),k==="jogo"?h("span",{class:"badge dueBadge",hidden:true,text:"0"}):null))));
   $$(".switch").forEach(sw=>["ja","de"].forEach(l=>sw.append(h("button",{type:"button","data-lang":l,"aria-pressed":"false",text:l==="ja"?"日本語":"Deutsch",onclick:()=>{ if(P.running){ toast("Termine ou encerre o pomodoro antes de trocar o idioma."); return; } setLang(l); }}))));
   if(S.loads===1) S.lang=dayLang();
   setLang(S.lang); autoFreeze(); lastRank=rankOf(S.xp||0).lv; save();
@@ -3090,48 +2859,6 @@ function boot(){
 document.addEventListener("DOMContentLoaded",boot);
 
 /* ===================== camada de jogo v2.1 ===================== */
-/* cartões de estação: uma frase sobre cada lugar, com áudio */
-const STATION_CARD={
-ja:[["東京は、世界でいちばん人が多い都市の一つです。","とうきょうは、せかいで いちばん ひとが おおい としの ひとつ です。","Tóquio é uma das cidades mais populosas do mundo."],
-["横浜には、日本でいちばん大きい中華街があります。","よこはまには、にほんで いちばん おおきい ちゅうかがいが あります。","Yokohama tem a maior Chinatown do Japão."],
-["鎌倉の大仏は、八百年近く前に作られました。","かまくらの だいぶつは、はっぴゃくねん ちかく まえに つくられました。","O Grande Buda de Kamakura foi feito há quase oitocentos anos."],
-["富士山は、天気がいい日には東京からも見えるそうです。","ふじさんは、てんきが いい ひには とうきょうからも みえる そうです。","Dizem que, em dia de tempo bom, dá para ver o Monte Fuji até de Tóquio."],
-["名古屋は、味噌を使った料理で有名です。","なごやは、みそを つかった りょうりで ゆうめい です。","Nagoya é famosa pelos pratos feitos com missô."],
-["京都には、千以上のお寺があると言われています。","きょうとには、せん いじょうの おてらが あると いわれて います。","Diz-se que Quioto tem mais de mil templos."],
-["奈良の公園では、鹿が自由に歩いています。","ならの こうえんでは、しかが じゆうに あるいて います。","No parque de Nara, os cervos andam livremente."],
-["大阪の人は、話がおもしろいとよく言われます。","おおさかの ひとは、はなしが おもしろいと よく いわれます。","Costumam dizer que o pessoal de Osaka conversa de um jeito divertido."],
-["神戸は、海と山にはさまれた、きれいな港町です。","こうべは、うみと やまに はさまれた、きれいな みなとまち です。","Kobe é uma bela cidade portuária entre o mar e as montanhas."],
-["広島では、平和について考える人が世界中から訪れます。","ひろしまでは、へいわに ついて かんがえる ひとが せかいじゅうから おとずれます。","A Hiroshima chegam pessoas do mundo todo para refletir sobre a paz."],
-["福岡のラーメンは、豚骨のスープが特徴です。","ふくおかの ラーメンは、とんこつの スープが とくちょう です。","O lámen de Fukuoka se destaca pelo caldo de osso de porco."],
-["札幌では、冬になると雪祭りが開かれます。","さっぽろでは、ふゆに なると ゆきまつりが ひらかれます。","Em Sapporo, quando chega o inverno, acontece o Festival da Neve."]],
-de:[["Berlin ist seit 1990 wieder die Hauptstadt von ganz Deutschland.","","Berlim é de novo a capital de toda a Alemanha desde 1990."],
-["In Potsdam steht das Schloss Sanssouci, das Friedrich der Große bauen ließ.","","Em Potsdam fica o palácio Sanssouci, que Frederico, o Grande, mandou construir."],
-["In Leipzig hat Johann Sebastian Bach viele Jahre lang gearbeitet.","","Em Leipzig, Johann Sebastian Bach trabalhou por muitos anos."],
-["Dresden wurde im Krieg fast völlig zerstört und danach wieder aufgebaut.","","Dresden foi quase toda destruída na guerra e depois reconstruída."],
-["Jeden Sommer kommen Musikfans aus aller Welt zu den Festspielen nach Bayreuth.","","Todo verão, fãs de música do mundo inteiro vão ao festival de Bayreuth."],
-["Nürnberg ist für seinen Weihnachtsmarkt und seine Lebkuchen bekannt.","","Nuremberg é conhecida pela feira de Natal e pelos biscoitos de gengibre."],
-["Heidelberg hat die älteste Universität Deutschlands.","","Heidelberg tem a universidade mais antiga da Alemanha."],
-["Der Kölner Dom ist eine der größten Kirchen Europas.","","A catedral de Colônia é uma das maiores igrejas da Europa."],
-["Hamburg hat mehr Brücken als Venedig und Amsterdam zusammen.","","Hamburgo tem mais pontes do que Veneza e Amsterdã juntas."],
-["In München feiert man jedes Jahr im Herbst das Oktoberfest.","","Em Munique, todo outono se festeja a Oktoberfest."]]};
-const BOSS_LAPS={ja:["N3","N2"],de:["A2","B1"]};
-function bossLevel(l){ const lap=Math.floor((S.journey[l]||0)/ROUTE[l].length); const b=BOSS_LAPS[l]; return b[Math.min(lap,b.length-1)]; }
-function bossPassed(l){ const k=l+"-"+bossLevel(l), b=S.bosses[k]; return !!(b&&b.passou&&(!b.lap||b.lap===Math.floor((S.journey[l]||0)/ROUTE[l].length))); }
-/* avança uma estação; na última, só passa depois de vencer o chefão */
-function advanceJourney(l){
-  const r=ROUTE[l], pos=(S.journey[l]||0)%r.length;
-  if(pos===r.length-1 && !bossPassed(l)) return {blocked:true,pos};
-  S.journey[l]=(S.journey[l]||0)+1; const np=S.journey[l]%r.length; S.stationSeen=S.stationSeen||{};
-  return {pos:np,lapUp:np===0};
-}
-function stationCard(l,pos,blocked){
-  const r=ROUTE[l], f=STATION_CARD[l][pos];
-  return h("div",{class:"card stack",style:"border:2px solid var(--accent)"},
-    h("div",{class:"eyebrow",text:blocked?"Rota bloqueada":"Nova estação"}),
-    h("h2",{lang:l,text:(blocked?"👹 ":"📍 ")+r[pos]}),
-    blocked?h("p",{text:"O chefão "+bossLevel(l)+" está no caminho. Vença o exame (Trilha › Gramática › Exame do nível "+bossLevel(l)+", 85%) para seguir viagem."}):null,
-    h("div",{class:"line"},audioBtn(f[0],l),h("div",{},h("div",{class:"jp",lang:l,text:f[0]}),l==="ja"&&f[1]?h("div",{class:"kana",text:f[1]}):null,h("details",{},h("summary",{class:"small",text:"tradução"}),h("div",{class:"pt small",text:f[2]})))));
-}
 /* amuleto お守り: protege a sequência num dia perdido (ganha 1 a cada 7 dias seguidos) */
 function autoFreeze(){
   S.frozen=S.frozen||[]; S.amuletos=S.amuletos||0;
@@ -3158,7 +2885,7 @@ const BADGES=[
 ["bossA2","👹","Chefão A2 vencido",()=>!!(S.bosses["de-A2"]||{}).passou],
 ["blitz1000","⚡","1.000 pts numa rodada de Blitz",()=>Object.values(S.catalog).some(c=>(c.best||0)>=1000)],
 ["detetive","🕵️","Pegou 20 palavras falsas",()=>Object.values(S.catalog).reduce((a,c)=>a+Object.values(c.ps||{}).filter(x=>x!=="k").length,0)>=20],
-["rota","🗺","Completou uma rota da jornada",()=>(S.journey.ja||0)>=ROUTE.ja.length||(S.journey.de||0)>=ROUTE.de.length],
+["rota","🗺","Completou uma rota da jornada",()=>(S.journey.ja||0)>=12||(S.journey.de||0)>=10],
 ["meijin","🏆","Chegou à liga 名人",()=>(S.league.div||0)>=4],
 ["gancho5","🩹","Criou 5 ganchos de memória",()=>Object.values(S.items).filter(i=>i.mnemo).length>=5]];
 let badgeT=null;
@@ -3175,47 +2902,28 @@ function afterXP(){ const r=rankOf(S.xp||0).lv; if(lastRank!=null && r>lastRank)
 function howToPlay(){
   const steps=[["🍅","Todo dia, um pomodoro","Às 21:00, toque em Começar pomodoro. São 5 blocos (revisão, palavras novas, escuta, gramática, fechamento) que passam sozinhos. Sem tempo? “Só tenho 10 min”."],
    ["✅","XP só com acerto","Cada resposta certa dá XP; erro dá um pouco (tentar conta). Acertos seguidos fazem combo 🔥 e dão bônus. Não há botão de “fácil”: a palavra só sobe de estágio (1→8) quando você acerta."],
-   ["🗺","Jornada","Cada pomodoro concluído avança uma estação (Tóquio → Sapporo, Berlim → München). Em cada parada aparece uma frase sobre o lugar, com áudio."],
-   ["👹","Chefões","Na última estação mora o chefão: o exame do nível (85% para vencer). Enquanto ele não cair, a rota não continua."],
+   ["⚔️","Jogo (aba 戦)","A sua revisão e as palavras novas viram uma expedição RPG: cada inimigo carrega uma palavra. Acertar é golpe (escrever dá golpe crítico); errar é levar dano, e o inimigo volta mais tarde. A cada 6 inimigos você escolhe uma bênção. Sanguessugas (esquecidas 3 vezes) viram chefões: prenda-as com um gancho. Seu fantasma é você de uma semana atrás."],
+   ["👹","Chefões de gramática","Na Trilha › Gramática, cada nível tem um exame (85% para vencer)."],
    ["🏆","Liga semanal (em Progresso)","Kenji, Lena e a Sombra (você de 4 semanas atrás +10%) disputam XP de segunda a domingo. Em 1º lugar você sobe de divisão (Bronze → 名人); em último, desce."],
-   ["🎯","Missões e conquistas","3 missões por dia e 1 por semana. As conquistas (🏅) dão +30 XP. A cada 7 dias seguidos você ganha um amuleto 🧿 que protege a sequência num dia perdido."],
-   ["⚡","Catálogo Blitz","Em Praticar: deslize → sei, ↑ vago, ← não sei. Palavras falsas tiram 50 pts e quebram o combo; checagens surpresa conferem se você sabe mesmo. O que você não souber entra na sua fila."],
-   ["🧠","Conhecimento vivo","Em Progresso você vê quantas palavras sabe em cada nível (N5–N2, A1–B1). Sobe sozinho quando uma palavra chega ao estágio 5. Para medir um nível novo, use o Catálogo ⚡ (amostra de 50)."],
+   ["🎯","Conquistas","As conquistas (🏅) dão +30 XP. A cada 7 dias seguidos você ganha um amuleto 🧿 que protege a sequência num dia perdido."],
+   ["🧠","Conhecimento vivo","Em Progresso você vê quantas palavras sabe em cada nível (N5–N2, A1–B1). Sobe sozinho quando uma palavra chega ao estágio 5."],
    ["📅","Revisão na hora certa","Cada palavra volta quando a chance de você lembrar cai para 90% (FSRS, o mesmo algoritmo do Anki moderno). Errou: volta amanhã. Acertou escrevendo ou falando: demora mais para voltar."],
    ["✍️","Produção","Quanto mais você sabe uma palavra, mais o app pede para tirá-la da memória: ver o significado e escrever ou dizer a palavra. Treino extra em Praticar › Produção."],
    ["🔊","Áudio e exemplos","Cerca de 4.700 palavras têm áudio gravado; as do catálogo ganham frase de exemplo (do Tatoeba, com tradução em português; 🇬🇧 = só em inglês). Frases sem gravação usam a voz do aparelho."],
-   ["🏯","Mundo 3D","Em Praticar: 11 ambientes (casa, cozinha, estação, konbini, escola, clínica, cidade…). Gire, toque nos objetos para ouvir e ver a foto real, e jogue Achar: ache o objeto lendo 👀 ou só ouvindo 👂. No alemão, acerte também o artigo. 🔗 Ação: o app mostra o que se faz com o objeto (電車に乗る) e você acha qual é. O que errar vai para a revisão."],
    ["📝","Ditado","No bloco de escuta (e em Praticar) você ouve uma frase e escreve tudo. O app mostra em verde o que você pegou e em vermelho o que faltou. No japonês vale kana ou kanji."],
-   ["🔬","Está funcionando?","Em Progresso: a sua retenção real nas revisões (a meta é 90%), quantas palavras você soma por semana e um re-teste mensal que confere se o seu ✅ do catálogo é de verdade."],
+   ["🔬","Está funcionando?","Em Progresso: a sua retenção real nas revisões (a meta é 90%), quantas palavras você soma por semana e um re-teste mensal das palavras que você marcou como sabidas."],
    ["🦊","Kitsu e backup","Kitsu traz a frase do dia. Uma vez por semana aparece 💾 Baixar backup: um toque e o seu progresso fica salvo em Downloads."]];
   const box=h("div",{class:"card stack",style:"position:fixed;top:3%;left:3%;right:3%;bottom:96px;z-index:80;overflow:auto"},h("div",{class:"row"},h("h2",{text:"Como jogar"}),h("span",{class:"spacer"}),h("button",{class:"btn small",text:"Fechar",onclick:()=>{ S.tutorialSeen=true; save(); box.remove(); }})),
     ...steps.map(([ic,t,d])=>h("div",{class:"row",style:"align-items:flex-start;flex-wrap:nowrap;gap:12px;border-top:1px solid var(--line);padding-top:10px"},h("span",{style:"font-size:1.6rem",text:ic}),h("div",{},h("b",{text:t}),h("p",{class:"small",text:d})))),
     h("button",{class:"btn primary",text:"Bora estudar",onclick:()=>{ S.tutorialSeen=true; save(); box.remove(); }}));
   document.body.append(box);
 }
-/* ===================== v2.2: eventos, duelo, álbum ===================== */
+/* ===================== v2.2: eventos ===================== */
 const EVENTS=[{id:"esc",ic:"🎧",t:"Semana da Escuta",d:"XP ×2 em escuta e trechos"},{id:"voc",ic:"📚",t:"Semana do Vocabulário",d:"XP ×2 em palavras"},{id:"fala",ic:"🎙",t:"Semana da Fala",d:"XP ×2 em fala e shadowing"},{id:"gram",ic:"✍️",t:"Semana da Gramática",d:"XP ×2 em gramática"}];
 function currentEvent(){ const n=Math.floor(dayDiff("2026-11-30",weekKey())/7); return EVENTS[((n%EVENTS.length)+EVENTS.length)%EVENTS.length]; }
 const evMult=()=>1;   // eventos de XP ×2 retirados (v2.5)
 function eventBanner(){ const e=currentEvent(); const left=7-dayDiff(weekKey(),TODAY());
   return h("div",{class:"card",style:"border:2px dashed var(--accent);display:flex;gap:12px;align-items:center"},h("span",{style:"font-size:2rem",text:e.ic}),h("div",{},h("b",{text:e.t}),h("div",{class:"small",text:e.d+" · termina em "+left+" dia(s)"}))); }
-/* duelo do dia: um rival por dia, meta de XP no ritmo dele */
-function duelToday(){ const d=TODAY(), n=Number(d.replace(/-/g,"")), r=RIVALS[n%RIVALS.length]; const base=rivalBase(weekKey());
-  return {r,target:Math.max(30,Math.round(base*r.f*(.9+.2*seeded(n+7)))),mine:xpOf(d),won:!!(S.duels||{})[d]}; }
-function checkDuel(){ const du=duelToday(); if(!du.won && du.mine>=du.target){ S.duels=S.duels||{}; S.duels[TODAY()]=du.r.n; S.xp=(S.xp||0)+20; save(); toast("⚔️ Você venceu o duelo contra "+du.r.n+"! +20 XP",4500); confetti(60); } }
-function duelBox(){ const du=duelToday(), pct=Math.min(1,du.mine/du.target);
-  return h("div",{class:"stack",style:"gap:6px;border-top:1px solid var(--line);padding-top:10px"},h("div",{class:"row"},h("b",{text:"⚔️ Duelo de hoje: você × "+du.r.n}),h("span",{class:"spacer"}),h("span",{class:"chip"+(du.won?" ok":""),text:du.won?"vencido +20 XP":du.mine+"/"+du.target+" XP"})),
-    h("div",{class:"bar"},h("i",{style:`width:${pct*100}%;background:${du.won?"var(--ok)":"var(--accent)"}`})),h("div",{class:"tiny muted",text:"Faça "+du.target+" XP hoje (só acertos contam) para vencer."})); }
-/* álbum da jornada: estações já visitadas, com frase e áudio */
-function albumView(l){
-  const r=ROUTE[l], j=S.journey[l]||0, seen=Math.min(r.length,j+1);
-  const box=h("div",{class:"card stack",style:"position:fixed;top:3%;left:3%;right:3%;bottom:96px;z-index:80;overflow:auto"},h("div",{class:"row"},h("h2",{text:"📖 Álbum "+(l==="ja"?"do Japão":"da Alemanha")}),h("span",{class:"spacer"}),h("button",{class:"btn small",text:"Fechar",onclick:()=>box.remove()})),
-    h("div",{class:"small muted",text:seen+" de "+r.length+" cartões · voltas completas: "+Math.floor(j/r.length)}));
-  r.forEach((name,i)=>{ const f=STATION_CARD[l][i], got=i<seen||j>=r.length;
-    box.append(got?h("div",{class:"line",style:"border-top:1px solid var(--line)"},audioBtn(f[0],l),h("div",{},h("b",{lang:l,text:(i+1)+". "+name}),h("div",{class:"jp",lang:l,text:f[0]}),l==="ja"&&f[1]?h("div",{class:"kana",text:f[1]}):null,h("div",{class:"pt small",text:f[2]})))
-      :h("div",{class:"row",style:"border-top:1px solid var(--line);padding:8px 0;opacity:.45"},h("b",{text:(i+1)+". ???"}),h("span",{class:"small",text:"chegue lá para revelar"}))); });
-  document.body.append(box);
-}
 
 /* ===================== v2.3: áudio gravado, conhecimento vivo, motivação, efeitos ===================== */
 /* ---- áudio gravado das palavras (pasta audio/; cai na voz do aparelho se não houver) ---- */
@@ -3318,7 +3026,7 @@ function applyExtra(){ let n=0;
 function loadExtra(){
   if(!/^https?:$/.test(location.protocol)) return;
   const get=f=>fetch("dados/"+f).then(r=>r.ok?r.json():null).catch(()=>null);
-  Promise.all([get("exemplos.json"),get("audio.json"),get("fotos.json"),get("audio-frases.json")]).then(([ex,au,fo,af])=>{ if(ex&&ex.ja) EXTRA=ex; if(au) Object.assign(AUDIO_MAP,au); if(fo) FOTOS=fo; applyExtra(); buildAudioIndex(); if(af) Object.assign(AUDIO_TXT,af); });
+  Promise.all([get("exemplos.json"),get("audio.json"),get("audio-frases.json")]).then(([ex,au,af])=>{ if(ex&&ex.ja) EXTRA=ex; if(au) Object.assign(AUDIO_MAP,au); applyExtra(); buildAudioIndex(); if(af) Object.assign(AUDIO_TXT,af); });
 }
 
 /* ---- produção: dizer a palavra a partir do significado (reconhecimento de voz; sem microfone → escrever) ---- */
@@ -3378,599 +3086,6 @@ document.addEventListener("click",e=>{ const k=e.target.closest&&e.target.closes
 
 /* ---- tema da noite: escuro das 19h às 6h ---- */
 const isNight=()=>{ const hr=new Date().getHours(); return hr>=19||hr<6; };
-
-/* ===================== Mundo 3D: ambientes para explorar e achar objetos (CSS 3D, sem biblioteca) =====================
-   Cada objeto: [emoji, japonês, leitura, alemão com artigo, português, altura (0 chão · 1 mesa · 2 alto)] */
-const W3D=[
- {id:"sala",ic:"🛋️",pt:"Sala de estar",ja:"リビング",de:"das Wohnzimmer",wall:"#E9D8BE",floor:"#B98A5A",acc:"#7A4E2D",objs:[
-  ["🛋️","ソファ","そふぁ","das Sofa","sofá",0],["📺","テレビ","てれび","der Fernseher","televisão",1],["🪴","植木鉢","うえきばち","der Blumentopf","vaso de planta",0],
-  ["🖼️","額縁","がくぶち","der Bilderrahmen","moldura",2],["🕰️","掛け時計","かけどけい","die Wanduhr","relógio de parede",2],["💡","照明","しょうめい","die Lampe","luminária",2],
-  ["🪟","窓","まど","das Fenster","janela",2],["🚪","扉","とびら","die Tür","porta",1],["📚","本棚","ほんだな","das Bücherregal","estante de livros",1],
-  ["🧸","ぬいぐるみ","ぬいぐるみ","das Kuscheltier","bicho de pelúcia",0],["🎮","ゲーム機","げーむき","die Spielkonsole","videogame",1],["🧺","洗濯かご","せんたくかご","der Wäschekorb","cesto de roupa",0],
-  ["🔌","コンセント","こんせんと","die Steckdose","tomada",1],["📦","段ボール","だんぼーる","der Karton","caixa de papelão",0]]},
- {id:"cozinha",ic:"🍳",pt:"Cozinha",ja:"台所",de:"die Küche",wall:"#DCE9E4",floor:"#C9B79C",acc:"#2F6E5B",objs:[
-  ["🍳","フライパン","ふらいぱん","die Pfanne","frigideira",1],["🔪","包丁","ほうちょう","das Küchenmesser","faca de cozinha",1],["🥢","箸","はし","die Essstäbchen","hashi (pauzinhos)",1],
-  ["🍚","炊飯器","すいはんき","der Reiskocher","panela de arroz",1],["🧊","冷蔵庫","れいぞうこ","der Kühlschrank","geladeira",0],["🚰","蛇口","じゃぐち","der Wasserhahn","torneira",2],
-  ["🫖","急須","きゅうす","die Teekanne","bule de chá",1],["🥣","お椀","おわん","die Schüssel","tigela",1],["🧂","塩","しお","das Salz","sal",1],
-  ["🧽","スポンジ","すぽんじ","der Schwamm","esponja",1],["🗑️","ごみ箱","ごみばこ","der Mülleimer","lixeira",0],["🫙","調味料","ちょうみりょう","das Gewürz","tempero",2],
-  ["🍱","弁当箱","べんとうばこ","die Brotdose","marmita",1]]},
- {id:"quarto",ic:"🛏️",pt:"Quarto e banheiro",ja:"寝室とお風呂",de:"das Schlafzimmer",wall:"#E4DCEF",floor:"#A99BB8",acc:"#5B4A7A",objs:[
-  ["🛏️","ベッド","べっど","das Bett","cama",0],["⏰","目覚まし時計","めざましどけい","der Wecker","despertador",1],["👕","服","ふく","die Kleidung","roupa",1],
-  ["🧦","靴下","くつした","die Socken","meias",0],["🪞","鏡","かがみ","der Spiegel","espelho",2],["🧥","上着","うわぎ","die Jacke","casaco",2],
-  ["🪥","歯ブラシ","はぶらし","die Zahnbürste","escova de dentes",1],["🧴","シャンプー","しゃんぷー","das Shampoo","xampu",1],["🛁","お風呂","おふろ","die Badewanne","banheira",0],
-  ["🧻","トイレットペーパー","といれっとぺーぱー","das Toilettenpapier","papel higiênico",1],["🧼","石鹸","せっけん","die Seife","sabonete",1],["🚿","シャワー","しゃわー","die Dusche","chuveiro",2],
-  ["🪮","くし","くし","der Kamm","pente",1]]},
- {id:"estacao",ic:"🚉",pt:"Estação de trem",ja:"駅",de:"der Bahnhof",wall:"#D9E2EC",floor:"#9AA5B1",acc:"#2456A6",objs:[
-  ["🚃","電車","でんしゃ","der Zug","trem",0],["🎫","切符","きっぷ","die Fahrkarte","bilhete",1],["🚉","ホーム","ほーむ","der Bahnsteig","plataforma",0],
-  ["🕐","時刻表","じこくひょう","der Fahrplan","quadro de horários",2],["🗺️","路線図","ろせんず","der Liniennetzplan","mapa das linhas",2],["🧳","荷物","にもつ","das Gepäck","bagagem",0],
-  ["🪑","ベンチ","べんち","die Bank","banco",0],["🧑‍💼","駅員","えきいん","der Bahnmitarbeiter","funcionário da estação",0],["📢","アナウンス","あなうんす","die Durchsage","anúncio",2],
-  ["💴","運賃","うんちん","der Fahrpreis","tarifa",1],["⏳","遅延","ちえん","die Verspätung","atraso",2],["🏧","券売機","けんばいき","der Fahrkartenautomat","máquina de bilhetes",1],
-  ["🚻","お手洗い","おてあらい","die Toilette","banheiro",2]]},
- {id:"loja",ic:"🏪",pt:"Konbini / mercado",ja:"コンビニ",de:"der Supermarkt",wall:"#FFF1DA",floor:"#D9C7A8",acc:"#BE3A22",objs:[
-  ["🛒","カート","かーと","der Einkaufswagen","carrinho",0],["🧺","買い物かご","かいものかご","der Einkaufskorb","cesta de compras",0],["🧾","レシート","れしーと","der Kassenbon","recibo / cupom",1],
-  ["💳","クレジットカード","くれじっとかーど","die Kreditkarte","cartão de crédito",1],["🪙","小銭","こぜに","das Kleingeld","trocado",1],["🥛","牛乳","ぎゅうにゅう","die Milch","leite",1],
-  ["🍞","食パン","しょくぱん","das Brot","pão de forma",1],["🥚","卵","たまご","das Ei","ovo",1],["🍫","お菓子","おかし","die Süßigkeiten","doces",2],
-  ["🧃","飲み物","のみもの","das Getränk","bebida",2],["🏷️","値札","ねふだ","das Preisschild","etiqueta de preço",2],["🛍️","レジ袋","れじぶくろ","die Plastiktüte","sacola",1],
-  ["💁","店員","てんいん","der Verkäufer","atendente",0]]},
- {id:"escola",ic:"🏫",pt:"Sala de aula",ja:"教室",de:"das Klassenzimmer",wall:"#E8EEDC",floor:"#B7A47F",acc:"#3E6B2F",objs:[
-  ["🧑‍🏫","先生","せんせい","der Lehrer","professor",0],["📝","宿題","しゅくだい","die Hausaufgabe","dever de casa",1],["✏️","鉛筆","えんぴつ","der Bleistift","lápis",1],
-  ["📏","定規","じょうぎ","das Lineal","régua",1],["🧮","電卓","でんたく","der Taschenrechner","calculadora",1],["📓","ノート","のーと","das Heft","caderno",1],
-  ["🎒","かばん","かばん","die Schultasche","mochila",0],["🪑","椅子","いす","der Stuhl","cadeira",0],["🗓️","時間割","じかんわり","der Stundenplan","horário das aulas",2],
-  ["📋","出席簿","しゅっせきぼ","das Klassenbuch","diário de classe",1],["🖍️","チョーク","ちょーく","die Kreide","giz",2],["🟩","黒板","こくばん","die Tafel","quadro",2],
-  ["🔔","チャイム","ちゃいむ","die Schulglocke","sinal da escola",2],["✂️","はさみ","はさみ","die Schere","tesoura",1]]},
- {id:"parque",ic:"🌳",pt:"Parque",ja:"公園",de:"der Park",wall:"#CFE8F7",floor:"#8DBF6A",acc:"#2F6E3B",sky:true,objs:[
-  ["🌳","木","き","der Baum","árvore",0],["🌸","桜","さくら","die Kirschblüte","flor de cerejeira",2],["⛲","噴水","ふんすい","der Springbrunnen","chafariz",0],
-  ["🛝","滑り台","すべりだい","die Rutsche","escorregador",0],["🐕","犬","いぬ","der Hund","cachorro",0],["🐦","鳥","とり","der Vogel","pássaro",2],
-  ["🍂","落ち葉","おちば","das Laub","folhas caídas",0],["🪨","石","いし","der Stein","pedra",0],["🌷","花壇","かだん","das Blumenbeet","canteiro de flores",0],
-  ["🚲","自転車","じてんしゃ","das Fahrrad","bicicleta",0],["☁️","雲","くも","die Wolke","nuvem",2],["🦆","アヒル","あひる","die Ente","pato",0],
-  ["🎐","風鈴","ふうりん","das Windspiel","sino de vento",2]]},
- {id:"restaurante",ic:"🍜",pt:"Restaurante",ja:"レストラン",de:"das Restaurant",wall:"#F3E1D3",floor:"#8C5A3C",acc:"#9A3B1E",objs:[
-  ["📖","メニュー","めにゅー","die Speisekarte","cardápio",1],["🍽️","皿","さら","der Teller","prato",1],["🥄","スプーン","すぷーん","der Löffel","colher",1],
-  ["🍴","フォーク","ふぉーく","die Gabel","garfo",1],["🍷","グラス","ぐらす","das Glas","taça / copo",1],["🧾","お会計","おかいけい","die Rechnung","conta",1],
-  ["💁","店員","てんいん","der Kellner","garçom",0],["🍜","ラーメン","らーめん","die Nudelsuppe","lámen",1],["🧻","おしぼり","おしぼり","das Erfrischungstuch","toalhinha úmida",1],
-  ["🕯️","ろうそく","ろうそく","die Kerze","vela",2],["🍰","デザート","でざーと","der Nachtisch","sobremesa",1],["🌶️","唐辛子","とうがらし","die Chilischote","pimenta",2],
-  ["🥤","ストロー","すとろー","der Strohhalm","canudo",1]]},
- {id:"clinica",ic:"🏥",pt:"Clínica",ja:"病院",de:"die Arztpraxis",wall:"#E6F1F2",floor:"#B9C9CC",acc:"#2C7A86",objs:[
-  ["🧑‍⚕️","医者","いしゃ","der Arzt","médico",0],["👩‍⚕️","看護師","かんごし","die Krankenschwester","enfermeira",0],["💊","薬","くすり","das Medikament","remédio",1],
-  ["💉","注射","ちゅうしゃ","die Spritze","injeção",1],["🌡️","体温計","たいおんけい","das Fieberthermometer","termômetro",1],["🩹","絆創膏","ばんそうこう","das Pflaster","curativo",1],
-  ["🩺","聴診器","ちょうしんき","das Stethoskop","estetoscópio",1],["📄","処方箋","しょほうせん","das Rezept","receita médica",2],["🛏️","ベッド","べっど","das Krankenbett","maca / leito",0],
-  ["🪪","保険証","ほけんしょう","die Versicherungskarte","carteirinha do plano",1],["😷","マスク","ますく","die Maske","máscara",2],["🩻","レントゲン","れんとげん","das Röntgenbild","raio-x",2],
-  ["📅","予約","よやく","der Termin","horário marcado",2]]},
- {id:"escritorio",ic:"💼",pt:"Escritório",ja:"オフィス",de:"das Büro",wall:"#E3E6EA",floor:"#7D8794",acc:"#1E3654",objs:[
-  ["💻","パソコン","ぱそこん","der Computer","computador",1],["🖨️","コピー機","こぴーき","der Drucker","impressora / copiadora",0],["📎","クリップ","くりっぷ","die Büroklammer","clipe",1],
-  ["📁","書類","しょるい","die Unterlagen","documentos",1],["⏱️","締め切り","しめきり","die Frist","prazo",2],["☎️","電話","でんわ","das Telefon","telefone",1],
-  ["🗂️","ファイル","ふぁいる","der Ordner","pasta",2],["✉️","封筒","ふうとう","der Briefumschlag","envelope",1],["🖊️","ボールペン","ぼーるぺん","der Kugelschreiber","caneta",1],
-  ["🧑‍💼","上司","じょうし","der Vorgesetzte","chefe",0],["📇","名刺","めいし","die Visitenkarte","cartão de visita",1],["☕","休憩","きゅうけい","die Pause","intervalo",1],
-  ["🔖","印鑑","いんかん","der Stempel","carimbo",1],["📊","売り上げ","うりあげ","der Umsatz","faturamento",2]]},
- {id:"cidade",ic:"🏙️",pt:"Rua e cidade",ja:"街",de:"die Stadt",wall:"#F7D9C4",floor:"#8E8E8E",acc:"#C8262C",sky:true,objs:[
-  ["🚦","信号","しんごう","die Ampel","semáforo",2],["🚸","横断歩道","おうだんほどう","der Zebrastreifen","faixa de pedestres",0],["📮","ポスト","ぽすと","der Briefkasten","caixa de correio",0],
-  ["🚏","バス停","ばすてい","die Bushaltestelle","ponto de ônibus",0],["🚕","タクシー","たくしー","das Taxi","táxi",0],["🏦","銀行","ぎんこう","die Bank","banco",1],
-  ["🅿️","駐車場","ちゅうしゃじょう","der Parkplatz","estacionamento",0],["🚧","工事","こうじ","die Baustelle","obra",0],["⛩️","神社","じんじゃ","der Schrein","santuário",1],
-  ["🏯","城","しろ","die Burg","castelo",2],["🏛️","市役所","しやくしょ","das Rathaus","prefeitura",1],["⚕️","薬局","やっきょく","die Apotheke","farmácia",1],
-  ["🗼","タワー","たわー","der Turm","torre",2]]}
-];
-/* ---- palavra do objeto no app (entra na revisão como qualquer outra) ---- */
-function w3dWord(l,o){
-  if(l==="ja"){ const id=jaId(o[1]); return C.ja.byId[id]||{id,lang:"ja",w:o[1],r:o[2],m:o[4],mEn:false,src:"3d",lvl:"3D",ex:null}; }
-  const m=o[3].match(/^(der|die|das)\s+(.*)$/); const id=deId(m[2]); return C.de.byId[id]||{id,lang:"de",w:m[2],art:m[1],m:o[4],mEn:false,src:"3d",lvl:"3D",ex:null};
-}
-function w3dToReview(l,o){ const v=w3dWord(l,o);
-  if(!C[l].byId[v.id]){ addWord(l,Object.assign({},v)); S.extraWords=(S.extraWords||[]).concat([v]); S.order[l].push(v.id); JA_INDEX=null; }
-  const w=C[l].byId[v.id]; if(!(S.items[w.id]&&S.items[w.id].st>0)) introduce(w,1); return w; }
-const w3dState=id=>{ S.w3d=S.w3d||{}; return S.w3d[id]||(S.w3d[id]={best:0,seen:{},hits:{}}); };
-const w3dLabel=(l,o)=>l==="ja"?o[1]:o[3];
-const w3dSay=(l,o)=>l==="ja"?o[2]:o[3];
-
-/* ---- cena 3D: diorama girável (arraste, setas ou ⟲ ⟳) ---- */
-function w3dScene(env,onTap){
-  const wrap=h("div",{class:"w3d"+(env.sky?" sky":""),style:`--wall:${env.wall};--floor:${env.floor};--acc:${env.acc}`});
-  const cam=h("div",{class:"w3d-cam"}); const room=h("div",{class:"w3d-room"});
-  room.append(h("div",{class:"w3d-floor"}));
-  if(!env.sky) for(let i=0;i<4;i++) room.append(h("div",{class:"w3d-wall",style:`transform:rotateY(${i*90}deg) translateZ(-300px)`},h("i",{class:"w3d-win"})));
-  else for(let i=0;i<4;i++) room.append(h("div",{class:"w3d-wall far",style:`transform:rotateY(${i*90}deg) translateZ(-300px)`}));
-  const els=[]; const n=env.objs.length;
-  env.objs.forEach((o,i)=>{ const a=i*2.39996+0.6, rad=o[5]===2?250:(i%2?120:205), x=Math.round(Math.cos(a)*rad), z=Math.round(Math.sin(a)*rad), y=o[5]===2?-170:o[5]===1?-70:0;
-    const el=h("button",{class:"w3d-obj l"+o[5],"aria-label":o[4],style:`--x:${x}px;--y:${y}px;--z:${z}px`},h("span",{class:"e",text:o[0]}),h("span",{class:"lab"}));
-    el.addEventListener("click",e=>{ if(wrap.dragged) return; onTap(i,el); }); els.push(el); room.append(el); });
-  cam.append(room); wrap.append(cam);
-  let yaw=20, vel=0, drag=null, raf=0;
-  const set=()=>{ wrap.style.setProperty("--yaw",yaw+"deg"); };
-  const spin=()=>{ if(Math.abs(vel)<.05){ raf=0; return; } yaw+=vel; vel*=.93; set(); raf=requestAnimationFrame(spin); };
-  wrap.addEventListener("pointerdown",e=>{ drag={x:e.clientX,y0:yaw,lx:e.clientX,id:e.pointerId}; wrap.dragged=false; vel=0; });
-  wrap.addEventListener("pointermove",e=>{ if(!drag) return; const dx=e.clientX-drag.x;
-    if(!wrap.dragged&&Math.abs(dx)>6){ wrap.dragged=true; try{ wrap.setPointerCapture(drag.id); }catch(er){} }
-    if(!wrap.dragged) return; yaw=drag.y0+dx*.45; vel=(e.clientX-drag.lx)*.45; drag.lx=e.clientX; set(); });
-  const up=()=>{ if(!drag) return; drag=null; if(wrap.dragged&&!raf) raf=requestAnimationFrame(spin); setTimeout(()=>wrap.dragged=false,30); };
-  wrap.addEventListener("pointerup",up); wrap.addEventListener("pointercancel",up);
-  wrap.addEventListener("wheel",e=>{ e.preventDefault(); yaw+=e.deltaY*.15; set(); },{passive:false});
-  wrap.turn=d=>{ vel=d; if(!raf) raf=requestAnimationFrame(spin); };
-  const fit=()=>{ const w=wrap.clientWidth||400; wrap.style.setProperty("--sc",Math.max(.5,Math.min(1.15,w/560)).toFixed(3)); };
-  requestAnimationFrame(fit); try{ new ResizeObserver(fit).observe(wrap); }catch(e){}
-  set(); wrap.els=els; return wrap;
-}
-function w3dKeys(e){ const sc=$(".w3d"); if(!sc||!TAB) return; if(e.key==="ArrowLeft"){ sc.turn(-4); e.preventDefault(); } if(e.key==="ArrowRight"){ sc.turn(4); e.preventDefault(); } }
-document.addEventListener("keydown",w3dKeys);
-
-/* ---- menu dos ambientes ---- */
-function mundo3d(box){ const l=L();
-  box.append(h("div",{class:"card stack"},h("h3",{text:"Mundo 3D 🏯"}),
-    h("p",{class:"small",text:"Gire o ambiente (arraste, ou ← → no DeX). 🔍 Explorar: toque nos objetos para ouvir e ler. 🎯 Achar: o app pede uma palavra e você acha o objeto antes do tempo acabar — lendo (👀) ou só ouvindo (👂)."+(l==="de"?" No alemão, depois de achar, escolha o artigo (der/die/das).":"")+" 🔗 Ação: o app mostra o que se faz com um objeto (電車に乗る / in den Zug einsteigen) e você acha qual é. O que você errar vai para a revisão."})));
-  const grid=h("div",{class:"stats",style:"grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"});
-  W3D.forEach(env=>{ const st=w3dState(env.id), seen=Object.keys(st.seen).filter(k=>k.startsWith(l+":")).length;
-    grid.append(h("button",{class:"card w3d-card",style:`--acc:${env.acc};--wall:${env.wall}`,onclick:()=>{ box.innerHTML=""; w3dEnv(box,env,"explorar"); }},
-      h("span",{class:"big",text:env.ic}),h("b",{text:env.pt}),h("div",{class:"small",lang:l,text:l==="ja"?env.ja:env.de}),
-      h("div",{class:"tiny muted",text:seen+"/"+env.objs.length+" vistos"+(st.best?" · recorde "+st.best:"")}))); });
-  box.append(grid);
-}
-function w3dEnv(box,env,mode,opt){ const l=L(); stopAudio(); opt=opt||{};
-  const info=h("div",{class:"w3d-info card"}), top=h("div",{class:"row w3d-bar"});
-  const back=h("button",{class:"btn small",text:"← Ambientes",onclick:()=>{ G3.stop(); box.innerHTML=""; mundo3d(box); }});
-  const modes=[["explorar","🔍 Explorar"],["ler","🎯 Achar 👀"],["ouvir","🎯 Achar 👂"],["acao","🎯 Ação 🔗"]].map(([k,t])=>h("button",{class:"btn small"+(k===mode?" primary":""),text:t,onclick:()=>{ G3.stop(); box.innerHTML=""; w3dEnv(box,env,k); }}));
-  top.append(back,h("span",{class:"spacer"}),...modes);
-  let scene;
-  const tap=(i,el)=>{ const o=env.objs[i]; if(mode==="explorar") w3dShow(l,env,o,el,info); else G3.tap(i,el); };
-  const tres=!opt.css&&typeof w3dPode3D==="function"&&w3dPode3D(env);
-  scene=tres?w3dScene3D(env,tap,()=>{ G3.stop(); box.innerHTML=""; w3dEnv(box,env,mode,{css:true}); toast("3D indisponível agora: usando a versão simples."); }):w3dScene(env,tap);
-  const rot=h("div",{class:"w3d-rot"},h("button",{class:"btn small",text:"⟲",onclick:()=>scene.turn(-5)}),tres?h("button",{class:"btn small",text:"－",title:"afastar",onclick:()=>scene.zoom(1.15)}):null,h("b",{lang:l,text:env.ic+" "+(l==="ja"?env.ja:env.de)}),tres?h("button",{class:"btn small",text:"＋",title:"aproximar",onclick:()=>scene.zoom(.87)}):null,h("button",{class:"btn small",text:"⟳",onclick:()=>scene.turn(5)}));
-  box.append(top,scene,rot,info);
-  if(mode==="explorar"){ info.append(h("p",{class:"small muted",text:"Toque num objeto. 🔊 ouve, ＋ manda para a revisão."})); G3.stop(); }
-  else G3.start(l,env,mode,scene,info);
-  try{ box.scrollIntoView({block:"start"}); }catch(e){}
-}
-function w3dShow(l,env,o,el,info){ const st=w3dState(env.id); st.seen[l+":"+o[1]]=1; save();
-  $$(".w3d-obj.sel").forEach(x=>x.classList.remove("sel")); el.classList.add("sel"); el.querySelector(".lab").textContent=w3dLabel(l,o);
-  speak(w3dSay(l,o),l);
-  const v=w3dWord(l,o), inRev=S.items[v.id]&&S.items[v.id].st>0;
-  info.innerHTML="";
-  info.append(h("div",{class:"line",style:"grid-template-columns:auto 1fr auto"},h("span",{style:"font-size:2.6rem",text:o[0]}),
-    h("div",{},h("div",{class:"jp",lang:l,style:"font-size:1.6rem;font-weight:800",text:w3dLabel(l,o)}),l==="ja"?h("div",{class:"kana",text:o[2]}):null,h("div",{class:"pt",text:o[4]})),
-    h("div",{class:"stack"},audioBtn(w3dSay(l,o),l),h("button",{class:"btn small",disabled:inRev,text:inRev?"✓ revisão":"＋ revisão",onclick:e=>{ w3dToReview(l,o); e.target.disabled=true; e.target.textContent="✓ revisão"; toast("Vai aparecer nas revisões."); }}))),
-    w3dAcaoBox(l,env,o),
-    fotoDoObjeto(env,o));
-  pulse(info);
-}
-/* ---- jogo "Achar" ---- */
-const G3={t:null,
-  stop(){ clearInterval(this.t); this.t=null; this.on=false; },
-  start(l,env,mode,scene,info){ this.stop(); Object.assign(this,{l,env,mode,scene,info,on:true,left:75,score:0,combo:0,ok:0,miss:[],tries:0,
-      q:shuffle(env.objs.map((_,i)=>i)).slice(0,10),qi:0,await:null});
-    this.hud=h("div",{class:"row w3d-hud"}); info.innerHTML=""; info.append(this.hud,this.prompt=h("div",{class:"w3d-prompt"}),this.extra=h("div",{class:"stack"}));
-    this.t=setInterval(()=>{ if(!document.body.contains(this.info)){ this.stop(); return; } if(this.await) return; this.left--; this.draw(); if(this.left<=0) this.end(); },1000);
-    this.next(); },
-  draw(){ this.hud.innerHTML=""; this.hud.append(h("b",{text:"⏱ "+this.left+"s"}),h("span",{text:"⭐ "+this.score}),this.combo>=3?h("span",{class:"bcombo",text:"🔥 "+this.combo}):null,h("span",{class:"spacer"}),h("span",{class:"small muted",text:(this.qi+1)+"/"+this.q.length})); },
-  cur(){ return this.env.objs[this.q[this.qi]]; },
-  next(){ if(this.qi>=this.q.length) return this.end(); const o=this.cur(), l=this.l; this.tries=0; this.extra.innerHTML="";
-    $$(".w3d-obj").forEach(x=>x.classList.remove("sel","hint","bad"));
-    this.prompt.innerHTML="";
-    if(this.mode==="ouvir"){ this.prompt.append(h("span",{class:"small",text:"Ache o que você ouvir:"}),audioBtn(w3dSay(l,o),l)); speak(w3dSay(l,o),l); }
-    else if(this.mode==="acao") this.prompt.append(h("span",{class:"small",text:"Ache o objeto que completa:"}),h("b",{lang:l,style:"font-size:1.3rem",text:w3dAcaoGap(l,this.env,o)||w3dLabel(l,o)}));
-    else this.prompt.append(h("span",{class:"small",text:"Ache:"}),h("b",{lang:l,style:"font-size:1.5rem",text:l==="ja"?o[1]:o[3].replace(/^(der|die|das)\s+/,"")}));
-    this.draw(); },
-  tap(i,el){ if(!this.on||this.await) return; const o=this.cur(), l=this.l;
-    if(i!==this.q[this.qi]){ this.tries++; this.combo=0; el.classList.add("bad"); setTimeout(()=>el.classList.remove("bad"),500); chime(false);
-      if(this.tries>=2){ const right=this.scene.els[this.q[this.qi]]; right.classList.add("hint"); this.miss.push(o); this.prompt.append(h("div",{class:"small",text:"Era este: "+o[0]+" "+w3dLabel(l,o)+" — "+o[4]})); tally(l,"voc",false); this.await=1; setTimeout(()=>{ this.await=null; this.qi++; this.next(); },1600); }
-      return; }
-    el.classList.add("sel"); el.querySelector(".lab").textContent=w3dLabel(l,o); speak(w3dSay(l,o),l); w3dState(this.env.id).seen[l+":"+o[1]]=1;
-    const hit=()=>{ this.combo++; this.ok++; const g=(10+Math.min(this.combo,10)*2)*(this.tries?1:2); this.score+=g; try{ xpFly(g,this.combo); }catch(e){} tally(l,"voc",true,this.tries?3:6);
-      const hs=w3dState(this.env.id).hits; hs[l+":"+o[1]]=(hs[l+":"+o[1]]||0)+1; };
-    if(this.mode==="acao"){ hit(); this.await=1; const a=w3dAcao(this.env,o); this.extra.innerHTML=""; if(a) speak(l==="ja"?a[0]:a[2],l);
-      this.extra.append(h("div",{class:"feedback ok"},h("div",{class:"verdict",lang:l,text:"✓ "+(a?(l==="ja"?a[0]:a[2]):w3dLabel(l,o))}),a&&l==="ja"?h("div",{class:"kana",text:a[1]}):null,h("div",{class:"pt small",text:a?a[3]:o[4]})));
-      setTimeout(()=>{ this.await=null; this.qi++; this.next(); },1600); this.draw(); return; }
-    if(l==="de"){ const art=o[3].split(" ")[0]; this.await=1; this.extra.innerHTML="";
-      const pl=/^(die Essstäbchen|die Socken|die Süßigkeiten|die Unterlagen)$/.test(o[3]);
-      this.extra.append(h("div",{class:"small",text:"Artigo"+(pl?" (plural)":"")+":"}),h("div",{class:"row"},...["der","die","das"].map(a=>h("button",{class:"btn",text:a,onclick:()=>{
-        const ok=a===art; this.extra.innerHTML=""; this.extra.append(h("div",{class:"feedback "+(ok?"ok":"no")},h("div",{class:"verdict",text:(ok?"✓ ":"✕ ")+o[3]+" — "+o[4]})));
-        if(ok) hit(); else { this.combo=0; this.miss.push(o); tally(l,"voc",false); logErr(w3dToReview(l,o),{wrong:a+" "+o[3].split(" ").slice(1).join(" "),right:o[3],ponto:"artigo"}); }
-        setTimeout(()=>{ this.await=null; this.qi++; this.next(); },900); }}))));
-    } else { hit(); this.await=1; this.extra.innerHTML=""; this.extra.append(h("div",{class:"feedback ok"},h("div",{class:"verdict",text:"✓ "+o[1]+"（"+o[2]+"） — "+o[4]})));
-      setTimeout(()=>{ this.await=null; this.qi++; this.next(); },900); }
-    this.draw(); },
-  end(){ if(!this.on) return; this.stop(); const l=this.l, st=w3dState(this.env.id), rec=this.score>st.best; if(rec) st.best=this.score;
-    const misses=[...new Set(this.miss)]; misses.forEach(o=>w3dToReview(l,o)); save();
-    if(rec&&this.score>0){ try{ confetti(60); }catch(e){} }
-    this.prompt.innerHTML=""; this.extra.innerHTML=""; this.hud.innerHTML="";
-    this.info.append(h("div",{class:"stack"},h("h3",{text:(rec?"🏆 Recorde! ":"Fim! ")+this.score+" pontos"}),h("div",{class:"small",text:this.ok+" achado(s) · "+misses.length+" para revisar"}),
-      misses.length?h("div",{class:"row"},...misses.map(o=>h("span",{class:"chip",lang:l,text:o[0]+" "+w3dLabel(l,o)}))):h("div",{class:"small",text:"Nenhum erro. すごい！ / Super!"}),
-      h("button",{class:"btn primary",text:"Jogar de novo",onclick:()=>this.start(l,this.env,this.mode,this.scene,this.info)})));
-  }
-};
-
-/* ---- fotos reais dos objetos (Wikimedia Commons, licença aberta; dados/fotos.json) ---- */
-let FOTOS={}; let FOTO_IDX=null;
-function fotoKey(l,w){ if(!FOTO_IDX){ FOTO_IDX={}; W3D.forEach(env=>env.objs.forEach(o=>{ const k=env.id+":"+o[1]; FOTO_IDX["ja|"+o[1]]=FOTO_IDX["ja|"+o[1]]||k; FOTO_IDX["de|"+o[3].replace(/^(der|die|das)\s+/,"")]=FOTO_IDX["de|"+o[3].replace(/^(der|die|das)\s+/,"")]||k; })); } return FOTO_IDX[l+"|"+w]; }
-function fotoBox(f,alt){ if(!f) return null;
-  return h("figure",{class:"foto"},h("img",{src:f[0],alt:alt||"",loading:"lazy",onerror:e=>e.target.closest("figure").remove()}),
-    h("figcaption",{class:"tiny muted"},"Foto: "+f[1]+" · "+f[2]+" · ",h("a",{href:f[3],target:"_blank",rel:"noopener",text:"Commons"}))); }
-function fotoDoObjeto(env,o){ return fotoBox(FOTOS[env.id+":"+o[1]],o[4]); }
-function fotoDaPalavra(v){ const k=fotoKey(v.lang,v.w); return k?fotoBox(FOTOS[k],v.m):null; }
-
-function w3dAcaoBox(l,env,o){ const a=w3dAcao(env,o); if(!a) return null; const t=l==="ja"?a[0]:a[2];
-  return h("div",{class:"line acao",style:"grid-template-columns:auto 1fr"},audioBtn(t,l),h("div",{},h("div",{class:"tiny muted",text:"🔗 o que se faz com ele"}),h("div",{lang:l,style:"font-weight:700",text:t}),l==="ja"?h("div",{class:"kana",text:a[1]}):null,h("div",{class:"pt small",text:a[3]}))); }
-
-/* ===================== Mundo 3D: a ação que vai com cada objeto (colocações) =====================
-   "ambiente:palavra": [japonês, leitura, alemão, português] */
-const W3D_ACAO={
-"sala:ソファ":["ソファに座る","そふぁに すわる","sich aufs Sofa setzen","sentar no sofá"],
-"sala:テレビ":["テレビをつける","てれびを つける","den Fernseher einschalten","ligar a TV"],
-"sala:植木鉢":["植木鉢に水をやる","うえきばちに みずを やる","den Blumentopf gießen","regar o vaso"],
-"sala:額縁":["額縁を壁に掛ける","がくぶちを かべに かける","den Bilderrahmen an die Wand hängen","pendurar a moldura na parede"],
-"sala:掛け時計":["掛け時計が止まる","かけどけいが とまる","die Wanduhr bleibt stehen","o relógio de parede para"],
-"sala:照明":["照明を消す","しょうめいを けす","die Lampe ausschalten","apagar a luz"],
-"sala:窓":["窓を開ける","まどを あける","das Fenster öffnen","abrir a janela"],
-"sala:扉":["扉を閉める","とびらを しめる","die Tür schließen","fechar a porta"],
-"sala:本棚":["本棚に本を並べる","ほんだなに ほんを ならべる","Bücher ins Bücherregal stellen","arrumar os livros na estante"],
-"sala:ぬいぐるみ":["ぬいぐるみを抱く","ぬいぐるみを だく","das Kuscheltier umarmen","abraçar o bicho de pelúcia"],
-"sala:ゲーム機":["ゲーム機で遊ぶ","げーむきで あそぶ","mit der Spielkonsole spielen","jogar videogame"],
-"sala:洗濯かご":["洗濯物をかごに入れる","せんたくものを かごに いれる","die Wäsche in den Wäschekorb legen","pôr a roupa no cesto"],
-"sala:コンセント":["プラグをコンセントに差す","ぷらぐを こんせんとに さす","den Stecker in die Steckdose stecken","ligar o plugue na tomada"],
-"sala:段ボール":["段ボールを片付ける","だんぼーるを かたづける","den Karton wegräumen","guardar a caixa"],
-"cozinha:フライパン":["フライパンで焼く","ふらいぱんで やく","in der Pfanne braten","fritar na frigideira"],
-"cozinha:包丁":["包丁で野菜を切る","ほうちょうで やさいを きる","mit dem Küchenmesser Gemüse schneiden","cortar legumes com a faca"],
-"cozinha:箸":["箸を使う","はしを つかう","mit Stäbchen essen","usar hashi"],
-"cozinha:炊飯器":["炊飯器でご飯を炊く","すいはんきで ごはんを たく","Reis im Reiskocher kochen","fazer arroz na panela elétrica"],
-"cozinha:冷蔵庫":["冷蔵庫に入れる","れいぞうこに いれる","in den Kühlschrank stellen","pôr na geladeira"],
-"cozinha:蛇口":["蛇口をひねる","じゃぐちを ひねる","den Wasserhahn aufdrehen","abrir a torneira"],
-"cozinha:急須":["急須でお茶を入れる","きゅうすで おちゃを いれる","Tee in der Teekanne aufbrühen","fazer chá no bule"],
-"cozinha:お椀":["お椀に味噌汁をよそう","おわんに みそしるを よそう","Suppe in die Schüssel schöpfen","servir missoshiru na tigela"],
-"cozinha:塩":["塩を振る","しおを ふる","Salz streuen","pôr sal (salpicar)"],
-"cozinha:スポンジ":["スポンジで皿を洗う","すぽんじで さらを あらう","mit dem Schwamm abwaschen","lavar a louça com a esponja"],
-"cozinha:ごみ箱":["ごみを捨てる","ごみを すてる","den Müll wegwerfen","jogar o lixo fora"],
-"cozinha:調味料":["調味料を加える","ちょうみりょうを くわえる","Gewürze hinzufügen","acrescentar tempero"],
-"cozinha:弁当箱":["弁当を詰める","べんとうを つめる","die Brotdose packen","montar a marmita"],
-"quarto:ベッド":["ベッドで寝る","べっどで ねる","im Bett schlafen","dormir na cama"],
-"quarto:目覚まし時計":["目覚ましをかける","めざましを かける","den Wecker stellen","pôr o despertador"],
-"quarto:服":["服を着る","ふくを きる","sich anziehen","vestir a roupa"],
-"quarto:靴下":["靴下をはく","くつしたを はく","Socken anziehen","calçar as meias"],
-"quarto:鏡":["鏡を見る","かがみを みる","in den Spiegel schauen","olhar no espelho"],
-"quarto:上着":["上着を脱ぐ","うわぎを ぬぐ","die Jacke ausziehen","tirar o casaco"],
-"quarto:歯ブラシ":["歯を磨く","はを みがく","sich die Zähne putzen","escovar os dentes"],
-"quarto:シャンプー":["髪を洗う","かみを あらう","sich die Haare waschen","lavar o cabelo"],
-"quarto:お風呂":["お風呂に入る","おふろに はいる","ein Bad nehmen","tomar banho de banheira"],
-"quarto:トイレットペーパー":["トイレットペーパーが切れる","といれっとぺーぱーが きれる","Das Toilettenpapier ist alle.","acabar o papel higiênico"],
-"quarto:石鹸":["石鹸で手を洗う","せっけんで てを あらう","sich die Hände mit Seife waschen","lavar as mãos com sabonete"],
-"quarto:シャワー":["シャワーを浴びる","しゃわーを あびる","duschen","tomar banho de chuveiro"],
-"quarto:くし":["髪をとかす","かみを とかす","sich die Haare kämmen","pentear o cabelo"],
-"estacao:電車":["電車に乗る","でんしゃに のる","in den Zug einsteigen","entrar no trem"],
-"estacao:切符":["切符を買う","きっぷを かう","eine Fahrkarte kaufen","comprar o bilhete"],
-"estacao:ホーム":["ホームで待つ","ほーむで まつ","am Bahnsteig warten","esperar na plataforma"],
-"estacao:時刻表":["時刻表を調べる","じこくひょうを しらべる","im Fahrplan nachsehen","consultar o quadro de horários"],
-"estacao:路線図":["路線図を見る","ろせんずを みる","auf den Liniennetzplan schauen","olhar o mapa das linhas"],
-"estacao:荷物":["荷物を預ける","にもつを あずける","das Gepäck aufgeben","despachar a bagagem"],
-"estacao:ベンチ":["ベンチに座る","べんちに すわる","sich auf die Bank setzen","sentar no banco"],
-"estacao:駅員":["駅員に聞く","えきいんに きく","den Bahnmitarbeiter fragen","perguntar ao funcionário"],
-"estacao:アナウンス":["アナウンスが流れる","あなうんすが ながれる","Eine Durchsage kommt.","toca um anúncio"],
-"estacao:運賃":["運賃を払う","うんちんを はらう","den Fahrpreis bezahlen","pagar a tarifa"],
-"estacao:遅延":["電車が遅れる","でんしゃが おくれる","Der Zug hat Verspätung.","o trem atrasa"],
-"estacao:券売機":["券売機で切符を買う","けんばいきで きっぷを かう","am Fahrkartenautomaten kaufen","comprar na máquina"],
-"estacao:お手洗い":["お手洗いに行く","おてあらいに いく","auf die Toilette gehen","ir ao banheiro"],
-"loja:カート":["カートを押す","かーとを おす","den Einkaufswagen schieben","empurrar o carrinho"],
-"loja:買い物かご":["かごに入れる","かごに いれる","in den Einkaufskorb legen","pôr na cesta"],
-"loja:レシート":["レシートをもらう","れしーとを もらう","den Kassenbon bekommen","receber o recibo"],
-"loja:クレジットカード":["カードで払う","かーどで はらう","mit Karte bezahlen","pagar com cartão"],
-"loja:小銭":["小銭で払う","こぜにで はらう","mit Kleingeld bezahlen","pagar com trocado"],
-"loja:牛乳":["牛乳を飲む","ぎゅうにゅうを のむ","Milch trinken","beber leite"],
-"loja:食パン":["パンを焼く","ぱんを やく","Brot toasten","torrar o pão"],
-"loja:卵":["卵を割る","たまごを わる","ein Ei aufschlagen","quebrar um ovo"],
-"loja:お菓子":["お菓子を食べる","おかしを たべる","Süßigkeiten essen","comer doces"],
-"loja:飲み物":["飲み物を選ぶ","のみものを えらぶ","ein Getränk aussuchen","escolher uma bebida"],
-"loja:値札":["値札を見る","ねふだを みる","auf das Preisschild schauen","olhar a etiqueta de preço"],
-"loja:レジ袋":["レジ袋はいりません","れじぶくろは いりません","Ich brauche keine Tüte.","não preciso de sacola"],
-"loja:店員":["店員に聞く","てんいんに きく","den Verkäufer fragen","perguntar ao atendente"],
-"escola:先生":["先生に質問する","せんせいに しつもんする","dem Lehrer eine Frage stellen","fazer uma pergunta ao professor"],
-"escola:宿題":["宿題を出す","しゅくだいを だす","die Hausaufgabe abgeben","entregar o dever de casa"],
-"escola:鉛筆":["鉛筆で書く","えんぴつで かく","mit dem Bleistift schreiben","escrever a lápis"],
-"escola:定規":["定規で線を引く","じょうぎで せんを ひく","mit dem Lineal eine Linie ziehen","traçar uma linha com a régua"],
-"escola:電卓":["電卓で計算する","でんたくで けいさんする","mit dem Taschenrechner rechnen","calcular na calculadora"],
-"escola:ノート":["ノートを取る","のーとを とる","Notizen machen","tomar notas"],
-"escola:かばん":["かばんに入れる","かばんに いれる","in die Schultasche packen","pôr na mochila"],
-"escola:椅子":["椅子に座る","いすに すわる","sich auf den Stuhl setzen","sentar na cadeira"],
-"escola:時間割":["時間割を確認する","じかんわりを かくにんする","den Stundenplan checken","conferir o horário das aulas"],
-"escola:出席簿":["出席を取る","しゅっせきを とる","die Anwesenheit kontrollieren","fazer a chamada"],
-"escola:チョーク":["チョークで書く","ちょーくで かく","mit Kreide schreiben","escrever com giz"],
-"escola:黒板":["黒板を消す","こくばんを けす","die Tafel wischen","apagar o quadro"],
-"escola:チャイム":["チャイムが鳴る","ちゃいむが なる","Die Schulglocke läutet.","o sinal toca"],
-"escola:はさみ":["はさみで切る","はさみで きる","mit der Schere schneiden","cortar com a tesoura"],
-"parque:木":["木に登る","きに のぼる","auf einen Baum klettern","subir na árvore"],
-"parque:桜":["桜が咲く","さくらが さく","Die Kirschblüten blühen.","as cerejeiras florescem"],
-"parque:噴水":["噴水の前で待ち合わせる","ふんすいの まえで まちあわせる","sich am Springbrunnen treffen","encontrar-se no chafariz"],
-"parque:滑り台":["滑り台を滑る","すべりだいを すべる","die Rutsche hinunterrutschen","descer o escorregador"],
-"parque:犬":["犬を散歩させる","いぬを さんぽさせる","mit dem Hund Gassi gehen","passear com o cachorro"],
-"parque:鳥":["鳥が鳴く","とりが なく","Der Vogel singt.","o pássaro canta"],
-"parque:落ち葉":["落ち葉を掃く","おちばを はく","das Laub fegen","varrer as folhas"],
-"parque:石":["石を投げる","いしを なげる","einen Stein werfen","jogar uma pedra"],
-"parque:花壇":["花を植える","はなを うえる","Blumen pflanzen","plantar flores"],
-"parque:自転車":["自転車に乗る","じてんしゃに のる","Fahrrad fahren","andar de bicicleta"],
-"parque:雲":["雲が出る","くもが でる","Wolken ziehen auf.","aparecem nuvens"],
-"parque:アヒル":["アヒルにえさをやる","あひるに えさを やる","die Enten füttern","dar comida aos patos"],
-"parque:風鈴":["風鈴が鳴る","ふうりんが なる","Das Windspiel klingt.","o sino de vento toca"],
-"restaurante:メニュー":["メニューを見る","めにゅーを みる","die Speisekarte lesen","olhar o cardápio"],
-"restaurante:皿":["皿を洗う","さらを あらう","den Teller abwaschen","lavar o prato"],
-"restaurante:スプーン":["スプーンですくう","すぷーんで すくう","mit dem Löffel essen","pegar com a colher"],
-"restaurante:フォーク":["フォークで刺す","ふぉーくで さす","mit der Gabel aufspießen","espetar com o garfo"],
-"restaurante:グラス":["グラスに注ぐ","ぐらすに そそぐ","ins Glas einschenken","servir no copo"],
-"restaurante:お会計":["お会計をお願いします","おかいけいを おねがいします","Die Rechnung, bitte!","a conta, por favor"],
-"restaurante:店員":["店員を呼ぶ","てんいんを よぶ","den Kellner rufen","chamar o garçom"],
-"restaurante:ラーメン":["ラーメンをすする","らーめんを すする","Ramen schlürfen","sorver o lámen"],
-"restaurante:おしぼり":["おしぼりで手を拭く","おしぼりで てを ふく","sich mit dem Tuch die Hände abwischen","limpar as mãos com a toalhinha"],
-"restaurante:ろうそく":["ろうそくに火をつける","ろうそくに ひを つける","die Kerze anzünden","acender a vela"],
-"restaurante:デザート":["デザートを注文する","でざーとを ちゅうもんする","den Nachtisch bestellen","pedir a sobremesa"],
-"restaurante:唐辛子":["唐辛子で辛すぎる","とうがらしで からすぎる","Das ist zu scharf.","ficou apimentado demais"],
-"restaurante:ストロー":["ストローで飲む","すとろーで のむ","mit dem Strohhalm trinken","beber de canudo"],
-"clinica:医者":["医者に診てもらう","いしゃに みてもらう","zum Arzt gehen","ser atendido pelo médico"],
-"clinica:看護師":["看護師に呼ばれる","かんごしに よばれる","von der Krankenschwester aufgerufen werden","ser chamado pela enfermeira"],
-"clinica:薬":["薬を飲む","くすりを のむ","ein Medikament nehmen","tomar remédio"],
-"clinica:注射":["注射を打つ","ちゅうしゃを うつ","eine Spritze geben","aplicar uma injeção"],
-"clinica:体温計":["熱を測る","ねつを はかる","Fieber messen","medir a febre"],
-"clinica:絆創膏":["絆創膏を貼る","ばんそうこうを はる","ein Pflaster aufkleben","pôr um curativo"],
-"clinica:聴診器":["胸の音を聞く","むねの おとを きく","die Lunge abhören","auscultar o peito"],
-"clinica:処方箋":["処方箋を出す","しょほうせんを だす","ein Rezept ausstellen","passar a receita"],
-"clinica:ベッド":["ベッドに横になる","べっどに よこに なる","sich auf die Liege legen","deitar na maca"],
-"clinica:保険証":["保険証を見せる","ほけんしょうを みせる","die Versicherungskarte zeigen","mostrar a carteirinha"],
-"clinica:マスク":["マスクをする","ますくを する","eine Maske tragen","usar máscara"],
-"clinica:レントゲン":["レントゲンを撮る","れんとげんを とる","ein Röntgenbild machen","tirar um raio-x"],
-"clinica:予約":["予約を取る","よやくを とる","einen Termin machen","marcar consulta"],
-"escritorio:パソコン":["パソコンを起動する","ぱそこんを きどうする","den Computer hochfahren","ligar o computador"],
-"escritorio:コピー機":["コピーを取る","こぴーを とる","eine Kopie machen","tirar uma cópia"],
-"escritorio:クリップ":["クリップで留める","くりっぷで とめる","mit einer Büroklammer befestigen","prender com clipe"],
-"escritorio:書類":["書類を提出する","しょるいを ていしゅつする","die Unterlagen einreichen","entregar os documentos"],
-"escritorio:締め切り":["締め切りに間に合う","しめきりに まにあう","die Frist einhalten","cumprir o prazo"],
-"escritorio:電話":["電話に出る","でんわに でる","ans Telefon gehen","atender o telefone"],
-"escritorio:ファイル":["ファイルにとじる","ふぁいるに とじる","im Ordner ablegen","arquivar na pasta"],
-"escritorio:封筒":["封筒に入れる","ふうとうに いれる","in den Briefumschlag stecken","pôr no envelope"],
-"escritorio:ボールペン":["ボールペンで記入する","ぼーるぺんで きにゅうする","mit dem Kugelschreiber ausfüllen","preencher com caneta"],
-"escritorio:上司":["上司に報告する","じょうしに ほうこくする","dem Vorgesetzten berichten","reportar ao chefe"],
-"escritorio:名刺":["名刺を交換する","めいしを こうかんする","Visitenkarten austauschen","trocar cartões de visita"],
-"escritorio:休憩":["休憩を取る","きゅうけいを とる","eine Pause machen","fazer uma pausa"],
-"escritorio:印鑑":["印鑑を押す","いんかんを おす","abstempeln","carimbar"],
-"escritorio:売り上げ":["売り上げが伸びる","うりあげが のびる","Der Umsatz steigt.","o faturamento cresce"],
-"cidade:信号":["信号を待つ","しんごうを まつ","an der Ampel warten","esperar no semáforo"],
-"cidade:横断歩道":["横断歩道を渡る","おうだんほどうを わたる","den Zebrastreifen überqueren","atravessar na faixa"],
-"cidade:ポスト":["手紙を出す","てがみを だす","einen Brief einwerfen","pôr uma carta no correio"],
-"cidade:バス停":["バスを待つ","ばすを まつ","auf den Bus warten","esperar o ônibus"],
-"cidade:タクシー":["タクシーを拾う","たくしーを ひろう","ein Taxi nehmen","pegar um táxi"],
-"cidade:銀行":["お金を下ろす","おかねを おろす","Geld abheben","sacar dinheiro"],
-"cidade:駐車場":["車を止める","くるまを とめる","das Auto parken","estacionar o carro"],
-"cidade:工事":["工事中だ","こうじちゅうだ","Hier wird gebaut.","está em obras"],
-"cidade:神社":["神社にお参りする","じんじゃに おまいりする","am Schrein beten","rezar no santuário"],
-"cidade:城":["城を見学する","しろを けんがくする","die Burg besichtigen","visitar o castelo"],
-"cidade:市役所":["市役所で手続きをする","しやくしょで てつづきを する","im Rathaus einen Antrag stellen","fazer um trâmite na prefeitura"],
-"cidade:薬局":["薬局で薬をもらう","やっきょくで くすりを もらう","in der Apotheke Medikamente abholen","pegar o remédio na farmácia"],
-"cidade:タワー":["タワーに上る","たわーに のぼる","auf den Turm steigen","subir na torre"]
-};
-const w3dAcao=(env,o)=>W3D_ACAO[env.id+":"+o[1]];
-/* a frase da ação com o objeto escondido (para o modo Achar pela ação) */
-function w3dAcaoGap(l,env,o){ const a=w3dAcao(env,o); if(!a) return null;
-  if(l==="ja"){ const t=a[0]; return t.includes(o[1])?t.replace(o[1],"＿＿"):t; }
-  const noun=o[3].replace(/^(der|die|das)\s+/,""), stem=noun.slice(0,Math.max(4,noun.length-2));
-  const re=new RegExp("\\b"+stem.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"[a-zäöüß]*");
-  return re.test(a[2])?a[2].replace(re,"＿＿"):a[2]; }
-
-/* ===================== Mundo 3D de verdade: modelos (Kenney, CC0) e cenário de cada ambiente =====================
-   objs: "palavra": [modelo, tamanho em metros (maior lado), lugar, base opcional [modelo, tamanho]]
-     modelo "kit/arquivo" (lm2/modelos/kit/arquivo.glb) · "emoji" (placa com o emoji do objeto) · "proc:…" (feito em código)
-     lugar: w = encostado na parede · f = chão livre · t = em cima da mesa/balcão · h = alto na parede · a = no ar (ao ar livre)
-   mesa: o móvel onde ficam os objetos "t" · props: decoração [modelo, x, z, giro em graus, tamanho] */
-const W3D_3D={
- sala:{tipo:"in",chao:"madeira",mesa:["furniture-kit/tableCoffee",1.3],props:[["furniture-kit/rugRectangle",0,0.4,0,3.2],["furniture-kit/loungeChair",-2.2,1.6,60,1.0],["furniture-kit/sideTable",2.6,2.6,0,0.6]],objs:{
-  "ソファ":["furniture-kit/loungeSofa",2.1,"w"],"テレビ":["furniture-kit/televisionModern",1.1,"w",["furniture-kit/cabinetTelevision",1.6]],"植木鉢":["furniture-kit/pottedPlant",0.9,"f"],
-  "額縁":["emoji",0.7,"h"],"掛け時計":["emoji",0.6,"h"],"照明":["furniture-kit/lampSquareFloor",1.6,"f"],"窓":["emoji",1.0,"h"],"扉":["furniture-kit/doorwayFront",2.1,"w"],
-  "本棚":["furniture-kit/bookcaseClosedWide",1.8,"w"],"ぬいぐるみ":["furniture-kit/bear",0.45,"t"],"ゲーム機":["emoji",0.35,"t"],"洗濯かご":["emoji",0.6,"f"],
-  "コンセント":["emoji",0.35,"h"],"段ボール":["furniture-kit/cardboardBoxClosed",0.7,"f"]}},
- cozinha:{tipo:"in",chao:"azulejo",mesa:["furniture-kit/kitchenBar",1.6],props:[["furniture-kit/kitchenStove",-3.45,-1.2,0,1.0],["furniture-kit/hoodModern",-3.55,-1.2,0,1.0],["furniture-kit/kitchenCabinet",-3.45,0.0,0,1.0],["furniture-kit/kitchenCabinetUpper",-3.7,0.0,0,1.0]],objs:{
-  "フライパン":["food-kit/frying-pan",0.45,"t"],"包丁":["food-kit/cooking-knife-chopping",0.4,"t"],"箸":["food-kit/chopstick",0.35,"t"],"炊飯器":["emoji",0.45,"t"],
-  "冷蔵庫":["furniture-kit/kitchenFridgeLarge",2.0,"w"],"蛇口":["furniture-kit/kitchenSink",1.1,"w"],"急須":["emoji",0.4,"t"],"お椀":["food-kit/bowl-soup",0.3,"t"],
-  "塩":["food-kit/shaker-salt",0.18,"t"],"スポンジ":["emoji",0.3,"t"],"ごみ箱":["furniture-kit/trashcan",0.7,"f"],"調味料":["food-kit/soy",0.25,"t"],"弁当箱":["emoji",0.4,"t"]}},
- quarto:{tipo:"in",chao:"madeira",mesa:["furniture-kit/cabinetBedDrawerTable",0.7],props:[["furniture-kit/rugRound",0.5,0.5,0,2.2],["furniture-kit/toilet",3.3,-3.2,-90,0.8],["furniture-kit/bathroomSink",3.4,-1.8,-90,0.9],["furniture-kit/coatRackStanding",-3.3,3.2,0,1.8]],objs:{
-  "ベッド":["furniture-kit/bedDouble",2.3,"w"],"目覚まし時計":["emoji",0.35,"t"],"服":["emoji",0.6,"f"],"靴下":["holiday-kit/sock-red",0.4,"f"],"鏡":["furniture-kit/bathroomMirror",0.9,"h"],
-  "上着":["emoji",0.6,"h"],"歯ブラシ":["emoji",0.3,"t"],"シャンプー":["emoji",0.3,"t"],"お風呂":["furniture-kit/bathtub",2.0,"w"],"トイレットペーパー":["emoji",0.35,"f"],
-  "石鹸":["emoji",0.25,"t"],"シャワー":["furniture-kit/shower",2.2,"w"],"くし":["emoji",0.3,"t"]}},
- estacao:{tipo:"out",chao:"plataforma",trilho:true,mesa:["furniture-kit/bench",1.6],props:[["city-kit-roads/light-square",-4.5,-2.5,0,3.0],["city-kit-roads/light-square",4.5,-2.5,0,3.0]],objs:{
-  "電車":["train-kit/train-electric-city-a",7.0,"trem"],"切符":["emoji",0.35,"t"],"ホーム":["proc:plataforma",1.0,"x"],"時刻表":["emoji",1.0,"h"],"路線図":["emoji",1.0,"h"],
-  "荷物":["mini-characters/item-luggage-upright",0.7,"f"],"ベンチ":["furniture-kit/benchCushion",1.6,"f"],"駅員":["mini-characters/character-male-c",1.3,"f"],"アナウンス":["emoji",0.8,"h"],
-  "運賃":["emoji",0.9,"h"],"遅延":["emoji",0.9,"h"],"券売機":["emoji",1.0,"f"],"お手洗い":["emoji",0.9,"h"]}},
- loja:{tipo:"in",chao:"piso",mesa:["furniture-kit/kitchenBar",1.8],props:[["furniture-kit/bookcaseOpen",-3.5,1.6,90,1.8],["furniture-kit/bookcaseOpen",3.5,1.6,-90,1.8],["furniture-kit/kitchenFridgeLarge",-1.4,-3.5,0,2.0]],objs:{
-  "カート":["emoji",0.9,"f"],"買い物かご":["emoji",0.6,"f"],"レシート":["emoji",0.3,"t"],"クレジットカード":["emoji",0.3,"t"],"小銭":["emoji",0.3,"t"],
-  "牛乳":["food-kit/carton",0.35,"t"],"食パン":["food-kit/loaf",0.45,"t"],"卵":["food-kit/egg",0.18,"t"],"お菓子":["food-kit/candy-bar",0.3,"t"],"飲み物":["food-kit/soda-bottle",0.4,"t"],
-  "値札":["emoji",0.5,"h"],"レジ袋":["food-kit/bag",0.45,"t"],"店員":["mini-characters/character-female-b",1.3,"f"]}},
- escola:{tipo:"in",chao:"madeira",mesa:["furniture-kit/desk",1.4],props:[["furniture-kit/chairDesk",-1.6,1.9,180,0.9],["furniture-kit/desk",1.6,1.0,0,1.4],["furniture-kit/chair",1.6,1.9,180,0.9]],objs:{
-  "先生":["mini-characters/character-male-a",1.3,"f"],"宿題":["emoji",0.35,"t"],"鉛筆":["emoji",0.3,"t"],"定規":["emoji",0.3,"t"],"電卓":["emoji",0.3,"t"],"ノート":["furniture-kit/books",0.4,"t"],
-  "かばん":["emoji",0.55,"f"],"椅子":["furniture-kit/chair",0.9,"f"],"時間割":["emoji",1.0,"h"],"出席簿":["emoji",0.35,"t"],"チョーク":["emoji",0.3,"t"],"黒板":["proc:quadro",3.0,"h"],
-  "チャイム":["emoji",0.6,"h"],"はさみ":["emoji",0.3,"t"]}},
- parque:{tipo:"out",chao:"grama",mesa:null,props:[["nature-kit/tree_detailed",-5,-4,0,3.2],["nature-kit/tree_cone",5,-4.5,0,3.0],["furniture-kit/bench",0,-4.6,0,1.6],["nature-kit/plant_bushLarge",4.5,4,0,1.2]],objs:{
-  "木":["nature-kit/tree_oak",3.4,"w"],"桜":["nature-kit/tree_default",3.0,"w",null,"#F6B8CF"],"噴水":["proc:chafariz",2.2,"f"],"滑り台":["emoji",1.4,"f"],"犬":["emoji",0.7,"f"],
-  "鳥":["emoji",0.6,"a"],"落ち葉":["emoji",0.6,"f"],"石":["nature-kit/rock_largeA",1.1,"f"],"花壇":["nature-kit/flower_redA",0.8,"f"],"自転車":["emoji",1.1,"f"],
-  "雲":["emoji",1.6,"a"],"アヒル":["emoji",0.6,"f"],"風鈴":["emoji",0.6,"a"]}},
- restaurante:{tipo:"in",chao:"madeira",mesa:["furniture-kit/tableCloth",1.6],props:[["furniture-kit/chairCushion",-0.9,1.2,180,0.9],["furniture-kit/chairCushion",0.9,1.2,180,0.9],["furniture-kit/tableRound",-2.6,-2.4,0,1.2],["furniture-kit/chairCushion",-2.6,-1.5,180,0.9]],objs:{
-  "メニュー":["emoji",0.35,"t"],"皿":["food-kit/plate-dinner",0.35,"t"],"スプーン":["food-kit/utensil-spoon",0.25,"t"],"フォーク":["food-kit/utensil-fork",0.25,"t"],"グラス":["food-kit/glass-wine",0.25,"t"],
-  "お会計":["emoji",0.3,"t"],"店員":["mini-characters/character-male-d",1.3,"f"],"ラーメン":["food-kit/bowl-broth",0.35,"t"],"おしぼり":["emoji",0.3,"t"],"ろうそく":["emoji",0.3,"t"],
-  "デザート":["food-kit/cake",0.35,"t"],"唐辛子":["emoji",0.3,"t"],"ストロー":["food-kit/soda-glass",0.3,"t"]}},
- clinica:{tipo:"in",chao:"piso",mesa:["furniture-kit/desk",1.4],props:[["mini-characters/wheelchair",2.6,2.4,-30,1.1],["furniture-kit/chairDesk",0,1.0,180,0.9],["furniture-kit/bathroomCabinet",-3.5,2.2,90,1.0]],objs:{
-  "医者":["mini-characters/character-male-e",1.3,"f"],"看護師":["mini-characters/character-female-c",1.3,"f"],"薬":["emoji",0.3,"t"],"注射":["emoji",0.3,"t"],"体温計":["emoji",0.3,"t"],
-  "絆創膏":["emoji",0.3,"t"],"聴診器":["emoji",0.3,"t"],"処方箋":["emoji",0.3,"t"],"ベッド":["furniture-kit/bedSingle",2.1,"w"],"保険証":["emoji",0.3,"t"],"マスク":["mini-characters/aid-mask",0.3,"t"],
-  "レントゲン":["emoji",0.9,"h"],"予約":["emoji",0.8,"h"]}},
- escritorio:{tipo:"in",chao:"piso",mesa:["furniture-kit/desk",1.5],props:[["furniture-kit/chairDesk",0,1.0,180,0.9],["furniture-kit/pottedPlant",3.3,3.3,0,1.0],["furniture-kit/bookcaseClosed",-3.5,-2.6,90,1.8]],objs:{
-  "パソコン":["furniture-kit/computerScreen",0.5,"t"],"コピー機":["emoji",1.0,"f"],"クリップ":["emoji",0.25,"t"],"書類":["emoji",0.3,"t"],"締め切り":["emoji",0.8,"h"],"電話":["emoji",0.3,"t"],
-  "ファイル":["emoji",0.35,"t"],"封筒":["emoji",0.3,"t"],"ボールペン":["emoji",0.25,"t"],"上司":["mini-characters/character-male-f",1.3,"f"],"名刺":["emoji",0.25,"t"],
-  "休憩":["furniture-kit/kitchenCoffeeMachine",0.5,"w",["furniture-kit/kitchenCabinet",1.0]],"印鑑":["emoji",0.25,"t"],"売り上げ":["emoji",1.0,"h"]}},
- cidade:{tipo:"out",chao:"asfalto",rua:true,mesa:null,props:[["city-kit-suburban/tree-large",-5.5,5.2,0,2.6],["city-kit-roads/light-square",-2.2,1.6,0,3.0],["city-kit-roads/construction-cone",3.6,2.6,0,0.6]],objs:{
-  "信号":["city-kit-roads/traffic-light",3.0,"f"],"横断歩道":["proc:faixa",3.0,"x"],"ポスト":["emoji",1.0,"f"],"バス停":["emoji",1.4,"f"],"タクシー":["car-kit/taxi",2.6,"f"],
-  "銀行":["city-kit-commercial/building-c",4.5,"w"],"駐車場":["emoji",1.2,"f"],"工事":["city-kit-roads/construction-barrier",1.4,"f"],"神社":["proc:torii",2.6,"w"],"城":["emoji",3.0,"w"],
-  "市役所":["city-kit-commercial/building-a",4.5,"w"],"薬局":["city-kit-commercial/building-e",4.0,"w"],"タワー":["city-kit-commercial/building-skyscraper-a",7.0,"w"]}}
-};
-
-/* ===================== Mundo 3D de verdade (three.js + modelos Kenney CC0) =====================
-   Carrega só quando você abre um ambiente (vendor/w3d-engine.js + modelos/…). Sem WebGL ou se algo falhar,
-   volta para o diorama simples. Os objetos continuam sendo botões (escondidos) com as mesmas classes
-   (sel / hint / bad / .lab): o jogo não muda, o 3D só "assiste" a esses botões e anima. */
-let W3E=null;
-const w3dEngine=()=>W3E||(W3E=import("./vendor/w3d-engine.js"));
-const W3_GLB={};
-function w3dTemWebGL(){ try{ const c=document.createElement("canvas"); return !!(window.WebGLRenderingContext&&(c.getContext("webgl2")||c.getContext("webgl"))); }catch(e){ return false; } }
-function w3dPode3D(env){ return typeof W3D_3D!=="undefined"&&W3D_3D[env.id]&&!S.settings.w3dSimples&&/^https?:$/.test(location.protocol)&&w3dTemWebGL(); }
-
-/* textura do chão desenhada em canvas */
-function w3dChaoTex(T,estilo){ const c=document.createElement("canvas"); c.width=c.height=256; const g=c.getContext("2d");
-  const P={madeira:["#B9875A","#A9774C"],azulejo:["#E9EEF0","#D3DCE0"],piso:["#E4E1DA","#D2CEC4"],grama:["#7FB65A","#73A852"],asfalto:["#5D6166","#55595E"],plataforma:["#B8B4AC","#ABA79F"]}[estilo]||["#ccc","#bbb"];
-  g.fillStyle=P[0]; g.fillRect(0,0,256,256);
-  if(estilo==="madeira"){ for(let i=0;i<8;i++){ g.fillStyle=i%2?P[1]:P[0]; g.fillRect(0,i*32,256,32); g.fillStyle="rgba(0,0,0,.12)"; g.fillRect(0,i*32,256,2); g.fillRect((i*97)%256,i*32,2,32); } }
-  else if(estilo==="grama"){ for(let i=0;i<900;i++){ g.fillStyle=Math.random()<.5?P[1]:"#8CC466"; g.fillRect(Math.random()*256,Math.random()*256,2,3); } }
-  else if(estilo==="asfalto"){ for(let i=0;i<1400;i++){ g.fillStyle=Math.random()<.5?"#666a70":"#4f5358"; g.fillRect(Math.random()*256,Math.random()*256,2,2); } }
-  else { g.strokeStyle="rgba(0,0,0,.13)"; g.lineWidth=2; for(let i=0;i<=256;i+=64){ g.beginPath(); g.moveTo(i,0); g.lineTo(i,256); g.stroke(); g.beginPath(); g.moveTo(0,i); g.lineTo(256,i); g.stroke(); } }
-  const t=new T.CanvasTexture(c); t.wrapS=t.wrapT=T.RepeatWrapping; t.colorSpace=T.SRGBColorSpace; return t; }
-function w3dEmojiTex(T,emo,fundo){ const c=document.createElement("canvas"); c.width=c.height=256; const g=c.getContext("2d");
-  if(fundo){ g.fillStyle=fundo; g.beginPath(); g.roundRect?g.roundRect(8,8,240,240,28):g.rect(8,8,240,240); g.fill(); }
-  g.font="190px 'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif"; g.textAlign="center"; g.textBaseline="middle"; g.fillText(emo,128,140);
-  const t=new T.CanvasTexture(c); t.colorSpace=T.SRGBColorSpace; return t; }
-async function w3dGLB(T,m){ if(!W3_GLB[m]) W3_GLB[m]=new Promise((ok,err)=>new T.GLTFLoader().load("modelos/"+m+".glb",g=>ok(g),undefined,err)); return W3_GLB[m]; }
-function w3dNorm(T,obj,tam){ const b=new T.Box3().setFromObject(obj), s=b.getSize(new T.Vector3()); const k=tam/Math.max(s.x,s.y,s.z,1e-3); obj.scale.multiplyScalar(k);
-  const b2=new T.Box3().setFromObject(obj), c=b2.getCenter(new T.Vector3()); obj.position.x-=c.x; obj.position.z-=c.z; obj.position.y-=b2.min.y; return obj; }
-function w3dSombra(o){ o.traverse(m=>{ if(m.isMesh){ m.castShadow=true; m.receiveShadow=true; } }); }
-
-/* objetos feitos em código */
-function w3dProc(T,tipo,tam){ const g=new T.Group(), M=(c,o)=>new T.MeshStandardMaterial(Object.assign({color:c,roughness:.8},o||{}));
-  const box=(w,h,d,c,x,y,z)=>{ const m=new T.Mesh(new T.BoxGeometry(w,h,d),M(c)); m.position.set(x||0,y||0,z||0); g.add(m); return m; };
-  if(tipo==="torii"){ const red="#D2322D"; box(.22,2.4,.22,red,-1,1.2,0); box(.22,2.4,.22,red,1,1.2,0); box(2.9,.2,.3,"#2A2A2A",0,2.5,0); box(2.6,.16,.22,red,0,2.32,0); box(2.3,.14,.16,red,0,1.9,0); box(.16,.42,.12,red,0,2.1,0); }
-  else if(tipo==="chafariz"){ const c1=new T.Mesh(new T.CylinderGeometry(1,1.1,.4,28),M("#C9C4BA")); c1.position.y=.2; g.add(c1);
-    const w=new T.Mesh(new T.CylinderGeometry(.9,.9,.05,28),M("#5AB4E6",{roughness:.15,metalness:.1})); w.position.y=.38; g.add(w);
-    const p=new T.Mesh(new T.CylinderGeometry(.12,.16,.9,12),M("#C9C4BA")); p.position.y=.8; g.add(p);
-    const t=new T.Mesh(new T.CylinderGeometry(.4,.3,.15,20),M("#C9C4BA")); t.position.y=1.25; g.add(t);
-    const j=new T.Mesh(new T.ConeGeometry(.12,.5,10),M("#9ED8F7",{transparent:true,opacity:.8})); j.position.y=1.55; g.add(j); }
-  else if(tipo==="quadro"){ box(3,1.4,.06,"#6B4A2B",0,.7,0); box(2.8,1.2,.04,"#24503E",0,.7,.03); box(.5,.05,.08,"#EEE",.9,.08,.06); }
-  else if(tipo==="faixa"){ for(let i=-2;i<=2;i++) box(2.4,.02,.32,"#F2F2F2",0,.022,i*.58); }
-  else if(tipo==="plataforma"){ box(12,.04,.36,"#F2C230",0,.02,0); }
-  w3dSombra(g); return g; }
-
-function w3dScene3D(env,onTap,onFail){
-  const d3=W3D_3D[env.id], fora=d3.tipo==="out";
-  const wrap=h("div",{class:"w3d w3d3"+(fora?" sky":""),style:`--wall:${env.wall};--floor:${env.floor};--acc:${env.acc}`});
-  const lista=h("div",{class:"sr"}), labels=h("div",{class:"w3d-labels"}), carga=h("div",{class:"w3d-carga",text:"Montando o 3D…"});
-  const els=env.objs.map((o,i)=>{ const b=h("button",{class:"w3d-obj","aria-label":o[4]},h("span",{class:"e",text:o[0]}),h("span",{class:"lab"})); b.addEventListener("click",()=>onTap(i,b)); lista.append(b); return b; });
-  wrap.append(lista,labels,carga); wrap.els=els;
-  let yaw=0.5, vel=0, zoom=1, dist0=fora?17:13.5, vivo=true;
-  wrap.turn=d=>{ vel=d*0.012; };
-  wrap.zoom=f=>{ zoom=Math.max(.6,Math.min(1.5,zoom*f)); };
-  (async()=>{ try{
-    const T=await w3dEngine();
-    const W=wrap.clientWidth||400, H=wrap.clientHeight||420;
-    const r=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:"low-power"}); r.setPixelRatio(Math.min(2,devicePixelRatio||1)); r.setSize(W,H);
-    r.shadowMap.enabled=true;  r.toneMapping=T.ACESFilmicToneMapping; r.toneMappingExposure=1.05;
-    const cena=new T.Scene(), cam=new T.PerspectiveCamera(38,W/H,.1,200);
-    cena.add(new T.HemisphereLight(fora?"#EAF4FF":"#FFF6E8",fora?"#5B6B4A":"#4A4458",fora?1.5:1.35));
-    const sol=new T.DirectionalLight("#FFFFFF",fora?2.4:1.9); sol.position.set(6,11,5); sol.castShadow=true; sol.shadow.mapSize.set(1024,1024);
-    const sc=sol.shadow.camera; sc.left=sc.bottom=-9; sc.right=sc.top=9; sc.near=1; sc.far=40; sol.shadow.bias=-.0005; sol.shadow.normalBias=.02; cena.add(sol);
-    const R=fora?6.5:4, tex=w3dChaoTex(T,d3.chao); tex.repeat.set(fora?6:4,fora?6:4);
-    const chao=new T.Mesh(new T.BoxGeometry(2*R,.2,2*R),new T.MeshStandardMaterial({map:tex,roughness:.9})); chao.position.y=-.1; chao.receiveShadow=true; cena.add(chao);
-    const paredes=[];
-    if(!fora){ const pm=new T.MeshStandardMaterial({color:env.wall,roughness:.95}), rod=new T.MeshStandardMaterial({color:env.acc,roughness:.7});
-      [[0,-R,0],[R,0,-Math.PI/2],[0,R,Math.PI],[-R,0,Math.PI/2]].forEach(([x,z,ry])=>{ const g=new T.Group(); g.position.set(x,0,z); g.rotation.y=ry;
-        const p=new T.Mesh(new T.BoxGeometry(2*R,2.8,.16),pm); p.position.set(0,1.4,-.08); p.receiveShadow=true; g.add(p);
-        const s=new T.Mesh(new T.BoxGeometry(2*R,.14,.04),rod); s.position.set(0,.07,.02); g.add(s); paredes.push(g); cena.add(g); }); }
-    if(d3.trilho){ const pl=new T.Mesh(new T.BoxGeometry(2*R,.5,1.6),new T.MeshStandardMaterial({color:"#55524D",roughness:1})); pl.position.set(0,-.6,-R-.8); cena.add(pl);
-      for(const z of [-R-.45,-R-1.15]){ const t=new T.Mesh(new T.BoxGeometry(2*R,.08,.08),new T.MeshStandardMaterial({color:"#9AA0A6",metalness:.6,roughness:.4})); t.position.set(0,-.31,z); cena.add(t); }
-      for(let x=-R;x<=R;x+=.6){ const s=new T.Mesh(new T.BoxGeometry(.2,.05,1.2),new T.MeshStandardMaterial({color:"#6B4E33"})); s.position.set(x,-.34,-R-.8); s.receiveShadow=true; cena.add(s); } }
-    if(d3.rua){ const rua=new T.Mesh(new T.BoxGeometry(2*R,.02,3),new T.MeshStandardMaterial({color:"#3E4247",roughness:.95})); rua.position.set(0,.011,0); rua.receiveShadow=true; cena.add(rua);
-      for(let x=-R+.5;x<R;x+=1.4){ const l=new T.Mesh(new T.BoxGeometry(.7,.02,.1),new T.MeshStandardMaterial({color:"#F2D14B"})); l.position.set(x,.025,0); cena.add(l); } }
-    if(env.id==="parque"){ const lago=new T.Mesh(new T.CylinderGeometry(1.5,1.5,.05,32),new T.MeshStandardMaterial({color:"#5AB4E6",roughness:.15})); lago.position.set(2.6,.02,2.4); cena.add(lago); }
-    const carregar=async(m,tam,cor)=>{ const g=await w3dGLB(T,m); let pele=false; g.scene.traverse(x=>{ if(x.isSkinnedMesh) pele=true; }); const o=pele?T.skeletonClone(g.scene):g.scene.clone(true);
-      if(cor) o.traverse(x=>{ if(x.isMesh&&x.material&&/leaf|leaves|foliage/i.test(x.material.name||"")){ x.material=x.material.clone(); x.material.color.set(cor); } });
-      w3dSombra(o); w3dNorm(T,o,tam); const holder=new T.Group(); holder.add(o);
-      if(g.animations&&g.animations.length){ const mx=new T.AnimationMixer(o); const cl=g.animations.find(a=>/idle/i.test(a.name))||g.animations[0]; mx.clipAction(cl).play(); holder.userData.mixer=mx; }
-      return holder; };
-    const emoji=(o,tam,parede)=>{ const t=w3dEmojiTex(T,o[0],parede?"rgba(255,255,255,.92)":null), g=new T.Group();
-      if(parede){ const pl=new T.Mesh(new T.PlaneGeometry(tam,tam),new T.MeshStandardMaterial({map:t,transparent:true,roughness:.8})); pl.position.y=tam/2; g.add(pl);
-        const fr=new T.Mesh(new T.BoxGeometry(tam*1.08,tam*1.08,.04),new T.MeshStandardMaterial({color:env.acc})); fr.position.set(0,tam/2,-.03); g.add(fr); }
-      else { const sp=new T.Sprite(new T.SpriteMaterial({map:t,transparent:true})); sp.position.y=tam/2; sp.scale.set(tam,tam,1); g.add(sp);
-        const sb=new T.Mesh(new T.CircleGeometry(tam*.32,20),new T.MeshBasicMaterial({color:"#000",transparent:true,opacity:.22,depthWrite:false})); sb.rotation.x=-Math.PI/2; sb.position.y=.01; g.add(sb); }
-      return g; };
-    // decoração
-    const decor=async p=>{ try{ const o=await carregar(p[0],p[4]||1); o.position.set(p[1],0,p[2]); o.rotation.y=(p[3]||0)*Math.PI/180; cena.add(o); }catch(e){} };
-    await Promise.all(d3.props.map(decor));
-    // mesas para os objetos pequenos
-    const specs=env.objs.map(o=>d3.objs[o[1]]||["emoji",.6,"f"]);
-    const nT=specs.filter(s=>s[2]==="t").length, mesas=[];
-    if(nT&&d3.mesa){ const pos=fora?[[0,1.2],[-2.2,1.2],[2.2,1.2]]:[[0,-.2],[-1.6,-.2],[1.6,-.2]];
-      for(let k=0;k<Math.min(3,Math.ceil(nT/6));k++){ const m=await carregar(d3.mesa[0],d3.mesa[1]); m.position.set(pos[k][0],0,pos[k][1]); cena.add(m);
-        const b=new T.Box3().setFromObject(m); mesas.push({b,usado:0}); } }
-    const vagasMesa=[]; mesas.forEach(({b})=>{ const s=b.getSize(new T.Vector3()), nx=Math.max(1,Math.floor((s.x-.15)/.4)), nz=Math.max(1,Math.floor((s.z-.1)/.36));
-      for(let iz=0;iz<nz;iz++) for(let ix=0;ix<nx;ix++) vagasMesa.push([b.min.x+(ix+.5)*s.x/nx,b.max.y,b.min.z+(iz+.5)*s.z/nz]); });
-    // vagas na parede / no chão / no ar
-    const ang0=.35; let nw=0,nh=0,nf=0,na=0,nt=0;
-    const cntW=specs.filter(s=>s[2]==="w").length, cntH=specs.filter(s=>s[2]==="h").length, cntF=specs.filter(s=>s[2]==="f").length;
-    const objs3=[];
-    for(let i=0;i<env.objs.length;i++){ const o=env.objs[i], s=specs[i]; let g;
-      try{ g=s[0]==="emoji"?emoji(o,s[1],s[2]==="h"&&!fora):s[0].startsWith("proc:")?w3dProc(T,s[0].slice(5),s[1]):await carregar(s[0],s[1],s[4]); }
-      catch(e){ g=emoji(o,Math.min(1,s[1]),false); }
-      let base=null; if(s[3]){ try{ base=await carregar(s[3][0],s[3][1]); }catch(e){} }
-      const sz=new T.Box3().setFromObject(g).getSize(new T.Vector3());
-      if(s[2]==="w"){ if(!fora){ const wall=[0,3,1,2][nw%4], k=Math.floor(nw/4), off=[-1.7,1.5,0,-2.8,2.8][k%5]; nw++;
-          const dep=Math.max(sz.z,base?new T.Box3().setFromObject(base).getSize(new T.Vector3()).z:0);
-          const d=R-dep/2-.18, P=[[off,-d,0],[d,off,-Math.PI/2],[-off,d,Math.PI],[-d,-off,Math.PI/2]][wall]; g.position.set(P[0],0,P[1]); g.rotation.y=P[2]; g.userData.parede=wall; }
-        else { const a=ang0+Math.PI*2*nw/Math.max(1,cntW)+.3, rr=R-1.3; nw++; g.position.set(Math.cos(a)*rr,0,Math.sin(a)*rr); g.rotation.y=Math.atan2(-g.position.x,-g.position.z); } }
-      else if(s[2]==="h"){ if(!fora){ const wall=[0,3,1,2][nh%4], k=Math.floor(nh/4), off=[.2,-2.6,2.6][k%3]; nh++; const d=R-.03,
-          P=[[off,-d,0],[d,off,-Math.PI/2],[-off,d,Math.PI],[-d,-off,Math.PI/2]][wall]; g.position.set(P[0],s[0]==="proc:quadro"?1.0:1.55,P[1]); g.rotation.y=P[2]; g.userData.parede=wall; }
-        else { const a=ang0+Math.PI*2*nh/Math.max(1,cntH)+1.1, rr=R-2.6; nh++; const poste=new T.Mesh(new T.CylinderGeometry(.05,.05,1.6,8),new T.MeshStandardMaterial({color:"#6A6F75"}));
-          poste.position.y=.8; poste.castShadow=true; const g2=new T.Group(); g2.add(poste); g.position.y=1.5; g2.add(g); g=g2; g.position.set(Math.cos(a)*rr,0,Math.sin(a)*rr); g.rotation.y=Math.atan2(-g.position.x,-g.position.z); } }
-      else if(s[2]==="t"&&vagasMesa.length){ const v=vagasMesa[nt%vagasMesa.length]; nt++; g.position.set(v[0],v[1],v[2]); g.rotation.y=Math.random()*.6-.3; }
-      else if(s[2]==="a"){ const a=1.3+na*2.1; na++; g.position.set(Math.cos(a)*2.6,3.1+(na%2)*.6,Math.sin(a)*2.6); }
-      else if(s[2]==="trem"){ g.position.set(0,-.3,-R-.8); g.rotation.y=Math.PI/2; }
-      else if(s[2]==="x"){ g.position.set(env.id==="cidade"?1.8:0,0,env.id==="estacao"?-R+.2:0); }
-      else { const a=ang0+Math.PI*2*nf/Math.max(1,cntF)+.15, rr=fora?(d3.rua?(nf%2?3.2:-3.2):3.0):2.75; nf++;
-        if(d3.rua){ g.position.set(-R+1.2+(nf*2.1)%(2*R-2),0,rr); } else g.position.set(Math.cos(a)*rr,0,Math.sin(a)*rr);
-        g.rotation.y=Math.atan2(-g.position.x,-g.position.z); }
-      if(base){ const bb=new T.Box3().setFromObject(base); base.position.copy(g.position); base.rotation.y=g.rotation.y; cena.add(base); g.position.y+=bb.max.y-bb.min.y; g.userData.base=base; }
-      if(g.userData.parede!==undefined){ const mats=[]; [g,g.userData.base].forEach(x=>x&&x.traverse(m=>{ if(m.isMesh||m.isSprite){ m.material=m.material.clone(); m.material.transparent=true; mats.push(m.material); } })); g.userData.mats=mats; }
-      // área de toque maior que o objeto (fácil de acertar no celular)
-      const bx=new T.Box3().setFromObject(g), bs=bx.getSize(new T.Vector3()), bc=bx.getCenter(new T.Vector3());
-      const hit=new T.Mesh(new T.BoxGeometry(Math.max(.55,bs.x+.1),Math.max(.55,bs.y+.1),Math.max(.55,bs.z+.1)),new T.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false,colorWrite:false}));
-      hit.position.copy(bc); hit.userData.i=i; cena.add(hit);
-      g.userData.i=i; g.userData.y0=g.position.y; g.userData.topo=bx.max.y; cena.add(g);
-      const anel=new T.Mesh(new T.TorusGeometry(Math.max(.35,Math.max(bs.x,bs.z)*.6),.04,8,40),new T.MeshBasicMaterial({color:"#FFD23F",transparent:true,opacity:0}));
-      anel.rotation.x=Math.PI/2; anel.position.set(bc.x,bx.min.y+.03,bc.z); cena.add(anel);
-      objs3.push({g,hit,anel,s0:g.scale.clone(),fx:null});
-    }
-    // espelha as classes dos botões no 3D
-    const tl=performance.now(), efeito=(i,c,on)=>{ const ob=objs3[i]; if(!ob) return; ob.fx=on?{c,t:performance.now()}:(ob.fx&&ob.fx.c===c?null:ob.fx); };
-    els.forEach((b,i)=>{ let antes=b.className; new MutationObserver(()=>{ const agora=b.className; ["sel","hint","bad"].forEach(c=>{ const a=antes.includes(c), n=agora.includes(c); if(a!==n) efeito(i,c,n); }); antes=agora; }).observe(b,{attributes:true,attributeFilter:["class"]}); });
-    const labEls=els.map((b,i)=>{ const d=h("div",{class:"w3d-lab3"}); labels.append(d); return d; });
-    // câmera, toque, giro
-    const cv=r.domElement; cv.className="w3d-cv"; wrap.insertBefore(cv,lista); carga.remove();
-    const ray=new T.Raycaster(), pt=new T.Vector2(); let drag=null, moveu=false;
-    cv.addEventListener("pointerdown",e=>{ drag={x:e.clientX,y0:yaw,lx:e.clientX,id:e.pointerId}; moveu=false; vel=0; });
-    cv.addEventListener("pointermove",e=>{ if(!drag) return; const dx=e.clientX-drag.x; if(!moveu&&Math.abs(dx)>7){ moveu=true; try{ cv.setPointerCapture(drag.id); }catch(er){} }
-      if(moveu){ yaw=drag.y0-dx*.008; vel=-(e.clientX-drag.lx)*.008; drag.lx=e.clientX; } });
-    cv.addEventListener("pointerup",e=>{ const d=drag; drag=null; if(!d||moveu) return;
-      const rc=cv.getBoundingClientRect(); pt.set(((e.clientX-rc.left)/rc.width)*2-1,-((e.clientY-rc.top)/rc.height)*2+1); ray.setFromCamera(pt,cam);
-      const hs=ray.intersectObjects(objs3.map(o=>o.hit),false); if(hs.length){ const i=hs[0].object.userData.i; els[i].click(); } });
-    cv.addEventListener("pointercancel",()=>{ drag=null; });
-    cv.addEventListener("wheel",e=>{ e.preventDefault(); wrap.zoom(e.deltaY>0?1.08:.93); },{passive:false});
-    const ajusta=()=>{ const w=wrap.clientWidth||W, hh=wrap.clientHeight||H; r.setSize(w,hh); cam.aspect=w/hh; cam.updateProjectionMatrix(); };
-    try{ new ResizeObserver(ajusta).observe(wrap); }catch(e){}
-    let tAnt=performance.now(); const v3=new T.Vector3();
-    const loop=()=>{ if(!vivo) return; if(!document.body.contains(wrap)){ vivo=false; r.dispose(); return; }
-      const t=performance.now(), dt=Math.min(.05,(t-tAnt)/1000); tAnt=t;
-      if(!drag){ yaw+=vel; vel*=.92; if(Math.abs(vel)<1e-4) vel=0; }
-      const asp=cam.aspect, dist=dist0*zoom*Math.min(1.9,Math.max(1,1.05/asp));
-      cam.position.set(Math.sin(yaw)*dist*Math.cos(.72),dist*Math.sin(.72)+.4,Math.cos(yaw)*dist*Math.cos(.72)); cam.lookAt(0,.7,0);
-      paredes.forEach(p=>{ const n=new T.Vector3(-p.position.x,0,-p.position.z).normalize(); p.visible=n.dot(v3.copy(cam.position).sub(p.position))>0; });
-      objs3.forEach(o=>{ const w=o.g.userData.parede; if(w===undefined||!paredes[w]) return; const alvo=paredes[w].visible?1:.22; const ms=o.g.userData.mats;
-        if(ms&&Math.abs((o.g.userData.op||1)-alvo)>.01){ const op=(o.g.userData.op||1)+(alvo-(o.g.userData.op||1))*.2; o.g.userData.op=op; ms.forEach(m=>{ m.opacity=op; m.depthWrite=op>.9; }); } });
-      objs3.forEach((o,i)=>{ const g=o.g; if(g.userData.mixer){ g.userData.mixer.update(dt); g.rotation.y=yaw; }   // personagens olham para você
-        let sc=1, dy=0, shake=0, ring=0, cor="#FFD23F";
-        if(o.fx){ const u=(t-o.fx.t)/1000;
-          if(o.fx.c==="sel"){ const k=Math.min(1,u/.55); dy=Math.sin(k*Math.PI)*.35; sc=1+Math.sin(k*Math.PI)*.18; ring=Math.max(0,1-u/1.4); }
-          if(o.fx.c==="hint"){ sc=1+.12*(1+Math.sin(u*7))/2; ring=.6+.4*Math.sin(u*7); }
-          if(o.fx.c==="bad"){ shake=Math.sin(u*40)*Math.max(0,.12-u*.25); ring=Math.max(0,1-u/.5); cor="#E5484D"; } }
-        g.scale.copy(o.s0).multiplyScalar(sc); g.position.y=g.userData.y0+dy; g.position.x+=shake-(g.userData.sh||0); g.userData.sh=shake;
-        o.anel.material.opacity=ring; o.anel.material.color.set(cor);
-        const lab=els[i].querySelector(".lab").textContent, d=labEls[i];
-        if(lab){ v3.set(o.hit.position.x,g.userData.topo+.25+dy,o.hit.position.z).project(cam);
-          if(v3.z<1){ d.textContent=lab; d.style.display="block"; d.style.transform=`translate(-50%,-100%) translate(${(v3.x+1)/2*cv.clientWidth}px,${(1-v3.y)/2*cv.clientHeight}px)`; } else d.style.display="none"; }
-        else d.style.display="none"; });
-      r.render(cena,cam); requestAnimationFrame(loop); };
-    ajusta(); loop();
-  }catch(e){ console.warn("Mundo 3D: voltando ao simples",e); vivo=false; if(onFail) onFail(); } })();
-  return wrap;
-}
 
 /* ===================== Ditado: ouvir a frase e escrever (v2.6) ===================== */
 const kataHira=s=>[...String(s||"")].map(c=>(c>="ァ"&&c<="ヶ")?String.fromCharCode(c.charCodeAt(0)-0x60):c).join("");
@@ -4223,6 +3338,455 @@ function errosDoPomodoro(l,n){
   if(feitos%2!==1) return [];   // 2º, 4º e 6º pomodoro do dia no idioma
   return [...new Set(S.errs.filter(e=>e.lang===l).map(e=>e.id))].map(id=>C[l].byId[id]).filter(Boolean).slice(0,n||5);
 }
+
+/* ===================== v3.0: Jogo — pixel art própria (cada letra = uma cor; "." = vazio) ===================== */
+const SPR={
+/* herói: rōnin-estudante com chapéu de palha, haori azul e uma espada-pincel */
+heroi:{c:{k:"#1b1726",y:"#e8c25a",Y:"#b98a2e",s:"#f2c9a0",S:"#d9a47a",e:"#1b1726",b:"#3b6fb6",B:"#25467a",w:"#f4efe2",r:"#c43b2f",h:"#5a5470",H:"#3c3850",g:"#dfe7ef",G:"#8a6a3a"},p:[
+"......kkkk......",
+"....kkyyyykk....",
+"..kkyyyyyyyykk..",
+".kYYYYYYYYYYYYk.",
+"kkkkkkkkkkkkkkkk",
+"....kSssssssk...",
+"....ksssssesk...",
+"....kSsssssk..kk",
+".....kkkkkk..kgk",
+"...kkbbwwbbkkgk.",
+"..kbbbbwwbbbkgk.",
+"..kbBkbwwbkSGk..",
+"..kSskrrrrrkkk..",
+"..kkkkrrrrrk....",
+"....khhhhhhk....",
+"....khhHHhhk....",
+"....khhkkhhk....",
+"...kHHk..kHHk...",
+"...kkkk..kkkk..."]},
+/* ---------- Japão: yōkai ---------- */
+oni:{nome:"Oni",c:{k:"#1b1726",r:"#d9483b",R:"#9c2b25",w:"#f4efe2",y:"#ffd84a",c:"#7a5230",C:"#4e331d",t:"#3a2d5c"},p:[
+"...kk......kk...",
+"..kwk......kwk..",
+"..kwkkkkkkkkwk..",
+"...krrrrrrrrk..c",
+"..krrrrrrrrrrkcC",
+"..krkkyrrkkyrkck",
+"..krrkkrrkkrrkck",
+"..krrrrrrrrrrkck",
+"..krkwkkkkwkrk.k",
+"...krrrrrrrrk.kr",
+"..ktttrrrrtttkrk",
+".krrkttttttkrrk.",
+".kRk.kttttk.kk..",
+"....krrkkrrk....",
+"....kRRkkRRk....",
+"....kkk..kkk...."]},
+kappa:{nome:"Kappa",c:{k:"#1b1726",g:"#5fae5a",G:"#3d7a3c",p:"#d8e6c8",y:"#f0b93a",b:"#8a6a3a",B:"#5c4425",w:"#ffffff",e:"#1b1726"},p:[
+".....kkkkkk.....",
+"....kppppppk....",
+"...kgkppppkgk...",
+"..kgggkkkkgggk..",
+"..kggwegggwegk..",
+"..kgggggggggggk.",
+"..kggkyyyykggk..",
+"...kggkyykggk...",
+"...kkgggggkbk...",
+"..kgkkbbbbkbBk..",
+"..kgkbBbbBbbBk..",
+"...kkbbBBbbBk...",
+"....kbbbbbbk....",
+"....kgk..kgk....",
+"...kggk..kggk...",
+"...kkkk..kkkk..."]},
+karakasa:{nome:"Karakasa",c:{k:"#1b1726",p:"#c8506e",P:"#8e3150",l:"#f0d9a8",w:"#ffffff",e:"#1b1726",r:"#ff7a9a",b:"#8a6a3a"},p:[
+".......kk.......",
+".....kkppkk.....",
+"...kkppPppppkk..",
+"..kppPpppPpppk..",
+".kpPppppppPpppk.",
+".kppppwwwppppPk.",
+"kpppPpwewpppppPk",
+"kpppppwwwpPppppk",
+"kkpkppppppppkpkk",
+"..kkpkprrrkpkk..",
+"....kk.rrk.kk...",
+".......rrk......",
+".......kbk......",
+".......kbk......",
+"......kkbkk.....",
+"......kkkkk....."]},
+hitodama:{nome:"Hitodama",c:{k:"#1b1726",b:"#5ab4f0",B:"#2f6fb8",w:"#e8f8ff",e:"#1b1726",c:"#a8e2ff"},p:[
+".......k........",
+"......kbk.......",
+".....kbck.k.....",
+"....kbcbkkbk....",
+"...kbccbbbcbk...",
+"..kbccwwwccbk...",
+"..kbcwwwwwcbBk..",
+".kbcwwwwwwwcbBk.",
+".kbcwekwwekwcBk.",
+".kbcwwwwwwwwcBk.",
+".kbBcwwkkwwcBBk.",
+"..kbBccwwccBBk..",
+"...kbBBccBBBk...",
+"....kkBBBBkk....",
+"......kkkk......",
+"................"]},
+gasha:{nome:"Gashadokuro",boss:1,c:{k:"#1b1726",w:"#efe8d6",W:"#bdb39a",d:"#2a2338",r:"#ff3b3b",R:"#a31d1d"},p:[
+"......kkkkkkkkkkkk......",
+"....kkwwwwwwwwwwwwkk....",
+"...kwwwwwwwwwwwwwwwwk...",
+"..kwwwWwwwwwwwwwwWwwwk..",
+".kwwwwwwwwwwwwwwwwwwwwk.",
+".kwwkkkkkwwwwwwkkkkkwwk.",
+".kwkdddddkwwwwkdddddkwk.",
+"kwwkddrRdkwwwwkdRrddkwwk",
+"kwwkddRRdkwwwwkdRRddkwwk",
+"kwwwkdddkwwwwwwkdddkwwwk",
+"kwWwwkkkwwwkkwwwkkkwwWwk",
+".kwwwwwwwwkddkwwwwwwwwk.",
+".kWwwwwwwwkddkwwwwwwwWk.",
+"..kwWwwwwwwkkwwwwwwWwk..",
+"...kwwkkkkkkkkkkkkwwk...",
+"...kwkwkwkwkwkwkwkwwk...",
+"...kwkdkdkdkdkdkdkwk....",
+"....kwkwkwkwkwkwkwk.....",
+".....kWwwwwwwwwwwWk.....",
+"......kkWWWWWWWWkk......",
+"..kk....kkkkkkkk....kk..",
+".kwwk..............kwwk.",
+"kwWwwk............kwwWwk",
+"kkkkkk............kkkkkk"]},
+/* ---------- Alemanha: criaturas dos contos ---------- */
+kobold:{nome:"Kobold",c:{k:"#1b1726",g:"#8fb84a",G:"#5f8230",r:"#c43b2f",R:"#8a241c",y:"#ffd84a",b:"#7a5230",B:"#4e331d",w:"#ffffff"},p:[
+"........kk......",
+".......krk......",
+"......krRk......",
+".....krrRk......",
+"....krrrrRk.....",
+"...kkkkkkkkk....",
+"..kgkgggggkgk...",
+"..kggkyggkygk...",
+"...kgggggggk....",
+"...kgkwkwkgk....",
+"....kgggggk.....",
+"...kbbbbbbbk....",
+"..kgkbBbbBbkgk..",
+"..kkkbbbbbbkkk..",
+"....kgk..kgk....",
+"...kkkk..kkkk..."]},
+wolf:{nome:"Wolf",c:{k:"#1b1726",g:"#8c93a8",G:"#5d6378",w:"#e4e7ef",y:"#ffd84a",r:"#c43b2f"},p:[
+"..kk......kk....",
+".kgGk....kGgk...",
+".kggGkkkkGggk...",
+".kgggggggggk....",
+"kggykggggykgk...",
+"kgggggggggggk...",
+".kgwwwgggwwwk...",
+"..kwwkkkwwk.k...",
+"..kwrrrrwk..kk..",
+"...kkkkkk..kgk..",
+"..kgggggggkggk..",
+".kgGgggggggGgk..",
+".kggwwgggwwggk..",
+".kgk.kgk.kgk.kk.",
+".kgk.kgk.kgk....",
+".kkk.kkk.kkk...."]},
+rabe:{nome:"Rabe",c:{k:"#0e0c16",b:"#2e2a44",B:"#4a4568",y:"#ffd84a",o:"#f0a23a",w:"#9a94c0"},p:[
+"................",
+"......kkkk......",
+".....kbbbbk.....",
+"....kbybbbbk....",
+"...kokbbbbbk....",
+"..kookbbbbbk....",
+"...kkbbbbbbbk...",
+"....kbbBbbBbbk..",
+"...kbbBwBBwBbbk.",
+"..kbbBBBBBBBBbbk",
+".kbbkbbbbbbbbkkk",
+".kkk.kbbbbbbk...",
+".......kbbk.....",
+"......kokok.....",
+".....kok.kok....",
+"................"]},
+golem:{nome:"Steingolem",c:{k:"#1b1726",s:"#9a8f80",S:"#6b6257",m:"#5f8a4a",y:"#7ff0ff",d:"#4a433b"},p:[
+"....kkkkkkkk....",
+"...ksssssmssk...",
+"...ksSsssssSk...",
+"...ksykssyksk...",
+"...ksssddsssk...",
+"..kkkkssssskkk..",
+".kssskkkkkksssk.",
+"ksSsssSsssSssSsk",
+"kssSsssmsssSsssk",
+"ksskssSsssSkssk.",
+"kssk.kssssk.kssk",
+"kkkk.ksSdsk.kkkk",
+".....ksskssk....",
+"....kssk.kssk...",
+"....kSSk.kSSk...",
+"....kkkk.kkkk..."]},
+lindwurm:{nome:"Lindwurm",boss:1,c:{k:"#1b1726",g:"#4f9a5a",G:"#2f6a3a",y:"#ffd84a",w:"#f4efe2",r:"#e0502f",R:"#9c2b25",b:"#c8d86a"},p:[
+"..........kk..kk........",
+".........kGk.kGk........",
+"........kGGkkGGk........",
+".......kggggggggk.......",
+"......kgggggggggGk......",
+".....kggykkgggggGk......",
+".....kggkkkggggggk......",
+"....kgggggggggggGk......",
+"...kgggwkwkwggggGk......",
+"..krrrkkkkkkkggGk.......",
+"...kRk....kgggGk....kk..",
+"..........kggGk....kGgk.",
+".....kk..kggggGk..kGggk.",
+"....kgGkkgbbbggGkkGggk..",
+"....kggggbbbbbggGgggk...",
+".....kgggbbbbbbgggggk...",
+"......kggbbbbbbggggk....",
+".......kgbbbbbbgggk.....",
+"........kggbbbbggk......",
+".......kgggkkkkggk......",
+"......kgGk....kgGk......",
+"......kggk....kggk......",
+".....kwkwk...kwkwk......",
+".....kkkkk...kkkkk......"]}
+};
+/* reinos: inimigos, chefão, cenário e partículas */
+const REINO={
+ ja:{nome:"Expedição Yōkai",lugar:["Estrada de Kamakura","Floresta de Nara","Templo de Kyoto","Ruas de Osaka","Neve de Sapporo"],inimigos:["oni","kappa","karakasa","hitodama"],chefe:"gasha",part:"sakura",
+  cura:["🍙","Onigiri","+35 de vida"],escudo:["🧿","Omamori","o próximo erro não tira vida"],fogo:["🔥","Chama de Inari","próximo andar: XP ×1,5"],cha:["🍵","Matchá","+20 de vida (cura total se estiver abaixo da metade)"]},
+ de:{nome:"Expedição Schwarzwald",lugar:["Floresta Negra","Castelo de Heidelberg","Vale do Reno","Bosque dos Grimm","Neve da Baviera"],inimigos:["kobold","wolf","rabe","golem"],chefe:"lindwurm",part:"vagalume",
+  cura:["🥨","Brezel","+35 de vida"],escudo:["🍀","Kleeblatt","o próximo erro não tira vida"],fogo:["⚡","Donar","próximo andar: XP ×1,5"],cha:["☕","Kaffee","+20 de vida (cura total se estiver abaixo da metade)"]}
+};
+
+/* ===================== v3.0: Jogo — expedição RPG (revisão vencida + palavras novas) =====================
+   Cada inimigo carrega uma palavra/ponto. O exercício é o mesmo do app (FSRS, XP, áudio); acertar é golpe,
+   errar é levar golpe. Inimigo que vence volta mais tarde no mesmo andar. Sanguessugas viram chefões. */
+const RPG={on:false};
+function rpgSt(){ S.rpg=S.rpg||{}; S.rpg.runs=S.rpg.runs||{}; ["ja","de"].forEach(l=>S.rpg.runs[l]=S.rpg.runs[l]||[]); return S.rpg; }
+const RPG_POR_ANDAR=6, RPG_VIDA=100;
+const rpgHash=s=>{ let x=7; for(const c of String(s)) x=(x*31+c.charCodeAt(0))>>>0; return x; };
+const RPG_TIT={ja:["Aprendiz","Rōnin","Samurai","Mestre","Lenda"],de:["Lehrling","Wanderer","Ritter","Meister","Legende"]};
+function rpgHeroi(){ const lv=rankOf(S.xp||0).lv; const t=Math.min(4,Math.floor((lv-1)/3));
+  const arma=lv>=13?["#ffd84a","Espada de ouro"]:lv>=7?["#dfe7ef","Espada de aço"]:["#c9a06a","Espada de madeira"];
+  return {lv,titulo:RPG_TIT[L()][t],arma}; }
+
+/* ---------- sprites (cache) ---------- */
+const PXC={};
+function sprC(n,modo,cor){ const k=n+"|"+(modo||"")+"|"+(cor||""); if(PXC[k]) return PXC[k]; const d=SPR[n];
+  const c=document.createElement("canvas"); c.width=d.p[0].length; c.height=d.p.length; const x=c.getContext("2d");
+  d.p.forEach((r,y)=>{ for(let X=0;X<r.length;X++){ const ch=r[X]; let col=d.c[ch]; if(!col) continue;
+    if(cor&&ch==="g"&&n==="heroi") col=cor;
+    if(modo==="branco"&&ch!=="k") col="#ffffff"; if(modo==="vermelho"&&ch!=="k") col="#ff5a4a";
+    x.fillStyle=col; x.fillRect(X,y,1,1); } });
+  return PXC[k]=c; }
+
+/* ---------- cenário em pixel (192×108), desenhado uma vez ---------- */
+const BGC={};
+function rpgBg(l,chefe){ const k=l+(chefe?"!":""); if(BGC[k]) return BGC[k];
+  const c=document.createElement("canvas"); c.width=192; c.height=108; const x=c.getContext("2d"); const px=(X,Y,w,hh,col)=>{ x.fillStyle=col; x.fillRect(X,Y,w,hh); };
+  const ceu=l==="ja"?["#120e2e","#1d1745","#2d2260","#46306f","#6a3b77","#8e4a7a"]:["#1b2340","#2c2f56","#4a3b66","#7a4a6a","#b8625a","#e08a5a"];
+  for(let y=0;y<84;y++){ const f=y/84*(ceu.length-1), i=Math.floor(f), r=f-i; for(let X=0;X<192;X++){ const dit=((X+y)%2===0&&r>.5)||((X%2===0&&y%2===0)&&r>.75); px(X,y,1,1,ceu[Math.min(ceu.length-1,i+(dit?1:0))]); } }
+  for(let i=0;i<46;i++){ const X=Math.floor(seeded(i*7.1+(l==="ja"?1:9))*192), Y=Math.floor(seeded(i*3.3+2)*46); px(X,Y,1,1,i%5?"#cfc8ff":"#ffffff"); }
+  if(l==="ja"){
+    for(let dy=-11;dy<=11;dy++) for(let dx=-11;dx<=11;dx++) if(dx*dx+dy*dy<=121) px(150+dx,24+dy,1,1,(dx-3)*(dx-3)+(dy+2)*(dy+2)<20||(dx+5)*(dx+5)+(dy-5)*(dy-5)<6?"#e2d4ab":"#f6ecd0");
+    for(let X=40;X<160;X++){ const top=Math.max(32,30+Math.abs(X-100)*0.85); for(let y=Math.floor(top);y<84;y++) px(X,y,1,1,y<44+((X*7)%5)?"#e6e1f3":"#2a2356"); }
+    for(let X=0;X<192;X++){ const top=70+Math.round(4*Math.sin(X/13)+3*Math.sin(X/5.7)); for(let y=top;y<92;y++) px(X,y,1,1,"#1c1840"); }
+    for(let i=0;i<14;i++){ const X=Math.floor(seeded(i*5.9+3)*192), b=72+Math.round(4*Math.sin(X/13)); for(let s=0;s<9;s++) px(X-Math.floor(s/2),b-9+s,1+2*Math.floor(s/2),1,"#141133"); }
+    px(10,58,30,3,"#c0392b"); px(8,57,34,2,"#8e241b"); px(12,64,26,2,"#c0392b"); px(14,58,3,34,"#c0392b"); px(33,58,3,34,"#c0392b"); px(14,58,1,34,"#7a1f17"); px(33,58,1,34,"#7a1f17");
+    px(176,76,6,10,"#3c2e57"); px(177,78,4,5,"#ffcf6a"); px(178,74,2,2,"#3c2e57");
+  } else {
+    for(let dy=-9;dy<=0;dy++) for(let dx=-9;dx<=9;dx++) if(dx*dx+dy*dy<=81) px(52+dx,72+dy,1,1,"#ffcf7a");
+    for(let X=110;X<192;X++){ const top=Math.round(58+((X-150)*(X-150))/110); for(let y=Math.max(40,top);y<84;y++) px(X,y,1,1,"#2a2234"); }
+    [[128,36,10],[140,44,24],[164,30,9],[150,40,8]].forEach(([X,Y,w])=>{ px(X,Y,w,60,"#2a2234"); for(let i=0;i<w;i+=3) px(X+i,Y-2,2,2,"#2a2234"); });
+    [[131,44],[168,38],[146,52],[155,52],[152,46]].forEach(([X,Y])=>px(X,Y,2,3,"#ffcf5a"));
+    for(let X=-4;X<196;X+=7){ const b=76+Math.round(3*Math.sin(X/9)); for(let s=0;s<14;s++) px(X-Math.floor(s/2.5),b-14+s,1+2*Math.floor(s/2.5),1,"#1f3a3a"); }
+    for(let X=2;X<192;X+=11){ const b=90; for(let s=0;s<18;s++) px(X-Math.floor(s/2.4),b-18+s,1+2*Math.floor(s/2.4),1,"#12281f"); }
+  }
+  const chao=l==="ja"?["#5a4f86","#3d3560","#2c2546","#241e3a"]:["#6f9a48","#4f7a3a","#3a5a2c","#2c4422"];
+  for(let y=92;y<108;y++) for(let X=0;X<192;X++){ let col=y===92?chao[0]:y<96?chao[1]:chao[2]; if(l==="ja"&&y>93&&(X+(y>100?8:0))%16===0) col=chao[3]; if(l==="de"&&seeded(X*3.1+y*7.7)>.9) col=chao[3]; px(X,y,1,1,col); }
+  if(chefe){ x.fillStyle="rgba(255,40,60,.16)"; x.fillRect(0,0,192,108); }
+  return BGC[k]=c; }
+
+/* ---------- motor da cena ---------- */
+function rpgCena(cv,l){
+  const x=cv.getContext("2d"); x.imageSmoothingEnabled=false;
+  const sc={l,chefe:false,heroi:{lunge:0,flash:0,cor:rpgHeroi().arma[0]},en:null,anims:[],parts:[],amb:[],shake:0};
+  for(let i=0;i<22;i++) sc.amb.push({x:Math.random()*192,y:Math.random()*108,v:.15+Math.random()*.25,f:Math.random()*6});
+  sc.tween=(dur,fn,fim)=>sc.anims.push({t0:performance.now(),dur,fn,fim});
+  sc.entra=(nome,chefe)=>{ sc.chefe=!!chefe; sc.en={nome,x:220,dx:0,flash:0,morto:false,fase:Math.random()*6}; sc.tween(420,p=>{ sc.en.x=220-(220-(chefe?122:132))*(1-Math.pow(1-p,3)); }); };
+  sc.golpe=(mata,critico)=>{ sc.tween(380,p=>{ sc.heroi.lunge=Math.round(52*Math.sin(Math.PI*p)); },null);
+    setTimeout(()=>{ if(!sc.en) return; sc.en.flash=performance.now(); sc.corte=performance.now(); sc.corteForte=critico; sc.tween(220,p=>{ if(sc.en) sc.en.dx=Math.round(10*Math.sin(Math.PI*p)); });
+      somCorte(critico); if(mata) setTimeout(()=>{ if(sc.en){ explode(sc.en); sc.en.morto=true; } },200); },170); };
+  sc.ataque=()=>{ if(!sc.en||sc.en.morto) return; sc.tween(420,p=>{ if(sc.en) sc.en.dx=-Math.round(46*Math.sin(Math.PI*p)); });
+    setTimeout(()=>{ sc.heroi.flash=performance.now(); sc.shake=performance.now(); somImpacto(); },200); };
+  function explode(en){ const s=sprC(en.nome), d=s.getContext("2d").getImageData(0,0,s.width,s.height).data, z=SPR[en.nome].boss?2:2, ox=en.x+en.dx, oy=92-s.height*z;
+    for(let i=0;i<s.width*s.height;i+=1){ if(!d[i*4+3]||Math.random()<.35) continue; const X=i%s.width, Y=Math.floor(i/s.width);
+      sc.parts.push({x:ox+X*z,y:oy+Y*z,vx:(X-s.width/2)*.12+(Math.random()-.5)*1.6,vy:-Math.random()*2.6,c:`rgb(${d[i*4]},${d[i*4+1]},${d[i*4+2]})`,v:1}); } }
+  function desenha(now){
+    let sx=0,sy=0; if(now-sc.shake<260){ sx=Math.round((Math.random()-.5)*6); sy=Math.round((Math.random()-.5)*4); }
+    x.clearRect(0,0,192,108); x.drawImage(rpgBg(l,sc.chefe),sx,sy);
+    sc.amb.forEach(a=>{ if(l==="ja"){ a.y+=a.v; a.x-=a.v*.7+Math.sin(now/600+a.f)*.2; if(a.y>108){ a.y=-2; a.x=Math.random()*220; } if(a.x<-2) a.x=194;
+        x.fillStyle=a.f>3?"#ffb7cf":"#ff8fb2"; x.fillRect(Math.round(a.x)+sx,Math.round(a.y)+sy,2,1); }
+      else { a.x+=Math.sin(now/900+a.f)*.15; a.y+=Math.cos(now/1100+a.f)*.1; const on=Math.sin(now/300+a.f*3)>0;
+        x.fillStyle=on?"#fff3a0":"#9a8a3a"; x.fillRect(Math.round(a.x)+sx,Math.round(a.y*.75)+sy,1,1); } });
+    sc.anims=sc.anims.filter(a=>{ const p=Math.min(1,(now-a.t0)/a.dur); a.fn(p); if(p>=1){ a.fim&&a.fim(); return false; } return true; });
+    const hs=sprC("heroi",now-sc.heroi.flash<180?"vermelho":"",sc.heroi.cor), bob=Math.round(Math.sin(now/320));
+    const hx=30+sc.heroi.lunge+sx, hy=92-hs.height*2+bob+sy;
+    x.fillStyle="rgba(0,0,0,.35)"; x.fillRect(hx+6,92+sy,20,2);
+    x.drawImage(hs,hx,hy,hs.width*2,hs.height*2);
+    const en=sc.en; if(en&&!en.morto){ const s=sprC(en.nome,now-en.flash<140?"branco":""); const flut=en.nome==="hitodama"||en.nome==="rabe"?-10:0;
+      const ex=Math.round(en.x+en.dx)+sx, ey=92-s.height*2+Math.round(Math.sin(now/260+en.fase)*(flut?2:1))+flut+sy;
+      x.fillStyle="rgba(0,0,0,.35)"; x.fillRect(ex+6,92+sy,s.width*2-12,2); x.drawImage(s,ex,ey,s.width*2,s.height*2); }
+    if(sc.corte&&now-sc.corte<200&&en){ const p=(now-sc.corte)/200, cx=Math.round(en.x)+16, cy=70; x.fillStyle=sc.corteForte?"#ffe36a":"#ffffff";
+      for(let i=-14;i<=14;i++){ if(Math.abs(i)>14*(1-p)+2) continue; x.fillRect(cx+i,cy+i,2,1); if(sc.corteForte) x.fillRect(cx+i,cy-i,2,1); } }
+    sc.parts=sc.parts.filter(q=>{ q.x+=q.vx; q.y+=q.vy; q.vy+=.12; q.v-=.018; if(q.y>92){ q.y=92; q.vy*=-.3; q.vx*=.6; } x.globalAlpha=Math.max(0,q.v); x.fillStyle=q.c; x.fillRect(Math.round(q.x),Math.round(q.y),2,2); x.globalAlpha=1; return q.v>0; });
+  }
+  const loop=now=>{ if(!cv.isConnected){ sc.vivo=false; sc.aoSumir&&sc.aoSumir(); return; } try{ desenha(now); }catch(e){} requestAnimationFrame(loop); };
+  sc.vivo=true; requestAnimationFrame(loop); return sc;
+}
+function somCorte(forte){ tons(forte?[[1400,0,.05],[900,.03,.08],[1800,.08,.12]]:[[1200,0,.05],[700,.03,.07]],.035,"square"); }
+function somImpacto(){ tons([[140,0,.14],[90,.04,.18]],.07,"sawtooth"); }
+
+/* ---------- textos que sobem por cima da cena ---------- */
+function rpgFx(txt,xp,yp,cls){ const o=$("#rpgFx"); if(!o) return; const e=h("span",{class:"rpg-num "+(cls||""),text:txt,style:`left:${xp}%;top:${yp}%`}); o.append(e); setTimeout(()=>e.remove(),1000); }
+
+/* ---------- fila da expedição ---------- */
+function rpgFila(l,modo){
+  if(modo==="erros"){ return [...new Set(S.errs.filter(e=>e.lang===l).map(e=>e.id))].map(id=>C[l].byId[id]).filter(Boolean).slice(0,12).map(v=>({v,tipo:"rev"})); }
+  const due=dueList(l), nNovas=Math.max(0,novasHoje(l)-(dayRec(l).neu||0)), novas=newQueue(l).slice(0,nNovas);
+  const lee=new Set(leeches(l).map(v=>v.id));
+  const fila=[]; let ni=0; due.forEach((v,i)=>{ fila.push({v,tipo:"rev",chefe:lee.has(v.id)&&v.kind==="w"}); if(i%3===2&&ni<novas.length) fila.push({v:novas[ni++],tipo:"novo"}); });
+  while(ni<novas.length) fila.push({v:novas[ni++],tipo:"novo"});
+  // chefão: sanguessugas vão para o fim de cada andar; sem sanguessuga, o item mais esquecido do andar
+  const out=[]; for(let i=0;i<fila.length;i+=RPG_POR_ANDAR){ const a=fila.slice(i,i+RPG_POR_ANDAR); let c=a.findIndex(e=>e.chefe);
+    if(c<0&&a.length>=4){ let pior=-1,lp=-1; a.forEach((e,j)=>{ const it=S.items[e.v.id]; if(e.tipo==="rev"&&e.v.kind==="w"&&it&&(it.lapses||0)>lp){ lp=it.lapses||0; pior=j; } }); if(pior>=0&&lp>=1){ c=pior; a[c].chefe=true; } }
+    if(c>=0){ const [e]=a.splice(c,1); a.push(e); a.forEach((x,j)=>{ if(j<a.length-1) x.chefe=false; }); }
+    out.push(...a); }
+  return out;
+}
+function rpgFantasma(l){ const rs=rpgSt().runs[l]; const t=TODAY();
+  const sem=rs.filter(r=>{ const d=dayDiff(r.d,t); return d>=6&&d<=8; }); const ant=sem.length?sem:rs.filter(r=>dayDiff(r.d,t)>=2);
+  if(!ant.length) return null; return ant.reduce((a,b)=>b.k>a.k?b:a); }
+
+/* ---------- aba Jogo: acampamento ---------- */
+function renderJogo(m){
+  const l=L(); m.append(sechead("Jogo","戦"));
+  if(RPG.on&&RPG.view&&!RPG.view.isConnected) rpgFim("saiu",true);
+  const he=rpgHeroi(), R=REINO[l], fila=rpgFila(l), due=dueList(l).length, novas=fila.filter(e=>e.tipo==="novo").length, chef=fila.filter(e=>e.chefe).length;
+  const cv=h("canvas",{class:"rpg-cv",width:"192",height:"108"});
+  const capa=h("div",{class:"rpg"},h("div",{class:"rpg-stage"},cv,h("div",{class:"rpg-titulo"},h("b",{text:R.nome}),h("span",{text:"📍 "+R.lugar[dayDiff("2026-01-01",TODAY())%R.lugar.length]}))));
+  m.append(capa); const sc=rpgCena(cv,l); sc.entra(R.inimigos[new Date().getDate()%R.inimigos.length]);
+  const fan=rpgFantasma(l), runs=rpgSt().runs[l], rec=runs.reduce((a,r)=>Math.max(a,r.k),0);
+  const trava=travaNovas(l);
+  m.append(h("div",{class:"card stack"},
+    h("div",{class:"row"},h("div",{style:"flex:1;min-width:0"},h("div",{class:"eyebrow",style:"display:block",text:"Seu herói"}),h("b",{style:"font-size:1.15rem",text:he.titulo+" · nível "+he.lv}),h("div",{class:"small muted",text:"🗡 "+he.arma[1]+(he.lv<13?" · a próxima arma vem no nível "+(he.lv<7?7:13):"")})),
+      h("div",{class:"rpg-port"},(()=>{ const c=sprC("heroi","",he.arma[0]); const i=h("canvas",{width:String(c.width),height:String(c.height),class:"rpg-port-cv"}); i.getContext("2d").drawImage(c,0,0); return i; })())),
+    h("div",{class:"row small"},h("span",{class:"chip"+(due?" s2":""),text:due?"⚔️ "+due+" revisões":"sem revisões vencidas"}),h("span",{class:"chip",text:"✨ "+novas+" palavras novas"}),chef?h("span",{class:"chip s1",text:"👹 "+chef+" chefão(ões)"}):null),
+    trava?h("div",{class:"tip small",text:trava}):null,
+    fila.length?h("button",{class:"btn primary wide",text:"⚔️ Começar expedição ("+fila.length+" inimigos)",onclick:()=>rpgComeca(l,"dia")})
+      :h("div",{class:"stack"},h("p",{text:"Área limpa por hoje ✓ Nenhum inimigo vencido. Volte amanhã (ou faça a escuta em Praticar)."}),
+        S.errs.some(e=>e.lang===l)?h("button",{class:"btn primary wide",text:"🩹 Expedição do banco de erros",onclick:()=>rpgComeca(l,"erros")}):null),
+    h("div",{class:"small muted",text:(fan?"👻 Seu fantasma ("+brDate(fan.d)+") derrotou "+fan.k+" inimigos. Passe dele hoje. ":"👻 Daqui a uma semana você enfrenta o seu próprio fantasma. ")+(rec?"Recorde: "+rec+".":"")})));
+  m.append(bestiario(l));
+}
+function bestiario(l){ const lee=leeches(l);
+  return h("details",{class:"card stack",open:lee.length?"":null},h("summary",{},h("b",{text:"👹 Bestiário · sanguessugas ("+lee.length+")"})),
+    h("p",{class:"small muted",text:"Palavras esquecidas 3 vezes ou mais viram chefões. Repetir não resolve; um gancho resolve: uma palavra em português com som parecido + uma cena absurda com o significado (método da palavra-chave)."}),
+    ...lee.map(v=>{ const it=S.items[v.id]; const ta=h("textarea",{rows:"2",placeholder:"Seu gancho…",value:it.mnemo||""});
+      return h("div",{class:"stack",style:"gap:6px;border-top:1px solid var(--line);padding-top:8px"},h("div",{class:"row"},h("b",{lang:l,style:"font-size:1.2rem",text:v.w}),v.r?h("span",{class:"kana",text:v.r}):null,h("span",{text:"= "+v.m}),h("span",{class:"spacer"}),audioBtn(sayW(v),l)),ta,
+        h("div",{class:"row"},h("button",{class:"btn small",text:"Salvar gancho",onclick:()=>{ it.mnemo=ta.value.trim(); save(); toast("Gancho salvo"); }}))); }));
+}
+
+/* ---------- expedição ---------- */
+function rpgComeca(l,modo){
+  const fila=rpgFila(l,modo); if(!fila.length){ render(); return; }
+  stopAudio(); const m=$("#main"); m.innerHTML=""; window.scrollTo(0,0);
+  Object.assign(RPG,{on:true,l,modo,fila,vida:RPG_VIDA,k:0,ok:0,no:0,rev:0,xp0:S.xp||0,t0:Date.now(),idx:0,andar:1,noAndar:0,escudo:false,fogo:false,fan:rpgFantasma(l),passouFan:false,cur:null,golpeado:false});
+  const cv=h("canvas",{class:"rpg-cv",width:"192",height:"108"});
+  RPG.hud=h("div",{class:"rpg-hud"}); RPG.tag=h("div",{class:"rpg-tag"}); RPG.host=h("div",{class:"stack rpg-q"});
+  RPG.view=h("div",{class:"rpg stack"},h("div",{class:"row"},h("button",{class:"btn ghost small",text:"← Sair",onclick:()=>rpgFim("pausa")}),h("span",{class:"spacer"}),h("span",{class:"small muted",text:REINO[l].nome})),
+    RPG.hud,h("div",{class:"rpg-stage"},cv,h("div",{id:"rpgFx",class:"rpg-fx"}),RPG.tag),RPG.host);
+  m.append(RPG.view); RPG.cena=rpgCena(cv,l); RPG.cena.aoSumir=()=>{ if(RPG.on) rpgFim("saiu",true); };
+  rpgHud(); rpgProximo();
+}
+function rpgHud(){ if(!RPG.hud) return; const pv=Math.max(0,RPG.vida), fan=RPG.fan;
+  RPG.hud.innerHTML=""; [
+    h("div",{class:"rpg-vida"},h("span",{text:"❤"}),h("div",{class:"rpg-bar"},h("i",{style:`width:${pv}%;background:${pv>50?"#4cc46a":pv>25?"#f0b93a":"#e0503a"}`})),h("b",{text:pv})),
+    h("span",{class:"rpg-pill",text:"Andar "+RPG.andar+" · "+Math.min(RPG.noAndar+1,RPG_POR_ANDAR)+"/"+RPG_POR_ANDAR}),
+    h("span",{class:"rpg-pill",text:"⚔️ "+RPG.k}),
+    COMBO>=2?h("span",{class:"rpg-pill fogo",text:"🔥 "+COMBO}):null,
+    RPG.escudo?h("span",{class:"rpg-pill",text:REINO[RPG.l].escudo[0]}):null, RPG.fogo?h("span",{class:"rpg-pill",text:REINO[RPG.l].fogo[0]+" ×1,5"}):null,
+    fan?h("span",{class:"rpg-pill"+(RPG.passouFan?" ok":""),text:"👻 "+fan.k}):null].forEach(x=>x&&RPG.hud.append(x)); }
+function rpgProximo(){
+  if(!RPG.on) return;
+  if(RPG.vida<=0) return rpgFim("derrota");
+  if(!RPG.fila.length) return rpgFim("vitoria");
+  const e=RPG.fila.shift(), l=RPG.l, v=e.v; RPG.cur=e; RPG.golpeado=false;
+  const R=REINO[l], nome=e.chefe?R.chefe:R.inimigos[rpgHash(v.id)%R.inimigos.length];
+  RPG.cena.entra(nome,e.chefe);
+  const it=S.items[v.id];
+  RPG.tag.className="rpg-tag"+(e.chefe?" chefe":e.tipo==="novo"?" novo":"");
+  RPG.tag.textContent=e.chefe?"👹 Chefão · "+SPR[nome].nome:SPR[nome].nome+(e.tipo==="novo"?" · palavra nova":e.volta?" · voltou!":v.kind==="g"?" · gramática":" · estágio "+(it?it.st:1));
+  rpgHud(); RPG.host.innerHTML="";
+  const fim=ok=>rpgDepois(e,ok);
+  if(e.tipo==="novo"){ const b=h("div",{class:"stack"}); RPG.host.append(b); learnWord(v,b,fim); }
+  else if(e.chefe&&v.kind==="w") RPG.host.append(vxType(v,fim));
+  else RPG.host.append(reviewStep(v)(fim));
+  if(e.chefe&&!e.volta) setTimeout(()=>rpgFx(l==="ja"?"ボス!":"Boss!",66,42,"chefe"),300);
+}
+/* chamado no momento da resposta (via tally): anima golpe ou dano */
+function rpgResposta(ok,xp){
+  if(!RPG.on||!RPG.cena) return; const e=RPG.cur, l=RPG.l;
+  if(ok){ RPG.ok++; const crit=xp>=8||!!(e&&e.chefe); RPG.cena.golpe(true,crit); RPG.golpeado=true;
+    rpgFx((crit?(l==="ja"?"会心! ":"Kritisch! "):"")+"-"+(e&&e.chefe?3:1),66,30,crit?"crit":"");
+    if(RPG.fogo){ addDay(l,{xp:Math.max(1,Math.round(xp/2))}); } }
+  else { RPG.no++; RPG.cena.ataque(); const dano=RPG.escudo?0:(e&&e.chefe?25:15);
+    if(RPG.escudo){ RPG.escudo=false; setTimeout(()=>rpgFx(REINO[l].escudo[0]+" protegeu!",18,30,"cura"),220); }
+    else { RPG.vida-=dano; setTimeout(()=>rpgFx("-"+dano,20,34,"dano"),220); try{ navigator.vibrate&&navigator.vibrate([30,40,60]); }catch(x){} } }
+  rpgHud();
+}
+function rpgDepois(e,ok){
+  if(!RPG.on) return;
+  if(e.tipo!=="novo") RPG.rev++;
+  if(ok){ RPG.k++; RPG.noAndar++;
+    if(e.chefe){ addDay(RPG.l,{xp:20}); setTimeout(()=>{ try{ fanfarra("perfeito"); confetti(60); }catch(x){} },100); }
+    if(RPG.fan&&!RPG.passouFan&&RPG.k>RPG.fan.k){ RPG.passouFan=true; addDay(RPG.l,{xp:15}); toast("👻 Você passou o seu fantasma de "+brDate(RPG.fan.d)+"! +15 XP",4000); } }
+  else { const volta={...e,volta:true,tipo:e.tipo==="novo"?"rev":e.tipo}; RPG.fila.splice(Math.min(3,RPG.fila.length),0,volta); RPG.noAndar++; }
+  const lee=e.chefe&&e.v.kind==="w"&&S.items[e.v.id]&&(S.items[e.v.id].lapses||0)>=3;
+  const segue=()=>{ if(RPG.noAndar>=RPG_POR_ANDAR&&RPG.fila.length&&RPG.vida>0){ RPG.noAndar=0; RPG.andar++; RPG.fogo=false; rpgBencao(); } else rpgProximo(); };
+  if(lee&&!S.items[e.v.id].mnemo&&RPG.vida>0){ rpgGancho(e.v,segue); return; }
+  setTimeout(segue,ok?380:150);
+}
+function rpgGancho(v,segue){ const l=RPG.l, it=S.items[v.id]; RPG.host.innerHTML="";
+  const ta=h("textarea",{rows:"2",placeholder:"Ex.: "+(l==="ja"?"経験 けいけん → 'quei quem' queimou a mão: experiência":"die Erfahrung → 'era fã' de fazer: experiência")});
+  RPG.host.append(h("div",{class:"card stack"},h("h3",{text:"👹 Prenda este chefão com um gancho"}),h("div",{class:"row"},h("b",{lang:l,style:"font-size:1.4rem",text:v.w}),v.r?h("span",{class:"kana",text:v.r}):null,h("span",{text:"= "+v.m}),h("span",{class:"spacer"}),audioBtn(sayW(v),l)),
+    h("p",{class:"small muted",text:"Ele já fugiu da sua memória 3 vezes. Um som parecido em português + uma cena absurda com o significado."}),ta,
+    h("div",{class:"row"},h("button",{class:"btn primary",text:"Salvar e seguir",onclick:()=>{ const t=ta.value.trim(); if(t){ it.mnemo=t; save(); toast("Gancho salvo"); } segue(); }}),h("button",{class:"btn",text:"Agora não",onclick:segue})))); }
+function rpgBencao(){ const l=RPG.l, R=REINO[l]; RPG.host.innerHTML=""; RPG.cena.en=null; fanfarra("bloco");
+  const ops=shuffle(["cura","escudo","fogo","cha"]).slice(0,3);
+  const usa=k=>{ if(k==="cura") RPG.vida=Math.min(RPG_VIDA,RPG.vida+35); if(k==="cha") RPG.vida=RPG.vida<RPG_VIDA/2?RPG_VIDA:Math.min(RPG_VIDA,RPG.vida+20); if(k==="escudo") RPG.escudo=true; if(k==="fogo") RPG.fogo=true;
+    rpgFx(R[k][0]+" "+R[k][1],34,30,"cura"); rpgHud(); setTimeout(rpgProximo,450); };
+  RPG.host.append(h("div",{class:"card stack rpg-bencao"},h("div",{class:"eyebrow",text:"Andar "+(RPG.andar-1)+" limpo · descanso"}),h("h3",{text:"Escolha uma bênção"}),
+    ...ops.map((k,i)=>h("button",{class:"opt","data-k":String(i+1),onclick:()=>usa(k)},h("span",{style:"font-size:1.6rem;margin-right:10px",text:R[k][0]}),h("b",{text:R[k][1]}),h("span",{class:"small muted",text:" · "+R[k][2]}))))); }
+function rpgFim(motivo,silencioso){
+  if(!RPG.on) return; RPG.on=false; stopAudio(); const l=RPG.l, mins=Math.round((Date.now()-RPG.t0)/60000), xp=(S.xp||0)-RPG.xp0;
+  const reg={d:TODAY(),k:RPG.k,ok:RPG.ok,no:RPG.no,andar:RPG.andar,min:mins,fim:motivo,modo:RPG.modo};
+  if(RPG.ok+RPG.no>0){ const rs=rpgSt().runs[l]; rs.unshift(reg); if(rs.length>60) rs.length=60; addDay(l,{rev:RPG.rev,...(mins>=1?{min:mins}:{})}); }
+  save(); refreshChrome(); if(silencioso||!RPG.host||!RPG.host.isConnected) return;
+  RPG.cena.en=motivo==="vitoria"?null:RPG.cena.en; RPG.tag.textContent=""; RPG.host.innerHTML="";
+  const t={vitoria:["🏯","Vitória! Área limpa"],derrota:["💀","Você desmaiou"],pausa:["⛺","Expedição pausada"]}[motivo]||["⛺","Expedição pausada"];
+  if(motivo==="vitoria") setTimeout(()=>{ try{ fanfarra("metas"); confetti(110); }catch(x){} },150);
+  const fan=RPG.fan;
+  RPG.host.append(h("div",{class:"card stack",style:"text-align:center"},h("div",{style:"font-size:2.6rem",text:t[0]}),h("h2",{text:"Fim da expedição · "+t[1]}),
+    h("div",{class:"stats"},h("div",{class:"stat"},h("b",{text:RPG.k}),h("span",{text:"inimigos"})),h("div",{class:"stat"},h("b",{text:RPG.ok}),h("span",{text:"acertos"})),h("div",{class:"stat"},h("b",{text:RPG.no}),h("span",{text:"erros"})),h("div",{class:"stat"},h("b",{text:"+"+fmt(xp)}),h("span",{text:"XP"}))),
+    fan?h("p",{class:"small",text:RPG.passouFan?"👻 Você venceu o seu fantasma de "+brDate(fan.d)+" ("+fan.k+" inimigos).":"👻 O fantasma de "+brDate(fan.d)+" fez "+fan.k+". Faltaram "+(fan.k-RPG.k+1)+"."}):null,
+    motivo==="derrota"?h("p",{class:"small muted",text:"Nada se perde: cada acerto já foi salvo e os inimigos que sobraram esperam você."}):null,
+    motivo==="pausa"&&RPG.fila.length?h("p",{class:"small muted",text:RPG.fila.length+" inimigo(s) esperam você no acampamento."}):null,
+    h("div",{class:"row",style:"justify-content:center"},h("button",{class:"btn primary",text:"Voltar ao acampamento",onclick:()=>{ TAB="jogo"; render(); }}))));
+}
+/* liga o jogo às respostas do app: toda resposta passa por tally() */
+{ const _tally=tally; tally=function(l,skill,ok,xp){ const r=_tally.apply(this,arguments); try{ if(RPG.on) rpgResposta(ok,xp==null?(ok?5:1):xp); }catch(e){} return r; }; }
 
 
 </script>

@@ -8,7 +8,7 @@ on:
     - cron: "23 8 6 * *"     # dia 6, 05h23 de Brasília
   push:
     branches: [main]
-    paths: ["lm2/src/c_*.js", "lm2/src/w3d_acao.js", "lm2/dados/exemplos.json", "lm2/src/audio_frases.py", "lm2/src/frases_app.js"]
+    paths: ["lm2/src/c_*.js", "lm2/dados/exemplos.json", "lm2/src/audio_frases.py", "lm2/src/frases_app.js"]
   workflow_dispatch:
 
 permissions:
