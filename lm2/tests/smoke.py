@@ -98,6 +98,17 @@ async def tela(br, vp, nome):
     confere(fimJogo, f"{nome}: expedição do Jogo até o fim")
     confere(await pg.evaluate("S.rpg.runs.ja.length>=1 && S.rpg.runs.ja[0].ok+S.rpg.runs.ja[0].no>0"), f"{nome}: expedição registrada (fantasma da semana que vem)")
     await pg.click('button:has-text("Voltar ao acampamento")'); await pg.wait_for_timeout(200)
+    # v4: aquecimento do chefão não mexe na agenda; leitura/artigo; save antigo (v3) ganha os campos novos sem perder runs
+    confere(await pg.evaluate("""(()=>{ const v=C.ja.words[0], it=ensure(v.id); it.st=3; it.S=3; it.D=5; it.ultRev=addDays(TODAY(),-5); it.due=TODAY(); const a=JSON.stringify(it); RPG.on=true; RPG.fase=1; grade(v,true,{rec:true}); const igual=JSON.stringify(it)===a; RPG.fase=2; grade(v,true,{easy:true}); RPG.on=false; RPG.fase=0; return igual&&it.due>TODAY(); })()"""), f"{nome}: etapas do chefão contam uma revisão só")
+    confere(await pg.evaluate("""(()=>{ const ws=C.ja.words.filter(v=>temGuarda(v)); return ws.length>150 && ws.every(v=>{ const q=quaseNomes(v).map(x=>x[0]); return q.length===2&&!q.includes(v.r)&&q[0]!==q[1]; }); })()"""), f"{nome}: leituras quase iguais nunca repetem a certa")
+    confere(await pg.evaluate("""(()=>{ const g=S.rpg; S.rpg={runs:{ja:[{d:'2026-12-19',k:9,ok:9,no:1}],de:[]}}; const m=rpgM('ja'); const ok=m.cap===0&&S.rpg.runs.ja[0].k===9; S.rpg=g; return ok; })()"""), f"{nome}: progresso da versão 3 preservado")
+    for l in ("ja", "de"):
+        for c in range(5):
+            await pg.evaluate(f"""(()=>{{ setLang('{l}'); rpgM('{l}').cap={c}; rpgM('{l}').prog=99; C['{l}'].words.slice(0,2).forEach(v=>{{ const it=ensure(v.id); it.st=3; it.S=3; it.D=5; it.ultRev=addDays(TODAY(),-5); it.due=TODAY(); }}); selectTab('jogo'); rpgComeca('{l}','dia'); }})()""")
+            await pg.wait_for_timeout(350)
+            confere(await pg.evaluate("!window.__rpgErro && RPG.fila.slice(-1)[0].guardiao===true"), f"{nome}: capítulo {c+1} ({l}) abre com guardião")
+            await pg.evaluate("rpgFim('pausa')"); await pg.wait_for_timeout(100)
+    confere(await pg.evaluate("window.__rpgErro||null") is None, f"{nome}: cena do Jogo sem erro")
     # chefão, abas
     await pg.evaluate("setLang('ja'); TAB='trilha'; trilhaSeg='gram'; render()"); await pg.wait_for_timeout(200)
     await pg.locator('button:has-text("Exame do nível")').first.click()
