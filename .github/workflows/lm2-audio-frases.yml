@@ -1,6 +1,6 @@
 name: lm2-audio-frases
 
-# Grava (voz sintética) as frases do Language Master 2: VOICEVOX no japonês, Piper/Thorsten no alemão.
+# Grava (voz sintética) as frases do Language Master 2: VOICEVOX no japonês, Supertonic 3 no alemão (conferido pelo Whisper).
 # Roda à mão (Actions -> lm2-audio-frases -> Run workflow), quando o conteúdo do app ou os exemplos mudam,
 # e no dia 6 de cada mês. Só grava o que falta; se não der tempo, a próxima rodada continua.
 on:
@@ -8,7 +8,7 @@ on:
     - cron: "23 8 6 * *"     # dia 6, 05h23 de Brasília
   push:
     branches: [main]
-    paths: ["lm2/src/c_*.js", "lm2/dados/exemplos.json", "lm2/src/audio_frases.py", "lm2/src/frases_app.js"]
+    paths: ["lm2/src/c_*.js", "lm2/dados/exemplos.json", "lm2/src/audio_frases.py", "lm2/src/frases_app.js", "lm2/src/rpg_lore.js", "lm2/src/catfix.js"]
   workflow_dispatch:
 
 permissions:
@@ -19,9 +19,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  frases:
+  japones:
     runs-on: ubuntu-24.04
-    timeout-minutes: 200
+    timeout-minutes: 330
     services:
       voicevox:
         image: voicevox/voicevox_engine:cpu-0.25.2
@@ -29,30 +29,71 @@ jobs:
           - 50021:50021
     steps:
       - uses: actions/checkout@v7
-
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-
       - name: Dependências
         run: |
-          pip install -r requirements.txt piper-tts==1.8.0
-          python -m piper.download_voices de_DE-thorsten-medium --data-dir voz
+          pip install -r requirements.txt
           command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
-
       - name: Esperar o VOICEVOX
         run: |
           for i in $(seq 1 60); do curl -sf localhost:50021/version && exit 0; sleep 5; done
           echo "VOICEVOX nao subiu" && exit 1
-
-      - name: Gravar frases
-        env:
-          MINUTOS: "150"
-        run: python lm2/src/audio_frases.py
-
-      - name: Commit
+      - name: Gravar
+        run: python lm2/src/audio_frases.py grava ja 0 1
+      - uses: actions/upload-artifact@v7
         if: always()
+        with:
+          name: audio-ja
+          path: novo/
+          if-no-files-found: ignore
+          retention-days: 2
+
+  alemao:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Dependências
         run: |
+          pip install -r requirements.txt supertonic==1.3.1 faster-whisper num2words soundfile
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Gravar e conferir
+        run: python lm2/src/audio_frases.py grava de ${{ matrix.parte }} 4
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: audio-de-${{ matrix.parte }}
+          path: novo/
+          if-no-files-found: ignore
+          retention-days: 2
+
+  junta:
+    needs: [japones, alemao]
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v8
+        with:
+          path: novo
+      - name: Índice e commit
+        run: |
+          pip install -r requirements.txt
+          mkdir -p novo && python lm2/src/audio_frases.py junta && rm -rf novo
           git config user.name "github-actions[bot]"
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
           git add -A lm2/audio/f lm2/dados/audio-frases.json

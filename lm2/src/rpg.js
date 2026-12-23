@@ -20,7 +20,7 @@ function rpgBalao(lista,chance){ if(Math.random()>chance) return; const [t,k]=pi
 /* ---------- fila da expedição ---------- */
 function rpgFila(l,modo){
   if(modo==="erros"){ return [...new Set(S.errs.filter(e=>e.lang===l).map(e=>e.id))].map(id=>C[l].byId[id]).filter(Boolean).slice(0,12).map(v=>({v,tipo:"rev"})); }
-  const due=dueList(l), nNovas=Math.max(0,novasHoje(l)-(dayRec(l).neu||0)), novas=newQueue(l).slice(0,nNovas);
+  const due=dueList(l), nNovas=Math.min(8,Math.max(0,novasHoje(l)-(dayRec(l).neu||0))), novas=newQueue(l).slice(0,nNovas);
   const lee=new Set(leeches(l).map(v=>v.id));
   const fila=[]; let ni=0; due.forEach((v,i)=>{ fila.push({v,tipo:"rev",chefe:lee.has(v.id)&&v.kind==="w"}); if(i%3===2&&ni<novas.length) fila.push({v:novas[ni++],tipo:"novo"}); });
   while(ni<novas.length) fila.push({v:novas[ni++],tipo:"novo"});
@@ -58,7 +58,7 @@ function renderJogo(m){
   m.append(h("div",{class:"row"},h("div",{style:"flex:1"},sechead("Jogo","戦")),musBotao()));
   m.append(h("div",{class:"rpg"},h("div",{class:"rpg-stage"},cv,h("div",{class:"rpg-titulo"},h("b",{text:R.vila}),h("span",{text:nv?nv+" de 8 construções · "+nf+" palavras firmes":"a névoa ainda cobre tudo"})),due?h("div",{class:"rpg-tag baixo",text:"🌫 "+due+(due>1?" palavras":" palavra")+" na névoa"}):null)));
   rpgCena(cv,l,{reg:"vila_"+l,vila:nv,luz:luzDaHora(),nevoa:Math.min(1,.05+due/40),arma:he.i});
-  if(MUS.on){ if(MUS.l===l) MUS.modo="vila"; else musPara(); }
+  if(MUS.on&&MUS.l!==l) musPara(); MUS.luz=1; setTimeout(()=>{ if(!RPG.on&&cv.isConnected) musInicia(l,"vila"); },80);
   const fan=rpgFantasma(l), rec=rpgSt().runs[l].reduce((a,r)=>Math.max(a,r.k),0), trava=travaNovas(l), prox=VILA_N[nv];
   const barra=(v,mx,cor)=>h("div",{class:"rpg-bar"},h("i",{style:`width:${Math.min(100,100*v/mx)}%;background:${cor}`}));
   m.append(h("div",{class:"card stack"},
@@ -71,7 +71,7 @@ function renderJogo(m){
       :h("div",{class:"stack"},h("p",{text:"A névoa recuou por hoje ✓ Nenhuma palavra vencida. Volte amanhã (ou faça a escuta em Praticar)."}),
         S.errs.some(e=>e.lang===l)?h("button",{class:"btn primary wide",text:"🩹 Expedição do banco de erros",onclick:()=>rpgComeca(l,"erros")}):null),
     h("div",{class:"small muted",text:he.titulo+" · nível "+he.lv+" · 🗡 "+he.arma+(he.i<2?" (a próxima vem no nível "+(he.i?13:7)+")":"")+". "+(fan?"👻 Seu fantasma de "+brDate(fan.d)+" anda à sua frente: "+fan.k+" inimigos. ":"👻 Daqui a uma semana você enfrenta o seu próprio fantasma. ")+(rec?"Recorde: "+rec+". ":"")+(prox?"🏠 Próxima construção: "+R.casas[nv]+" (faltam "+(prox-nf)+" palavras firmes).":"🏮 Vila completa!")})));
-  m.append(ceuMemoria(l),bestiario(l),rpgDiario(l));
+  m.append(portaoCard(l),ceuMemoria(l),bestiario(l),rpgDiario(l));
 }
 function rpgDiario(l){ const M=rpgM(l), R=CAPS[l], box=h("div",{class:"stack"});
   return h("details",{class:"card stack"},h("summary",{},h("b",{text:"📜 História e troféus ("+M.trof+"/5)"})),h("p",{class:"small muted",text:"Cada guardião vencido deixa um troféu que vale para sempre neste idioma. Toque num capítulo para ouvir a história de novo."}),

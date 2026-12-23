@@ -2,9 +2,9 @@
 /* ---- áudio gravado das palavras (pasta audio/; cai na voz do aparelho se não houver) ---- */
 const AUDIO_TXT={};
 function buildAudioIndex(){
-  for(const l of ["ja","de"]) C[l].words.forEach(v=>{ const f=AUDIO_MAP[l+":"+(v.catKey||v.w)]||AUDIO_MAP[l+":"+v.w]||(v.art&&AUDIO_MAP[l+":"+v.art+" "+v.w])||AUDIO_MAP[l+":"+v.w.replace(/\s*\(sich\)/,"")]; if(f) AUDIO_TXT[l+"|"+sayW(v)]=f; });
+  for(const l of ["ja","de"]) C[l].words.forEach(v=>{ const cr=v.catKey&&CAT_FIXM[l].get(v.catKey), mudou=cr&&cr.w!==v.catKey, f=(!mudou&&AUDIO_MAP[l+":"+(v.catKey||v.w)])||AUDIO_MAP[l+":"+v.w]||(v.art&&AUDIO_MAP[l+":"+v.art+" "+v.w])||AUDIO_MAP[l+":"+v.w.replace(/\s*\(sich\)/,"")]; if(f) AUDIO_TXT[l+"|"+sayW(v)]=f; });
   (DATA.n2||[]).forEach(a=>{ const f=AUDIO_MAP["ja:"+a[0]]; if(f){ AUDIO_TXT["ja|"+a[0]]=f; if(a[1]) AUDIO_TXT["ja|"+a[1]]=f; } });
-  Object.values(DE_CAT.lists).forEach(lst=>lst.forEach(a=>{ const f=AUDIO_MAP["de:"+a[0]]; if(f){ AUDIO_TXT["de|"+a[0]]=f; AUDIO_TXT["de|"+a[0].replace(/^(der|die|das)\s+/,"")]=f; } }));
+  Object.values(DE_CAT.lists).forEach(lst=>lst.forEach(a=>{ const cr=CAT_FIXM.de.get(a[0]); if(cr===null||(cr&&cr.w!==a[0])) return; const f=AUDIO_MAP["de:"+a[0]]; if(f){ AUDIO_TXT["de|"+a[0]]=f; AUDIO_TXT["de|"+a[0].replace(/^(der|die|das)\s+/,"")]=f; } }));
   if(typeof W3D!=="undefined") W3D.forEach(env=>env.objs.forEach(o=>{ const fj=AUDIO_MAP["ja:"+o[1]], fd=AUDIO_MAP["de:"+o[3]]; if(fj){ AUDIO_TXT["ja|"+o[2]]=AUDIO_TXT["ja|"+o[2]]||fj; } if(fd) AUDIO_TXT["de|"+o[3]]=fd; }));
   (DE_DIAG||[]).forEach(a=>{ const w=a[0].replace(/^(der|die|das)\s+/,""); const f=AUDIO_MAP["de:"+w]; if(f){ AUDIO_TXT["de|"+a[0]]=f; AUDIO_TXT["de|"+w]=f; } });
 }
@@ -30,18 +30,18 @@ const catKnown=k=>{ const c=S.catalog[k]; if(!c) return null; const st=catStats(
 function knowledge(){
   const learned=(l,lvl)=>C[l].words.filter(v=>v.lvl===lvl&&isKnown(v)).length;
   const n3q=C.ja.words.filter(v=>v.lvl==="N3"), n3known=1707+n3q.filter(isKnown).length;
-  const n2=catKnown("n2"), n2N=DATA.n2.length; const n2k=Math.min(n2N,Math.round((n2?n2.rate*n2N:0))+learned("ja","N2"));
+  const n2=catKnown("n2"), n2N=catStats("n2").N; const n2k=Math.min(n2N,Math.round((n2?n2.rate*n2N:0))+learned("ja","N2"));
   const ja=[["N5",710,710],["N4",650,663],["N3",n3known,2078],["N2",n2k,n2N,!n2]];
-  const de=["A1","A2","B1"].map(lv=>{ const c=catKnown("de"+lv), N=DE_CAT.lists[lv].length; return [lv,Math.min(N,Math.round(c?c.rate*N:0)+learned("de",lv)),N,!c]; });
+  const de=["A1","A2","B1"].map(lv=>{ const c=catKnown("de"+lv), N=catStats("de"+lv).N; return [lv,Math.min(N,Math.round(c?c.rate*N:0)+learned("de",lv)),N,!c]; });
   return {ja,de,jaTotal:ja.reduce((a,x)=>a+x[1],0),deTotal:de.reduce((a,x)=>a+x[1],0)};
 }
 function knowledgeCard(compact){
-  const k=knowledge(), row=(l,[lv,a,N,todo])=>h("div",{class:"meter"},h("span",{text:lv}),h("div",{class:"bar"},h("i",{class:"grow",style:`width:${100*a/N}%;background:${todo?"var(--line)":"var(--ok)"}`})),h("span",{class:"v",text:todo?"medir ⚡":Math.round(100*a/N)+"%"}));
+  const k=knowledge(), row=(l,[lv,a,N,todo])=>h("div",{class:"meter"},h("span",{text:lv}),h("div",{class:"bar"},h("i",{class:"grow",style:`width:${100*a/N}%;background:${todo?"var(--line)":"var(--ok)"}`})),h("span",{class:"v",text:todo?"abrir portão":Math.round(100*a/N)+"%"}));
   return h("div",{class:"card stack"},h("h3",{text:"Seu conhecimento (atualiza sozinho)"}),
     h("div",{class:"row"},h("span",{class:"chip s2",text:"日本語 ~"+fmt(k.jaTotal)+" palavras"}),h("span",{class:"chip",style:"background:var(--de-soft);color:var(--de)",text:"Deutsch ~"+fmt(k.deTotal)+" palavras"})),
     compact?null:h("div",{class:"small",style:"font-weight:700",text:"Japonês"}), ...(compact?[]:k.ja.map(x=>row("ja",x))),
     compact?null:h("div",{class:"small",style:"font-weight:700",text:"Alemão"}), ...(compact?[]:k.de.map(x=>row("de",x))),
-    h("div",{class:"tiny muted",text:"Conta o seu diagnóstico (catálogo ⚡) + cada palavra que chega ao estágio 5 nas revisões. Níveis cinza: faça a amostra no catálogo."}));
+    h("div",{class:"tiny muted",text:"Conta o seu diagnóstico + cada palavra que chega ao estágio 5 nas revisões. Níveis cinza: abra o Portão das Palavras, no Jogo."}));
 }
 /* nível do alemão a partir dos catálogos A1/A2/B1 */
 function updateDeLevel(){
@@ -81,9 +81,9 @@ function pulse(el){ if(!el||REDUCED()) return; el.classList.remove("pulse"); voi
 function voiceCard(){
   const n=Object.keys(AUDIO_MAP).length, st=(l)=>{ const v=voiceFor(l); return v?"✓ "+v.name:(VOICES.length?"✕ sem voz instalada":"carregando…"); };
   return h("div",{class:"card stack"},h("h3",{text:"Áudio e vozes"}),
-    h("p",{class:"small",text:n+" palavras têm áudio gravado (nativo ou VOICEVOX) e tocam mesmo sem voz no aparelho. Frases e o resto usam a voz do aparelho."}),
+    h("p",{class:"small",text:Object.keys(AUDIO_TXT).length+" gravações: palavras (muitas de falantes nativos), frases, trechos e falas do jogo. As frases alternam vozes de homem e de mulher. A voz do aparelho só entra no que ainda não foi gravado."}),
     h("div",{class:"row"},h("span",{class:"small",style:"min-width:6em",text:"日本語"}),h("span",{class:"small muted",text:st("ja")}),h("span",{class:"spacer"}),h("button",{class:"btn small",text:"▶ Testar frase",onclick:()=>speak("今日も一緒に日本語を勉強しましょう。","ja")}),h("button",{class:"btn small",text:"▶ Palavra gravada",onclick:()=>{ const v=C.ja.words.find(x=>clipFor(sayW(x),"ja")); v?speak(sayW(v),"ja"):toast("Sem áudio gravado"); }})),
     h("div",{class:"row"},h("span",{class:"small",style:"min-width:6em",text:"Deutsch"}),h("span",{class:"small muted",text:st("de")}),h("span",{class:"spacer"}),h("button",{class:"btn small",text:"▶ Testar frase",onclick:()=>speak("Heute lernen wir zusammen Deutsch.","de")}),h("button",{class:"btn small",text:"▶ Palavra gravada",onclick:()=>{ const v=C.de.words.find(x=>clipFor(sayW(x),"de")); v?speak(sayW(v),"de"):toast("Sem áudio gravado"); }})),
     h("label",{class:"row small"},h("input",{type:"checkbox",checked:S.settings.sounds,onchange:e=>{ S.settings.sounds=e.target.checked; save(); }}),"Sons curtos de acerto"),
-    h("details",{},h("summary",{class:"small",text:"Créditos dos áudios"}),h("p",{class:"tiny muted",text:"Áudio nativo: Wikimedia Commons (Wiktionary, Lingua Libre), licenças CC BY / CC BY-SA / CC0 — lista completa em audio/CREDITOS.md no repositório. Japonês sintético: VOICEVOX:四国めたん."})));
+    h("details",{},h("summary",{class:"small",text:"Créditos dos áudios"}),h("p",{class:"tiny muted",text:"Áudio nativo: Wikimedia Commons (Wiktionary, Lingua Libre), licenças CC BY / CC BY-SA / CC0 — lista completa em audio/CREDITOS.md no repositório. Voz sintética em japonês: VOICEVOX:四国めたん, VOICEVOX:玄野武宏, VOICEVOX:九州そら, VOICEVOX:春日部つむぎ, VOICEVOX:ずんだもん. Voz sintética em alemão: Supertonic 3 (Supertone Inc., Open RAIL-M). Música do jogo: arranjos próprios, “Sakura Sakura” (tradicional) e o Minueto em sol de Petzold, em domínio público, tocados com o banco de sons FluidR3 GM (MIT)."})));
 }

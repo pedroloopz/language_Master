@@ -2,7 +2,8 @@
 /* ---- exemplos (Tatoeba com tradução em português; reserva: dicionário em inglês) e áudio das palavras do catálogo.
         Ficam em dados/ e carregam depois da abertura, para o app abrir rápido. ---- */
 let EXTRA={ja:{},de:{}};
-function exFor(l,key){ const e=EXTRA[l]&&EXTRA[l][key]; return e?{ex:[e[0],e[1]||"",e[2]],exEn:e[3]==="en"}:null; }
+const FIX_EXM=new Map(FIX_EX.map(x=>[x[0],x]));
+function exFor(l,key){ if(l==="de"){ const c=CAT_FIXM.de.get(key), f=FIX_EXM.get(c&&c.w!==key?c.w:key); if(f) return {ex:[f[1],"",f[2]],exEn:false}; } const e=EXTRA[l]&&EXTRA[l][key]; return e?{ex:[e[0],e[1]||"",e[2]],exEn:e[3]==="en"}:null; }
 function applyExtra(){ let n=0;
   for(const l of ["ja","de"]) C[l].words.forEach(v=>{ if(v.ex) return; const e=exFor(l,v.catKey||"")||(v.art?exFor(l,v.art+" "+v.w):null)||exFor(l,v.w); if(e){ v.ex=e.ex; v.exEn=e.exEn; n++; } });
   return n; }
@@ -43,12 +44,12 @@ function producaoTreino(box){ const l=L();
 
 /* ---- backup: lembrete semanal, um toque para baixar ---- */
 function backupCard(){
-  const n=Object.keys(S.items||{}).length; if(n<5) return null;
+  const n=Object.keys(S.items||{}).length; if(n<5||(nvCfg()&&!nvCfg().erro)) return null;
   const dias=S.lastBackup?dayDiff(S.lastBackup,TODAY()):999; if(dias<7) return null;
   return h("div",{class:"card stack",style:"border-left:4px solid var(--accent)"},
     h("div",{class:"row"},h("b",{text:"💾 "+(S.lastBackup?"Faz "+dias+" dias sem backup":"Você ainda não fez backup")}),h("span",{class:"spacer"}),
       h("button",{class:"btn primary small",text:"⬇ Baixar agora",onclick:e=>{ exportBackup(); e.target.closest(".card").remove(); }})),
-    h("div",{class:"tiny muted",text:"Seu progresso fica só neste celular. O arquivo vai para Downloads; para voltar: Progresso → Importar backup."}));
+    h("div",{class:"tiny muted",text:"Seu progresso fica só neste celular. O arquivo vai para Downloads; para voltar: Progresso → Importar backup. Melhor ainda: ligue o backup automático em Progresso."}));
 }
 function persistStorage(){ try{ navigator.storage&&navigator.storage.persist&&navigator.storage.persist(); }catch(e){} }
 

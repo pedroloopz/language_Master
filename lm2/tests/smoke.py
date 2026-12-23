@@ -2,10 +2,12 @@
 
 Abre o app servido de lm2/ (python -m http.server), com voz simulada (tests/mock.js), em tela de celular e de DeX,
 e percorre: pomodoro em japonês e em alemão, blocos de Praticar, produção, Jogo (expedição), chefão,
-trilha, progresso e backup. Falha se algum caminho travar ou se aparecer erro de JavaScript.
+trilha, progresso e backup; e, da v4.1, portão, teste do mês, música e backup privado. Falha se algum caminho travar ou se aparecer erro de JavaScript.
 Uso: (em lm2/) python -m http.server 8766 &  python tests/smoke.py
 """
 import asyncio
+import base64
+import json
 import pathlib
 import sys
 
@@ -75,7 +77,7 @@ async def tela(br, vp, nome):
     confere(await pg.locator("canvas.rpg-cv").count() == 1, f"{nome}: Jogo abre com a cena em pixel art")
     await pg.click('button:has-text("Começar expedição")'); await pg.wait_for_timeout(500)
     fimJogo = False
-    for _ in range(400):
+    for _ in range(900):
         if await pg.locator('#main h2:has-text("Fim da expedição")').count():
             fimJogo = True; break
         try:
@@ -140,9 +142,125 @@ async def tela(br, vp, nome):
     await ctx.close()
 
 
+FALSO_GITHUB = {"privado": True, "arq": None, "sha": 0, "puts": 0}
+
+
+async def github(route):
+    """api.github.com de mentira: um repositório com um arquivo só, com conferência de sha."""
+    g, r = FALSO_GITHUB, route.request
+    cab = {"Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "*", "Access-Control-Allow-Methods": "*"}
+    async def diz(s, j):
+        await route.fulfill(status=s, json=j, headers=cab)
+    if r.method == "OPTIONS":
+        return await diz(200, {})
+    if r.headers.get("authorization") != "Bearer chave-de-teste":
+        return await diz(401, {})
+    if "/contents/" not in r.url:
+        return await diz(200, {"private": g["privado"]})
+    if r.method == "GET":
+        return await diz(200, {"sha": str(g["sha"]), "content": g["arq"]}) if g["arq"] else await diz(404, {})
+    b = json.loads(r.post_data)
+    if g["arq"] and b.get("sha") != str(g["sha"]):
+        return await diz(409 if b.get("sha") else 422, {})
+    g["arq"], g["sha"], g["puts"] = b["content"], g["sha"] + 1, g["puts"] + 1
+    await diz(200, {"content": {"sha": str(g["sha"])}})
+
+
+async def v41(br):
+    """Portão das Palavras, teste do mês, música do jogo e backup privado."""
+    ctx = await br.new_context(viewport={"width": 400, "height": 860}, service_workers="block")
+    await ctx.add_init_script(path=MOCK)
+    await ctx.route("https://api.github.com/**", github)
+    pg = await ctx.new_page()
+    erros = []
+    pg.on("pageerror", lambda e: erros.append(str(e)))
+    await pg.goto(U); await pg.wait_for_timeout(1200)
+    await pg.click('button:has-text("Bora estudar")')
+    for l in ("ja", "de"):
+        await pg.evaluate(f"setLang('{l}'); selectTab('jogo')")
+        try:
+            await pg.wait_for_function(f"MUS.atual&&MUS.atual.n==='{l}_vila'", timeout=15000)
+        except Exception:
+            pass
+        confere(await pg.evaluate("MUS.atual&&MUS.atual.n") == f"{l}_vila", f"música da vila toca ({l})")
+        antes = await pg.evaluate(f"portaoProx('{l}',20).map(x=>x.k+x.i).join()")
+        await pg.click('button:has-text("Abrir o portão")'); await pg.wait_for_timeout(300)
+        for _ in range(200):
+            if await pg.locator('h2:has-text("Portão:")').count():
+                break
+            b = pg.locator('.rpg-triagem button:has-text("Não sei"):not([disabled])')
+            if await b.count():
+                await b.click()
+            await pg.wait_for_timeout(300)
+        n = await pg.evaluate(f"[esperando('{l}'), newQueue('{l}').slice(0,8).filter(v=>v.catKey).length, portaoProx('{l}',20).map(x=>x.k+x.i).join()]")
+        confere(n[0] == 20 and n[1] >= 3 and n[2] != antes, f"portão {l}: 20 palavras viraram fila ({n[0]}, {n[1]} nas 8 primeiras)")
+        confere(await pg.evaluate(f"newQueue('{l}').filter(v=>v.catKey).every(v=>v.m&&v.m.length>1&&CAT_FIXM['{l}'].get(v.catKey)!==null)"), f"portão {l}: só entram palavras com sentido revisado")
+        await pg.click('button:has-text("Voltar à vila")')
+        await pg.evaluate("""(()=>{ const l=L(); C[l].words.slice(0,4).forEach(v=>{ const it=ensure(v.id); it.st=3; it.S=3; it.D=5; it.ultRev=addDays(TODAY(),-5); it.due=TODAY(); }); S.settings.sounds=false; rpgM(l).visto={i0:1}; rpgComeca(l,'dia'); })()""")
+        try:
+            await pg.wait_for_function(f"MUS.atual&&/^{l}_(luta1|chefe)$/.test(MUS.atual.n)", timeout=15000)
+        except Exception:
+            pass
+        confere(await pg.evaluate("(MUS.atual||{}).n||''") in (f"{l}_luta1", f"{l}_chefe"), f"música troca na expedição, mesmo com os sons desligados ({l})")
+        await pg.evaluate("MUS.mudo=true"); await pg.wait_for_timeout(700)
+        confere(await pg.evaluate("MUS.master.gain.value") < .02, f"música para nos exercícios de escuta ({l})")
+        await pg.evaluate("MUS.mudo=false; S.settings.sounds=true; rpgFim('pausa')"); await pg.wait_for_timeout(100)
+        # teste do mês
+        await pg.evaluate("TAB='progresso'; render()"); await pg.wait_for_timeout(200)
+        confere(not await pg.evaluate("MUS.on") or await pg.wait_for_timeout(300) is None and not await pg.evaluate("MUS.on"), f"música para fora do Jogo ({l})")
+        xp = await pg.evaluate("Object.keys(S.items).length")
+        await pg.click('button:has-text("Fazer o teste")'); await pg.wait_for_timeout(200)
+        for _ in range(200):
+            if await pg.evaluate(f"!!testeFeito('{l}')"):
+                break
+            for alvo in ('button:has-text("Ir para o vocabulário")', '.opt:not([disabled]) >> visible=true'):
+                b = pg.locator("#main " + alvo)
+                if await b.count():
+                    try:
+                        await b.first.click(timeout=1500)
+                    except Exception:
+                        pass
+                    break
+            await pg.wait_for_timeout(120)
+        t = await pg.evaluate(f"testeFeito('{l}')")
+        confere(bool(t) and t["voc"] > 0 and 0 <= t["esc"] <= 100, f"teste do mês {l} até o fim: {t}")
+        confere(await pg.evaluate("Object.keys(S.items).length") == xp, f"teste do mês {l} não mexe na revisão")
+    # backup privado
+    async def liga(chave):
+        await pg.evaluate("TAB='progresso'; render()"); await pg.wait_for_timeout(200)
+        await pg.fill('#nvCard input[type=text]', "https://github.com/fulano/lm2-progresso")
+        await pg.fill('#nvCard input[type=password]', chave)
+        await pg.click('#nvCard button:has-text("Ligar")'); await pg.wait_for_timeout(700)
+        return await pg.inner_text("#nvCard")
+    FALSO_GITHUB["privado"] = False
+    confere("público" in await liga("chave-de-teste") and not FALSO_GITHUB["puts"], "backup recusa repositório público")
+    FALSO_GITHUB["privado"] = True
+    confere("chave venceu" in await liga("chave-errada") and not FALSO_GITHUB["puts"], "backup avisa quando a chave está errada")
+    confere("✓ Ligado" in await liga("chave-de-teste") and FALSO_GITHUB["puts"] == 1, "backup liga e grava no repositório privado")
+    guardado = base64.b64decode(FALSO_GITHUB["arq"]).decode()
+    confere(json.loads(guardado)["items"] == await pg.evaluate("S.items") and "chave-de-teste" not in guardado, "backup tem o progresso inteiro e não tem a chave")
+    confere(await pg.evaluate("!JSON.stringify(S).includes('chave-de-teste')"), "a chave não entra no progresso exportável")
+    # outro aparelho gravou no meio: junta os dois
+    outro = json.loads(guardado)
+    outro["mod"] += 9e6
+    outro["items"]["de:outro-aparelho"] = {"st": 3, "S": 5, "D": 5, "ultRev": "2026-12-20", "due": "2026-12-30", "ok": 3, "no": 0}
+    FALSO_GITHUB["arq"], FALSO_GITHUB["sha"] = base64.b64encode(json.dumps(outro).encode()).decode(), 77
+    await pg.evaluate("ensure(C.ja.words[30].id).nota='daqui'; save()")
+    ok = await pg.evaluate("nvSalva(true)")
+    junto = json.loads(base64.b64decode(FALSO_GITHUB["arq"]).decode())["items"]
+    confere(ok and "de:outro-aparelho" in junto and any(x.get("nota") == "daqui" for x in junto.values()), "dois aparelhos: o progresso dos dois é juntado")
+    confere(await pg.evaluate("""(()=>{ const a=JSON.parse(JSON.stringify(S)), b=juntaProgresso(a,a), c=JSON.stringify; const o=x=>c(Object.keys(x).sort().map(k=>[k,x[k]])); return o(a.items)===o(b.items)&&a.xp===b.xp&&c(a.order)===c(b.order)&&c(a.hist)===c(b.hist); })()"""), "juntar o progresso com ele mesmo não muda nada")
+    confere(await pg.evaluate("""(()=>{ const a=JSON.parse(JSON.stringify(S)), v={items:{},order:{ja:[],de:[]},hist:{},xp:0,catalog:{},mod:Date.now()+1e9}, r=juntaProgresso(a,v); return Object.keys(a.items).every(k=>r.items[k])&&r.xp===a.xp; })()"""), "um backup vazio nunca apaga o progresso")
+    await pg.click('#nvCard button:has-text("Desligar")')
+    confere(await pg.evaluate("localStorage.getItem('lm2_nuvem')") is None, "desligar apaga a chave do aparelho")
+    confere(not erros, f"v4.1 sem erro de JavaScript {erros[:3]}")
+    await ctx.close()
+
+
 async def main():
     async with async_playwright() as p:
         br = await p.chromium.launch(args=["--autoplay-policy=no-user-gesture-required", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
+        await v41(br)
         await tela(br, {"width": 400, "height": 860}, "celular")
         await tela(br, {"width": 1280, "height": 800}, "DeX")
         await br.close()

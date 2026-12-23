@@ -16,6 +16,9 @@ Gerado automaticamente por `gerar.py`. Cada base mantem a licenca da fonte.
 | Gravacoes do [Tatoeba](https://tatoeba.org) | audio nativo das frases da Escuta | licenca escolhida por quem gravou (so CC BY, CC BY-SA, CC0; lista abaixo) |
 | [kuroshiro](https://github.com/hexenq/kuroshiro) + [kuromoji.js](https://github.com/takuyaa/kuromoji.js) (dicionario IPADIC) | furigana automatica | MIT / Apache 2.0 |
 | [Piper](https://github.com/OHF-Voice/piper1-gpl) + [Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice) | audio sintetico das frases em alemao do app | dados CC0; credito: Piper, voz de_DE-thorsten-medium (dados Thorsten-Voice, CC0) |
+| [VOICEVOX](https://voicevox.hiroshiba.jp/) no `lm2/` | voz sintetica das frases em japones do Language Master 2 | termos do VOICEVOX e de cada voz; credito: VOICEVOX:四国めたん, VOICEVOX:玄野武宏, VOICEVOX:九州そら, VOICEVOX:春日部つむぎ, VOICEVOX:ずんだもん |
+| [Supertonic 3](https://github.com/supertone-inc/supertonic) no `lm2/` | voz sintetica das frases em alemao do Language Master 2 | modelo BigScience Open RAIL-M (uso livre com restricoes de uso); audio identificado como sintetico |
+| FluidR3 GM (Frank Wen) no `lm2/` | instrumentos das musicas do Jogo (`lm2/src/musica.py`) | MIT |
 
 ## Resumo desta versao
 

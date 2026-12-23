@@ -1,0 +1,24 @@
+/* ===================== v4.1: teste do mês — escuta com texto inédito + tamanho do vocabulário =====================
+   Não mexe na revisão nem dá XP por acerto: é medida. Mesma receita todo mês, para comparar. */
+const TESTE_VOC={ja:[["N3",10],["n2",14]],de:[["deA1",6],["deA2",8],["deB1",10]]};
+const testes=l=>((S.testeMes=S.testeMes||{})[l]=S.testeMes[l]||[]);
+const testeFeito=l=>testes(l).find(x=>x.d.slice(0,7)===mesKey());
+function testeBanda(k){ return k==="N3"?C.ja.words.filter(v=>v.lvl==="N3").map(v=>({w:v.w,r:v.r,m:v.m})):catItems(k).filter(x=>!x.fora); }
+const TESTE_BASE={ja:1707+710+650,de:0};
+function testeCard(l,sohSePendente){ const hs=testes(l), f=testeFeito(l), ul=hs[hs.length-1]; if(sohSePendente&&f) return null; const mx=Math.max(1,...hs.map(x=>x.voc));
+  return h("div",{class:"card stack"},h("h3",{text:"📏 Teste do mês · "+(l==="ja"?"japonês":"alemão")}),
+    !sohSePendente&&hs.length?h("div",{class:"stack",style:"gap:6px"},...hs.slice(-8).map(x=>h("div",{},h("div",{class:"row small"},h("span",{text:brDate(x.d)}),h("span",{class:"spacer"}),h("b",{text:"~"+fmt(x.voc)+" palavras · 🎧 "+x.esc+"%"})),h("div",{class:"rpg-bar"},h("i",{style:`width:${100*x.voc/mx}%;background:var(--accent)`}))))):null,
+    f?h("p",{class:"small",text:"Feito em "+brDate(f.d)+". O próximo abre no mês que vem."}):h("p",{class:"small",text:"Um texto que você nunca ouviu + 24 palavras sorteadas (~6 min). É a prova de que o estudo funciona, fora do que o app te ensinou."+(ul?" Último: ~"+fmt(ul.voc)+" palavras, escuta "+ul.esc+"%.":"")}),
+    f?null:h("button",{class:"btn primary",text:"Fazer o teste",onclick:()=>testeFaz(l)})); }
+function testeFaz(l){
+  stopAudio(); const m=$("#main"), run=h("div",{class:"stack"}), n=testes(l).length, T=TESTE_TXT[l][n%TESTE_TXT[l].length]; m.innerHTML=""; window.scrollTo(0,0); m.append(h("div",{class:"row"},h("button",{class:"btn ghost small",text:"← Sair",onclick:()=>{ stopAudio(); render(); }}),h("span",{class:"spacer"}),h("span",{class:"small muted",text:"Teste do mês"})),run);
+  let plays=0, okE=0; const voc=TESTE_VOC[l].map(([k,q])=>({k,q,N:testeBanda(k).length,ok:0,no:0}));
+  const ouvir=()=>{ if(plays>=2) return; plays++; b.disabled=plays>=2; b.textContent=plays>=2?"Já ouviu 2 vezes":"▶ Ouvir de novo (última)"; speakSeq(T.f.map(x=>x[0]),l,{rate:1,gap:450}); };
+  const b=h("button",{class:"btn primary",text:"▶ Ouvir",onclick:ouvir}), qs=h("div",{class:"stack"}); run.append(h("div",{class:"card stack"},h("h3",{text:"1. Escuta"}),h("p",{class:"small",text:"Só áudio, no máximo 2 vezes. Leia as perguntas antes, se quiser."}),h("div",{class:"row"},b)),qs);
+  let resp=0; T.q.forEach(([q,...ops],i)=>{ const c=h("div",{class:"card stack"},h("b",{text:(i+1)+". "+q})); c.append(mcBlock(ops,0,ok=>{ if(ok) okE++; if(++resp===T.q.length){ stopAudio(); qs.append(h("div",{class:"card stack"},h("b",{lang:l,text:T.tit}),...T.f.map(x=>h("div",{},h("div",{lang:l,text:x[0]}),x[1]?h("div",{class:"kana small",text:x[1]}):null,h("div",{class:"pt small",text:x[2]}))),h("button",{class:"btn primary",text:"Ir para o vocabulário ›",onclick:parte2}))); } })); qs.append(c); });
+  const parte2=()=>{ stopAudio(); run.innerHTML=""; window.scrollTo(0,0); const its=shuffle(voc.flatMap(bd=>shuffle(testeBanda(bd.k)).slice(0,bd.q).map(x=>({bd,x})))); run.append(h("div",{class:"card"},h("h3",{text:"2. Vocabulário"}),h("p",{class:"small",text:"Se não souber, diga que não sabe: chutar estraga a medida."})));
+    runSeq(run,its.map(({bd,x})=>d=>{ const todos=testeBanda(bd.k), ops=[x.m,...shuffle(todos.filter(y=>y.m!==x.m)).slice(0,3).map(y=>y.m)], card=h("div",{class:"card ex-card"}); let foi=false; const vai=t=>{ if(foi) return; foi=true; if(t==="ok") bd.ok++; else if(t==="no") bd.no++; setTimeout(()=>d(t==="ok"),t?500:250); };
+      const g=mcBlock(ops,0,ok=>vai(ok?"ok":"no")); card.append(h("div",{class:"prompt center"},h("div",{class:"word-big",lang:l,text:x.w})),g,h("button",{class:"btn ghost",text:"Não sei",onclick:()=>vai("")})); return card; }),()=>fim(),{ateOFim:true}); };
+  const fim=()=>{ const est=Math.round(TESTE_BASE[l]+voc.reduce((a,x)=>a+x.N*Math.max(0,(x.ok-x.no/3)/x.q),0)), esc=Math.round(100*okE/T.q.length), hs=testes(l), ant=hs[hs.length-1]; hs.push({d:TODAY(),voc:est,esc,t:T.id}); save(); const dif=ant?est-ant.voc:0;
+    run.innerHTML=""; window.scrollTo(0,0); run.append(h("div",{class:"card stack",style:"text-align:center"},h("h2",{text:"~"+fmt(est)+" palavras"}),h("p",{text:"Escuta: "+esc+"% ("+okE+" de "+T.q.length+")"}),h("p",{class:"small muted",text:ant?(dif>=0?"+":"")+fmt(dif)+" palavras e "+(esc-ant.esc>=0?"+":"")+(esc-ant.esc)+" pontos na escuta desde "+brDate(ant.d)+". Variação pequena pode ser sorte do sorteio; olhe a tendência de 3 meses.":"Este é o seu ponto de partida. O resultado que importa é o do mês que vem."}),h("div",{class:"row",style:"justify-content:center"},h("button",{class:"btn primary",text:"Pronto",onclick:render})))); };
+}

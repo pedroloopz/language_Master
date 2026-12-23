@@ -301,3 +301,7 @@ body.dex .rpg-stage{max-width:760px}
 .rpg-nomes button{border:1.5px solid var(--line);background:var(--sunk);border-radius:8px;padding:4px 10px;font-weight:700}
 @media (min-height:700px){.rpg-fixo{position:sticky;top:62px;z-index:5;background:var(--bg);padding-bottom:6px;margin-inline:-4px;padding-inline:4px}body.dex .rpg-fixo{top:0}body.dex .rpg-fixo .rpg-stage{max-width:580px;width:100%;margin-inline:auto}.rpg:has(.rpg-q :is(input,textarea):focus) .rpg-fixo{position:static}}
 @media (prefers-reduced-motion:reduce){.rpg-koto,.rpg-buraco,.rpg-poder.cheio{animation-duration:.01s}.rpg-koto{animation:none}}
+/* v4.1 */
+.rpg-triagem .opt{font-weight:700;text-align:center}
+#nvCard input{width:100%;padding:12px;border-radius:10px;border:1.5px solid var(--line);background:var(--sunk);color:inherit;font-size:1rem}
+a.btn{text-decoration:none;color:inherit}

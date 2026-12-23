@@ -1,5 +1,5 @@
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="4.0.0", SCHEMA=1;
+const APP_VERSION="4.1.0", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -77,7 +77,7 @@ function buildContent(){
   DE_WORDS.forEach(a=>addWord("de",{id:deId(a[0]),w:a[0],art:a[1],pl:a[2],m:a[3],p2:a[4],aux:a[5],lvl:"A2",ex:[a[6],"",a[7]]}));
   DE_GRAM.forEach(g=>addGram("de",g)); DE_TRECHOS.forEach(t=>addTrecho("de",t)); DE_FALA.forEach(f=>addFala("de",f));
   (S.packs||[]).forEach(p=>mergePack(p,true));
-  (S.extraWords||[]).forEach(v=>addWord(v.lang,Object.assign({},v)));
+  (S.extraWords||[]).forEach(v=>{ const f=v.catKey?CAT_FIXM[v.lang].get(v.catKey):undefined, est=S.items[v.id]&&S.items[v.id].st>0; if(f===null&&!est) return; const x=Object.assign({},v); if(f&&v.lang==="de"){ const m=f.w.match(/^(der|die|das)\s+(.*)$/); x.w=m?m[2]:f.w; x.art=m?m[1]:""; if(f.w!==v.catKey) x.ex=null; } if(f) x.m=f.m; addWord(x.lang,x); });   // v4.1: correções valem também para o que já estava na fila
   ["ja","de"].forEach(l=>{ const known=new Set(S.order[l]); C[l].words.forEach(v=>{ if(!known.has(v.id)){ S.order[l].push(v.id); known.add(v.id);} }); });
 }
 function mergePack(p,silent){
@@ -171,7 +171,8 @@ function logErr(v,info){
 function errHit(v){ S.errs.forEach(e=>{ if(e.id===v.id && e.lastHit!==TODAY()){ e.acertos++; e.lastHit=TODAY(); } }); S.errs=S.errs.filter(e=>e.acertos<3); }
 const isKnown=v=>{ const it=S.items[v.id]; return !!(it&&it.st>=5); };
 function dueList(l){ const t=TODAY(); return Object.entries(S.items).filter(([id,it])=>it.st>0 && it.due<=t && C[l].byId[id]).map(([id])=>C[l].byId[id]).sort((a,b)=>(S.items[a.id].due<S.items[b.id].due?-1:1)); }
-function newQueue(l){ return S.order[l].map(id=>C[l].byId[id]).filter(v=>v&&v.kind==="w"&&!(S.items[v.id]&&S.items[v.id].st>0)); }
+/* v4.1: intercala a fila antiga com as palavras do Portão (que vêm por frequência) */
+function newQueue(l){ const f=S.order[l].map(id=>C[l].byId[id]).filter(v=>v&&v.kind==="w"&&!(S.items[v.id]&&S.items[v.id].st>0)), a=f.filter(v=>v.catKey), b=f.filter(v=>!v.catKey), r=[]; for(let i=0;i<Math.max(a.length,b.length);i++){ if(a[i]) r.push(a[i]); if(b[i]) r.push(b[i]); } return r; }
 function leeches(l){ return C[l].words.filter(v=>{const it=S.items[v.id];return it&&it.lapses>=3;}); }
 
 /* ---------------- áudio ---------------- */
@@ -230,14 +231,16 @@ function escParams(lv){
   if(lv<=8) return {rate:lv===7?1:1.15,frases:8,cov:.95,kana:"none"};
   return {rate:lv===9?1.15:1.3,frases:10,cov:.95,kana:"none"};
 }
-/* v2.12 (relatório de pesquisa): palavras novas por idioma — rotina 4/dia, férias 6/dia (máx. 8 mesmo com ajuste manual).
+/* v2.12 (relatório de pesquisa): palavras novas por idioma — ver RITMO (máx. 15 com ajuste manual).
    Trava por tempo de revisão: se a revisão de ontem ou a de hoje passar do limite, zero palavras novas. */
 const SEG_POR_REV=7;
 const emFerias=()=>typeof FERIAS_INI!=="undefined" && TODAY()>=FERIAS_INI && TODAY()<=FERIAS_FIM;
-const limiteRevMin=()=>emFerias()?12:8;
-const newPerDay=l=>(S.newOverride&&S.newOverride[l]!=null)?Math.min(8,S.newOverride[l]):(emFerias()?6:4);
+const limiteRevMin=l=>emFerias()?(l==="de"?16:12):8;
+/* v4.1: férias 11 de alemão e 4 de japonês; rotina 6 e 4. Freio suave: retenção de 7 dias abaixo de 80% corta pela metade */
+const RITMO={ferias:{ja:4,de:11},rotina:{ja:4,de:6}};
+function newPerDay(l){ const b=(S.newOverride&&S.newOverride[l]!=null)?Math.min(15,S.newOverride[l]):RITMO[emFerias()?"ferias":"rotina"][l], r=typeof retencao==="function"?retencao(l,7):null; return r&&r.n>=20&&r.p<.8?Math.ceil(b/2):b; }
 function revMin(l,quando){ const n=quando==="ontem"?(((S.hist[addDays(TODAY(),-1)]||{})[l]||{}).rev||0):dueList(l).length; return n*SEG_POR_REV/60; }
-function travaNovas(l){ const lim=limiteRevMin(), o=revMin(l,"ontem"), h0=revMin(l,"hoje");
+function travaNovas(l){ const lim=limiteRevMin(l), o=revMin(l,"ontem"), h0=revMin(l,"hoje");
   if(h0>lim) return "As revisões de hoje levam ~"+Math.round(h0)+" min (limite "+lim+"): hoje sem palavras novas. Revisões primeiro.";
   if(o>lim) return "Ontem a revisão passou de "+lim+" min (~"+Math.round(o)+"): hoje sem palavras novas, para a fila não crescer.";
   return null; }

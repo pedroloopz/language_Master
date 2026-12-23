@@ -96,10 +96,10 @@ function blockNew(box){
   if(l==="de" && !S.deDiagDone){ box.append(h("div",{class:"card stack"},h("h3",{text:"Antes: diagnóstico do alemão"}),h("p",{text:"Ainda não sabemos seu nível em alemão. Por enquanto seguimos com palavras A2; o nível sobe sozinho conforme você acerta."}))); }
   const trava=travaNovas(l);
   let n=P.short?Math.min(4,novasHoje(l)):novasHoje(l); if(backlog>60||trava){ box.append(h("div",{class:"tip",text:trava||"Mais de 60 revisões vencidas: hoje sem palavras novas. Faça as batalhas no Jogo."})); box.append(nextBtn()); return; }
-  const jaHoje=dayRec(l).neu||0; n=P.short?n:Math.max(0,n-jaHoje);
+  const jaHoje=dayRec(l).neu||0; n=P.short?n:Math.min(6,Math.max(0,n-jaHoje));   // no máximo 6 por pomodoro (bloco de 4 min)
   if(!n){ box.append(h("div",{class:"card stack"},h("p",{text:"Palavras novas de hoje já feitas ("+jaHoje+"). Mais que isso vira fila de revisão daqui a 1–2 meses."}),nextBtn())); return; }
   const list=newQueue(l).slice(0,n);
-  if(!list.length){ box.append(h("div",{class:"card stack"},h("p",{text:"A fila de palavras acabou! Peça o próximo pacote ao Gemini (aba Progresso)."}),nextBtn())); return; }
+  if(!list.length){ box.append(h("div",{class:"card stack"},h("p",{text:"A fila de palavras acabou! Abra o Portão das Palavras, no Jogo."}),nextBtn())); return; }
   box.append(h("p",{class:"small muted",text:"Hoje: "+list.length+" palavra(s). Primeiro um teste rápido de 6 s: se você já souber, ela pula etapas."}));
   const slot=h("div"); box.append(slot); let i=0, ok=0;
   const go=()=>{ if(i>=list.length){ slot.innerHTML=""; afterSeq(slot,{ok,no:list.length-ok},"Palavras novas de hoje"); return; } learnWord(list[i],slot,r=>{ if(r) ok++; i++; go(); }); };
@@ -212,7 +212,7 @@ function renderHoje(m){
     (()=>{ const o=l==="ja"?"de":"ja", pm=x=>(((S.hist[TODAY()]||{})[x]||{}).pomo||0); // v2.12: os dois idiomas todo dia
       return pm(l)>0&&pm(o)===0?h("div",{class:"tip small"},"Falta o pomodoro de "+(o==="ja"?"日本語":"Deutsch")+" hoje. ",h("button",{class:"linkbtn",text:"Trocar",onclick:()=>setLang(o)})):null; })()));
   if(!STORAGE_OK) m.append(h("div",{class:"warnbox",text:"Este ambiente não está guardando o seu progresso. Exporte o backup no fim de cada sessão (aba Progresso)."}));
-  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"⚔️ Nova aba Jogo: a revisão e as palavras novas viraram uma expedição RPG em pixel art. Cada inimigo carrega uma palavra; acertar é golpe, escrever é golpe crítico, errar tira vida. Sanguessugas viram chefões e o seu rival é você de uma semana atrás. Para não ficar repetido, saíram o Mundo 3D, o Catálogo ⚡ Blitz, a Jornada (estações, álbum e duelo) e a aba Revisar (o Bestiário com os ganchos está no Jogo). Seu progresso foi mantido."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
+  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"⛩ Portão das Palavras (no Jogo): diga o que sabe e o que não sabe; as desconhecidas viram inimigos. 🇩🇪 Alemão com 2.400 palavras revisadas e ritmo maior nas férias. 📏 Teste do mês, com textos inéditos. ☁️ Backup automático e privado (em Progresso, leva 2 minutos para ligar). 🎧 Áudios regravados, com vozes de homem e de mulher e uma para cada personagem. 🎵 Música de fundo no Jogo (toque em “Música” para baixar ou desligar). Seu progresso foi mantido."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
   const pw=h("div",{class:"pomo-wrap"},pomoCard()); m.append(pw);
   const stage=h("div",{id:"stage",class:"stack"}); m.append(stage);
   if(!P.running){
@@ -221,6 +221,7 @@ function renderHoje(m){
       h("div",{class:"row small"},h("span",{class:"chip"+(due?" s2":""),text:due?due+" revisões":"sem revisões vencidas"}),h("span",{class:"chip",text:Math.min(nq.length,novasHoje(l))+" palavras novas"}),h("span",{class:"chip",text:"escuta nível "+S.skills[l].esc})),
       (()=>{ const g=weakGram(l)||nextGram(l); return g?h("div",{},h("div",{class:"small muted",text:"Gramática de hoje"}),h("div",{lang:l,style:"font-family:var(--display);font-size:1.4rem;font-weight:800",text:g.t}),h("div",{class:"small",text:g.m})):null; })()));
   }
+  { const t=testeCard(l,true); if(t) m.append(h("div",{class:"hide-running stack"},t)); }
   if(typeof retCegoHome==="function"){ const rc=retCegoHome(l); if(rc) m.append(h("div",{class:"hide-running stack"},rc)); }
   m.append(h("div",{class:"hide-running stack"},h("div",{class:"card"},h("span",{class:"eyebrow",text:"Sugestão do professor"}),h("p",{style:"margin-top:6px",text:professor(l)}))));
   if(!document.body.classList.contains("dex")) m.append(h("div",{class:"hide-running stack"},goalsCard(),knowledgeCard(true)));
@@ -379,8 +380,8 @@ function renderProgresso(m){
   counts.forEach((c,i)=>fc.append(h("div",{class:"fc"},h("b",{class:"tiny",text:c}),h("i",{style:`height:${70*c/mx}%`}),h("span",{text:i===0?"hoje":brDate(addDays(TODAY(),i))}))));
   m.append(h("div",{class:"card stack"},h("h3",{text:"14 semanas"}),heat,h("div",{class:"tiny muted",text:"vermelho = japonês · dourado = alemão · as duas cores = os dois idiomas no dia"})),h("div",{class:"card stack"},h("h3",{text:"Revisões dos próximos 7 dias"}),fc));
   m.append(knowledgeCard());
-  m.append(painelCard());
-  m.append(h("div",{class:"card stack"},h("h3",{text:"Backup"}),h("div",{class:"row"},h("button",{class:"btn",text:"⬇ Exportar backup",onclick:exportBackup}),h("button",{class:"btn",text:"📋 Copiar backup",onclick:()=>{ S.lastBackup=TODAY(); save(); copyText(JSON.stringify(S)); }}),h("button",{class:"btn",text:"⬆ Importar backup",onclick:()=>importBox("backup")})),
+  m.append(testeCard(l),painelCard());
+  m.append(nuvemCard(),h("div",{class:"card stack"},h("h3",{text:"Backup manual"}),h("div",{class:"row"},h("button",{class:"btn",text:"⬇ Exportar backup",onclick:exportBackup}),h("button",{class:"btn",text:"📋 Copiar backup",onclick:()=>{ S.lastBackup=TODAY(); save(); copyText(JSON.stringify(S)); }}),h("button",{class:"btn",text:"⬆ Importar backup",onclick:()=>importBox("backup")})),
     h("p",{class:"tiny muted",text:"Backup automático das últimas 3 sessões guardado no aparelho. "+(STORAGE_OK?"O armazenamento está funcionando.":"⚠️ O armazenamento NÃO está funcionando aqui.")})));
   m.append(badgesCard(),voiceCard(),settingsCard());
 }
