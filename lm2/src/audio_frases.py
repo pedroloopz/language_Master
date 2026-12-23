@@ -127,6 +127,7 @@ def falar_ja(texto, kana, voz):
     sid = estilo(quem, qual)
     texto = re.sub(r"[AB]：", "。", texto).strip("。") if "A：" in texto else texto
     kana = re.sub(r"[AB]：", "。", kana).strip("。")
+    texto = texto.replace("しようが", "仕様が")      # senão ele lê しょうが
     q, lida = consulta(texto, sid)
     if kana:
         certa = audio.so_kana(re.sub(r"\s", "", kana))
@@ -191,13 +192,14 @@ def grava_de(texto, voz, destino):
         from supertonic import TTS
         MOTOR["voz"] = TTS(auto_download=True)
     qual, vel, efeito = voz
-    estilo_de = MOTOR.setdefault(qual, MOTOR["voz"].get_voice_style(voice_name=qual))
+    # palavra solta é curta demais para algumas vozes: se uma não sai clara, a próxima tentativa troca de voz
+    vozes = [qual, qual, "M4", "F1", "M1", "F3", "M3", "F5"] if voz == DE["palavra"] else [qual] * 5
     dito, melhor, prova = dito_de(texto), (-1, None, ""), destino.with_suffix(".prova.mp3")
     if len(so_letras(dito)) < 2:
         raise ValueError("nada para falar")
-    for tentativa in range(3 if len(dito) < 16 else 5):                   # o motor sorteia cada fala: fica a mais bem entendida
+    for tentativa, v in enumerate(vozes):                   # o motor sorteia cada fala: fica a mais bem entendida
         np.random.seed(int(hashlib.md5(f"{dito}{tentativa}".encode()).hexdigest()[:8], 16))
-        x, _ = MOTOR["voz"].synthesize(dito, voice_style=estilo_de, lang="de", total_steps=12, speed=vel)
+        x, _ = MOTOR["voz"].synthesize(dito, voice_style=MOTOR["voz"].get_voice_style(voice_name=v), lang="de", total_steps=12, speed=vel)
         b = io.BytesIO()
         sf.write(b, np.asarray(x).squeeze(), MOTOR["voz"].sample_rate, format="WAV", subtype="PCM_16")
         acabamento(b.getvalue(), efeito, prova)     # confere o arquivo pronto, já com corte, efeito e compressão
