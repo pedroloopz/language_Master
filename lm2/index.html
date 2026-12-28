@@ -315,6 +315,11 @@ body.dex .rpg-stage{max-width:760px}
 .rpg-triagem .opt{font-weight:700;text-align:center}
 #nvCard input{width:100%;padding:12px;border-radius:10px;border:1.5px solid var(--line);background:var(--sunk);color:inherit;font-size:1rem}
 a.btn{text-decoration:none;color:inherit}
+/* v4.1.1: dentro do jogo as barras do app somem (tapavam opções e um toque ali encerrava a expedição) e o Continuar fica sempre à vista */
+body:not(.dex):has(.rpg-q) :is(.topbar,.bottombar){display:none}
+body:not(.dex):has(.rpg-q) .rpg-fixo{top:0}
+.rpg-q .btn.primary.wide{position:sticky;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:4}
+.rpg-q :is(.opt,.btn){touch-action:manipulation}
 </style></head>
 <body class="lang-ja">
 <div class="app">
@@ -3802,7 +3807,7 @@ de:[
 };
 
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="4.1.0", SCHEMA=1;
+const APP_VERSION="4.1.1", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -4608,7 +4613,7 @@ function renderHoje(m){
     (()=>{ const o=l==="ja"?"de":"ja", pm=x=>(((S.hist[TODAY()]||{})[x]||{}).pomo||0); // v2.12: os dois idiomas todo dia
       return pm(l)>0&&pm(o)===0?h("div",{class:"tip small"},"Falta o pomodoro de "+(o==="ja"?"日本語":"Deutsch")+" hoje. ",h("button",{class:"linkbtn",text:"Trocar",onclick:()=>setLang(o)})):null; })()));
   if(!STORAGE_OK) m.append(h("div",{class:"warnbox",text:"Este ambiente não está guardando o seu progresso. Exporte o backup no fim de cada sessão (aba Progresso)."}));
-  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"⛩ Portão das Palavras (no Jogo): diga o que sabe e o que não sabe; as desconhecidas viram inimigos. 🇩🇪 Alemão com 2.400 palavras revisadas e ritmo maior nas férias. 📏 Teste do mês, com textos inéditos. ☁️ Backup automático e privado (em Progresso, leva 2 minutos para ligar). 🎧 Áudios regravados, com vozes de homem e de mulher e uma para cada personagem. 🎵 Música de fundo no Jogo (toque em “Música” para baixar ou desligar). Seu progresso foi mantido."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
+  if(S.lastSeenVersion!==APP_VERSION&&!P.running){ m.append(h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"🔧 Corrigido no Jogo: o inimigo não some mais, a tela rola até a correção e o botão Continuar fica sempre à vista. ⛩ Portão das Palavras (no Jogo): diga o que sabe e o que não sabe; as desconhecidas viram inimigos. 🇩🇪 Alemão com 2.400 palavras revisadas e ritmo maior nas férias. 📏 Teste do mês, com textos inéditos. ☁️ Backup automático e privado (em Progresso, leva 2 minutos para ligar). 🎧 Áudios regravados, com vozes de homem e de mulher e uma para cada personagem. 🎵 Música de fundo no Jogo (toque em “Música” para baixar ou desligar). Seu progresso foi mantido."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }}))); }
   const pw=h("div",{class:"pomo-wrap"},pomoCard()); m.append(pw);
   const stage=h("div",{id:"stage",class:"stack"}); m.append(stage);
   if(!P.running){
@@ -5513,10 +5518,10 @@ function rpgCena(cv,l,o){
   for(let i=0;i<(clima==="chuva"?70:clima==="neve"?60:26);i++) sc.amb.push({x:Math.random()*340,y:Math.random()*170,v:.5+Math.random(),f:Math.random()*6});
   sc.tween=(dur,fn,fim)=>sc.anims.push({t0:performance.now(),dur,fn,fim});
   sc.anda=ms=>{ sc.heroi.anda=true; sc.vel=calmo?0:3.1; clearTimeout(sc.tA); sc.tA=setTimeout(()=>{ sc.heroi.anda=false; sc.vel=0; },ms||620); };
-  sc.entra=(nome,op)=>{ op=op||{}; sc.chefe=!!op.chefe; const d=BON[nome], alvo=op.chefe?300-d.w:246-d.w/2; sc.en={nome,x:330,dx:0,flash:-1e9,morto:false,atk:0,dor:0,aura:op.aura,golpes:op.golpes||1}; sc.anda(op.chefe?1000:560); sc.tween(op.chefe?1150:620,p=>{ if(sc.en) sc.en.x=330-(330-alvo)*(1-Math.pow(1-p,3)); }); if(op.chefe) setTimeout(()=>{ sc.shake=performance.now(); somImpacto(); },900); };
-  sc.golpe=(mata,critico,elem)=>{ const H=sc.heroi; sc.tween(400,p=>{ H.x=Math.round(96*Math.sin(Math.PI*Math.min(1,p*1.05))); H.atk=p<.98?Math.min(1,Math.max(.001,p*1.25)):0; },()=>{ H.x=0; H.atk=0; });
-    setTimeout(()=>{ if(!sc.en) return; const n=performance.now(); sc.en.flash=n; sc.corte=n; sc.corteForte=critico; if(!calmo){ sc.para=n+(critico?110:55); sc.shake=n+40; if(critico) sc.zoom=1; } sc.tween(260,p=>{ if(sc.en){ sc.en.dx=Math.round(13*Math.sin(Math.PI*p)); sc.en.dor=p<.9?1:0; } }); faisca(sc.en,critico?26:12,elem);
-      somCorte(critico); if(mata) setTimeout(()=>{ if(sc.en){ explode(sc.en,elem); sc.en.morto=true; sc.comp.feliz=performance.now()+900; } },calmo?120:230); },170); };
+  sc.entra=(nome,op)=>{ op=op||{}; sc.chefe=!!op.chefe; const d=BON[nome], alvo=op.chefe?300-d.w:246-d.w/2; sc.en={nome,x:330,dx:0,flash:-1e9,morto:false,atk:0,dor:0,aura:op.aura,golpes:op.golpes||1}; const este=sc.en; sc.anda(op.chefe?1000:560); sc.tween(op.chefe?1150:620,p=>{ este.x=330-(330-alvo)*(1-Math.pow(1-p,3)); }); if(op.chefe) setTimeout(()=>{ sc.shake=performance.now(); somImpacto(); },900); };
+  sc.golpe=(mata,critico,elem)=>{ const H=sc.heroi, e=sc.en; /* e = o inimigo deste golpe: se outro já entrou quando o golpe chega, ele não apanha */ sc.tween(400,p=>{ H.x=Math.round(96*Math.sin(Math.PI*Math.min(1,p*1.05))); H.atk=p<.98?Math.min(1,Math.max(.001,p*1.25)):0; },()=>{ H.x=0; H.atk=0; });
+    setTimeout(()=>{ if(!e||e!==sc.en) return; const n=performance.now(); e.flash=n; sc.corte=n; sc.corteForte=critico; if(!calmo){ sc.para=n+(critico?110:55); sc.shake=n+40; if(critico) sc.zoom=1; } sc.tween(260,p=>{ e.dx=Math.round(13*Math.sin(Math.PI*p)); e.dor=p<.9?1:0; }); faisca(e,critico?26:12,elem);
+      somCorte(critico); if(mata) setTimeout(()=>{ if(e===sc.en&&!e.morto){ explode(e,elem); e.morto=true; sc.comp.feliz=performance.now()+900; } },calmo?120:230); },170); };
   sc.ataque=()=>{ const e=sc.en; if(!e||e.morto) return; sc.tween(620,p=>{ e.atk=p<.98?Math.max(.001,p):0; if(!BON[e.nome].boss) e.dx=-Math.round(52*Math.sin(Math.PI*p)); },()=>{ e.atk=0; e.dx=0; }); setTimeout(()=>{ const n=performance.now(); sc.heroi.flash=n; if(!calmo){ sc.shake=n; sc.para=n+60; } somImpacto(); },260); };
   sc.defesa=()=>{ sc.escudoT=performance.now(); };
   sc.setLuz=(v,nv)=>{ sc.alvo=Math.max(0,Math.min(1,v)); if(nv!=null) sc.nAlvo=nv; };
@@ -5885,7 +5890,7 @@ function rpgComeca(l,modo){
   stopAudio(); const m=$("#main"), M=rpgM(l), cap=capAtual(l), vidaMax=100+(temTrof(l,0)?10:0); m.innerHTML=""; window.scrollTo(0,0);
   Object.assign(RPG,{on:true,l,modo,fila,total:fila.length,feitos:0,cap,vidaMax,vida:vidaMax,k:0,ok:0,no:0,rev:0,resg:0,xp0:S.xp||0,t0:Date.now(),andar:1,noAndar:0,escudo:temTrof(l,4),fogo:false,densa:false,benc:[],carga:temTrof(l,2)?25:0,forca:0,fan:rpgFantasma(l),passouFan:false,cur:null,fase:0,nomes:[],luz0:M.prog,venceuGuarda:false});
   const cv=h("canvas",{class:"rpg-cv",width:"320",height:"180"});
-  RPG.hud=h("div",{class:"rpg-hud"}); RPG.tag=h("div",{class:"rpg-tag"}); RPG.host=h("div",{class:"stack rpg-q"}); RPG.trilha=h("div",{class:"rpg-trilha"});
+  RPG.hud=h("div",{class:"rpg-hud"}); RPG.tag=h("div",{class:"rpg-tag"}); RPG.host=rpgSegue(h("div",{class:"stack rpg-q"})); RPG.trilha=h("div",{class:"rpg-trilha"});
   RPG.view=h("div",{class:"rpg stack"},h("div",{class:"row"},h("button",{class:"btn ghost small",text:"← Sair",onclick:()=>rpgFim("pausa")}),h("span",{class:"spacer"}),h("span",{class:"small muted",text:cap.nome}),musBotao()),
     h("div",{class:"rpg-fixo stack"},h("div",{class:"rpg-stage"},cv,h("div",{id:"rpgFx",class:"rpg-fx"}),RPG.tag,RPG.trilha),RPG.hud),RPG.host);
   m.append(RPG.view); RPG.cena=rpgCena(cv,l,{reg:cap.reg,luz:0,nevoa:.75,arma:rpgHeroi().i}); RPG.cena.aoSumir=()=>{ if(RPG.on) rpgFim("saiu",true); musPara(); };
@@ -5907,6 +5912,11 @@ function rpgKotodama(){ if(!RPG.on||RPG.carga<100) return; const l=RPG.l, sab=C[
   setTimeout(()=>rpgFx("+30 ❤ · escudo · XP ×2",22,52,"cura",1500),500); rpgHud(); }
 /* pergunta nova: volta ao topo, para a cena não cobrir o enunciado */
 function rpgTopo(){ if(window.scrollY>0) window.scrollTo(0,0); }
+/* celular: a cena fica presa no alto e sobra pouca tela. Pergunta nova volta ao topo; resposta dada rola até a correção */
+function rpgSegue(host){ new MutationObserver(ms=>{ const nos=ms.flatMap(m=>[...m.addedNodes]).filter(n=>n.nodeType===1), fb=nos.find(n=>n.matches(".feedback"));
+    if(!fb){ if(nos.some(n=>n.matches(".ex-card")||n.querySelector(".ex-card"))) rpgTopo(); return; }
+    setTimeout(()=>{ if(!fb.isConnected) return; const r=fb.getBoundingClientRect(), fx=document.querySelector(".rpg-fixo"), teto=fx?Math.max(0,fx.getBoundingClientRect().bottom):0, d=Math.min(r.bottom+76-window.innerHeight,r.top-teto-8); if(d>0) window.scrollBy({top:d,behavior:REDUCED()?"auto":"smooth"}); },60);
+  }).observe(host,{childList:true,subtree:true}); return host; }
 function rpgProximo(){
   if(!RPG.on) return;
   if(RPG.vida<=0) return rpgFim("derrota");
@@ -5957,7 +5967,7 @@ function rpgDepois(e,ok){
   const lee=e.chefe&&e.v.kind==="w"&&S.items[e.v.id]&&(S.items[e.v.id].lapses||0)>=3;
   const segue=()=>{ if(!RPG.on) return; if(RPG.noAndar>=RPG_POR_ANDAR&&RPG.fila.length&&RPG.vida>0){ RPG.noAndar=0; RPG.andar++; RPG.fogo=false; rpgBencao(); } else rpgProximo(); };
   if(lee&&!S.items[e.v.id].mnemo&&RPG.vida>0){ rpgGancho(e.v,segue); return; }
-  setTimeout(segue,ok?380:150);
+  setTimeout(segue,ok&&!(RPG.cena.en&&RPG.cena.en.morto)?380:150);
 }
 function rpgGancho(v,segue){ const l=RPG.l, it=S.items[v.id]; RPG.host.innerHTML="";
   const ta=h("textarea",{rows:"2",placeholder:"Ex.: "+(l==="ja"?"経験 けいけん → 'quei quem' queimou a mão: experiência":"die Erfahrung → 'era fã' de fazer: experiência")});
@@ -6014,7 +6024,7 @@ function portaoCard(l){ const prox=portaoProx(l,1), esp=esperando(l), ks=PORTAO_
     prox.length?h("button",{class:"btn"+(esp<30?" primary":"")+" wide",text:"Abrir o portão ("+PORTAO_N+" palavras, ~2 min)",onclick:()=>portaoAbre(l)}):h("p",{class:"small",text:"Portão todo aberto ✓"}),
     esp>=60?h("p",{class:"tiny muted",text:"Já há palavras para vários dias. Pode deixar o portão para depois."}):null); }
 function portaoAbre(l){
-  stopAudio(); const m=$("#main"); m.innerHTML=""; window.scrollTo(0,0); const cap=capAtual(l), cv=h("canvas",{class:"rpg-cv",width:"320",height:"180"}), host=h("div",{class:"stack rpg-q"}), tag=h("div",{class:"rpg-tag"}), res={k:0,v:0,u:0,falsa:0};
+  stopAudio(); const m=$("#main"); m.innerHTML=""; window.scrollTo(0,0); const cap=capAtual(l), cv=h("canvas",{class:"rpg-cv",width:"320",height:"180"}), host=rpgSegue(h("div",{class:"stack rpg-q"})), tag=h("div",{class:"rpg-tag"}), res={k:0,v:0,u:0,falsa:0};
   const lista=portaoProx(l,PORTAO_N), fk=lista[0]&&lista[0].k; const fakes=shuffle(CAT[fk].fakes().map((w,i)=>({fake:1,k:fk,i,w})).filter(f=>catState(fk).ps[f.i]==null)).slice(0,2); fakes.forEach((f,j)=>lista.splice(5+j*8+Math.floor(Math.random()*4),0,f));
   m.append(h("div",{class:"rpg stack"},h("div",{class:"row"},h("button",{class:"btn ghost small",text:"← Sair",onclick:()=>fim()}),h("span",{class:"spacer"}),musBotao()),h("div",{class:"rpg-fixo stack"},h("div",{class:"rpg-stage"},cv,h("div",{id:"rpgFx",class:"rpg-fx"}),tag)),host));
   const sc=rpgCena(cv,l,{reg:cap.reg,luz:.1,nevoa:.8,arma:rpgHeroi().i}); musPara(); setTimeout(()=>{ if(cv.isConnected) musInicia(l,"vila",REG[cap.reg].clima); },60);

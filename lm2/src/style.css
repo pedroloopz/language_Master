@@ -305,3 +305,8 @@ body.dex .rpg-stage{max-width:760px}
 .rpg-triagem .opt{font-weight:700;text-align:center}
 #nvCard input{width:100%;padding:12px;border-radius:10px;border:1.5px solid var(--line);background:var(--sunk);color:inherit;font-size:1rem}
 a.btn{text-decoration:none;color:inherit}
+/* v4.1.1: dentro do jogo as barras do app somem (tapavam opções e um toque ali encerrava a expedição) e o Continuar fica sempre à vista */
+body:not(.dex):has(.rpg-q) :is(.topbar,.bottombar){display:none}
+body:not(.dex):has(.rpg-q) .rpg-fixo{top:0}
+.rpg-q .btn.primary.wide{position:sticky;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:4}
+.rpg-q :is(.opt,.btn){touch-action:manipulation}

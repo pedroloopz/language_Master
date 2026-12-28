@@ -14,7 +14,7 @@ function portaoCard(l){ const prox=portaoProx(l,1), esp=esperando(l), ks=PORTAO_
     prox.length?h("button",{class:"btn"+(esp<30?" primary":"")+" wide",text:"Abrir o portão ("+PORTAO_N+" palavras, ~2 min)",onclick:()=>portaoAbre(l)}):h("p",{class:"small",text:"Portão todo aberto ✓"}),
     esp>=60?h("p",{class:"tiny muted",text:"Já há palavras para vários dias. Pode deixar o portão para depois."}):null); }
 function portaoAbre(l){
-  stopAudio(); const m=$("#main"); m.innerHTML=""; window.scrollTo(0,0); const cap=capAtual(l), cv=h("canvas",{class:"rpg-cv",width:"320",height:"180"}), host=h("div",{class:"stack rpg-q"}), tag=h("div",{class:"rpg-tag"}), res={k:0,v:0,u:0,falsa:0};
+  stopAudio(); const m=$("#main"); m.innerHTML=""; window.scrollTo(0,0); const cap=capAtual(l), cv=h("canvas",{class:"rpg-cv",width:"320",height:"180"}), host=rpgSegue(h("div",{class:"stack rpg-q"})), tag=h("div",{class:"rpg-tag"}), res={k:0,v:0,u:0,falsa:0};
   const lista=portaoProx(l,PORTAO_N), fk=lista[0]&&lista[0].k; const fakes=shuffle(CAT[fk].fakes().map((w,i)=>({fake:1,k:fk,i,w})).filter(f=>catState(fk).ps[f.i]==null)).slice(0,2); fakes.forEach((f,j)=>lista.splice(5+j*8+Math.floor(Math.random()*4),0,f));
   m.append(h("div",{class:"rpg stack"},h("div",{class:"row"},h("button",{class:"btn ghost small",text:"← Sair",onclick:()=>fim()}),h("span",{class:"spacer"}),musBotao()),h("div",{class:"rpg-fixo stack"},h("div",{class:"rpg-stage"},cv,h("div",{id:"rpgFx",class:"rpg-fx"}),tag)),host));
   const sc=rpgCena(cv,l,{reg:cap.reg,luz:.1,nevoa:.8,arma:rpgHeroi().i}); musPara(); setTimeout(()=>{ if(cv.isConnected) musInicia(l,"vila",REG[cap.reg].clima); },60);

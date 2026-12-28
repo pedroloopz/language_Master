@@ -111,6 +111,13 @@ async def tela(br, vp, nome):
             confere(await pg.evaluate("!window.__rpgErro && RPG.fila.slice(-1)[0].guardiao===true"), f"{nome}: capítulo {c+1} ({l}) abre com guardião")
             await pg.evaluate("rpgFim('pausa')"); await pg.wait_for_timeout(100)
     confere(await pg.evaluate("window.__rpgErro||null") is None, f"{nome}: cena do Jogo sem erro")
+    # v4.1.1: golpe atrasado do inimigo anterior não apaga o que acabou de entrar
+    await pg.evaluate("""(()=>{ setLang('ja'); selectTab('jogo'); rpgM('ja').visto.i0=1; rpgM('ja').cap=0; rpgComeca('ja','dia'); RPG.cena.golpe(true,false,null); setTimeout(()=>RPG.cena.entra('tengu',{}),380); })()"""); await pg.wait_for_timeout(1300)
+    confere(await pg.evaluate("RPG.cena.en.nome==='tengu' && !RPG.cena.en.morto"), f"{nome}: inimigo novo aparece mesmo com golpe atrasado")
+    # depois de responder, o Continuar está na tela e nada o cobre
+    await pg.evaluate("""(()=>{ RPG.host.innerHTML=''; RPG.host.append(vxMeaning(C.ja.words[0],()=>{},{pre:true})); [...RPG.host.querySelectorAll('.opt')].find(o=>o.textContent!==C.ja.words[0].m).click(); })()"""); await pg.wait_for_timeout(900)
+    confere(await pg.evaluate("(()=>{ const b=RPG.host.querySelector('.btn.primary.wide'), r=b.getBoundingClientRect(); return document.elementFromPoint(r.left+r.width/2,r.top+r.height/2)===b; })()"), f"{nome}: botão Continuar à vista no Jogo")
+    await pg.evaluate("rpgFim('pausa')"); await pg.wait_for_timeout(100)
     # chefão, abas
     await pg.evaluate("setLang('ja'); TAB='trilha'; trilhaSeg='gram'; render()"); await pg.wait_for_timeout(200)
     await pg.locator('button:has-text("Exame do nível")').first.click()
