@@ -70,7 +70,7 @@ function renderJogo(m){
     fila.length?h("button",{class:"btn primary wide",text:"⚔️ Começar expedição ("+fila.length+" inimigos)",onclick:()=>rpgComeca(l,"dia")})
       :h("div",{class:"stack"},h("p",{text:"A névoa recuou por hoje ✓ Nenhuma palavra vencida. Volte amanhã (ou faça a escuta em Praticar)."}),
         S.errs.some(e=>e.lang===l)?h("button",{class:"btn primary wide",text:"🩹 Expedição do banco de erros",onclick:()=>rpgComeca(l,"erros")}):null),
-    h("div",{class:"small muted",text:he.titulo+" · nível "+he.lv+" · 🗡 "+he.arma+(he.i<2?" (a próxima vem no nível "+(he.i?13:7)+")":"")+". "+(fan?"👻 Seu fantasma de "+brDate(fan.d)+" anda à sua frente: "+fan.k+" inimigos. ":"👻 Daqui a uma semana você enfrenta o seu próprio fantasma. ")+(rec?"Recorde: "+rec+". ":"")+(prox?"🏠 Próxima construção: "+R.casas[nv]+" (faltam "+(prox-nf)+" palavras firmes).":"🏮 Vila completa!")})));
+    h("div",{class:"small muted",text:he.titulo+" · nível "+he.lv+" · 🗡 "+he.arma+(he.i<2?" (a próxima vem no nível "+(he.i?13:7)+")":"")+". "+(fan?"👻 Seu fantasma de "+brDate(fan.d)+" anda à sua frente: "+fan.k+" inimigos. ":"👻 Daqui a uma semana você enfrenta o seu próprio fantasma. ")+(rec?"Recorde: "+rec+". ":"")+(prox?"🏠 Próxima construção: "+R.casas[nv]+" ("+(prox-nf===1?"falta 1 palavra firme":"faltam "+(prox-nf)+" palavras firmes")+").":"🏮 Vila completa!")})));
   m.append(portaoCard(l),ceuMemoria(l),bestiario(l),rpgDiario(l));
 }
 function rpgDiario(l){ const M=rpgM(l), R=CAPS[l], box=h("div",{class:"stack"});
@@ -229,7 +229,7 @@ function rpgCaminho(){ if(!RPG.on) return; const l=RPG.l, frases=pickLong(l,1), 
 function rpgFim(motivo,silencioso){
   if(!RPG.on) return; RPG.on=false; RPG.fase=0; stopAudio(); const l=RPG.l, M=rpgM(l), cap=RPG.cap, mins=Math.round((Date.now()-RPG.t0)/60000);
   const reg={d:TODAY(),k:RPG.k,ok:RPG.ok,no:RPG.no,andar:RPG.andar,min:mins,fim:motivo,modo:RPG.modo};
-  if(RPG.ok+RPG.no>0){ const rs=rpgSt().runs[l]; rs.unshift(reg); if(rs.length>60) rs.length=60; addDay(l,{rev:RPG.rev,...(mins>=1?{min:mins}:{})}); }
+  if(RPG.ok+RPG.no>0){ const rs=rpgSt().runs[l]; rs.unshift(reg); if(rs.length>60) rs.length=60; addDay(l,{rev:RPG.rev,...(mins>=1?{min:mins}:{})}); if(estudou(l,TODAY())) awardAmulet(); }
   const capAnt=M.cap, venceu=RPG.venceuGuarda; if(venceu){ M.trof=Math.max(M.trof,M.cap+1); M.prog=0; M.cap++; if(M.cap>4){ M.cap=0; M.ciclo++; } }
   save(); refreshChrome(); if(silencioso||!RPG.host||!RPG.host.isConnected){ musPara(); return; }
   const ganhou=motivo==="vitoria"; if(ganhou) RPG.cena.en=null; RPG.cena.setLuz(ganhou?1:RPG.cena.alvo,ganhou?.03:.8); MUS.modo="vila"; MUS.luz=ganhou?1:0; MUS.combo=0; MUS.mudo=false; RPG.cena.comp.feliz=ganhou?performance.now()+6000:0; RPG.tag.textContent=""; RPG.hud.innerHTML="";

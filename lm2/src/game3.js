@@ -36,12 +36,12 @@ function knowledge(){
   return {ja,de,jaTotal:ja.reduce((a,x)=>a+x[1],0),deTotal:de.reduce((a,x)=>a+x[1],0)};
 }
 function knowledgeCard(compact){
-  const k=knowledge(), row=(l,[lv,a,N,todo])=>h("div",{class:"meter"},h("span",{text:lv}),h("div",{class:"bar"},h("i",{class:"grow",style:`width:${100*a/N}%;background:${todo?"var(--line)":"var(--ok)"}`})),h("span",{class:"v",text:todo?"abrir portão":Math.round(100*a/N)+"%"}));
+  const k=knowledge(), row=(l,[lv,a,N,todo])=>h("div",{class:"meter"},h("span",{text:lv}),h("div",{class:"bar"},h("i",{class:"grow",style:`width:${100*a/N}%;background:${todo?"var(--line)":"var(--ok)"}`})),h("span",{class:"v",text:todo?"medir":Math.round(100*a/N)+"%"}));
   return h("div",{class:"card stack"},h("h3",{text:"Seu conhecimento (atualiza sozinho)"}),
     h("div",{class:"row"},h("span",{class:"chip s2",text:"日本語 ~"+fmt(k.jaTotal)+" palavras"}),h("span",{class:"chip",style:"background:var(--de-soft);color:var(--de)",text:"Deutsch ~"+fmt(k.deTotal)+" palavras"})),
     compact?null:h("div",{class:"small",style:"font-weight:700",text:"Japonês"}), ...(compact?[]:k.ja.map(x=>row("ja",x))),
     compact?null:h("div",{class:"small",style:"font-weight:700",text:"Alemão"}), ...(compact?[]:k.de.map(x=>row("de",x))),
-    h("div",{class:"tiny muted",text:"Conta o seu diagnóstico + cada palavra que chega ao estágio 5 nas revisões. Níveis cinza: abra o Portão das Palavras, no Jogo."}));
+    h("div",{class:"tiny muted",text:"Conta o seu diagnóstico + cada palavra que chega ao estágio 5 nas revisões. Onde diz “medir”, abra o Portão das Palavras, no Jogo."}));
 }
 /* nível do alemão a partir dos catálogos A1/A2/B1 */
 function updateDeLevel(){

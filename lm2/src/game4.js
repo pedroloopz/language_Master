@@ -42,14 +42,18 @@ function producaoTreino(box){ const l=L();
   runSeq(run,pool.map((v,i)=>d=>(i%2?vxSay(v,d):vxType(v,d))),r=>run.append(h("div",{class:"card"},h("p",{text:"Produção: "+r.ok+" de "+(r.ok+r.no)+" certas."}),h("button",{class:"btn",text:"Mais 10",onclick:()=>{ box.innerHTML=""; producaoTreino(box); }}))));
 }
 
-/* ---- backup: lembrete semanal, um toque para baixar ---- */
+/* ---- backup: aviso em Hoje quando o automático parou; sem ele, lembrete semanal ---- */
+function nvAvisoBox(){ return h("div",{id:"nvAviso"},backupCard()); }
+const vaiAjustes=()=>{ progSeg="ajustes"; selectTab("progresso"); };
 function backupCard(){
-  const n=Object.keys(S.items||{}).length; if(n<5||(nvCfg()&&!nvCfg().erro)) return null;
+  const n=Object.keys(S.items||{}).length, c=nvCfg(), card=(tit,txt,...bts)=>h("div",{class:"card stack",style:"border-left:4px solid var(--accent)"},h("b",{text:tit}),h("div",{class:"small muted",text:txt}),h("div",{class:"row"},...bts));
+  if(c){ const dia=c.ult?ymd(new Date(c.ult)):null; if(!c.erro||(/sem conexão/.test(c.erro)&&dia&&dayDiff(dia,TODAY())<2)) return null;
+    return card("☁️ O backup automático parou","Motivo: "+c.erro+". "+(dia?"Último salvo em "+brDate(dia)+". ":"")+"Seu progresso continua neste aparelho.",
+      h("button",{class:"btn primary small",text:"Tentar de novo",onclick:async()=>toast(await nvSalva(true)?"☁️ Salvo":"Ainda não salvou")}),h("button",{class:"btn small",text:/chave/.test(c.erro)?"Trocar a chave":"Ver backup",onclick:vaiAjustes})); }
+  if(n<5) return null;
   const dias=S.lastBackup?dayDiff(S.lastBackup,TODAY()):999; if(dias<7) return null;
-  return h("div",{class:"card stack",style:"border-left:4px solid var(--accent)"},
-    h("div",{class:"row"},h("b",{text:"💾 "+(S.lastBackup?"Faz "+dias+" dias sem backup":"Você ainda não fez backup")}),h("span",{class:"spacer"}),
-      h("button",{class:"btn primary small",text:"⬇ Baixar agora",onclick:e=>{ exportBackup(); e.target.closest(".card").remove(); }})),
-    h("div",{class:"tiny muted",text:"Seu progresso fica só neste celular. O arquivo vai para Downloads; para voltar: Progresso → Importar backup. Melhor ainda: ligue o backup automático em Progresso."}));
+  return card("💾 "+(S.lastBackup?"Faz "+dias+" dias sem backup":"Você ainda não fez backup"),"Seu progresso fica só neste aparelho.",
+    h("button",{class:"btn primary small",text:"Ligar o automático",onclick:vaiAjustes}),h("button",{class:"btn small",text:"⬇ Baixar agora",onclick:e=>{ exportBackup(); e.target.closest(".card").remove(); }}));
 }
 function persistStorage(){ try{ navigator.storage&&navigator.storage.persist&&navigator.storage.persist(); }catch(e){} }
 

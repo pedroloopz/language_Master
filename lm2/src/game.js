@@ -3,7 +3,7 @@
 function autoFreeze(){
   S.frozen=S.frozen||[]; S.amuletos=S.amuletos||0;
   const y=addDays(TODAY(),-1), y2=addDays(TODAY(),-2);
-  const studied=d=>{ const r=S.hist[d]; return (r&&((r.ja&&r.ja.pomo)||(r.de&&r.de.pomo)))||S.frozen.includes(d); };
+  const studied=d=>{ return estudou("ja",d)||estudou("de",d)||S.frozen.includes(d); };
   if(!studied(y) && studied(y2) && S.amuletos>0){ S.amuletos--; S.frozen.push(y); save(); setTimeout(()=>toast("🧿 Um amuleto お守り protegeu sua sequência de ontem.",5000),800); }
 }
 function awardAmulet(){ const s=streak(); S.amuletoAt=S.amuletoAt||0; if(s>0 && s%7===0 && S.amuletoAt!==s){ S.amuletoAt=s; S.amuletos=Math.min(3,(S.amuletos||0)+1); toast("🧿 Ganhou um amuleto お守り: protege 1 dia perdido da sequência.",5000); } }
@@ -40,7 +40,8 @@ let lastRank=null;
 function afterXP(){ const r=rankOf(S.xp||0).lv; if(lastRank!=null && r>lastRank){ toast("🎉 Subiu para o nível "+r+"!",4500); confetti(100); try{ fanfarra("nivel"); }catch(e){} try{ navigator.vibrate&&navigator.vibrate([80,60,80]); }catch(e){} } lastRank=r; checkBadges(); }
 /* tutorial */
 function howToPlay(){
-  const steps=[["🍅","Todo dia, um pomodoro","Às 21:00, toque em Começar pomodoro. São 5 blocos (revisão, palavras novas, escuta, gramática, fechamento) que passam sozinhos. Sem tempo? “Só tenho 10 min”."],
+  const steps=[["🧭","Seu dia em 4 passos","Em Hoje, toque no botão do próximo passo: uma expedição e uma escuta em cada idioma. Contam para a sequência o pomodoro, 10 respostas ou 8 minutos, em qualquer parte do app."],
+   ["🍅","Prefere o pomodoro?","Toque em Começar pomodoro: ele cobre os mesmos passos. São 5 blocos (revisão, palavras novas, escuta, gramática, fechamento) que passam sozinhos. Sem tempo? “Só tenho 10 min”."],
    ["✅","XP só com acerto","Cada resposta certa dá XP; erro dá um pouco (tentar conta). Acertos seguidos fazem combo 🔥 e dão bônus. Não há botão de “fácil”: a palavra só sobe de estágio (1→8) quando você acerta."],
    ["⚔️","Jogo (aba 戦)","A Névoa do Esquecimento: a sua revisão e as palavras novas viram uma expedição. Acertar é golpe (escrever dá crítico); errar tira vida, menos em palavra nova. Palavra quase esquecida 🕯 devolve mais luz. Em japonês, quebre a guarda com a leitura certa; em alemão, com der/die/das. A luz da região chama o guardião do capítulo, e a sua vila cresce com as palavras firmes (estágio 4+). Seu fantasma é você de uma semana atrás."],
    ["👹","Chefões de gramática","Na Trilha › Gramática, cada nível tem um exame (85% para vencer)."],
@@ -52,7 +53,7 @@ function howToPlay(){
    ["🔊","Áudio e exemplos","Cerca de 4.700 palavras têm áudio gravado; as do catálogo ganham frase de exemplo (do Tatoeba, com tradução em português; 🇬🇧 = só em inglês). Frases sem gravação usam a voz do aparelho."],
    ["📝","Ditado","No bloco de escuta (e em Praticar) você ouve uma frase e escreve tudo. O app mostra em verde o que você pegou e em vermelho o que faltou. No japonês vale kana ou kanji."],
    ["🔬","Está funcionando?","Em Progresso: a sua retenção real nas revisões (a meta é 90%), quantas palavras você soma por semana e um re-teste mensal das palavras que você marcou como sabidas."],
-   ["🦊","Kitsu e backup","Kitsu traz a frase do dia. Uma vez por semana aparece 💾 Baixar backup: um toque e o seu progresso fica salvo em Downloads."]];
+   ["🦊","Kitsu e backup","Kitsu traz a frase do dia. Ligue o backup automático em Progresso › Ajustes. Se ele parar, o aviso aparece em Hoje."]];
   const box=h("div",{class:"card stack",style:"position:fixed;top:3%;left:3%;right:3%;bottom:96px;z-index:80;overflow:auto"},h("div",{class:"row"},h("h2",{text:"Como jogar"}),h("span",{class:"spacer"}),h("button",{class:"btn small",text:"Fechar",onclick:()=>{ S.tutorialSeen=true; save(); box.remove(); }})),
     ...steps.map(([ic,t,d])=>h("div",{class:"row",style:"align-items:flex-start;flex-wrap:nowrap;gap:12px;border-top:1px solid var(--line);padding-top:10px"},h("span",{style:"font-size:1.6rem",text:ic}),h("div",{},h("b",{text:t}),h("p",{class:"small",text:d})))),
     h("button",{class:"btn primary",text:"Bora estudar",onclick:()=>{ S.tutorialSeen=true; save(); box.remove(); }}));

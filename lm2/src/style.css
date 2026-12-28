@@ -178,7 +178,7 @@ input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 4px var(-
 .stat{background:var(--surface);border:1px solid var(--hair);box-shadow:var(--shadow);border-radius:16px;padding:12px 14px}
 .stat b{display:block;font-family:var(--display);font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1.15}
 .stat span{font-size:.8rem;color:var(--muted)}
-.meter{display:grid;grid-template-columns:4.5rem 1fr 4rem;gap:10px;align-items:center;font-size:.9rem}
+.meter{display:grid;grid-template-columns:6rem 1fr 4rem;gap:10px;align-items:center;font-size:.9rem}
 .bar{height:9px;background:var(--sunk);border-radius:999px;overflow:hidden;display:flex}
 .bar i{display:block;height:100%}
 .meter .v{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums;font-size:.82rem}
@@ -310,3 +310,10 @@ body:not(.dex):has(.rpg-q) :is(.topbar,.bottombar){display:none}
 body:not(.dex):has(.rpg-q) .rpg-fixo{top:0}
 .rpg-q .btn.primary.wide{position:sticky;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:4}
 .rpg-q :is(.opt,.btn){touch-action:manipulation}
+/* v4.2: o dia em 4 passos; abas do Progresso */
+.passo{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;width:100%;min-height:44px;padding:6px 10px;border:1px solid transparent;border-radius:12px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.passo.prox{border-color:var(--accent);background:var(--accent-soft)}
+.passo .mark{text-align:center}.passo .gt{font-size:.95rem;font-weight:600}.passo .gp{font-size:.8rem;color:var(--muted)}
+.passo.done{cursor:default}.passo.done .gt{color:var(--muted);font-weight:400}.passo.done .mark{color:var(--ok)}
+.segs{flex-wrap:nowrap;gap:6px}.segs .btn{flex:1;padding-left:4px;padding-right:4px}
+.tabela-horas td,.tabela-horas th{white-space:nowrap}

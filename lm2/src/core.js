@@ -1,5 +1,5 @@
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="4.1.1", SCHEMA=1;
+const APP_VERSION="4.2.0", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -201,7 +201,7 @@ function ttsSpeak(text,l,o){
     const end=()=>{ if(fired||my!==SPEAK_ID) return; fired=true; clearTimeout(guard); n++; o.onrep&&o.onrep(n); if(n<times) setTimeout(one,o.gap||1500); else o.onend&&o.onend(); };
     // trava de segurança: se a voz não avisar o fim (ou não existir), segue mesmo assim
     const noVoice=!("speechSynthesis" in window)||(VOICES.length&&!voiceFor(l));
-    if(noVoice&&!speak.warned){ speak.warned=true; try{ toast("Sem voz de "+LANGNAME[l]+" instalada neste aparelho (veja Progresso › Configurações).",5000); }catch(e){} }
+    if(noVoice&&!speak.warned){ speak.warned=true; try{ toast("Sem voz de "+LANGNAME[l]+" instalada neste aparelho (veja Progresso › Ajustes).",5000); }catch(e){} }
     const guard=setTimeout(end,noVoice?400:(1500+text.length*(l==="ja"?170:75))/rate);
     try{ if(!("speechSynthesis" in window)) return;
       const u=new SpeechSynthesisUtterance(text); u.lang=l==="ja"?"ja-JP":"de-DE"; const v=voiceFor(l); if(v) u.voice=v;
@@ -274,6 +274,8 @@ function coverage(l,text){
 
 /* ---------------- histórico diário ---------------- */
 function dayRec(l,d){ d=d||TODAY(); S.hist[d]=S.hist[d]||{}; return S.hist[d][l]=S.hist[d][l]||{min:0,ok:0,no:0,xp:0,esc:0,sh:0,fala:0,neu:0,rev:0,pomo:0}; }
+/* v4.2: dia de estudo = pomodoro, 10 respostas ou 8 minutos (o Jogo e a escuta também contam) */
+const estudou=(l,d)=>{ const r=(S.hist[d]||{})[l]; return !!r&&((r.pomo||0)>0||(r.ok||0)+(r.no||0)>=10||(r.min||0)>=8); };
 function addDay(l,o){ const r=dayRec(l); for(const k in o) r[k]=(r[k]||0)+o[k]; if(o.xp) S.xp=(S.xp||0)+o.xp; save(); refreshChrome(); if(typeof afterXP==="function") afterXP(); if(typeof checaMetas==="function") checaMetas(l); }
 function xpOf(d){ const r=S.hist[d]||{}; return (r.ja?r.ja.xp:0)+(r.de?r.de.xp:0); }
 const LEVELS=[0,150,400,800,1400,2200,3200,4500,6000,8000,10500,13500,17000,21000,26000];

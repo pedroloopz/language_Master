@@ -213,7 +213,7 @@ async def v41(br):
         confere(await pg.evaluate("MUS.master.gain.value") < .02, f"música para nos exercícios de escuta ({l})")
         await pg.evaluate("MUS.mudo=false; S.settings.sounds=true; rpgFim('pausa')"); await pg.wait_for_timeout(100)
         # teste do mês
-        await pg.evaluate("TAB='progresso'; render()"); await pg.wait_for_timeout(200)
+        await pg.evaluate("TAB='progresso'; progSeg='testes'; render()"); await pg.wait_for_timeout(200)
         confere(not await pg.evaluate("MUS.on") or await pg.wait_for_timeout(300) is None and not await pg.evaluate("MUS.on"), f"música para fora do Jogo ({l})")
         xp = await pg.evaluate("Object.keys(S.items).length")
         await pg.click('button:has-text("Fazer o teste")'); await pg.wait_for_timeout(200)
@@ -234,7 +234,7 @@ async def v41(br):
         confere(await pg.evaluate("Object.keys(S.items).length") == xp, f"teste do mês {l} não mexe na revisão")
     # backup privado
     async def liga(chave):
-        await pg.evaluate("TAB='progresso'; render()"); await pg.wait_for_timeout(200)
+        await pg.evaluate("TAB='progresso'; progSeg='ajustes'; render()"); await pg.wait_for_timeout(200)
         await pg.fill('#nvCard input[type=text]', "https://github.com/fulano/lm2-progresso")
         await pg.fill('#nvCard input[type=password]', chave)
         await pg.click('#nvCard button:has-text("Ligar")'); await pg.wait_for_timeout(700)
@@ -258,6 +258,30 @@ async def v41(br):
     confere(ok and "de:outro-aparelho" in junto and any(x.get("nota") == "daqui" for x in junto.values()), "dois aparelhos: o progresso dos dois é juntado")
     confere(await pg.evaluate("""(()=>{ const a=JSON.parse(JSON.stringify(S)), b=juntaProgresso(a,a), c=JSON.stringify; const o=x=>c(Object.keys(x).sort().map(k=>[k,x[k]])); return o(a.items)===o(b.items)&&a.xp===b.xp&&c(a.order)===c(b.order)&&c(a.hist)===c(b.hist); })()"""), "juntar o progresso com ele mesmo não muda nada")
     confere(await pg.evaluate("""(()=>{ const a=JSON.parse(JSON.stringify(S)), v={items:{},order:{ja:[],de:[]},hist:{},xp:0,catalog:{},mod:Date.now()+1e9}, r=juntaProgresso(a,v); return Object.keys(a.items).every(k=>r.items[k])&&r.xp===a.xp; })()"""), "um backup vazio nunca apaga o progresso")
+    # v4.2: mudança que não subiu antes de fechar o app sobe na abertura seguinte; falha aparece em Hoje
+    await pg.wait_for_timeout(600)
+    await pg.evaluate("(()=>{ const c=nvCfg(); c.ult=1; nvPoe(c); })()"); antes = FALSO_GITHUB["puts"]
+    await pg.reload(); await pg.wait_for_timeout(3500)
+    confere(FALSO_GITHUB["puts"] > antes and await pg.evaluate("!nvCfg().erro&&nvCfg().ult>1"), "o que ficou pendente sobe ao abrir o app")
+    await pg.evaluate("(()=>{ const c=nvCfg(); c.tok='vencida'; nvPoe(c); TAB='hoje'; render(); })()")
+    await pg.evaluate("nvSalva(true)")
+    confere("parou" in await pg.inner_text("#nvAviso"), "backup que falhou avisa em Hoje")
+    await pg.evaluate("(()=>{ const c=nvCfg(); c.tok='chave-de-teste'; nvPoe(c); })()")
+    await pg.click('#nvAviso button:has-text("Tentar de novo")'); await pg.wait_for_timeout(700)
+    confere((await pg.inner_text("#nvAviso")).strip() == "", "o aviso some quando o backup volta")
+    # v4.2: sequência conta Jogo e escuta; passos do dia
+    confere(await pg.evaluate("""(()=>{ const g=JSON.stringify(S.hist), f=S.frozen; S.frozen=[]; S.hist={}; const y=addDays(TODAY(),-1); S.hist[y]={ja:{ok:7,no:3}}; S.hist[TODAY()]={de:{min:9}}; const a=streak(); S.hist[y]={ja:{ok:3,no:1}}; const b=streak(); S.hist=JSON.parse(g); S.frozen=f; return a===2&&b===1; })()"""), "sequência conta Jogo e escuta, mas não um toque só")
+    confere(await pg.evaluate("""(()=>{ setLang('de'); selectTab('praticar'); $('#pratEscuta').click(); const m=dayRec('de').min; pratMinuto(); const a=dayRec('de').min; PRAT.vivo-=200000; stopClip(); pratMinuto(); const b=dayRec('de').min; selectTab('hoje'); pratMinuto(); return a===m+1&&b===a&&dayRec('de').min===a; })()"""), "Praticar soma minutos só com atividade")
+    await pg.evaluate("rpgSt().runs={ja:[],de:[]}; setLang('ja'); selectTab('hoje')")
+    confere(await pg.locator("#passos .passo").count() == 4, "Hoje mostra os 4 passos")
+    await pg.click("#passos .btn.primary"); await pg.wait_for_timeout(500)
+    confere(await pg.evaluate("RPG.on&&RPG.l==='ja'"), "o botão do próximo passo abre a expedição")
+    await pg.evaluate("RPG.ok=1; rpgFim('vitoria'); selectTab('hoje')")
+    confere(await pg.evaluate("passosDoDia()[0].ok&&!passosDoDia()[2].ok"), "expedição vencida marca o passo")
+    for s, t in (("resumo", "Está funcionando?"), ("testes", "Habilidades"), ("liga", "Liga da semana"), ("ajustes", "Backup manual")):
+        await pg.evaluate(f"progSeg='{s}'; selectTab('progresso')")
+        confere(await pg.locator(f'h3:has-text("{t}")').count() == 1, f"Progresso › {s} abre")
+    await pg.evaluate("progSeg='ajustes'; render()")
     await pg.click('#nvCard button:has-text("Desligar")')
     confere(await pg.evaluate("localStorage.getItem('lm2_nuvem')") is None, "desligar apaga a chave do aparelho")
     confere(not erros, f"v4.1 sem erro de JavaScript {erros[:3]}")

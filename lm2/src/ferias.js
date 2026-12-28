@@ -10,7 +10,7 @@ function horasCard(){
   const pomHoje=((S.hist[TODAY()]||{}).ja||{}).pomo||0, pomHojeDe=((S.hist[TODAY()]||{}).de||{}).pomo||0;
   return h("div",{class:"card stack"},h("h3",{text:"⏱ Horas de estudo"}),
     h("table",{class:"tabela-horas",style:"width:100%;border-collapse:collapse;text-align:left"},
-      h("tr",{},h("th",{text:""}),h("th",{text:"Semana"}),h("th",{text:"Férias (desde 21/12)"}),h("th",{text:"Total"})),
+      h("tr",{},h("th",{text:""}),h("th",{text:"Semana"}),h("th",{text:"Férias"}),h("th",{text:"Total"})),
       linha("🇯🇵 Japonês","ja"),linha("🇩🇪 Alemão","de")),
     h("p",{class:"small muted",text:"Hoje: "+pomHoje+" pomodoro(s) de japonês e "+pomHojeDe+" de alemão (limite: 6 no dia)."}));
 }
