@@ -21,11 +21,11 @@ const TR={couro:["🛡","Couraça","o primeiro acerto racha a couraça; o segund
 function tracoDe(e){ const v=e.v, it=S.items[v.id]; if(e.tipo!=="rev"||e.chefe||e.volta||v.kind!=="w"||!it||it.st<2) return null; const t=TRACO[e.nome]; if(t==="couro"&&it.st<3) return null; if(t==="enigma"&&!temLacuna(v)) return null; return t||null; }
 
 /* ---------- posturas ---------- */
-const POST={auto:["⚙️","Auto","o app escolhe pelo quanto você já sabe"],ver:["👁","Ver","golpe leve · 1 eco"],ouvir:["👂","Ouvir","golpe de eco · 2 ecos"],escrever:["✍️","Escrever","golpe de pincel · 4 ecos"]};
+const POST={auto:["⚙️","Auto","o app escolhe pelo quanto você já sabe"],ver:["👁","Ver","golpe leve · 1 eco"],ouvir:["👂","Ouvir","golpe de eco · 2 ecos"],escrever:["✍️","Escrever","golpe de pincel · 4 ecos"],falar:["🎙","Falar","golpe de voz · 4 ecos"]};
 const postura=()=>{ const p=rpgSt().post; return POST[p]?p:"auto"; };
 function posturaBarra(){ const g=h("div",{class:"rpg-post",role:"group","aria-label":"Postura de ataque"}); Object.entries(POST).forEach(([k,[ic,n,d]])=>g.append(h("button",{type:"button",title:d,"data-post":k,"aria-pressed":String(postura()===k),onclick:()=>{ if(postura()===k) return; rpgSt().post=k; save(); g.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.post===k))); rpgFx(ic+" "+n+": "+d,50,46,"cura",1500); if(RPG.refaz) RPG.refaz(); }},h("span",{text:ic}),h("b",{text:n})))); return g; }
 /* que golpe é: dano mostrado, ecos e animação */
-const GOLPE={sig:[9,1,""],rev:[9,1,""],g:[11,2,""],lac:[13,2,""],ouv:[15,2,"eco"],tij:[20,3,"pincel"],esc:[28,4,"pincel"],fala:[28,4,"eco"],frase:[24,0,"eco"],novo:[8,1,""]};
+const GOLPE={sig:[9,1,""],rev:[9,1,""],g:[11,2,""],lac:[13,2,""],ouv:[15,2,"eco"],tij:[20,3,"pincel"],esc:[28,4,"pincel"],fala:[28,4,"eco"],frase:[24,0,"eco"],voz:[34,0,"eco"],novo:[8,1,""]};
 
 /* ---------- tijolos: montar tocando na ordem; cada peça certa é um golpe ---------- */
 function tijolos(l,alvo,iscas,o){ const linha=h("div",{class:"tij-linha",lang:l}), grade=h("div",{class:"tij-grade"}); let i=0, erros=0, aqui=0, fim=false;
@@ -88,4 +88,4 @@ function exEntender(l,it,done,o){ const pool=sentencePool(l).filter(x=>x.pt!==it
   const g=mcBlock([it.pt,...new Set(ds)],0,ok=>{ tally(l,"esc",ok,ok?7:2); if(ok) rpgEco(3); card.append(feedback(ok,ok?"Certo":"Era: "+it.pt,h("div",{lang:l,text:it.text}),l==="ja"&&it.kana?h("div",{class:"kana",text:it.kana}):null,h("div",{class:"pt small",text:it.pt})),contBtn(()=>done(ok),null,ok)); });
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:"🎧 Só de ouvido"}),h("span",{text:"O que a voz disse?"})),V.row,g); setTimeout(say,250); return card; }
 function exFrase(e,l,poe,fim){ const o=Object.assign({},e.o||{}), f=e.f; if(e.ex==="hist") return exHistoria(e,l,poe,fim); if(e.ex==="trecho"){ let i=0, erro=0; const passo=()=>{ RPG.fase=i<e.fs.length-1?1:0; poe(exMontar(l,e.fs[i],ok=>{ if(!ok) erro++; i++; if(RPG.vida<=0||i>=e.fs.length){ RPG.fase=0; fim(erro<2); return; } passo(); },Object.assign({},o,{chip:"👹 Chefe · frase "+(i+1)+" de "+e.fs.length}))); }; passo(); return; }
-  if(e.ex==="ent") poe(exEntender(l,f,fim,o)); else if(e.ex==="fino") poe(exFino(l,f,fim,o)); else if(e.ex==="lac") poe(exBuraco(l,f,fim,o)); else if(e.ex==="voz") poe(exFala(l,[f.text,f.kana,f.pt],fim)); else poe(exMontar(l,f,fim,o)); }
+  if(e.ex==="ent") poe(exEntender(l,f,fim,o)); else if(e.ex==="fino") poe(exFino(l,f,fim,o)); else if(e.ex==="lac") poe(exBuraco(l,f,fim,o)); else if(e.ex==="voz") { RPG.tipo="voz"; poe(VOZ.calado?exMontar(l,f,fim,Object.assign({},o,{chip:"🧩 Em silêncio"})):exVoz(l,f,fim,Object.assign({modo:"eco"},o,{jogo:true}))); } else poe(exMontar(l,f,fim,o)); }

@@ -332,7 +332,7 @@ body:not(.dex):has(.rpg-q) .rpg-fixo{top:0}
 .rpg-cv{image-rendering:auto}
 .rpg-ret{image-rendering:auto;width:auto;max-width:100%}
 .rpg-port .rpg-ret{width:92px;height:84px}
-.rpg-post{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:#1b1726;border:2px solid #3a3456;border-radius:10px;padding:3px}
+.rpg-post{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;background:#1b1726;border:2px solid #3a3456;border-radius:10px;padding:3px}
 .rpg-post button{display:flex;gap:5px;align-items:center;justify-content:center;border:0;border-radius:7px;background:transparent;color:#b9b2d6;font-size:.8rem;min-height:34px;padding:2px 4px;touch-action:manipulation}
 .rpg-post button[aria-pressed=true]{background:linear-gradient(180deg,#ffd98a,#e8a13c);color:#2a1a08;box-shadow:0 2px 0 #8a5a1c}
 .rpg-pill.eco{color:#ffe08a;border-color:#6a5426}
@@ -389,6 +389,16 @@ body.dex .rpg-post{max-width:min(580px,62vh);width:100%;margin-inline:auto}
 .torre-fim .opt{flex-wrap:nowrap;justify-content:flex-start;gap:8px}.torre-fim .opt b{white-space:nowrap}.torre-fim .quebra{margin-left:auto;text-align:right}
 .torre-fim .eyebrow{display:flex}
 .opts.fino{grid-template-columns:1fr}@media (min-width:700px){.opts.fino{grid-template-columns:repeat(3,1fr)}}
+/* ---------- v5.2: voz ---------- */
+@media (max-width:560px){.rpg-post button{flex-direction:column;gap:0;font-size:.72rem;line-height:1.15;padding:4px 1px}}
+.voz-linha{display:flex;flex-wrap:wrap;gap:6px 8px;justify-content:center;font-size:1.15rem;line-height:1.35}
+.voz-b{padding:3px 9px;border-radius:8px;border:1px dashed var(--line);letter-spacing:.02em}
+.voz-b.sim{border:1px solid #4cc46a;background:rgba(76,196,106,.16)}.voz-b.falta{border:1px solid #f0a13a;background:rgba(240,161,58,.14)}
+.voz-vivo{min-height:1.5em;text-align:center}
+.voz-mic{min-height:58px;font-size:1.05rem}.voz-mic.on{animation:vozpulsa 1.3s ease-out infinite}
+@keyframes vozpulsa{0%{box-shadow:0 0 0 0 rgba(255,150,110,.55)}100%{box-shadow:0 0 0 20px rgba(255,150,110,0)}}
+@media (prefers-reduced-motion:reduce){.voz-mic.on{animation:none;outline:3px solid #ffb08a}}
+.voz-auto{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px}.voz-auto .opt{justify-content:center;text-align:center}
 </style></head>
 <body class="lang-ja">
 <div class="app">
@@ -3876,7 +3886,7 @@ de:[
 };
 
 /* ===================== LANGUAGE MASTER 2.0 — núcleo ===================== */
-const APP_VERSION="5.1.0", SCHEMA=1;
+const APP_VERSION="5.2.0", SCHEMA=1;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function h(tag,a,...kids){
   const e=document.createElement(tag);
@@ -4427,24 +4437,7 @@ function passageView(l,cand,onDone){
 
 /* ----- fala (reconhecimento de voz) ----- */
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-function exFala(l,item,done){
-  const card=h("div",{class:"card ex-card"}); const [txt,kana,pt]=item;
-  const res=h("div",{class:"stack"});
-  const finish=(score,heard)=>{ const ok=score>=.8, mid=score>=.5; tally(l,"fala",ok||mid,ok?6:mid?3:1); addDay(l,{fala:1});
-    res.innerHTML=""; res.append(h("div",{class:"feedback "+(ok||mid?"ok":"no")},h("div",{class:"verdict",text:(ok?"🟢 Ótimo":mid?"🟡 Quase":"🔴 Tente de novo")+" · "+Math.round(score*100)+"%"}),h("div",{class:"small",text:"Entendi: "+(heard||"(nada)")}),h("div",{class:"small",lang:l,text:"Original: "+txt})),contBtn(()=>done(ok||mid))); };
-  card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s6",text:"Fala"}),h("span",{text:"Ouça e repita em voz alta"})),
-    h("div",{class:"line"},audioBtn(txt,l),h("div",{},h("div",{class:"jp",lang:l,text:txt}),l==="ja"&&kana?h("div",{class:"kana",text:kana}):null,h("div",{class:"pt small",text:pt}))),res);
-  if(SR){ const mic=h("button",{class:"btn primary",text:"🎙 Falar"});
-    mic.onclick=()=>{ try{ stopAudio(); const r=new SR(); r.lang=l==="ja"?"ja-JP":"de-DE"; r.interimResults=false; r.maxAlternatives=3;
-      mic.disabled=true; mic.textContent="Ouvindo…";
-      r.onresult=e=>{ const alts=[...e.results[0]].map(a=>a.transcript); const best=Math.max(...alts.map(a=>Math.max(simil(a,txt),kana?simil(a,kana):0))); finish(best,alts[0]); };
-      r.onerror=()=>{ mic.disabled=false; mic.textContent="🎙 Falar"; toast("Microfone indisponível. Leia em voz alta 3 vezes e toque em Pronto."); res.append(h("button",{class:"btn",text:"Pronto (li em voz alta)",onclick:()=>{ addDay(l,{fala:1,xp:2}); done(true);} })); };
-      r.onend=()=>{ mic.disabled=false; mic.textContent="🎙 Falar de novo"; };
-      r.start(); }catch(e){ toast("Reconhecimento de voz indisponível aqui."); } };
-    res.append(h("div",{class:"row"},mic,h("button",{class:"btn ghost",text:"Pular",onclick:()=>done(true)})));
-  } else res.append(h("p",{class:"small muted",text:"Seu navegador não tem reconhecimento de voz aqui. Leia a frase em voz alta 3 vezes, junto com o áudio."}),h("button",{class:"btn primary",text:"Pronto (li 3 vezes)",onclick:()=>{ addDay(l,{fala:1,xp:2}); done(true);} }));
-  setTimeout(()=>speak(txt,l),200); return card;
-}
+function exFala(l,item,done){ const [txt,kana,pt]=item; return exVoz(l,{text:txt,kana,pt},done,{modo:"ler"}); }
 function falaItems(l){ const out=[]; C[l].fala.forEach(f=>{ out.push(f.modelo); }); pickLong(l,4).forEach(s=>out.push([s.text,s.kana,s.pt])); return shuffle(out); }
 
 /* ===================== Catálogo (dados): amostras já feitas do N2 e do alemão A1–B1 (a triagem é o Portão das Palavras, em portao.js; as correções, em catfix.js) ===================== */
@@ -4708,7 +4701,7 @@ function renderHoje(m){
   if(typeof retCegoHome==="function"){ const rc=retCegoHome(l); if(rc) m.append(h("div",{class:"hide-running stack"},rc)); }
   m.append(h("div",{class:"hide-running stack"},h("div",{class:"card"},h("span",{class:"eyebrow",text:"Sugestão do professor"}),h("p",{style:"margin-top:6px",text:professor(l)}))));
   if(!document.body.classList.contains("dex")) m.append(h("div",{class:"hide-running stack"},goalsCard(),knowledgeCard(true)));
-  if(!P.running){ const nv=S.lastSeenVersion!==APP_VERSION?h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"🗼 Torre dos Ecos nova, na aba Jogo: 5 salões para ver e ouvir (voz clara, vento, feira, pressa e silêncio), uma história inteira a cada 5 andares, estrelas por andar e duas escadas para escolher. 🎯 Ouvido fino: qual das três frases quase iguais a voz disse? 🕯 O que você errar volta nas próximas subidas, até você vencer. Seu recorde, seus ecos e seu progresso foram mantidos."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }})):null; m.append(h("div",{class:"hide-running stack"},nv,mottoCard())); }
+  if(!P.running){ const nv=S.lastSeenVersion!==APP_VERSION?h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"🎙 Golpe de voz: a frase que você monta de ouvido volta mais adiante na expedição, e você a diz de memória. As partes que chegaram ficam verdes. Falar nunca tira vida, e dá para trocar por peças quando você não puder falar. Nova postura Falar, para dizer as palavras em voz alta. Seu progresso, recorde e ecos foram mantidos."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }})):null; m.append(h("div",{class:"hide-running stack"},nv,mottoCard())); }
   if(P.running) showBlock();
 }
 
@@ -5081,23 +5074,22 @@ function loadExtra(){
 
 /* ---- produção: dizer a palavra a partir do significado (reconhecimento de voz; sem microfone → escrever) ---- */
 function vxSay(v,done){
-  if(!SR) return vxType(v,done);
-  const l=v.lang, card=h("div",{class:"card ex-card"}), res=h("div",{class:"stack"});
-  const alvo=l==="ja"?[v.r,v.w]:[v.w.replace(/\s*\(sich\)/,""),(v.art?v.art+" ":"")+v.w.replace(/\s*\(sich\)/,"")];
-  let fim=false;
-  const finish=(score,heard)=>{ if(fim) return; fim=true; const ok=score>=.8;
-    grade(v,ok,{wrong:heard||"(nada)",right:l==="ja"?v.r:v.w,ponto:"dizer "+v.w,easy:ok}); if(ok) errHit(v); tally(l,"voc",ok,ok?8:1); speak(sayW(v),l);
-    res.innerHTML=""; res.append(feedback(ok,ok?"Certo":"Era: "+(l==="ja"?v.w+"（"+v.r+"）":(v.art?v.art+" ":"")+v.w),h("div",{class:"small",text:"Entendi: "+(heard||"(nada)")}),exampleBox(v)),contBtn(()=>done(ok),null,ok)); };
-  const mic=h("button",{class:"btn primary",text:"🎙 Dizer"});
-  mic.onclick=()=>{ try{ stopAudio(); const r=new SR(); r.lang=l==="ja"?"ja-JP":"de-DE"; r.interimResults=false; r.maxAlternatives=5;
-    mic.disabled=true; mic.textContent="Ouvindo…";
-    r.onresult=e=>{ const alts=[...e.results[0]].map(a=>a.transcript); finish(Math.max(...alts.flatMap(a=>alvo.map(t=>simil(a,t)))),alts[0]); };
-    r.onerror=()=>{ mic.disabled=false; mic.textContent="🎙 Dizer"; toast("Microfone indisponível: escreva a palavra."); card.replaceWith(vxType(v,done)); };
-    r.onend=()=>{ if(!fim){ mic.disabled=false; mic.textContent="🎙 Dizer de novo"; } };
-    r.start(); }catch(e){ card.replaceWith(vxType(v,done)); } };
-  res.append(h("div",{class:"row"},mic,h("button",{class:"btn ghost",text:"Não lembro",onclick:()=>finish(0,"")}),h("button",{class:"btn ghost",text:"⌨ Escrever",onclick:()=>card.replaceWith(vxType(v,done))})));
-  card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s6",text:"Produção"}),h("span",{text:"Diga a palavra em voz alta"})),
-    h("div",{class:"prompt center"},h("b",{text:v.m})),v.lvl?h("div",{class:"small muted center",text:v.lvl+(v.mEn?" · significado em inglês":"")}):null,res);
+  if(!SR||VOZ.sem) return vxType(v,done);
+  const l=v.lang, card=h("div",{class:"card ex-card voz"}), res=h("div",{class:"stack"}), puro=v.w.replace(/\s*\(sich\)/,""), alvo=l==="ja"?[v.r,v.w]:[puro,(v.art?v.art+" ":"")+puro];
+  let fim=false, tent=0, para=null; const vivo=h("div",{class:"voz-vivo small muted",lang:l,"aria-live":"polite"});
+  const finish=(ok,heard,facil)=>{ if(fim) return; fim=true; addDay(l,{fala:1});
+    grade(v,ok,{wrong:heard||"(nada)",right:l==="ja"?v.r:v.w,ponto:"dizer "+v.w,easy:ok&&facil}); if(ok) errHit(v); tally(l,"voc",ok,ok?8:1); speak(sayW(v),l); vivo.textContent="";
+    res.innerHTML=""; res.append(feedback(ok,ok?"Certo":"Era: "+(l==="ja"?v.w+"（"+v.r+"）":(v.art?v.art+" ":"")+v.w),heard?h("div",{class:"small",text:"Ouvi: "+heard}):null,exampleBox(v)),contBtn(()=>done(ok),null,ok)); };
+  const escreve=()=>{ if(!fim) card.replaceWith(vxType(v,done)); }, mic=h("button",{class:"btn primary wide voz-mic",type:"button",text:"🎙 Dizer"}), pronta=t=>{ para=null; mic.classList.remove("on"); mic.textContent=t; };
+  mic.onclick=()=>{ if(para){ mic.textContent="Conferindo…"; para(); return; } mic.classList.add("on"); mic.textContent="🎙 Ouvindo…"; vivo.textContent=""; para=vozOuve(l,card,t=>vivo.textContent=t,r=>{ if(fim) return;
+      if(!r.alts){ if(r.erro==="no-speech"||r.erro==="aborted"){ pronta("🎙 Dizer de novo"); vivo.textContent="Não ouvi nada."; return; } VOZ.sem=VOZ_MOTIVO[r.erro]||"O reconhecimento de voz falhou aqui."; toast(VOZ.sem+" Escreva a palavra."); escreve(); return; }
+      const n=Math.max(...r.alts.flatMap(a=>alvo.map(t=>{ const x=vozNorm(l,a),y=vozNorm(l,t); return x?1-lev(x,y)/Math.max(x.length,y.length):0; }))); tent++; if(n>=.8){ finish(true,r.alts[0],tent===1); return; }
+      pronta("🎙 Dizer de novo"); vivo.textContent="Ouvi: "+r.alts[0]; if(tent<2) return;
+      /* o reconhecimento erra com palavra solta: quem decide é você, depois de ouvir */
+      res.innerHTML=""; speak(sayW(v),l); res.append(h("div",{class:"center"},h("b",{lang:l,style:"font-size:1.3rem",text:(v.art?v.art+" ":"")+v.w}),v.r&&v.r!==v.w?h("span",{class:"kana",text:"（"+v.r+"）"}):null),h("div",{class:"eyebrow",text:"Foi isso que você disse?"}),h("div",{class:"opts voz-auto"},h("button",{class:"opt",type:"button",text:"Sim, o app ouviu mal",onclick:()=>finish(true,"",false)}),h("button",{class:"opt",type:"button",text:"Não, errei",onclick:()=>finish(false,r.alts[0])}))); }); };
+  res.append(mic,h("div",{class:"row"},h("button",{class:"btn ghost small",type:"button",text:"Não lembro",onclick:()=>finish(false,"")}),h("button",{class:"btn ghost small",type:"button",text:"⌨ Escrever",onclick:escreve})));
+  card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s6",text:"🎙 Produção"}),h("span",{text:"Diga a palavra em voz alta"})),
+    h("div",{class:"prompt center"},h("b",{text:v.m})),v.lvl?h("div",{class:"small muted center",text:v.lvl+(v.mEn?" · significado em inglês":"")}):null,vivo,res);
   return card;
 }
 function producaoTreino(box){ const l=L();
@@ -6031,13 +6023,13 @@ function vxGuarda(v,done){ const l=v.lang, de=l==="de", qn=de?null:quaseNomes(v)
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s1",text:de?"🗝 Artigo":"🗝 Nome verdadeiro"}),h("span",{text:de?"Que arma fura esta guarda?":"Como se lê?"})),h("div",{class:"prompt center"},h("div",{class:"word-big",lang:l,text:(de?"___ ":"")+v.w})),grid); return card; }
 /* que exercício este inimigo pede (mesma lógica do app: quanto mais sabida, mais produção) + contexto */
 function rpgEx(v,densa,traco){ if(v.kind==="g") return ["g",d=>gxMC(v,pick(v.q),d,"Revisão")]; const it=S.items[v.id]||{st:1}, lac=temLacuna(v), r=Math.random(), E={esc:["esc",d=>vxType(v,d)],fala:["fala",d=>vxSay(v,d)],ouv:["ouv",d=>vxListen(v,d)],lac:["lac",d=>vxLacuna(v,d)],sig:["sig",d=>vxMeaning(v,d)],rev:["rev",d=>vxReverse(v,d)],tij:["tij",d=>vxTijolos(v,d)]}, sil=!!silabas(v), po=densa?"auto":postura(); if(traco==="vulto") return E.ouv; if(traco==="enigma"&&lac) return E.lac;
-  const s=po==="ver"?[["sig",.45],["rev",.35],["lac",lac?.2:0]]:po==="ouvir"?[["ouv",1]]:po==="escrever"?[["esc",.5],["tij",sil?.3:0],["fala",.2]]:densa?[["esc",.5],["ouv",.28],["lac",lac?.22:0]]:it.st>=6?[["esc",.4],["fala",.25],["ouv",.15],["lac",lac?.2:0]]:it.st>=4?[["ouv",.3],["esc",.18],["tij",sil?.16:0],["fala",.16],["lac",lac?.2:0]]:it.st>=3?[["tij",sil?.26:0],["esc",.1],["ouv",.16],["sig",.16],["rev",.14],["lac",lac?.18:0]]:[["sig",.34],["rev",.22],["ouv",.22],["tij",sil?.22:0]];
+  const s=po==="ver"?[["sig",.45],["rev",.35],["lac",lac?.2:0]]:po==="ouvir"?[["ouv",1]]:po==="falar"?[["fala",1]]:po==="escrever"?[["esc",.5],["tij",sil?.3:0],["fala",.2]]:densa?[["esc",.5],["ouv",.28],["lac",lac?.22:0]]:it.st>=6?[["esc",.4],["fala",.25],["ouv",.15],["lac",lac?.2:0]]:it.st>=4?[["ouv",.3],["esc",.18],["tij",sil?.16:0],["fala",.16],["lac",lac?.2:0]]:it.st>=3?[["tij",sil?.26:0],["esc",.1],["ouv",.16],["sig",.16],["rev",.14],["lac",lac?.18:0]]:[["sig",.34],["rev",.22],["ouv",.22],["tij",sil?.22:0]];
   let x=r*s.reduce((a,b)=>a+b[1],0); for(const [k,p] of s){ x-=p; if(x<=0&&p) return E[k]; } return E[s[0][0]]; }
 
 /* ---------- expedição ---------- */
 const temB=k=>RPG.benc&&RPG.benc.includes(k);
 function rpgComeca(l,modo,andar0){
-  const torre=modo==="torre"; RPG.usadas=[]; torreZera(); RPG.nAndar=torre?andar0||1:0; let fila=torre?torreAndar(l,RPG.nAndar):rpgFila(l,modo); if(modo==="dia"&&fila.length) fila=poeFrases(l,fila); if(!fila.length){ render(); return; }
+  const torre=modo==="torre"; RPG.usadas=[]; torreZera(); RPG.nAndar=torre?andar0||1:0; let fila=torre?torreAndar(l,RPG.nAndar):rpgFila(l,modo); if(modo==="dia"&&fila.length) fila=poeVozes(l,poeFrases(l,fila)); if(!fila.length){ render(); return; }
   stopAudio(); const m=$("#main"), M=rpgM(l), cap=torre?torreCap(l,RPG.nAndar):capAtual(l), vidaMax=100+(temTrof(l,0)?10:0)+forja("capa")*8; m.innerHTML=""; window.scrollTo(0,0);
   Object.assign(RPG,{on:true,l,modo,fila,total:fila.length+(modo==="dia"?2*fila.filter(e=>e.tipo==="novo").length:0),feitos:0,ecos:0,refaz:null,cap,vidaMax,vida:vidaMax,k:0,ok:0,no:0,rev:0,resg:0,xp0:S.xp||0,t0:Date.now(),andar:1,noAndar:0,escudo:temTrof(l,4),fogo:false,densa:false,benc:[],carga:temTrof(l,2)?25:0,forca:0,fan:torre?null:rpgFantasma(l),passouFan:false,cur:null,fase:0,nomes:[],luz0:M.prog,venceuGuarda:false});
   const cv=h("canvas",{class:"rpg-cv",width:String(320*RK),height:String(180*RK)});
@@ -6076,7 +6068,7 @@ function rpgProximo(){
   const nome=e.guardiao?RPG.cap.guarda:e.chefe?R.chefes[rpgHash(v.id)%R.chefes.length]:R.inimigos[rpgHash(v.id)%R.inimigos.length], el=l==="ja"?elemento(v):null; e.nome=nome; const tr=tracoDe(e), TT=tr&&TR[tr]; RPG.traco=tr;
   RPG.cena.entra(nome,{chefe:e.chefe,aura:nome==="sombra"||fr?"voz":el,vulto:tr==="vulto",couro:tr==="couro"}); MUS.modo=e.chefe?"chefe":"luta"; MUS.mudo=false;
   RPG.tag.className="rpg-tag"+(e.chefe?" chefe":e.tipo==="novo"?" novo":""); const quase=RPG.R!=null&&RPG.R<.8; e.quase=quase;
-  const rot=(e.guardiao?"👑 Guardião · ":e.chefe?"👹 Chefão · ":"")+BON[nome].nome+(l==="ja"&&BON[nome].jp?" "+BON[nome].jp:"")+(e.chefe?"":fr?" · frase de ouvido":e.tipo==="eco"?" · palavra nova, "+(e.n+1)+"ª vez":e.tipo==="novo"?" · palavra nova":e.volta?" · voltou!":v.kind==="g"?" · gramática":"");
+  const rot=(e.guardiao?"👑 Guardião · ":e.chefe?"👹 Chefão · ":"")+BON[nome].nome+(l==="ja"&&BON[nome].jp?" "+BON[nome].jp:"")+(e.chefe?"":fr?(e.ex==="voz"?" · golpe de voz":" · frase de ouvido"):e.tipo==="eco"?" · palavra nova, "+(e.n+1)+"ª vez":e.tipo==="novo"?" · palavra nova":e.volta?" · voltou!":v.kind==="g"?" · gramática":"");
   RPG.tag.innerHTML=""; RPG.tag.append(h("div",{text:rot})); if(RPG.R!=null&&!e.volta) RPG.tag.append(h("div",{class:"rpg-mem"+(quase?" quase":""),text:(quase?"🕯 quase esquecida · ":"memória ")+Math.round(RPG.R*100)+"%"})); if(TT) RPG.tag.append(h("div",{class:"rpg-mem traco",text:TT[0]+" "+TT[1]+": "+TT[2]})); if(el) RPG.tag.append(h("div",{class:"rpg-mem",style:"color:"+ELEM[el][0],text:ELEM[el][1]+" "+ELEM[el][2]}));
   rpgHud(); RPG.host.innerHTML="";
   RPG.tipo="novo"; rpgTopo();
@@ -6087,7 +6079,7 @@ function rpgProximo(){
   if(e.tipo==="eco"){ const s=silabas(v); RPG.fase=1; RPG.ecoNovo=true; RPG.tipo=e.n===1?"ouv":s?"tij":"rev"; MUS.mudo=RPG.tipo==="ouv"; poe((e.n===1?vxListen:s?vxTijolos:vxReverse)(v,ok=>{ RPG.fase=0; RPG.ecoNovo=false; fim(ok); })); return; }
   if(e.chefe&&v.kind==="w"){ rpgLuta(e,v,poe,fim); return; }
   if(tr==="couro"){ rpgLuta(e,v,poe,fim,[pick([["sig",vxMeaning],["ouv",vxListen]]),silabas(v)&&Math.random()<.5?["tij",vxTijolos]:["esc",vxType]]); return; }
-  const monta=()=>{ const [tipo,fn]=rpgEx(v,RPG.densa,tr); RPG.tipo=tipo; MUS.mudo=tipo==="ouv"; stopAudio(); const vai=()=>poe(fn(fim)), n0=RPG.ok+RPG.no, g0=M_g(l);
+  const monta=()=>{ const [tipo,fn]=rpgEx(v,RPG.densa,tr); RPG.tipo=tipo; MUS.mudo=tipo==="ouv"||tipo==="fala"; stopAudio(); const vai=()=>poe(fn(fim)), n0=RPG.ok+RPG.no, g0=M_g(l);
     RPG.refaz=()=>{ if(RPG.cur===e&&!tr&&!RPG.densa&&RPG.ok+RPG.no===n0&&M_g(l)===g0) monta(); };   // trocou de postura antes de responder: a pergunta muda na hora
     if(tipo==="sig"&&temGuarda(v)&&(l==="de"||Math.random()<.7)) poe(vxGuarda(v,vai)); else vai(); }; monta();
 }
@@ -6189,11 +6181,11 @@ const TR={couro:["🛡","Couraça","o primeiro acerto racha a couraça; o segund
 function tracoDe(e){ const v=e.v, it=S.items[v.id]; if(e.tipo!=="rev"||e.chefe||e.volta||v.kind!=="w"||!it||it.st<2) return null; const t=TRACO[e.nome]; if(t==="couro"&&it.st<3) return null; if(t==="enigma"&&!temLacuna(v)) return null; return t||null; }
 
 /* ---------- posturas ---------- */
-const POST={auto:["⚙️","Auto","o app escolhe pelo quanto você já sabe"],ver:["👁","Ver","golpe leve · 1 eco"],ouvir:["👂","Ouvir","golpe de eco · 2 ecos"],escrever:["✍️","Escrever","golpe de pincel · 4 ecos"]};
+const POST={auto:["⚙️","Auto","o app escolhe pelo quanto você já sabe"],ver:["👁","Ver","golpe leve · 1 eco"],ouvir:["👂","Ouvir","golpe de eco · 2 ecos"],escrever:["✍️","Escrever","golpe de pincel · 4 ecos"],falar:["🎙","Falar","golpe de voz · 4 ecos"]};
 const postura=()=>{ const p=rpgSt().post; return POST[p]?p:"auto"; };
 function posturaBarra(){ const g=h("div",{class:"rpg-post",role:"group","aria-label":"Postura de ataque"}); Object.entries(POST).forEach(([k,[ic,n,d]])=>g.append(h("button",{type:"button",title:d,"data-post":k,"aria-pressed":String(postura()===k),onclick:()=>{ if(postura()===k) return; rpgSt().post=k; save(); g.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.post===k))); rpgFx(ic+" "+n+": "+d,50,46,"cura",1500); if(RPG.refaz) RPG.refaz(); }},h("span",{text:ic}),h("b",{text:n})))); return g; }
 /* que golpe é: dano mostrado, ecos e animação */
-const GOLPE={sig:[9,1,""],rev:[9,1,""],g:[11,2,""],lac:[13,2,""],ouv:[15,2,"eco"],tij:[20,3,"pincel"],esc:[28,4,"pincel"],fala:[28,4,"eco"],frase:[24,0,"eco"],novo:[8,1,""]};
+const GOLPE={sig:[9,1,""],rev:[9,1,""],g:[11,2,""],lac:[13,2,""],ouv:[15,2,"eco"],tij:[20,3,"pincel"],esc:[28,4,"pincel"],fala:[28,4,"eco"],frase:[24,0,"eco"],voz:[34,0,"eco"],novo:[8,1,""]};
 
 /* ---------- tijolos: montar tocando na ordem; cada peça certa é um golpe ---------- */
 function tijolos(l,alvo,iscas,o){ const linha=h("div",{class:"tij-linha",lang:l}), grade=h("div",{class:"tij-grade"}); let i=0, erros=0, aqui=0, fim=false;
@@ -6256,7 +6248,7 @@ function exEntender(l,it,done,o){ const pool=sentencePool(l).filter(x=>x.pt!==it
   const g=mcBlock([it.pt,...new Set(ds)],0,ok=>{ tally(l,"esc",ok,ok?7:2); if(ok) rpgEco(3); card.append(feedback(ok,ok?"Certo":"Era: "+it.pt,h("div",{lang:l,text:it.text}),l==="ja"&&it.kana?h("div",{class:"kana",text:it.kana}):null,h("div",{class:"pt small",text:it.pt})),contBtn(()=>done(ok),null,ok)); });
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s2",text:"🎧 Só de ouvido"}),h("span",{text:"O que a voz disse?"})),V.row,g); setTimeout(say,250); return card; }
 function exFrase(e,l,poe,fim){ const o=Object.assign({},e.o||{}), f=e.f; if(e.ex==="hist") return exHistoria(e,l,poe,fim); if(e.ex==="trecho"){ let i=0, erro=0; const passo=()=>{ RPG.fase=i<e.fs.length-1?1:0; poe(exMontar(l,e.fs[i],ok=>{ if(!ok) erro++; i++; if(RPG.vida<=0||i>=e.fs.length){ RPG.fase=0; fim(erro<2); return; } passo(); },Object.assign({},o,{chip:"👹 Chefe · frase "+(i+1)+" de "+e.fs.length}))); }; passo(); return; }
-  if(e.ex==="ent") poe(exEntender(l,f,fim,o)); else if(e.ex==="fino") poe(exFino(l,f,fim,o)); else if(e.ex==="lac") poe(exBuraco(l,f,fim,o)); else if(e.ex==="voz") poe(exFala(l,[f.text,f.kana,f.pt],fim)); else poe(exMontar(l,f,fim,o)); }
+  if(e.ex==="ent") poe(exEntender(l,f,fim,o)); else if(e.ex==="fino") poe(exFino(l,f,fim,o)); else if(e.ex==="lac") poe(exBuraco(l,f,fim,o)); else if(e.ex==="voz") { RPG.tipo="voz"; poe(VOZ.calado?exMontar(l,f,fim,Object.assign({},o,{chip:"🧩 Em silêncio"})):exVoz(l,f,fim,Object.assign({modo:"eco"},o,{jogo:true}))); } else poe(exMontar(l,f,fim,o)); }
 
 /* ===================== v5.1: Torre dos Ecos — escuta sem fim, fora da agenda do FSRS =====================
    5 salões de 5 andares, cada um com um jeito de ouvir (voz clara, vento, feira, pressa, silêncio). O 5º andar de cada salão é
@@ -6363,6 +6355,54 @@ function torreCard(l){ const T=torreSt(l), base=torreBase(l), somaE=Object.value
     T.rec?(T.err.length||T.resg)?h("p",{class:"small",style:"margin:0",text:"🕯 "+(T.err.length?T.err.length+(T.err.length>1?" frases que escaparam esperam":" frase que escapou espera")+" você lá dentro":"Nenhuma frase esperando")+(T.resg?" · "+T.resg+" já resgatada"+(T.resg>1?"s":""):"")+"."}):null:h("p",{class:"small",style:"margin:0",text:"Ouça frases cada vez mais longas e monte-as golpe a golpe. Não gasta a sua fila de revisão: jogue quantas vezes quiser."}),
     base>1?chips:null,b); }
 function torreComeca(l,n){ RPG.viuSalao=false; rpgComeca(l,"torre",n); }
+
+/* ===================== v5.2: falar dentro do jogo =====================
+   Golpe de voz: a frase que você montou de ouvido volta adiante e você a diz de memória, só com o sentido e as iniciais.
+   O reconhecimento de voz erra; por isso ele nunca tira vida nem mexe na agenda. Sem microfone, sem internet ou em lugar
+   silencioso, o jogo segue: você confere a própria fala ou monta a frase com as peças. */
+const VOZ={sem:"",calado:false};
+const NUM_DE={null:0,ein:1,eins:1,zwei:2,drei:3,vier:4,fünf:5,sechs:6,sieben:7,acht:8,neun:9,zehn:10,elf:11,zwölf:12};
+/* deixa comparável o que foi dito e o que está escrito: números, ß, maiúsculas, katakana */
+function vozNorm(l,s){ s=String(s||"").normalize("NFKC"); if(l==="de") return s.toLowerCase().replace(/ß/g,"ss").replace(/[^\p{L}\p{N}]+/gu," ").trim().split(" ").map(w=>NUM_DE[w]!=null&&w!=="ein"?String(NUM_DE[w]):w).join("");
+  const D="一二三四五六七八九"; s=s.replace(/([一二三四五六七八九])?十([一二三四五六七八九])?/g,(m,a,b)=>String((a?D.indexOf(a)+1:1)*10+(b?D.indexOf(b)+1:0))).replace(/[一二三四五六七八九]/g,c=>String(D.indexOf(c)+1)); return kataHira(semPont(s)).replace(/ー/g,""); }
+/* quais letras do alvo apareceram, na ordem, no que foi ouvido */
+function vozCasa(a,b){ const n=a.length,m=b.length,T=Array.from({length:n+1},()=>new Uint16Array(m+1)),f=new Array(n).fill(false); for(let i=n-1;i>=0;i--) for(let j=m-1;j>=0;j--) T[i][j]=a[i]===b[j]?T[i+1][j+1]+1:Math.max(T[i+1][j],T[i][j+1]); let i=0,j=0; while(i<n&&j<m){ if(a[i]===b[j]){ f[i]=true; i++; j++; } else if(T[i+1][j]>=T[i][j+1]) i++; else j++; } return f; }
+function vozNota(l,it,bl,alts){ let melhor={nota:-1,ok:bl.map(()=>false),ouvi:""}; const alvo=bl.map(b=>vozNorm(l,b)), todo=alvo.join(""), kn=l==="ja"&&it.kana?vozNorm(l,it.kana):"", sem=(x,y)=>x||y?1-lev(x,y)/Math.max(x.length,y.length):0;
+  alts.forEach(a=>{ const o=vozNorm(l,a); if(!o) return; const f=vozCasa(todo,o); let p=0; const ok=alvo.map(b=>{ const q=f.slice(p,p+b.length).filter(Boolean).length; p+=b.length; return q>=Math.max(1,Math.ceil(b.length*.6)); }); const fr=ok.filter(Boolean).length/ok.length, s=sem(todo,o), k=kn?sem(kn,o):0, nota=Math.max(s,k,fr*Math.min(1,.55+s*.6)); if(nota>melhor.nota) melhor={nota,ok:k>=.85||s>=.95?ok.map(()=>true):ok,ouvi:a}; }); return melhor; }
+/* escuta uma fala. cb({alts}) ou cb({erro}); sempre chama cb uma vez, mesmo que o navegador não responda */
+function vozOuve(l,el,aoVivo,cb){ let feito=false, ult="", alts=[], tm=null, r=null; const fecha=x=>{ if(feito) return; feito=true; clearTimeout(tm); clearInterval(vg); try{ r&&r.abort(); }catch(e){} if(el.isConnected) cb(x); }, prazo=ms=>{ clearTimeout(tm); tm=setTimeout(()=>fecha(ult?{alts:[ult]}:{erro:"no-speech"}),ms); };
+  const vg=setInterval(()=>{ if(!el.isConnected) fecha({erro:"saiu"}); },400); stopAudio(); try{ ruidoPara(); }catch(e){} FALA_N++;
+  try{ r=new SR(); r.lang=l==="ja"?"ja-JP":"de-DE"; r.interimResults=true; r.continuous=false; r.maxAlternatives=4; prazo(30000);
+    r.onaudiostart=()=>prazo(9000);
+    r.onresult=e=>{ const rs=[...e.results], sep=l==="ja"?"":" "; ult=rs.map(x=>x[0].transcript).join(sep); aoVivo(ult); prazo(5000); if(rs.every(x=>x.isFinal)){ alts=rs.length===1?[...rs[0]].map(x=>x.transcript):[ult]; } };
+    r.onerror=e=>fecha({erro:(e&&e.error)||"erro"}); r.onend=()=>fecha(alts.length?{alts}:ult?{alts:[ult]}:{erro:"no-speech"}); r.start(); }catch(e){ fecha({erro:"erro"}); }
+  return ()=>{ try{ r.stop(); prazo(2500); }catch(e){ fecha({erro:"erro"}); } }; }
+const VOZ_MOTIVO={"not-allowed":"O microfone está bloqueado para o app.","service-not-allowed":"O microfone está bloqueado para o app.","audio-capture":"Não achei um microfone neste aparelho.",network:"Sem internet, o app não consegue conferir a fala.","language-not-supported":"Este navegador não entende fala neste idioma."};
+const vozDica=(l,b)=>l==="ja"?b[0]+"＿".repeat(Math.min(5,b.length-1)):b.split(" ").map(w=>w[0]+"_".repeat(Math.min(7,w.length-1))).join(" ");
+
+/* modos: "memoria" (sentido + iniciais), "eco" (ouvir e repetir sem ler), "ler" (texto à vista) */
+function exVoz(l,it,done,o){ o=o||{}; const modo=o.modo||"memoria", jogo=!!o.jogo, bl=it.bl||blocos(l,it,l==="ja"?8:9)||[it.text], card=h("div",{class:"card ex-card voz"}); let tent=0, mudo=0, ajuda=modo!=="memoria", fim=false, para=null;
+  const linha=h("div",{class:"voz-linha",lang:l}), pinta=(ok)=>{ linha.innerHTML=""; bl.forEach((b,i)=>linha.append(h("span",{class:"voz-b"+(ok?(ok[i]?" sim":" falta"):""),text:ok||modo==="ler"?b:modo==="eco"?"・・・":vozDica(l,b)}))); };
+  const vivo=h("div",{class:"voz-vivo small muted",lang:l,"aria-live":"polite"}), zona=h("div",{class:"stack"}), ouvir=h("button",{class:"btn",type:"button",text:"▶ Ouvir",onclick:()=>{ if(modo==="memoria"&&!ajuda){ ajuda=true; } speak(it.text,l); }});
+  const sentido=h("div",{class:modo==="memoria"?"prompt center":"pt small"},modo==="memoria"?h("b",{text:it.pt}):it.pt); if(modo==="eco") sentido.hidden=true;
+  const corpo=()=>[h("div",{lang:l,text:it.text}),l==="ja"&&it.kana?h("div",{class:"kana",text:it.kana}):null,h("div",{class:"pt small",text:it.pt})];
+  const acaba=(nota,ok,ouvi,auto)=>{ if(fim) return; fim=true; zona.innerHTML=""; vivo.textContent=""; ouvir.remove(); sentido.remove(); addDay(l,{fala:1}); const bom=nota>=.55, otimo=nota>=.85; pinta(ok);
+    if(bom){ tally(l,"fala",true,otimo?(ajuda?8:12):5); if(jogo&&RPG.on){ rpgEco(otimo?(ajuda?5:8):3,otimo?"voz":""); if(RPG.cena&&otimo) RPG.cena.onda(l==="ja"?"#ff9a7a":"#ffe08a"); rpgFx(l==="ja"?"声の一撃！":"Stimmschlag!",50,30,"crit",1300); } }
+    else if(jogo&&RPG.on&&RPG.cena){ RPG.cena.golpe(true,false,null,"eco"); rpgFx("sem dano: fala não tira vida",34,30,"cura",1500); } else if(!jogo) tally(l,"fala",false,1);
+    zona.append(feedback(bom,auto?(bom?"Dita em voz alta":"Fica para a próxima"):bom?(otimo?"Falou muito bem":"Deu para entender")+" · "+Math.round(nota*100)+"%":"Ainda não saiu. Ouça e siga.",ouvi?h("div",{class:"small muted",text:"Ouvi: "+ouvi}):null,...corpo().slice(1)),h("div",{class:"row"},h("button",{class:"btn",type:"button",text:"▶ Ouvir",onclick:()=>speak(it.text,l)})),contBtn(()=>done(jogo?true:bom),null,false)); setTimeout(()=>{ if(card.isConnected) speak(it.text,l); },bom?700:250); };
+  /* sem reconhecimento: diz em voz alta, compara com a gravação e dá a própria nota */
+  const propria=mot=>{ zona.innerHTML=""; vivo.textContent=""; zona.append(mot?h("p",{class:"small muted",text:mot+" Diga em voz alta e confira você mesmo."}):null||"",h("button",{class:"btn primary wide",type:"button",text:"Já falei, quero conferir",onclick:()=>{ zona.innerHTML=""; pinta(bl.map(()=>true)); sentido.hidden=false; speak(it.text,l); zona.append(h("div",{class:"eyebrow",text:"Saiu igual?"}),h("div",{class:"opts voz-auto"},...[["Igual",.9],["Parecido",.6],["Não saiu",0]].map(([t,n])=>h("button",{class:"opt",type:"button",text:t,onclick:()=>acaba(n,bl.map(()=>n>0),"",true)})))); }}),outro()); };
+  const outro=()=>jogo?h("button",{class:"btn ghost small",type:"button",text:"🤫 Não posso falar agora",onclick:()=>{ VOZ.calado=true; stopAudio(); card.replaceWith(exMontar(l,Object.assign({bl},it),done,{chip:"🧩 Em silêncio"})); }}):h("button",{class:"btn ghost small",type:"button",text:"Pular",onclick:()=>{ stopAudio(); done(true); }});
+  const mic=h("button",{class:"btn primary wide voz-mic",type:"button"}), pronta=t=>{ mic.classList.remove("on"); mic.textContent=t; para=null; };
+  mic.onclick=()=>{ if(para){ mic.textContent="Conferindo…"; para(); return; } mic.classList.add("on"); mic.textContent="🎙 Ouvindo… toque ao terminar"; vivo.textContent=""; para=vozOuve(l,card,t=>vivo.textContent=t,r=>{ if(fim) return;
+      if(r.alts){ const n=vozNota(l,it,bl,r.alts); tent++; if(n.nota>=.55||tent>=2){ acaba(n.nota,n.ok,n.ouvi); return; } pronta("🎙 Tentar mais uma vez"); pinta(n.ok); ajuda=true; vivo.textContent="Ouvi: "+n.ouvi+". As partes em laranja não chegaram."; speak(it.text,l); return; }
+      if(r.erro==="no-speech"||r.erro==="aborted"){ mudo++; if(mudo>=2){ propria("Não consegui ouvir você."); return; } pronta("🎙 Falar de novo"); vivo.textContent="Não ouvi nada. Chegue mais perto do microfone."; return; }
+      VOZ.sem=VOZ_MOTIVO[r.erro]||"O reconhecimento de voz falhou aqui."; propria(VOZ.sem); }); };
+  pinta(); pronta("🎙 Falar"); card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s6",text:jogo?"🎙 Golpe de voz":"🎙 Fala"}),h("span",{text:modo==="memoria"?"Diga em "+(l==="ja"?"japonês":"alemão")+", de memória":modo==="eco"?"Ouça e repita, sem ler":"Ouça e diga em voz alta"})),sentido,linha,h("div",{class:"row",style:"justify-content:center"},ouvir),vivo,zona);
+  if(!SR) propria("Este navegador não confere a fala."); else if(VOZ.sem) propria(VOZ.sem); else zona.append(mic,outro());
+  if(modo!=="memoria") setTimeout(()=>{ if(card.isConnected) speak(it.text,l); },250); return card; }
+/* a frase montada de ouvido volta quatro inimigos depois, para ser dita de memória (até 2 por expedição) */
+function poeVozes(l,fila){ VOZ.calado=false; let n=0; for(let i=0;i<fila.length&&n<2;i++){ const e=fila[i]; if(e.tipo!=="frase"||e.ex) continue; n++; const longa=e.f.n>(l==="ja"?24:11); let p=Math.min(i+4,fila.length); while(p>i+1&&fila[p-1]&&fila[p-1].chefe) p--; fila.splice(p,0,{v:e.v,tipo:"frase",f:e.f,ex:"voz",o:{modo:longa?"eco":"memoria"}}); } return fila; }
 
 /* ===================== v5.0: abertura — a vila na hora do dia, com música =====================
    O navegador só solta o som depois de um toque: por isso a tela pede um. A música segue baixinha em Hoje, abaixa quando

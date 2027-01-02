@@ -15,23 +15,22 @@ function loadExtra(){
 
 /* ---- produção: dizer a palavra a partir do significado (reconhecimento de voz; sem microfone → escrever) ---- */
 function vxSay(v,done){
-  if(!SR) return vxType(v,done);
-  const l=v.lang, card=h("div",{class:"card ex-card"}), res=h("div",{class:"stack"});
-  const alvo=l==="ja"?[v.r,v.w]:[v.w.replace(/\s*\(sich\)/,""),(v.art?v.art+" ":"")+v.w.replace(/\s*\(sich\)/,"")];
-  let fim=false;
-  const finish=(score,heard)=>{ if(fim) return; fim=true; const ok=score>=.8;
-    grade(v,ok,{wrong:heard||"(nada)",right:l==="ja"?v.r:v.w,ponto:"dizer "+v.w,easy:ok}); if(ok) errHit(v); tally(l,"voc",ok,ok?8:1); speak(sayW(v),l);
-    res.innerHTML=""; res.append(feedback(ok,ok?"Certo":"Era: "+(l==="ja"?v.w+"（"+v.r+"）":(v.art?v.art+" ":"")+v.w),h("div",{class:"small",text:"Entendi: "+(heard||"(nada)")}),exampleBox(v)),contBtn(()=>done(ok),null,ok)); };
-  const mic=h("button",{class:"btn primary",text:"🎙 Dizer"});
-  mic.onclick=()=>{ try{ stopAudio(); const r=new SR(); r.lang=l==="ja"?"ja-JP":"de-DE"; r.interimResults=false; r.maxAlternatives=5;
-    mic.disabled=true; mic.textContent="Ouvindo…";
-    r.onresult=e=>{ const alts=[...e.results[0]].map(a=>a.transcript); finish(Math.max(...alts.flatMap(a=>alvo.map(t=>simil(a,t)))),alts[0]); };
-    r.onerror=()=>{ mic.disabled=false; mic.textContent="🎙 Dizer"; toast("Microfone indisponível: escreva a palavra."); card.replaceWith(vxType(v,done)); };
-    r.onend=()=>{ if(!fim){ mic.disabled=false; mic.textContent="🎙 Dizer de novo"; } };
-    r.start(); }catch(e){ card.replaceWith(vxType(v,done)); } };
-  res.append(h("div",{class:"row"},mic,h("button",{class:"btn ghost",text:"Não lembro",onclick:()=>finish(0,"")}),h("button",{class:"btn ghost",text:"⌨ Escrever",onclick:()=>card.replaceWith(vxType(v,done))})));
-  card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s6",text:"Produção"}),h("span",{text:"Diga a palavra em voz alta"})),
-    h("div",{class:"prompt center"},h("b",{text:v.m})),v.lvl?h("div",{class:"small muted center",text:v.lvl+(v.mEn?" · significado em inglês":"")}):null,res);
+  if(!SR||VOZ.sem) return vxType(v,done);
+  const l=v.lang, card=h("div",{class:"card ex-card voz"}), res=h("div",{class:"stack"}), puro=v.w.replace(/\s*\(sich\)/,""), alvo=l==="ja"?[v.r,v.w]:[puro,(v.art?v.art+" ":"")+puro];
+  let fim=false, tent=0, para=null; const vivo=h("div",{class:"voz-vivo small muted",lang:l,"aria-live":"polite"});
+  const finish=(ok,heard,facil)=>{ if(fim) return; fim=true; addDay(l,{fala:1});
+    grade(v,ok,{wrong:heard||"(nada)",right:l==="ja"?v.r:v.w,ponto:"dizer "+v.w,easy:ok&&facil}); if(ok) errHit(v); tally(l,"voc",ok,ok?8:1); speak(sayW(v),l); vivo.textContent="";
+    res.innerHTML=""; res.append(feedback(ok,ok?"Certo":"Era: "+(l==="ja"?v.w+"（"+v.r+"）":(v.art?v.art+" ":"")+v.w),heard?h("div",{class:"small",text:"Ouvi: "+heard}):null,exampleBox(v)),contBtn(()=>done(ok),null,ok)); };
+  const escreve=()=>{ if(!fim) card.replaceWith(vxType(v,done)); }, mic=h("button",{class:"btn primary wide voz-mic",type:"button",text:"🎙 Dizer"}), pronta=t=>{ para=null; mic.classList.remove("on"); mic.textContent=t; };
+  mic.onclick=()=>{ if(para){ mic.textContent="Conferindo…"; para(); return; } mic.classList.add("on"); mic.textContent="🎙 Ouvindo…"; vivo.textContent=""; para=vozOuve(l,card,t=>vivo.textContent=t,r=>{ if(fim) return;
+      if(!r.alts){ if(r.erro==="no-speech"||r.erro==="aborted"){ pronta("🎙 Dizer de novo"); vivo.textContent="Não ouvi nada."; return; } VOZ.sem=VOZ_MOTIVO[r.erro]||"O reconhecimento de voz falhou aqui."; toast(VOZ.sem+" Escreva a palavra."); escreve(); return; }
+      const n=Math.max(...r.alts.flatMap(a=>alvo.map(t=>{ const x=vozNorm(l,a),y=vozNorm(l,t); return x?1-lev(x,y)/Math.max(x.length,y.length):0; }))); tent++; if(n>=.8){ finish(true,r.alts[0],tent===1); return; }
+      pronta("🎙 Dizer de novo"); vivo.textContent="Ouvi: "+r.alts[0]; if(tent<2) return;
+      /* o reconhecimento erra com palavra solta: quem decide é você, depois de ouvir */
+      res.innerHTML=""; speak(sayW(v),l); res.append(h("div",{class:"center"},h("b",{lang:l,style:"font-size:1.3rem",text:(v.art?v.art+" ":"")+v.w}),v.r&&v.r!==v.w?h("span",{class:"kana",text:"（"+v.r+"）"}):null),h("div",{class:"eyebrow",text:"Foi isso que você disse?"}),h("div",{class:"opts voz-auto"},h("button",{class:"opt",type:"button",text:"Sim, o app ouviu mal",onclick:()=>finish(true,"",false)}),h("button",{class:"opt",type:"button",text:"Não, errei",onclick:()=>finish(false,r.alts[0])}))); }); };
+  res.append(mic,h("div",{class:"row"},h("button",{class:"btn ghost small",type:"button",text:"Não lembro",onclick:()=>finish(false,"")}),h("button",{class:"btn ghost small",type:"button",text:"⌨ Escrever",onclick:escreve})));
+  card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s6",text:"🎙 Produção"}),h("span",{text:"Diga a palavra em voz alta"})),
+    h("div",{class:"prompt center"},h("b",{text:v.m})),v.lvl?h("div",{class:"small muted center",text:v.lvl+(v.mEn?" · significado em inglês":"")}):null,vivo,res);
   return card;
 }
 function producaoTreino(box){ const l=L();

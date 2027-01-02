@@ -257,22 +257,5 @@ function passageView(l,cand,onDone){
 
 /* ----- fala (reconhecimento de voz) ----- */
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-function exFala(l,item,done){
-  const card=h("div",{class:"card ex-card"}); const [txt,kana,pt]=item;
-  const res=h("div",{class:"stack"});
-  const finish=(score,heard)=>{ const ok=score>=.8, mid=score>=.5; tally(l,"fala",ok||mid,ok?6:mid?3:1); addDay(l,{fala:1});
-    res.innerHTML=""; res.append(h("div",{class:"feedback "+(ok||mid?"ok":"no")},h("div",{class:"verdict",text:(ok?"🟢 Ótimo":mid?"🟡 Quase":"🔴 Tente de novo")+" · "+Math.round(score*100)+"%"}),h("div",{class:"small",text:"Entendi: "+(heard||"(nada)")}),h("div",{class:"small",lang:l,text:"Original: "+txt})),contBtn(()=>done(ok||mid))); };
-  card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s6",text:"Fala"}),h("span",{text:"Ouça e repita em voz alta"})),
-    h("div",{class:"line"},audioBtn(txt,l),h("div",{},h("div",{class:"jp",lang:l,text:txt}),l==="ja"&&kana?h("div",{class:"kana",text:kana}):null,h("div",{class:"pt small",text:pt}))),res);
-  if(SR){ const mic=h("button",{class:"btn primary",text:"🎙 Falar"});
-    mic.onclick=()=>{ try{ stopAudio(); const r=new SR(); r.lang=l==="ja"?"ja-JP":"de-DE"; r.interimResults=false; r.maxAlternatives=3;
-      mic.disabled=true; mic.textContent="Ouvindo…";
-      r.onresult=e=>{ const alts=[...e.results[0]].map(a=>a.transcript); const best=Math.max(...alts.map(a=>Math.max(simil(a,txt),kana?simil(a,kana):0))); finish(best,alts[0]); };
-      r.onerror=()=>{ mic.disabled=false; mic.textContent="🎙 Falar"; toast("Microfone indisponível. Leia em voz alta 3 vezes e toque em Pronto."); res.append(h("button",{class:"btn",text:"Pronto (li em voz alta)",onclick:()=>{ addDay(l,{fala:1,xp:2}); done(true);} })); };
-      r.onend=()=>{ mic.disabled=false; mic.textContent="🎙 Falar de novo"; };
-      r.start(); }catch(e){ toast("Reconhecimento de voz indisponível aqui."); } };
-    res.append(h("div",{class:"row"},mic,h("button",{class:"btn ghost",text:"Pular",onclick:()=>done(true)})));
-  } else res.append(h("p",{class:"small muted",text:"Seu navegador não tem reconhecimento de voz aqui. Leia a frase em voz alta 3 vezes, junto com o áudio."}),h("button",{class:"btn primary",text:"Pronto (li 3 vezes)",onclick:()=>{ addDay(l,{fala:1,xp:2}); done(true);} }));
-  setTimeout(()=>speak(txt,l),200); return card;
-}
+function exFala(l,item,done){ const [txt,kana,pt]=item; return exVoz(l,{text:txt,kana,pt},done,{modo:"ler"}); }
 function falaItems(l){ const out=[]; C[l].fala.forEach(f=>{ out.push(f.modelo); }); pickLong(l,4).forEach(s=>out.push([s.text,s.kana,s.pt])); return shuffle(out); }

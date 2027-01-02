@@ -63,6 +63,21 @@ async def jogo5(pg, nome):
     # eco da palavra nova: volta 2 vezes, e acertar não mexe na agenda
     confere(await pg.evaluate("""(()=>{ setLang('ja'); selectTab('jogo'); rpgM('ja').visto.i0=1; rpgComeca('ja','dia'); const v=C.ja.words.find(w=>!S.items[w.id]); introduce(v,1); rpgDepois({v,tipo:'novo'},true); const q=RPG.fila.find(e=>e.tipo==='eco'&&e.v===v&&e.n===1); const a=JSON.stringify(S.items[v.id]); RPG.fase=1; grade(v,true,{rec:true}); RPG.fase=0; const igual=JSON.stringify(S.items[v.id])===a; rpgDepois(q,true); return !!q&&igual&&RPG.fila.some(e=>e.tipo==='eco'&&e.v===v&&e.n===2); })()"""), f"{nome}: palavra nova volta 2 vezes sem mexer na agenda")
     await pg.evaluate("rpgFim('pausa')"); await pg.wait_for_timeout(500)
+    # v5.2: golpe de voz. Reconhecimento simulado: certo, errado, mudo, bloqueado e sem rede; nunca tira vida, nunca trava, nunca mexe na agenda
+    fala = await pg.evaluate("""(async()=>{ const P=(window.SpeechRecognition||window.webkitSpeechRecognition||{}).prototype; if(!P) return {sem:true}; const so={start:P.start,stop:P.stop,abort:P.abort}; let plano=[], alvo=''; P.stop=P.abort=function(){};
+      P.start=function(){ const q=plano.shift(); setTimeout(()=>{ if(q==='ok'||q==='ruim'){ const r=[{transcript:q==='ok'?alvo:'はい'}]; r.isFinal=true; this.onresult({results:[r]}); this.onend(); } else { this.onerror({error:q}); this.onend(); } },10); };
+      const d=ms=>new Promise(r=>setTimeout(r,ms)), out={}; 
+      for(const [l,nome,pl] of [['ja','certo',['ok']],['de','certo_de',['ok']],['ja','errado',['ruim','ruim']],['ja','mudo',['no-speech','no-speech']],['de','bloqueado',['not-allowed']],['ja','rede',['network']]]){
+        VOZ.sem=''; VOZ.calado=false; setLang(l); rpgM(l).visto.i0=1; selectTab('jogo'); rpgComeca(l,'dia'); const f=frasesJogo(l,l==='ja'?16:8,1)[0], it=JSON.stringify(S.items); alvo=f.text; plano=pl.slice(); RPG.fila=[{v:pseudo(l,f.text),tipo:'frase',f,ex:'voz',o:{modo:'memoria'}},{v:pseudo(l,f.text),tipo:'frase',f}]; rpgProximo(); await d(60); const cur=RPG.cur, v0=RPG.vida, k0=RPG.k;
+        for(let i=0;i<pl.length;i++){ const m=document.querySelector('.voz-mic'); m&&m.click(); await d(120); }
+        const ja=[...document.querySelectorAll('.voz .btn')].find(b=>/Já falei/.test(b.textContent)); if(ja){ ja.click(); await d(40); document.querySelectorAll('.voz-auto .opt')[2].click(); await d(40); }
+        const fb=!!document.querySelector('.voz .feedback.'+(nome.startsWith('certo')?'ok':'no')); [...document.querySelectorAll('.voz .btn')].pop().click(); await d(700); out[nome]=fb&&RPG.vida===v0&&RPG.k===k0+1&&RPG.cur!==cur&&JSON.stringify(S.items)===it; rpgFim('pausa'); await d(80); }
+      /* em silêncio: a fala vira peças e as próximas também */
+      VOZ.sem=''; setLang('ja'); selectTab('jogo'); rpgComeca('ja','dia'); const f=frasesJogo('ja',16,1)[0]; RPG.fila=[{v:pseudo('ja',f.text),tipo:'frase',f,ex:'voz',o:{modo:'memoria'}}]; rpgProximo(); await d(60); [...document.querySelectorAll('.voz .btn')].find(b=>/Não posso falar/.test(b.textContent)).click(); await d(60); out.silencio=VOZ.calado&&!!document.querySelector('.tijolo')&&!document.querySelector('.voz-mic'); rpgFim('pausa'); VOZ.calado=false; Object.assign(P,so); return out; })()""")
+    for k, v in fala.items():
+        confere(v is True, f"{nome}: golpe de voz, caso {k}")
+    nt = await pg.evaluate("""(()=>{ const r={}; for(const l of ['ja','de']){ const fs=frasesJogo(l,l==='ja'?16:8,200,[]); r[l]=[fs.filter(f=>vozNota(l,f,f.bl,[f.text]).nota<.99).length, l==='ja'?fs.filter(f=>vozNota(l,f,f.bl,[f.kana]).nota<.85).length:0, fs.filter((f,i)=>vozNota(l,f,f.bl,[fs[(i+7)%fs.length].text]).nota>=.55).length]; } return r; })()""")
+    confere(all(x == 0 for l in nt.values() for x in l), f"{nome}: nota da fala aceita a frase certa (também em kana) e recusa outra frase {nt}")
     # postura muda a pergunta na hora
     confere(await pg.evaluate("""(async()=>{ S.rpg.post='ver'; selectTab('jogo'); rpgComeca('ja','dia'); const v=C.ja.words.find(w=>silabas(w)&&w.ex); const it=ensure(v.id); it.st=4; it.S=3; it.D=5; it.ultRev=addDays(TODAY(),-5); it.due=TODAY(); RPG.fila=[{v,tipo:'rev',volta:true}]; rpgProximo(); const a=RPG.tipo; document.querySelector('[data-post=ouvir]').click(); await new Promise(r=>setTimeout(r,80)); const b=RPG.tipo; S.rpg.post='auto'; return ['sig','rev','lac'].includes(a)&&b==='ouv'; })()"""), f"{nome}: trocar a postura troca a pergunta na hora")
     await pg.evaluate("rpgFim('pausa')"); await pg.wait_for_timeout(500)
@@ -137,7 +152,7 @@ async def atualiza(br):
     for k in ("items", "hist", "xp", "catalog", "errs", "journey", "order"):
         confere(novo[k] == velho[k], f"atualização 4.2 → 5.0: {k} idêntico")
     confere(all(novo["rpg"]["m"][l][c] == velho["rpg"]["m"][l][c] for l in ("ja", "de") for c in ("cap", "prog", "luz", "trof", "g", "visto")) and novo["rpg"]["runs"]["ja"] == velho["rpg"]["runs"]["ja"] and novo["rpg"]["musVol"] == 1, "atualização 4.2 → 5.0: capítulo, luz, troféus e expedições mantidos")
-    confere(await pg.evaluate("!!localStorage.getItem('lm2_antes_da_5.1.0')") and novo["appVersion"] == "5.1.0", "atualização 4.2 → 5.1: cópia de segurança do progresso antigo guardada")
+    confere(await pg.evaluate("!!localStorage.getItem('lm2_antes_da_5.2.0')") and novo["appVersion"] == "5.2.0", "atualização 4.2 → 5.2: cópia de segurança do progresso antigo guardada")
     confere(await pg.evaluate("""(()=>{ const a=JSON.parse(JSON.stringify(S)), b=JSON.parse(JSON.stringify(S)); a.rpg.ecoT=300; a.rpg.forja={lamina:2}; b.rpg.ecoT=250; b.rpg.forja={capa:1}; a.rpg.m.ja.torre={rec:4,hist:[]}; b.rpg.m.ja.torre={rec:9,hist:[1]}; const r=juntaProgresso(a,b); return r.rpg.ecoT===300&&r.rpg.forja.lamina===2&&r.rpg.forja.capa===1&&r.rpg.m.ja.torre.rec===9; })()"""), "dois aparelhos: ecos, forja e torre se juntam")
     confere(not erros, f"atualização 4.2 → 5.0: sem erro de JavaScript {erros[:2]}")
     await ctx.close()

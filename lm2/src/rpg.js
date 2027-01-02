@@ -121,13 +121,13 @@ function vxGuarda(v,done){ const l=v.lang, de=l==="de", qn=de?null:quaseNomes(v)
   card.append(h("div",{class:"ex-meta"},h("span",{class:"chip s1",text:de?"🗝 Artigo":"🗝 Nome verdadeiro"}),h("span",{text:de?"Que arma fura esta guarda?":"Como se lê?"})),h("div",{class:"prompt center"},h("div",{class:"word-big",lang:l,text:(de?"___ ":"")+v.w})),grid); return card; }
 /* que exercício este inimigo pede (mesma lógica do app: quanto mais sabida, mais produção) + contexto */
 function rpgEx(v,densa,traco){ if(v.kind==="g") return ["g",d=>gxMC(v,pick(v.q),d,"Revisão")]; const it=S.items[v.id]||{st:1}, lac=temLacuna(v), r=Math.random(), E={esc:["esc",d=>vxType(v,d)],fala:["fala",d=>vxSay(v,d)],ouv:["ouv",d=>vxListen(v,d)],lac:["lac",d=>vxLacuna(v,d)],sig:["sig",d=>vxMeaning(v,d)],rev:["rev",d=>vxReverse(v,d)],tij:["tij",d=>vxTijolos(v,d)]}, sil=!!silabas(v), po=densa?"auto":postura(); if(traco==="vulto") return E.ouv; if(traco==="enigma"&&lac) return E.lac;
-  const s=po==="ver"?[["sig",.45],["rev",.35],["lac",lac?.2:0]]:po==="ouvir"?[["ouv",1]]:po==="escrever"?[["esc",.5],["tij",sil?.3:0],["fala",.2]]:densa?[["esc",.5],["ouv",.28],["lac",lac?.22:0]]:it.st>=6?[["esc",.4],["fala",.25],["ouv",.15],["lac",lac?.2:0]]:it.st>=4?[["ouv",.3],["esc",.18],["tij",sil?.16:0],["fala",.16],["lac",lac?.2:0]]:it.st>=3?[["tij",sil?.26:0],["esc",.1],["ouv",.16],["sig",.16],["rev",.14],["lac",lac?.18:0]]:[["sig",.34],["rev",.22],["ouv",.22],["tij",sil?.22:0]];
+  const s=po==="ver"?[["sig",.45],["rev",.35],["lac",lac?.2:0]]:po==="ouvir"?[["ouv",1]]:po==="falar"?[["fala",1]]:po==="escrever"?[["esc",.5],["tij",sil?.3:0],["fala",.2]]:densa?[["esc",.5],["ouv",.28],["lac",lac?.22:0]]:it.st>=6?[["esc",.4],["fala",.25],["ouv",.15],["lac",lac?.2:0]]:it.st>=4?[["ouv",.3],["esc",.18],["tij",sil?.16:0],["fala",.16],["lac",lac?.2:0]]:it.st>=3?[["tij",sil?.26:0],["esc",.1],["ouv",.16],["sig",.16],["rev",.14],["lac",lac?.18:0]]:[["sig",.34],["rev",.22],["ouv",.22],["tij",sil?.22:0]];
   let x=r*s.reduce((a,b)=>a+b[1],0); for(const [k,p] of s){ x-=p; if(x<=0&&p) return E[k]; } return E[s[0][0]]; }
 
 /* ---------- expedição ---------- */
 const temB=k=>RPG.benc&&RPG.benc.includes(k);
 function rpgComeca(l,modo,andar0){
-  const torre=modo==="torre"; RPG.usadas=[]; torreZera(); RPG.nAndar=torre?andar0||1:0; let fila=torre?torreAndar(l,RPG.nAndar):rpgFila(l,modo); if(modo==="dia"&&fila.length) fila=poeFrases(l,fila); if(!fila.length){ render(); return; }
+  const torre=modo==="torre"; RPG.usadas=[]; torreZera(); RPG.nAndar=torre?andar0||1:0; let fila=torre?torreAndar(l,RPG.nAndar):rpgFila(l,modo); if(modo==="dia"&&fila.length) fila=poeVozes(l,poeFrases(l,fila)); if(!fila.length){ render(); return; }
   stopAudio(); const m=$("#main"), M=rpgM(l), cap=torre?torreCap(l,RPG.nAndar):capAtual(l), vidaMax=100+(temTrof(l,0)?10:0)+forja("capa")*8; m.innerHTML=""; window.scrollTo(0,0);
   Object.assign(RPG,{on:true,l,modo,fila,total:fila.length+(modo==="dia"?2*fila.filter(e=>e.tipo==="novo").length:0),feitos:0,ecos:0,refaz:null,cap,vidaMax,vida:vidaMax,k:0,ok:0,no:0,rev:0,resg:0,xp0:S.xp||0,t0:Date.now(),andar:1,noAndar:0,escudo:temTrof(l,4),fogo:false,densa:false,benc:[],carga:temTrof(l,2)?25:0,forca:0,fan:torre?null:rpgFantasma(l),passouFan:false,cur:null,fase:0,nomes:[],luz0:M.prog,venceuGuarda:false});
   const cv=h("canvas",{class:"rpg-cv",width:String(320*RK),height:String(180*RK)});
@@ -166,7 +166,7 @@ function rpgProximo(){
   const nome=e.guardiao?RPG.cap.guarda:e.chefe?R.chefes[rpgHash(v.id)%R.chefes.length]:R.inimigos[rpgHash(v.id)%R.inimigos.length], el=l==="ja"?elemento(v):null; e.nome=nome; const tr=tracoDe(e), TT=tr&&TR[tr]; RPG.traco=tr;
   RPG.cena.entra(nome,{chefe:e.chefe,aura:nome==="sombra"||fr?"voz":el,vulto:tr==="vulto",couro:tr==="couro"}); MUS.modo=e.chefe?"chefe":"luta"; MUS.mudo=false;
   RPG.tag.className="rpg-tag"+(e.chefe?" chefe":e.tipo==="novo"?" novo":""); const quase=RPG.R!=null&&RPG.R<.8; e.quase=quase;
-  const rot=(e.guardiao?"👑 Guardião · ":e.chefe?"👹 Chefão · ":"")+BON[nome].nome+(l==="ja"&&BON[nome].jp?" "+BON[nome].jp:"")+(e.chefe?"":fr?" · frase de ouvido":e.tipo==="eco"?" · palavra nova, "+(e.n+1)+"ª vez":e.tipo==="novo"?" · palavra nova":e.volta?" · voltou!":v.kind==="g"?" · gramática":"");
+  const rot=(e.guardiao?"👑 Guardião · ":e.chefe?"👹 Chefão · ":"")+BON[nome].nome+(l==="ja"&&BON[nome].jp?" "+BON[nome].jp:"")+(e.chefe?"":fr?(e.ex==="voz"?" · golpe de voz":" · frase de ouvido"):e.tipo==="eco"?" · palavra nova, "+(e.n+1)+"ª vez":e.tipo==="novo"?" · palavra nova":e.volta?" · voltou!":v.kind==="g"?" · gramática":"");
   RPG.tag.innerHTML=""; RPG.tag.append(h("div",{text:rot})); if(RPG.R!=null&&!e.volta) RPG.tag.append(h("div",{class:"rpg-mem"+(quase?" quase":""),text:(quase?"🕯 quase esquecida · ":"memória ")+Math.round(RPG.R*100)+"%"})); if(TT) RPG.tag.append(h("div",{class:"rpg-mem traco",text:TT[0]+" "+TT[1]+": "+TT[2]})); if(el) RPG.tag.append(h("div",{class:"rpg-mem",style:"color:"+ELEM[el][0],text:ELEM[el][1]+" "+ELEM[el][2]}));
   rpgHud(); RPG.host.innerHTML="";
   RPG.tipo="novo"; rpgTopo();
@@ -177,7 +177,7 @@ function rpgProximo(){
   if(e.tipo==="eco"){ const s=silabas(v); RPG.fase=1; RPG.ecoNovo=true; RPG.tipo=e.n===1?"ouv":s?"tij":"rev"; MUS.mudo=RPG.tipo==="ouv"; poe((e.n===1?vxListen:s?vxTijolos:vxReverse)(v,ok=>{ RPG.fase=0; RPG.ecoNovo=false; fim(ok); })); return; }
   if(e.chefe&&v.kind==="w"){ rpgLuta(e,v,poe,fim); return; }
   if(tr==="couro"){ rpgLuta(e,v,poe,fim,[pick([["sig",vxMeaning],["ouv",vxListen]]),silabas(v)&&Math.random()<.5?["tij",vxTijolos]:["esc",vxType]]); return; }
-  const monta=()=>{ const [tipo,fn]=rpgEx(v,RPG.densa,tr); RPG.tipo=tipo; MUS.mudo=tipo==="ouv"; stopAudio(); const vai=()=>poe(fn(fim)), n0=RPG.ok+RPG.no, g0=M_g(l);
+  const monta=()=>{ const [tipo,fn]=rpgEx(v,RPG.densa,tr); RPG.tipo=tipo; MUS.mudo=tipo==="ouv"||tipo==="fala"; stopAudio(); const vai=()=>poe(fn(fim)), n0=RPG.ok+RPG.no, g0=M_g(l);
     RPG.refaz=()=>{ if(RPG.cur===e&&!tr&&!RPG.densa&&RPG.ok+RPG.no===n0&&M_g(l)===g0) monta(); };   // trocou de postura antes de responder: a pergunta muda na hora
     if(tipo==="sig"&&temGuarda(v)&&(l==="de"||Math.random()<.7)) poe(vxGuarda(v,vai)); else vai(); }; monta();
 }
