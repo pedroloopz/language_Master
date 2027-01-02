@@ -4,4 +4,4 @@
 - Alemão: **Supertonic 3** (Supertone Inc.), modelo com licença BigScience Open RAIL-M, vozes prontas F1–F5 e M1–M5.
 - Algumas falas do jogo têm tom e eco alterados.
 
-2388 frases em japonês, 2700 em alemão.
+2388 frases em japonês, 2730 em alemão.
