@@ -300,7 +300,7 @@ async def v41(br):
         await pg.evaluate("TAB='progresso'; progSeg='testes'; render()"); await pg.wait_for_timeout(200)
         confere(not await pg.evaluate("MUS.on") or await pg.wait_for_timeout(300) is None and not await pg.evaluate("MUS.on"), f"música para fora do Jogo ({l})")
         xp = await pg.evaluate("Object.keys(S.items).length")
-        await pg.evaluate("if(!window.__mc){ window.__mc=mcBlock; mcBlock=(o,c,p,q)=>{ const g=__mc(o,c,p,q); g.dataset.certo=o[c]; return g; }; }")
+        await pg.evaluate("(()=>{ if(window.__mc) return; window.__mc=mcBlock; mcBlock=(o,c,p,q)=>{ const g=__mc(o,c,p,q); g.dataset.certo=o[c]; return g; }; })()")
         await pg.click('button:has-text("Fazer o teste")'); await pg.wait_for_timeout(200)
         for _ in range(200):
             if await pg.evaluate(f"!!testeFeito('{l}')"):
