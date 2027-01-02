@@ -376,3 +376,6 @@ body.dex .rpg-post{max-width:min(580px,62vh);width:100%;margin-inline:auto}
 .hist-pts{display:flex;gap:7px;justify-content:center;padding:6px 0}.hist-pts i{width:34px;height:8px;border-radius:9px;background:var(--line)}.hist-pts i.foi{background:var(--ok)}.hist-pts i.on{background:var(--accent);animation:abrePisca .7s ease-in-out infinite alternate}
 .rpg-buraco.bom{color:var(--ok)}.rpg-buraco.ruim{color:var(--bad)}
 @media (prefers-reduced-motion:reduce){.estrelas.anima i.on,.hist-pts i.on{animation:none}}
+.torre-fim .opt{flex-wrap:nowrap;justify-content:flex-start;gap:8px}.torre-fim .opt b{white-space:nowrap}.torre-fim .quebra{margin-left:auto;text-align:right}
+.torre-fim .eyebrow{display:flex}
+.opts.fino{grid-template-columns:1fr}@media (min-width:700px){.opts.fino{grid-template-columns:repeat(3,1fr)}}
