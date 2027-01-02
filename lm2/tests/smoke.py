@@ -72,8 +72,8 @@ async def jogo5(pg, nome):
         for _ in range(2):
             await pg.evaluate("(()=>{ const a=RPG.cur.f.bl, n=document.querySelectorAll('.tij-posto').length; [...document.querySelectorAll('.tijolo:not([disabled])')].find(b=>b.textContent===a[n]).click(); })()"); await pg.wait_for_timeout(190)
         confere(await pg.locator(".tij-posto").count() == 2, f"{nome}: peça certa entra na frase ({l})")
-        ms = await pg.evaluate("(()=>{ const t=performance.now(); for(let i=0;i<40;i++) RPG.cena.passo(performance.now()+i*33); return (performance.now()-t)/40; })()")
-        print(f"     {nome}: cena {l} em {ms:.1f} ms por quadro", flush=True)
+        ms = await pg.evaluate("(()=>{ const t=performance.now(); const q=[]; for(let i=0;i<40;i++){ const a=performance.now(); RPG.cena.passo(a+i*33); q.push(performance.now()-a); } q.sort((a,b)=>a-b); return [(performance.now()-t)/40,q[20],q[39]]; })()")
+        print(f"     {nome}: cena {l} em {ms[0]:.1f} ms por quadro (meio {ms[1]:.1f}, pior {ms[2]:.1f})", flush=True)
         await pg.evaluate("rpgFim('pausa')"); await pg.wait_for_timeout(500)
     for l, chefe in (("ja", "orochi"), ("de", "lindwurm")):
         await pg.evaluate(f"(()=>{{ setLang('{l}'); rpgM('{l}').cap={3 if l=='ja' else 0}; selectTab('jogo'); rpgComeca('{l}','dia'); RPG.fila.unshift({{v:C['{l}'].words.find(w=>w.ex),tipo:'rev',chefe:true}}); rpgProximo(); RPG.cena.entra('{chefe}',{{chefe:true}}); }})()"); await pg.wait_for_timeout(2900)
@@ -194,7 +194,8 @@ async def tela(br, vp, nome):
             await pg.evaluate("rpgFim('pausa')"); await pg.wait_for_timeout(100)
     confere(await pg.evaluate("window.__rpgErro||null") is None, f"{nome}: cena do Jogo sem erro")
     # v4.1.1: golpe atrasado do inimigo anterior não apaga o que acabou de entrar
-    await pg.evaluate("""(()=>{ setLang('ja'); selectTab('jogo'); rpgM('ja').visto.i0=1; rpgM('ja').cap=0; rpgComeca('ja','dia'); RPG.cena.golpe(true,false,null); setTimeout(()=>RPG.cena.entra('tengu',{}),380); })()"""); await pg.wait_for_timeout(1300)
+    await pg.evaluate("""(()=>{ setLang('ja'); selectTab('jogo'); rpgM('ja').visto.i0=1; rpgM('ja').cap=0; rpgComeca('ja','dia'); RPG.cena.golpe(true,false,null); setTimeout(()=>{ RPG.cena.entra('tengu',{}); window.__entrou=1; },380); })()""")
+    await pg.wait_for_function("window.__entrou===1", timeout=15000); await pg.wait_for_timeout(900)
     confere(await pg.evaluate("RPG.cena.en.nome==='tengu' && !RPG.cena.en.morto"), f"{nome}: inimigo novo aparece mesmo com golpe atrasado")
     # depois de responder, o Continuar está na tela e nada o cobre
     await pg.evaluate("""(()=>{ RPG.host.innerHTML=''; RPG.host.append(vxMeaning(C.ja.words[0],()=>{},{pre:true})); [...RPG.host.querySelectorAll('.opt')].find(o=>o.textContent!==C.ja.words[0].m).click(); })()"""); await pg.wait_for_timeout(900)
@@ -299,10 +300,14 @@ async def v41(br):
         await pg.evaluate("TAB='progresso'; progSeg='testes'; render()"); await pg.wait_for_timeout(200)
         confere(not await pg.evaluate("MUS.on") or await pg.wait_for_timeout(300) is None and not await pg.evaluate("MUS.on"), f"música para fora do Jogo ({l})")
         xp = await pg.evaluate("Object.keys(S.items).length")
+        await pg.evaluate("if(!window.__mc){ window.__mc=mcBlock; mcBlock=(o,c,p,q)=>{ const g=__mc(o,c,p,q); g.dataset.certo=o[c]; return g; }; }")
         await pg.click('button:has-text("Fazer o teste")'); await pg.wait_for_timeout(200)
         for _ in range(200):
             if await pg.evaluate(f"!!testeFeito('{l}')"):
                 break
+            # responde certo: com chute, o desconto do teste pode zerar o vocabulário com razão
+            if await pg.evaluate("(()=>{ const g=[...document.querySelectorAll('#main .opts[data-certo]')].find(g=>g.offsetParent&&g.querySelector('.opt:not([disabled])')); if(!g) return false; [...g.querySelectorAll('.opt')].find(b=>b.textContent===g.dataset.certo).click(); return true; })()"):
+                await pg.wait_for_timeout(120); continue
             for alvo in ('button:has-text("Ir para o vocabulário")', '.opt:not([disabled]) >> visible=true'):
                 b = pg.locator("#main " + alvo)
                 if await b.count():
@@ -313,7 +318,7 @@ async def v41(br):
                     break
             await pg.wait_for_timeout(120)
         t = await pg.evaluate(f"testeFeito('{l}')")
-        confere(bool(t) and t["voc"] > 0 and 0 <= t["esc"] <= 100, f"teste do mês {l} até o fim: {t}")
+        confere(bool(t) and t["voc"] > 1000 and t["esc"] == 100, f"teste do mês {l} até o fim: {t}")
         confere(await pg.evaluate("Object.keys(S.items).length") == xp, f"teste do mês {l} não mexe na revisão")
     # backup privado
     async def liga(chave):

@@ -127,8 +127,10 @@ const BON={
    const hx=84,hy=40+Y; p.cadeia([[hx+6,hy],[hx+14,hy+12],[hx+13,hy+24+sen(t*2)*2]],5,1.2,"#c9c4d0"); p.cadeia([[hx-4,hy+4],[hx-9,hy+16],[hx-7,hy+24]],3,.8,"#c9c4d0"); p.ell(hx,hy,11,11,c); p.cadeia([[hx-7,hy],[hx-16,hy+3],[hx-20,hy+9]],3.6,1,c); p.ell(hx-14,hy+1,1.2,1.2,"#5a7a3a"); p.pol([[hx-6,hy+9],[hx+1,hy+10],[hx-9,hy+17]],c); olho(p,hx-5,hy-3,"#ffe45a",t,{r:2.4}); olho(p,hx+3,hy-3,"#ffe45a",t,{r:2.2}); p.cap(hx-7,hy+7,hx+2,hy+6,.8+(a?1:0),.8,"#3a1420"); p.p(hx-4,hy+8,"#fff"); p.pol([[hx-22,hy-7],[hx+22,hy-10],[hx+19,hy-13],[hx-18,hy-10]],"#2c2440"); p.pol([[hx-11,hy-10],[hx+12,hy-12],[hx+10,hy-24],[hx+20,hy-32+sen(t*2)*2],[hx+4,hy-31]],"#2c2440"); p.pol([[hx-11,hy-11],[hx+12,hy-13],[hx+11,hy-16],[hx-9,hy-15]],"#e06a9a"); }}
 };
 const BONPX={};
-function boneco(nome,t,s){ const d=BON[nome], k=nome+(s.k||""); const p=BONPX[k]||(BONPX[k]=new Px(d.w,d.h)); const fps=d.boss?11:17, q=Math.floor(t*fps), ch=q+"|"+(s.atk||0).toFixed(2)+(s.anda?1:0)+(s.dor?1:0)+(s.feliz?1:0)+(s.tinta||"")+(s.arma||0)+(s.l||"");
-  if(p.ch===ch){ if(p.lan) s.lan=p.lan; return p.cv; } p.ch=ch; p.limpa(); d.f(p,q/fps,s); p.lan=s.lan;
+/* celular lento: se desenhar uma pose demora, os personagens mudam de pose menos vezes por segundo */
+let POSEMS=2;
+function boneco(nome,t,s){ const d=BON[nome], k=nome+(s.k||""); const p=BONPX[k]||(BONPX[k]=new Px(d.w,d.h)); const fps=(d.boss?11:17)*(POSEMS>14?.45:POSEMS>7?.65:1), q=Math.floor(t*fps), ch=q+"|"+(s.atk||0).toFixed(2)+(s.anda?1:0)+(s.dor?1:0)+(s.feliz?1:0)+(s.tinta||"")+(s.arma||0)+(s.l||"");
+  if(p.ch===ch){ if(p.lan) s.lan=p.lan; return p.cv; } const tp=performance.now(); p.ch=ch; p.limpa(); d.f(p,q/fps,s); p.lan=s.lan; POSEMS+=(Math.min(40,performance.now()-tp)-POSEMS)*.05;
   if(s.tinta){ const c=rgb(s.tinta), f=s.qt==null?1:s.qt, b=p.b; for(let i=0;i<b.length;i++){ const v=b[i]; if(v>>>24) b[i]=(255<<24|((v>>16&255)*(1-f)+c[2]*f)<<16|((v>>8&255)*(1-f)+c[1]*f)<<8|((v&255)*(1-f)+c[0]*f))>>>0; } } return p.fim(); }
 /* retrato num canvas próprio (diálogos, acampamento) */
 function retrato(nome,s,o){ o=o||{}; const d=BON[nome], cv=h("canvas",{width:String((o.w||d.w)*RK),height:String((o.h||d.h)*RK),class:"rpg-ret"}); const x=cv.getContext("2d"); s=Object.assign({k:"ret"+(o.id||"")},s||{}); let ult=0;

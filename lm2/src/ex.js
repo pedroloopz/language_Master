@@ -41,8 +41,8 @@ function mcBlock(opts,correctIdx,onPick,o){
   grid.timeout=()=>{ if(done) return; done=true; grid.querySelectorAll("button").forEach(x=>x.disabled=true); [...grid.children].find(x=>x.textContent===opts[correctIdx]).classList.add("right"); onPick(false,"(sem resposta)"); };
   return grid;
 }
-function timerBar(ms,onEnd){ const i=h("i"); const el=h("div",{class:"timerline"},i); const t0=performance.now(); let stop=false;
-  const tick=()=>{ if(stop) return; const r=1-(performance.now()-t0)/ms; i.style.width=Math.max(0,r*100)+"%"; if(r<=0){ stop=true; onEnd(); } else requestAnimationFrame(tick); };
+function timerBar(ms,onEnd){ const i=h("i"); const el=h("div",{class:"timerline"},i); const t0=performance.now(); let stop=false, visto=false;
+  const tick=()=>{ if(stop) return; if(el.isConnected) visto=true; else if(visto) return; /* saiu da tela: não responde sozinha depois */ const r=1-(performance.now()-t0)/ms; i.style.width=Math.max(0,r*100)+"%"; if(r<=0){ stop=true; onEnd(); } else requestAnimationFrame(tick); };
   requestAnimationFrame(tick); el.stop=()=>stop=true; return el; }
 function distractors(l,v,field,n){ const pool=shuffle(C[l].words.filter(x=>x!==v && x[field] && x[field]!==v[field] && (field!=="m"||!!x.mEn===!!v.mEn))); const out=[]; for(const x of pool){ if(!out.includes(x[field])) out.push(x[field]); if(out.length>=n) break; } return out; }
 function wordHead(v){

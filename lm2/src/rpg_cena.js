@@ -105,8 +105,8 @@ function rpgCena(cv,l,o){
     const dt=Math.min(3,(now-(sc.ant||now))/33); sc.ant=now; const t=(now-sc.t0)/1000;
     if(now<sc.para) return pinta(now);
     sc.anims=sc.anims.filter(a=>{ const p=Math.max(0,Math.min(1,(now-a.t0)/a.dur)); a.fn(p); if(p>=1){ a.fim&&a.fim(); return false; } return true; });
-    sc.cam+=sc.vel*dt; sc.luz+=(sc.alvo-sc.luz)*.05*dt; sc.nevoa+=(sc.nAlvo-sc.nevoa)*.04*dt; sc.zoom*=Math.pow(.86,dt);
-    const C0=camAt=camadas(sc.reg,0,sc.vila); if(sc.luz>.015||sc.alvo>.015) sc.dia=sc.dia||camadas(sc.reg,1,sc.vila); const C1=sc.luz>.015?sc.dia:null, za=Math.min(1,sc.luz);
+    sc.cam+=sc.vel*dt; if(sc.dia||sc.luz>.015||sc.alvo<sc.luz) sc.luz+=(sc.alvo-sc.luz)*.05*dt; /* o dia só clareia quando a camada da manhã está pronta */ sc.nevoa+=(sc.nAlvo-sc.nevoa)*.04*dt; sc.zoom*=Math.pow(.86,dt);
+    const C0=camAt=camadas(sc.reg,0,sc.vila); if(sc.luz>.015) sc.dia=sc.dia||camadas(sc.reg,1,sc.vila); const C1=sc.luz>.015?sc.dia:null, za=Math.min(1,sc.luz);
     x.globalAlpha=1; x.globalCompositeOperation="source-over"; dimg(C0.ceu,0,0); if(C1){ x.globalAlpha=za; dimg(C1.ceu,0,0); x.globalAlpha=1; }
     /* lua desce, sol nasce */
     const z=sc.luz; if(z<.75){ const my=26+z*70, mx=232+z*30; x.globalAlpha=1-z/.75; x.globalCompositeOperation="lighter"; halo(mx,my,34,"#8a86c8",.5); x.globalCompositeOperation="source-over"; disco(mx,my,13,"#f8efd4"); for(const [a,b,r] of [[4,-3,3.2],[-5,4,2.2],[1,6,1.8],[-3,-5,1.5],[7,4,1.3]]) disco(mx+a,my+b,r,"#e6d9b6"); x.globalCompositeOperation="multiply"; { const g=x.createRadialGradient(mx+5,my-5,4,mx,my,15); g.addColorStop(0,"#ffffff"); g.addColorStop(1,"#b9a8d8"); disco(mx,my,13,g); } x.globalCompositeOperation="source-over"; x.globalAlpha=1; }
