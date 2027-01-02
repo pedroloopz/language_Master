@@ -309,7 +309,7 @@ body.dex .rpg-stage{max-width:760px}
 .opt.rpg-art-der{border-left:6px solid var(--der)}.opt.rpg-art-die{border-left:6px solid var(--die)}.opt.rpg-art-das{border-left:6px solid var(--das)}
 .rpg-nomes{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
 .rpg-nomes button{border:1.5px solid var(--line);background:var(--sunk);border-radius:8px;padding:4px 10px;font-weight:700}
-@media (min-height:700px){.rpg-fixo{position:sticky;top:62px;z-index:5;background:var(--bg);padding-bottom:6px;margin-inline:-4px;padding-inline:4px}body.dex .rpg-fixo{top:0}body.dex .rpg-fixo .rpg-stage{max-width:580px;width:100%;margin-inline:auto}.rpg:has(.rpg-q :is(input,textarea):focus) .rpg-fixo{position:static}}
+@media (min-height:700px){.rpg-fixo{position:sticky;top:62px;z-index:5;background:var(--bg);padding-bottom:6px;margin-inline:-4px;padding-inline:4px}body.dex .rpg-fixo{top:0}body.dex .rpg-fixo .rpg-stage{max-width:min(580px,62vh);width:100%;margin-inline:auto}.rpg:has(.rpg-q :is(input,textarea):focus) .rpg-fixo{position:static}}
 @media (prefers-reduced-motion:reduce){.rpg-koto,.rpg-buraco,.rpg-poder.cheio{animation-duration:.01s}.rpg-koto{animation:none}}
 /* v4.1 */
 .rpg-triagem .opt{font-weight:700;text-align:center}
@@ -340,7 +340,7 @@ body:not(.dex):has(.rpg-q) .rpg-fixo{top:0}
 .rpg-num.peca{color:#fff;font-size:1.5rem;text-shadow:0 0 12px #7ac8ff,2px 2px 0 #1b1726}
 .traco{color:#cfe2ff}
 .eco-total{color:var(--accent);font-weight:800;margin:0}
-body.dex .rpg-post{max-width:580px;width:100%;margin-inline:auto}
+body.dex .rpg-post{max-width:min(580px,62vh);width:100%;margin-inline:auto}
 .tij-linha{min-height:58px;border:2px dashed var(--line);border-radius:14px;padding:9px 11px;display:flex;flex-wrap:wrap;gap:5px;align-items:center;background:var(--sunk);transition:border-color .3s,box-shadow .3s}
 .tij-linha.pronta{border:2px solid var(--ok);box-shadow:0 0 0 4px var(--ok-soft)}
 .tij-posto{font-weight:800;font-size:1.12rem;padding:3px 9px;border-radius:8px;background:var(--surface);border:1.5px solid var(--accent);animation:tijPoe .22s cubic-bezier(.2,1.6,.4,1)}
@@ -360,7 +360,7 @@ body.dex .rpg-post{max-width:580px;width:100%;margin-inline:auto}
 .torre-ic i.on{background:linear-gradient(180deg,#ffe08a,#e8943c);border-color:#a8641a;box-shadow:0 0 10px rgba(255,190,90,.6)}
 .abre{position:fixed;inset:0;z-index:200;background:#0a0e24;color:#f8f1e0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;cursor:pointer;overflow:hidden;transition:opacity .6s,transform .6s;-webkit-tap-highlight-color:transparent}
 .abre.vai{opacity:0;transform:scale(1.06);pointer-events:none}
-.abre-cv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:14% 100%}
+.abre-cv{position:absolute;left:0;right:0;bottom:0;width:100%;height:62%;object-fit:cover;object-position:24% 100%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 34%);mask-image:linear-gradient(180deg,transparent 0,#000 34%)}
 .abre::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,30,.72) 0,rgba(8,8,30,.3) 34%,transparent 52%,transparent 72%,rgba(8,8,30,.72) 100%)}
 .abre-tit,.abre-pe{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 20px}
 .abre-tit{padding-top:max(11vh,54px);text-shadow:0 2px 18px rgba(0,0,0,.6)}
@@ -370,8 +370,9 @@ body.dex .rpg-post{max-width:580px;width:100%;margin-inline:auto}
 .abre-seq{font-weight:800;background:rgba(27,23,38,.7);border-radius:99px;padding:4px 14px}
 .abre-toque{font-weight:800;font-size:1.15rem;animation:abrePisca 1.5s ease-in-out infinite alternate}
 @keyframes abrePisca{to{opacity:.45}}
-@media (orientation:landscape){.abre-cv{object-position:50% 100%}.abre-tit{padding-top:8vh}}
+@media (orientation:landscape){.abre-cv{height:100%;object-position:50% 100%;-webkit-mask-image:none;mask-image:none}.abre-tit{padding-top:8vh}}
 @media (prefers-reduced-motion:reduce){.tij-posto,.abre-toque,.opt.tijolo.nao{animation:none}}
+.tij .rpg-tres{grid-template-columns:1fr}
 </style></head>
 <body class="lang-ja">
 <div class="app">
@@ -4878,7 +4879,7 @@ document.addEventListener("keydown",e=>{
 /* ---------------- início ---------------- */
 function boot(){
   loadState(); if(S.lastBak!==TODAY()&&Object.keys(S.items||{}).length){ rotateBackup(); S.lastBak=TODAY(); } buildContent(); buildAudioIndex(); applyTheme(); applyDex(); applyKana(); persistStorage(); loadExtra(); setInterval(applyTheme,600000);
-  try{ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",applyTheme); matchMedia("(min-width: 980px) and (pointer: fine)").addEventListener("change",()=>{ const was=document.body.classList.contains("dex"); applyDex(); if(was!==document.body.classList.contains("dex")) render(); }); }catch(e){}
+  try{ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",applyTheme); matchMedia("(min-width: 980px) and (pointer: fine)").addEventListener("change",()=>{ const was=document.body.classList.contains("dex"); applyDex(); if(was!==document.body.classList.contains("dex")&&!(typeof RPG==="object"&&RPG.on)) render(); }); /* virar a tela no meio da batalha não pode encerrá-la */ }catch(e){}
   const navs=$$("[data-tabs]"); navs.forEach(nv=>TABS.forEach(([k,ic,t])=>nv.append(h("button",{role:"tab","data-tab":k,"aria-selected":String(k===TAB),onclick:()=>selectTab(k)},h("span",{class:"ic",text:ic}),h("span",{text:t}),k==="jogo"?h("span",{class:"badge dueBadge",hidden:true,text:"0"}):null))));
   $$(".switch").forEach(sw=>["ja","de"].forEach(l=>sw.append(h("button",{type:"button","data-lang":l,"aria-pressed":"false",text:l==="ja"?"日本語":"Deutsch",onclick:()=>{ if(P.running){ toast("Termine ou encerre o pomodoro antes de trocar o idioma."); return; } setLang(l); }}))));
   if(S.loads===1) S.lang=dayLang();
@@ -6101,7 +6102,7 @@ function rpgFim(motivo,silencioso){
   const ganhou=motivo==="vitoria"; if(ganhou) RPG.cena.en=null; RPG.cena.setLuz(ganhou?1:RPG.cena.alvo,ganhou?.03:.8); MUS.modo="vila"; MUS.luz=ganhou?1:0; MUS.combo=0; MUS.mudo=false; RPG.cena.comp.feliz=ganhou?performance.now()+6000:0; RPG.tag.textContent=""; RPG.hud.innerHTML="";
   const final=()=>{ RPG.host.innerHTML=""; const xp=(S.xp||0)-RPG.xp0, t={vitoria:["🌅",l==="ja"?"夜明け · Amanheceu":"Morgenröte · Amanheceu"],derrota:["🌫","A névoa venceu esta noite"],pausa:["⛺","Expedição pausada"]}[motivo]||["⛺","Expedição pausada"], nomes=[...new Set(RPG.nomes)].filter(v=>v.kind==="w"), fan=RPG.fan;
     if(ganhou) setTimeout(()=>{ try{ fanfarra("metas"); confetti(110); }catch(x){} },150);
-    RPG.host.append(h("div",{class:"card stack",style:"text-align:center"},h("div",{style:"font-size:2.6rem",text:t[0]}),h("h2",{text:torre?"Fim da subida · "+(limpos?"andar "+limpos:"primeiro andar"):"Fim da expedição · "+t[1]}), torre?h("p",{class:"small",text:limpos>recAnt?"🏆 Novo recorde! Antes: "+(recAnt?"andar "+recAnt:"nenhum")+".":"Seu recorde: andar "+Math.max(recAnt,limpos)+"."}):null, RPG.ecos?h("p",{class:"eco-total",text:"🔔 +"+RPG.ecos+" ecos para a Forja"}):null,
+    RPG.host.append(h("div",{class:"card stack",style:"text-align:center"},h("div",{style:"font-size:2.6rem",text:t[0]}),h("h2",{text:torre?"Fim da subida · "+(limpos?"andar "+limpos:"primeiro andar"):"Fim da expedição · "+t[1]}), torre?h("p",{class:"small",text:limpos>recAnt?"🏆 Novo recorde! Antes: "+(recAnt?"andar "+recAnt:"nenhum")+".":Math.max(recAnt,limpos)?"Seu recorde: andar "+Math.max(recAnt,limpos)+".":"Vença o primeiro andar para marcar seu recorde."}):null, RPG.ecos?h("p",{class:"eco-total",text:"🔔 +"+RPG.ecos+" ecos para a Forja"}):null,
       venceu?h("div",{class:"tip"},h("b",{text:cap.trof[0]+" "+cap.trof[1]}),h("div",{class:"small",text:"Troféu do capítulo "+(capAnt+1)+": "+TROF[capAnt]+"."})):null,
       h("div",{class:"stats"},h("div",{class:"stat"},h("b",{text:RPG.k}),h("span",{text:torre?"frases vencidas":"nomes devolvidos"})),torre?null:h("div",{class:"stat"},h("b",{text:RPG.resg}),h("span",{text:"resgatadas por um fio"})),h("div",{class:"stat"},h("b",{text:RPG.no}),h("span",{text:"erros"})),h("div",{class:"stat"},h("b",{text:"+"+fmt(xp)}),h("span",{text:"XP"}))),
       nomes.length?h("div",{class:"rpg-nomes"},...nomes.slice(0,24).map(v=>h("button",{type:"button",lang:l,title:v.m,style:elemento(v)?"border-color:"+ELEM[elemento(v)][0]:null,text:v.w,onclick:()=>{ speak(sayW(v),l); toast((v.r?v.r+" · ":"")+v.m); }}))):null,
@@ -6146,7 +6147,7 @@ const GOLPE={sig:[9,1,""],rev:[9,1,""],g:[11,2,""],lac:[13,2,""],ouv:[15,2,"eco"
 
 /* ---------- tijolos: montar tocando na ordem; cada peça certa é um golpe ---------- */
 function tijolos(l,alvo,iscas,o){ const linha=h("div",{class:"tij-linha",lang:l}), grade=h("div",{class:"tij-grade"}); let i=0, erros=0, aqui=0, fim=false;
-  const pecas=shuffle([...alvo.map(t=>({t,ok:true})),...iscas.map(t=>({t,ok:false}))]);
+  let pecas; for(let z=0;z<12;z++){ pecas=shuffle([...alvo.map(t=>({t,ok:true})),...iscas.map(t=>({t,ok:false}))]); if(pecas.filter(p=>p.ok).some((p,i)=>p.t!==alvo[i])) break; } // nunca já na ordem
   const poe=b=>{ b.disabled=true; b.classList.add("foi"); linha.append(h("span",{class:"tij-posto",text:alvo[i]})); i++; aqui=0; o.acerto&&o.acerto(i,alvo.length); if(i>=alvo.length&&!fim){ fim=true; grade.querySelectorAll("button").forEach(x=>x.disabled=true); linha.classList.add("pronta"); setTimeout(()=>o.fim(erros),260); } };
   pecas.forEach((p,k)=>{ const b=h("button",{class:"opt tijolo",type:"button","data-k":String(k+1),lang:l,text:p.t}); b.onclick=()=>{ if(fim||b.disabled) return; if(p.t===alvo[i]){ poe(b); return; }
       erros++; aqui++; b.classList.remove("nao"); void b.offsetWidth; b.classList.add("nao"); o.erro&&o.erro(erros); if(aqui>=3){ const c=[...grade.children].find(x=>!x.disabled&&x.textContent===alvo[i]); if(c){ c.classList.add("dica"); setTimeout(()=>{ if(!fim&&!c.disabled&&c.textContent===alvo[i]) poe(c); },450); } } }; grade.append(b); });
@@ -6227,7 +6228,7 @@ function abreApp(){ if(S.settings.abertura===false||document.getElementById("abr
   const o=h("div",{id:"abre",class:"abre",role:"button",tabindex:"0","aria-label":"Tocar para começar"},cv,h("div",{class:"abre-tit"},h("span",{class:"abre-jp",lang:"ja",text:"言葉の道"}),h("b",{text:"Language Master"}),h("span",{text:"日本語 · Deutsch"})),h("div",{class:"abre-pe"},s?h("span",{class:"abre-seq",text:"🔥 "+s+(s>1?" dias seguidos":" dia seguido")}):null,h("span",{class:"abre-toque",text:"Toque para começar"})));
   const vai=e=>{ if(foi) return; foi=true; e&&e.preventDefault&&e.preventDefault(); if(musLigada()) musInicia(l,"abertura"); tons([[784,0,.3],[1175,.09,.35],[1568,.18,.6]],.035,"sine"); o.classList.add("vai"); setTimeout(()=>o.remove(),REDUCED()?60:620); };
   o.addEventListener("click",vai); document.addEventListener("keydown",function k(e){ if(foi||!o.isConnected){ document.removeEventListener("keydown",k,true); return; } if(e.key==="Enter"||e.key===" "){ e.stopPropagation(); vai(e); } },true);
-  document.body.append(o); rpgCena(cv,l,{reg:"vila_"+l,vila:Math.max(nv,1),luz:luzDaHora(),nevoa:.3,arma:rpgHeroi().i}); if(musLigada()) musInicia(l,"abertura"); }
+  document.body.append(o); rpgCena(cv,l,{reg:"vila_"+l,vila:Math.max(nv,1),luz:luzDaHora(),nevoa:.3,arma:rpgHeroi().i}); [120,900].forEach(t=>setTimeout(()=>{ try{ const d=cv.getContext("2d").getImageData(6,Math.round(cv.height*.1),1,1).data; if(d[3]>200) o.style.background=`rgb(${d[0]},${d[1]},${d[2]})`; }catch(e){} },t)); if(musLigada()) musInicia(l,"abertura"); }
 
 /* ===================== v4.1: Portão das Palavras — triagem rápida do catálogo dentro do Jogo =====================
    Sei / mais ou menos / não sei, por ordem de frequência. O que você não sabe entra na fila e vira inimigo.

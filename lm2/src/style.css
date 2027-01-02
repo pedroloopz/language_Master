@@ -299,7 +299,7 @@ body.dex .rpg-stage{max-width:760px}
 .opt.rpg-art-der{border-left:6px solid var(--der)}.opt.rpg-art-die{border-left:6px solid var(--die)}.opt.rpg-art-das{border-left:6px solid var(--das)}
 .rpg-nomes{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
 .rpg-nomes button{border:1.5px solid var(--line);background:var(--sunk);border-radius:8px;padding:4px 10px;font-weight:700}
-@media (min-height:700px){.rpg-fixo{position:sticky;top:62px;z-index:5;background:var(--bg);padding-bottom:6px;margin-inline:-4px;padding-inline:4px}body.dex .rpg-fixo{top:0}body.dex .rpg-fixo .rpg-stage{max-width:580px;width:100%;margin-inline:auto}.rpg:has(.rpg-q :is(input,textarea):focus) .rpg-fixo{position:static}}
+@media (min-height:700px){.rpg-fixo{position:sticky;top:62px;z-index:5;background:var(--bg);padding-bottom:6px;margin-inline:-4px;padding-inline:4px}body.dex .rpg-fixo{top:0}body.dex .rpg-fixo .rpg-stage{max-width:min(580px,62vh);width:100%;margin-inline:auto}.rpg:has(.rpg-q :is(input,textarea):focus) .rpg-fixo{position:static}}
 @media (prefers-reduced-motion:reduce){.rpg-koto,.rpg-buraco,.rpg-poder.cheio{animation-duration:.01s}.rpg-koto{animation:none}}
 /* v4.1 */
 .rpg-triagem .opt{font-weight:700;text-align:center}
@@ -330,7 +330,7 @@ body:not(.dex):has(.rpg-q) .rpg-fixo{top:0}
 .rpg-num.peca{color:#fff;font-size:1.5rem;text-shadow:0 0 12px #7ac8ff,2px 2px 0 #1b1726}
 .traco{color:#cfe2ff}
 .eco-total{color:var(--accent);font-weight:800;margin:0}
-body.dex .rpg-post{max-width:580px;width:100%;margin-inline:auto}
+body.dex .rpg-post{max-width:min(580px,62vh);width:100%;margin-inline:auto}
 .tij-linha{min-height:58px;border:2px dashed var(--line);border-radius:14px;padding:9px 11px;display:flex;flex-wrap:wrap;gap:5px;align-items:center;background:var(--sunk);transition:border-color .3s,box-shadow .3s}
 .tij-linha.pronta{border:2px solid var(--ok);box-shadow:0 0 0 4px var(--ok-soft)}
 .tij-posto{font-weight:800;font-size:1.12rem;padding:3px 9px;border-radius:8px;background:var(--surface);border:1.5px solid var(--accent);animation:tijPoe .22s cubic-bezier(.2,1.6,.4,1)}
@@ -350,7 +350,7 @@ body.dex .rpg-post{max-width:580px;width:100%;margin-inline:auto}
 .torre-ic i.on{background:linear-gradient(180deg,#ffe08a,#e8943c);border-color:#a8641a;box-shadow:0 0 10px rgba(255,190,90,.6)}
 .abre{position:fixed;inset:0;z-index:200;background:#0a0e24;color:#f8f1e0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;cursor:pointer;overflow:hidden;transition:opacity .6s,transform .6s;-webkit-tap-highlight-color:transparent}
 .abre.vai{opacity:0;transform:scale(1.06);pointer-events:none}
-.abre-cv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:14% 100%}
+.abre-cv{position:absolute;left:0;right:0;bottom:0;width:100%;height:62%;object-fit:cover;object-position:24% 100%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 34%);mask-image:linear-gradient(180deg,transparent 0,#000 34%)}
 .abre::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,30,.72) 0,rgba(8,8,30,.3) 34%,transparent 52%,transparent 72%,rgba(8,8,30,.72) 100%)}
 .abre-tit,.abre-pe{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 20px}
 .abre-tit{padding-top:max(11vh,54px);text-shadow:0 2px 18px rgba(0,0,0,.6)}
@@ -360,5 +360,6 @@ body.dex .rpg-post{max-width:580px;width:100%;margin-inline:auto}
 .abre-seq{font-weight:800;background:rgba(27,23,38,.7);border-radius:99px;padding:4px 14px}
 .abre-toque{font-weight:800;font-size:1.15rem;animation:abrePisca 1.5s ease-in-out infinite alternate}
 @keyframes abrePisca{to{opacity:.45}}
-@media (orientation:landscape){.abre-cv{object-position:50% 100%}.abre-tit{padding-top:8vh}}
+@media (orientation:landscape){.abre-cv{height:100%;object-position:50% 100%;-webkit-mask-image:none;mask-image:none}.abre-tit{padding-top:8vh}}
 @media (prefers-reduced-motion:reduce){.tij-posto,.abre-toque,.opt.tijolo.nao{animation:none}}
+.tij .rpg-tres{grid-template-columns:1fr}

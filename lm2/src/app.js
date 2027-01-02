@@ -423,7 +423,7 @@ document.addEventListener("keydown",e=>{
 /* ---------------- início ---------------- */
 function boot(){
   loadState(); if(S.lastBak!==TODAY()&&Object.keys(S.items||{}).length){ rotateBackup(); S.lastBak=TODAY(); } buildContent(); buildAudioIndex(); applyTheme(); applyDex(); applyKana(); persistStorage(); loadExtra(); setInterval(applyTheme,600000);
-  try{ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",applyTheme); matchMedia("(min-width: 980px) and (pointer: fine)").addEventListener("change",()=>{ const was=document.body.classList.contains("dex"); applyDex(); if(was!==document.body.classList.contains("dex")) render(); }); }catch(e){}
+  try{ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",applyTheme); matchMedia("(min-width: 980px) and (pointer: fine)").addEventListener("change",()=>{ const was=document.body.classList.contains("dex"); applyDex(); if(was!==document.body.classList.contains("dex")&&!(typeof RPG==="object"&&RPG.on)) render(); }); /* virar a tela no meio da batalha não pode encerrá-la */ }catch(e){}
   const navs=$$("[data-tabs]"); navs.forEach(nv=>TABS.forEach(([k,ic,t])=>nv.append(h("button",{role:"tab","data-tab":k,"aria-selected":String(k===TAB),onclick:()=>selectTab(k)},h("span",{class:"ic",text:ic}),h("span",{text:t}),k==="jogo"?h("span",{class:"badge dueBadge",hidden:true,text:"0"}):null))));
   $$(".switch").forEach(sw=>["ja","de"].forEach(l=>sw.append(h("button",{type:"button","data-lang":l,"aria-pressed":"false",text:l==="ja"?"日本語":"Deutsch",onclick:()=>{ if(P.running){ toast("Termine ou encerre o pomodoro antes de trocar o idioma."); return; } setLang(l); }}))));
   if(S.loads===1) S.lang=dayLang();

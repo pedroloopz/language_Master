@@ -29,7 +29,7 @@ const GOLPE={sig:[9,1,""],rev:[9,1,""],g:[11,2,""],lac:[13,2,""],ouv:[15,2,"eco"
 
 /* ---------- tijolos: montar tocando na ordem; cada peça certa é um golpe ---------- */
 function tijolos(l,alvo,iscas,o){ const linha=h("div",{class:"tij-linha",lang:l}), grade=h("div",{class:"tij-grade"}); let i=0, erros=0, aqui=0, fim=false;
-  const pecas=shuffle([...alvo.map(t=>({t,ok:true})),...iscas.map(t=>({t,ok:false}))]);
+  let pecas; for(let z=0;z<12;z++){ pecas=shuffle([...alvo.map(t=>({t,ok:true})),...iscas.map(t=>({t,ok:false}))]); if(pecas.filter(p=>p.ok).some((p,i)=>p.t!==alvo[i])) break; } // nunca já na ordem
   const poe=b=>{ b.disabled=true; b.classList.add("foi"); linha.append(h("span",{class:"tij-posto",text:alvo[i]})); i++; aqui=0; o.acerto&&o.acerto(i,alvo.length); if(i>=alvo.length&&!fim){ fim=true; grade.querySelectorAll("button").forEach(x=>x.disabled=true); linha.classList.add("pronta"); setTimeout(()=>o.fim(erros),260); } };
   pecas.forEach((p,k)=>{ const b=h("button",{class:"opt tijolo",type:"button","data-k":String(k+1),lang:l,text:p.t}); b.onclick=()=>{ if(fim||b.disabled) return; if(p.t===alvo[i]){ poe(b); return; }
       erros++; aqui++; b.classList.remove("nao"); void b.offsetWidth; b.classList.add("nao"); o.erro&&o.erro(erros); if(aqui>=3){ const c=[...grade.children].find(x=>!x.disabled&&x.textContent===alvo[i]); if(c){ c.classList.add("dica"); setTimeout(()=>{ if(!fim&&!c.disabled&&c.textContent===alvo[i]) poe(c); },450); } } }; grade.append(b); });
