@@ -344,10 +344,6 @@ body.dex .rpg-post{max-width:min(580px,62vh);width:100%;margin-inline:auto}
 @keyframes tijNao{25%{transform:translateX(-6px)}50%{transform:translateX(5px)}75%{transform:translateX(-3px)}}
 .forja{display:flex;gap:11px;align-items:center;border-top:1px solid var(--line);padding-top:9px}
 .forja .ic{font-size:1.5rem}.pips{letter-spacing:2px;color:var(--accent);font-size:.85rem}
-.torre-ic{flex:none;width:54px;display:flex;flex-direction:column;align-items:center;gap:3px}
-.torre-ic i{display:block;height:14px;border-radius:3px 3px 1px 1px;background:var(--sunk);border:1.5px solid var(--line);width:46px}
-.torre-ic i:nth-child(1){width:22px}.torre-ic i:nth-child(2){width:30px}.torre-ic i:nth-child(3){width:38px}
-.torre-ic i.on{background:linear-gradient(180deg,#ffe08a,#e8943c);border-color:#a8641a;box-shadow:0 0 10px rgba(255,190,90,.6)}
 .abre{position:fixed;inset:0;z-index:200;background:#0a0e24;color:#f8f1e0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;cursor:pointer;overflow:hidden;transition:opacity .6s,transform .6s;-webkit-tap-highlight-color:transparent}
 .abre.vai{opacity:0;transform:scale(1.06);pointer-events:none}
 .abre-cv{position:absolute;left:0;right:0;bottom:0;width:100%;height:62%;object-fit:cover;object-position:15% 100%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 34%);mask-image:linear-gradient(180deg,transparent 0,#000 34%)}
@@ -363,3 +359,20 @@ body.dex .rpg-post{max-width:min(580px,62vh);width:100%;margin-inline:auto}
 @media (orientation:landscape){.abre-cv{height:100%;object-position:50% 100%;-webkit-mask-image:none;mask-image:none}.abre-tit{padding-top:8vh}}
 @media (prefers-reduced-motion:reduce){.tij-posto,.abre-toque,.opt.tijolo.nao{animation:none}}
 .tij .rpg-tres{grid-template-columns:1fr}
+/* v5.1: Torre dos Ecos */
+.torre-mapa{--sal:#d8503a;flex:none;width:min(46%,210px);display:flex;flex-direction:column;align-items:center;gap:3px;padding-top:15px;position:relative}
+.torre-mapa::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);border:solid transparent;border-width:0 34px 13px;border-bottom-color:var(--sal)}
+.torre-mapa .andar{width:var(--w);min-height:27px;display:flex;align-items:center;justify-content:space-between;gap:4px;padding:1px 9px;border-radius:5px;background:var(--sunk);border:1.5px solid var(--line);font-size:.82rem;font-weight:800;white-space:nowrap}
+.torre-mapa .andar.on{border-color:var(--sal);background:color-mix(in srgb,var(--sal) 22%,var(--sunk))}
+.torre-mapa .andar.vez{border-color:var(--sal);box-shadow:0 0 12px color-mix(in srgb,var(--sal) 60%,transparent)}
+.torre-mapa small{font-size:.68rem;font-weight:600;color:var(--muted)}
+.estrelas{display:inline-flex;gap:1px}.estrelas i{font-style:normal;color:var(--line);font-size:.86rem;line-height:1}.estrelas i.on{color:#f0b93a}
+.estrelas.anima i{font-size:2.1rem}.estrelas.anima i.on{animation:estrela .45s cubic-bezier(.2,1.8,.4,1) both;animation-delay:calc(.33s + var(--i)*.23s);text-shadow:0 0 16px rgba(255,200,80,.7)}
+@keyframes estrela{0%{transform:scale(0) rotate(-50deg);opacity:0}100%{transform:none;opacity:1}}
+.torre-salas{gap:6px}.torre-salas button{border:1.5px solid var(--line);background:var(--sunk);color:var(--ink);border-radius:99px;padding:5px 12px;font-weight:700;min-height:36px}.torre-salas button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+.torre-pos{display:inline-flex;align-items:center;gap:7px;font-weight:800;color:var(--ink)}
+.torre-pips{display:inline-flex;gap:3px}.torre-pips i{width:9px;height:9px;border-radius:50%;background:var(--sunk);border:1.5px solid var(--line)}.torre-pips i.on{background:#f0b93a;border-color:#f0b93a}
+.torre-fr{display:flex;gap:10px;align-items:center;background:var(--sunk);border-radius:12px;padding:8px 10px}
+.hist-pts{display:flex;gap:7px;justify-content:center;padding:6px 0}.hist-pts i{width:34px;height:8px;border-radius:9px;background:var(--line)}.hist-pts i.foi{background:var(--ok)}.hist-pts i.on{background:var(--accent);animation:abrePisca .7s ease-in-out infinite alternate}
+.rpg-buraco.bom{color:var(--ok)}.rpg-buraco.ruim{color:var(--bad)}
+@media (prefers-reduced-motion:reduce){.estrelas.anima i.on,.hist-pts i.on{animation:none}}

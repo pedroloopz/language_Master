@@ -127,16 +127,16 @@ function rpgEx(v,densa,traco){ if(v.kind==="g") return ["g",d=>gxMC(v,pick(v.q),
 /* ---------- expedição ---------- */
 const temB=k=>RPG.benc&&RPG.benc.includes(k);
 function rpgComeca(l,modo,andar0){
-  const torre=modo==="torre"; RPG.usadas=[]; RPG.nAndar=torre?andar0||1:0; let fila=torre?torreAndar(l,RPG.nAndar):rpgFila(l,modo); if(modo==="dia"&&fila.length) fila=poeFrases(l,fila); if(!fila.length){ render(); return; }
-  stopAudio(); const m=$("#main"), M=rpgM(l), cap=torre?CAPS[l][Math.floor((RPG.nAndar-1)/5)%5]:capAtual(l), vidaMax=100+(temTrof(l,0)?10:0)+forja("capa")*8; m.innerHTML=""; window.scrollTo(0,0);
+  const torre=modo==="torre"; RPG.usadas=[]; torreZera(); RPG.nAndar=torre?andar0||1:0; let fila=torre?torreAndar(l,RPG.nAndar):rpgFila(l,modo); if(modo==="dia"&&fila.length) fila=poeFrases(l,fila); if(!fila.length){ render(); return; }
+  stopAudio(); const m=$("#main"), M=rpgM(l), cap=torre?torreCap(l,RPG.nAndar):capAtual(l), vidaMax=100+(temTrof(l,0)?10:0)+forja("capa")*8; m.innerHTML=""; window.scrollTo(0,0);
   Object.assign(RPG,{on:true,l,modo,fila,total:fila.length+(modo==="dia"?2*fila.filter(e=>e.tipo==="novo").length:0),feitos:0,ecos:0,refaz:null,cap,vidaMax,vida:vidaMax,k:0,ok:0,no:0,rev:0,resg:0,xp0:S.xp||0,t0:Date.now(),andar:1,noAndar:0,escudo:temTrof(l,4),fogo:false,densa:false,benc:[],carga:temTrof(l,2)?25:0,forca:0,fan:torre?null:rpgFantasma(l),passouFan:false,cur:null,fase:0,nomes:[],luz0:M.prog,venceuGuarda:false});
   const cv=h("canvas",{class:"rpg-cv",width:String(320*RK),height:String(180*RK)});
   RPG.hud=h("div",{class:"rpg-hud"}); RPG.post=torre?null:posturaBarra(); RPG.tag=h("div",{class:"rpg-tag"}); RPG.host=rpgSegue(h("div",{class:"stack rpg-q"})); RPG.trilha=h("div",{class:"rpg-trilha"});
-  RPG.view=h("div",{class:"rpg stack"},h("div",{class:"row"},h("button",{class:"btn ghost small",text:"← Sair",onclick:()=>rpgFim("pausa")}),h("span",{class:"spacer"}),RPG.nomeAndar=h("span",{class:"small muted",text:torre?"Torre · andar "+RPG.nAndar:cap.nome}),musBotao()),
+  RPG.view=h("div",{class:"rpg stack"},h("div",{class:"row"},h("button",{class:"btn ghost small",text:"← Sair",onclick:()=>rpgFim("pausa")}),h("span",{class:"spacer"}),RPG.nomeAndar=h("span",{class:"small muted",text:torre?"":cap.nome}),musBotao()),
     h("div",{class:"rpg-fixo stack"},h("div",{class:"rpg-stage"},cv,h("div",{id:"rpgFx",class:"rpg-fx"}),RPG.tag,RPG.trilha),RPG.hud,RPG.post),RPG.host);
-  m.append(RPG.view); RPG.cena=rpgCena(cv,l,{reg:cap.reg,luz:0,nevoa:.75,arma:rpgHeroi().i}); RPG.cena.aoSumir=()=>{ if(RPG.on) rpgFim("saiu",true); musPara(); };
-  RPG.cena.escudo=RPG.escudo; if(RPG.fan) RPG.cena.fan=RPG.fan.k; MUS.clima=REG[cap.reg].clima; MUS.luz=0; MUS.combo=0; MUS.mudo=false; musPara(); setTimeout(()=>{ if(RPG.on) musInicia(l,"luta",MUS.clima); },60);
-  rpgHud(); const k="i"+M.cap; if(torre){ rpgFx("Andar "+RPG.nAndar,50,34,"lugar",2200); rpgProximo(); } else if(!M.visto[k]&&modo==="dia"){ rpgFx(cap.nome,50,34,"lugar",2600); rpgDialogo(RPG.host,cap.ini,l,()=>{ M.visto[k]=1; save(); rpgProximo(); }); } else { rpgFx(cap.nome,50,34,"lugar",2200); rpgProximo(); }
+  m.append(RPG.view); RPG.cena=rpgCena(cv,l,{reg:cap.reg,vila:cap.sal,luz:0,nevoa:torre?.45:.75,arma:rpgHeroi().i}); RPG.cena.aoSumir=()=>{ if(RPG.on) rpgFim("saiu",true); musPara(); };
+  RPG.cena.escudo=RPG.escudo; if(RPG.fan) RPG.cena.fan=RPG.fan.k; MUS.clima=climaDe(cap.reg,cap.sal); MUS.luz=0; MUS.combo=0; MUS.mudo=false; musPara(); setTimeout(()=>{ if(RPG.on) musInicia(l,"luta",MUS.clima); },60);
+  rpgHud(); const k="i"+M.cap; if(torre){ torreTopo(); torreAnuncia(); rpgProximo(); } else if(!M.visto[k]&&modo==="dia"){ rpgFx(cap.nome,50,34,"lugar",2600); rpgDialogo(RPG.host,cap.ini,l,()=>{ M.visto[k]=1; save(); rpgProximo(); }); } else { rpgFx(cap.nome,50,34,"lugar",2200); rpgProximo(); }
 }
 function rpgHud(){ if(!RPG.hud) return; const pv=Math.max(0,RPG.vida), pc=100*pv/RPG.vidaMax, fan=RPG.fan, B=REINO[RPG.l].bencaos, cheio=RPG.carga>=100;
   RPG.hud.innerHTML=""; [
@@ -202,14 +202,14 @@ function rpgResposta(ok,xp){
   rpgHud(); }
 function rpgDepois(e,ok){
   if(!RPG.on) return; const l=RPG.l, M=rpgM(l); RPG.fase=0; MUS.mudo=false; RPG.refaz=null; const fr=e.tipo==="frase", ec=e.tipo==="eco", torre=RPG.modo==="torre"; if(e.tipo==="rev") RPG.rev++;
-  if(ok){ RPG.k++; if(!fr&&!ec||torre) RPG.noAndar++; RPG.feitos++; if(!fr) RPG.nomes.unshift(e.v); if(RPG.modo==="dia"&&(e.tipo==="novo"||(ec&&e.n<2))) RPG.fila.splice(Math.min(ec?5:3,RPG.fila.length),0,{v:e.v,tipo:"eco",n:ec?e.n+1:1}); if(e.quase&&!e.volta) RPG.resg++;
+  if(ok){ if(torre) torreAcertou(e); RPG.k++; if(!fr&&!ec||torre) RPG.noAndar++; RPG.feitos++; if(!fr) RPG.nomes.unshift(e.v); if(RPG.modo==="dia"&&(e.tipo==="novo"||(ec&&e.n<2))) RPG.fila.splice(Math.min(ec?5:3,RPG.fila.length),0,{v:e.v,tipo:"eco",n:ec?e.n+1:1}); if(e.quase&&!e.volta) RPG.resg++;
     const g=1+(e.quase?(temB("lanterna")?2:1):0)+(RPG.densa?1:0)+(e.chefe?2:0); if(RPG.modo==="dia"&&!ec){ M.prog+=g; M.luz+=g; }
     if(RPG.cena.en&&!RPG.cena.en.morto&&e.tipo==="novo") RPG.cena.golpe(true,false,elemento(e.v));
     if(RPG.cena.fan!=null) RPG.cena.fan=RPG.fan.k-RPG.k;
     if(e.guardiao){ RPG.venceuGuarda=true; addDay(l,{xp:40}); } else if(e.chefe) addDay(l,{xp:20}); if(e.chefe) setTimeout(()=>{ try{ fanfarra("perfeito"); confetti(60); }catch(x){} },100);
     if(RPG.fan&&!RPG.passouFan&&RPG.k>RPG.fan.k){ RPG.passouFan=true; addDay(l,{xp:15}); toast("👻 Você passou o seu fantasma de "+brDate(RPG.fan.d)+"! +15 XP",4000); } save(); }
-  else { const volta={...e,volta:true,tipo:e.tipo==="novo"?"rev":e.tipo}; if(!(torre||(fr&&e.volta))) RPG.fila.splice(e.guardiao?RPG.fila.length:Math.min(3,RPG.fila.length),0,volta); else RPG.feitos++; if(!fr&&!ec||torre) RPG.noAndar++; }
-  const f=torre?((RPG.nAndar-1)%5+Math.min(1,RPG.noAndar/TORRE_ANDAR))/5:Math.min(1,RPG.feitos/Math.max(1,RPG.total)); RPG.cena.setLuz(f*.92,.75*(1-f)+.06); MUS.luz=f;
+  else { const volta={...e,volta:true,tipo:e.tipo==="novo"?"rev":e.tipo}; if(torre) torreErrou(e); if(!(torre||(fr&&e.volta))) RPG.fila.splice(e.guardiao?RPG.fila.length:Math.min(3,RPG.fila.length),0,volta); else RPG.feitos++; if(!fr&&!ec||torre) RPG.noAndar++; }
+  const f=torre?((RPG.nAndar-1)%5+Math.min(1,RPG.noAndar/TORRE_ANDAR))/5:Math.min(1,RPG.feitos/Math.max(1,RPG.total)); RPG.cena.setLuz(f*.92,.75*(1-f)+.06); MUS.luz=f; if(torre) torreTopo();
   const lee=e.chefe&&e.v.kind==="w"&&S.items[e.v.id]&&(S.items[e.v.id].lapses||0)>=3;
   const segue=()=>{ if(!RPG.on) return; if(!torre&&RPG.noAndar>=RPG_POR_ANDAR&&RPG.fila.length&&RPG.vida>0){ RPG.noAndar=0; RPG.andar++; RPG.fogo=false; rpgBencao(); } else rpgProximo(); };
   if(lee&&!S.items[e.v.id].mnemo&&RPG.vida>0){ rpgGancho(e.v,segue); return; }
@@ -221,8 +221,6 @@ function rpgGancho(v,segue){ const l=RPG.l, it=S.items[v.id]; RPG.host.innerHTML
     h("p",{class:"small muted",text:"Ele já fugiu da sua memória 3 vezes. Um som parecido em português + uma cena absurda com o significado."}),ta,
     h("div",{class:"row"},h("button",{class:"btn primary",text:"Salvar e seguir",onclick:()=>{ const t=ta.value.trim(); if(t){ it.mnemo=t; save(); toast("Gancho salvo"); } segue(); }}),h("button",{class:"btn",text:"Agora não",onclick:segue})))); }
 /* descanso entre andares: uma bênção e um caminho */
-function rpgSobe(){ const l=RPG.l, n=RPG.nAndar, T=torreSt(l); RPG.cena.en=null; RPG.cur=null; RPG.tag.textContent=""; RPG.vida=Math.min(RPG.vidaMax,RPG.vida+12); rpgEco(2+Math.floor(n/2)); T.rec=Math.max(T.rec,n); save(); fanfarra(n%5?"bloco":"metas"); if(n%5===0) confetti(70); RPG.noAndar=0; RPG.nAndar=n+1; RPG.nomeAndar.textContent="Torre · andar "+(n+1); RPG.fila=torreAndar(l,n+1); RPG.total+=RPG.fila.length; if(!RPG.fila.length) return rpgFim("vitoria");
-  const reg=CAPS[l][Math.floor(n/5)%5].reg, f=(n%5)/5; rpgFx("Andar "+(n+1),50,34,"lugar",1900); rpgHud(); RPG.cena.anda(1300); if(n%5===0){ RPG.cena.viaja(reg); MUS.clima=REG[reg].clima; } RPG.cena.setLuz(f*.95,.7*(1-f)+.06); MUS.luz=f; setTimeout(()=>{ if(RPG.on) rpgProximo(); },1300); }
 function rpgBencao(){ const l=RPG.l, B=REINO[l].bencaos; RPG.host.innerHTML=""; rpgTopo(); RPG.cena.en=null; RPG.cur=null; fanfarra("bloco"); RPG.tag.textContent="";
   const perm=["pincel","sino","lanterna","tambor"].filter(k=>!temB(k)), ops=shuffle([pick(["cura","cha"]),pick(["escudo","fogo"]),perm.length?pick(perm):"fogo"].filter((x,i,a)=>a.indexOf(x)===i));
   const usa=k=>{ if(k==="cura") RPG.vida=Math.min(RPG.vidaMax,RPG.vida+35); else if(k==="cha") RPG.vida=RPG.vida<RPG.vidaMax/2?RPG.vidaMax:Math.min(RPG.vidaMax,RPG.vida+20); else if(k==="escudo") RPG.escudo=true; else if(k==="fogo") RPG.fogo=true; else RPG.benc.push(k);
@@ -246,12 +244,13 @@ function rpgFim(motivo,silencioso){
     RPG.host.append(h("div",{class:"card stack",style:"text-align:center"},h("div",{style:"font-size:2.6rem",text:t[0]}),h("h2",{text:torre?"Fim da subida · "+(limpos?"andar "+limpos:"primeiro andar"):"Fim da expedição · "+t[1]}), torre?h("p",{class:"small",text:limpos>recAnt?"🏆 Novo recorde! Antes: "+(recAnt?"andar "+recAnt:"nenhum")+".":Math.max(recAnt,limpos)?"Seu recorde: andar "+Math.max(recAnt,limpos)+".":"Vença o primeiro andar para marcar seu recorde."}):null, RPG.ecos?h("p",{class:"eco-total",text:"🔔 +"+RPG.ecos+" ecos para a Forja"}):null,
       venceu?h("div",{class:"tip"},h("b",{text:cap.trof[0]+" "+cap.trof[1]}),h("div",{class:"small",text:"Troféu do capítulo "+(capAnt+1)+": "+TROF[capAnt]+"."})):null,
       h("div",{class:"stats"},h("div",{class:"stat"},h("b",{text:RPG.k}),h("span",{text:torre?"frases vencidas":"nomes devolvidos"})),torre?null:h("div",{class:"stat"},h("b",{text:RPG.resg}),h("span",{text:"resgatadas por um fio"})),h("div",{class:"stat"},h("b",{text:RPG.no}),h("span",{text:"erros"})),h("div",{class:"stat"},h("b",{text:"+"+fmt(xp)}),h("span",{text:"XP"}))),
+      torre?torreResumo(l):null,
       nomes.length?h("div",{class:"rpg-nomes"},...nomes.slice(0,24).map(v=>h("button",{type:"button",lang:l,title:v.m,style:elemento(v)?"border-color:"+ELEM[elemento(v)][0]:null,text:v.w,onclick:()=>{ speak(sayW(v),l); toast((v.r?v.r+" · ":"")+v.m); }}))):null,
       RPG.modo==="dia"&&!venceu?h("p",{class:"small",text:"✨ Luz de "+cap.nome+": "+M.prog+"/"+cap.meta+(M.prog>=cap.meta?". O guardião espera você na próxima expedição.":".")}):null,
       fan?h("p",{class:"small",text:RPG.passouFan?"👻 Você venceu o seu fantasma de "+brDate(fan.d)+" ("+fan.k+" inimigos).":"👻 O fantasma de "+brDate(fan.d)+" fez "+fan.k+". Faltaram "+(fan.k-RPG.k+1)+"."}):null,
       motivo==="derrota"&&!torre?h("p",{class:"small muted",text:"Nada se perde: cada acerto já foi salvo e as palavras que sobraram esperam você. O que você errou hoje volta amanhã, e volta mais forte."}):null,
       motivo==="pausa"&&!torre&&RPG.fila.length?h("p",{class:"small muted",text:RPG.fila.length+" inimigo(s) esperam você na névoa."}):null,
-      h("div",{class:"row",style:"justify-content:center"},torre?h("button",{class:"btn primary",text:"🗼 Subir de novo",onclick:()=>torreComeca(l,Math.max(1,Math.floor((Math.max(recAnt,limpos)-1)/5)*5+1))}):null,h("button",{class:"btn"+(torre?"":" primary"),text:"Voltar ao acampamento",onclick:()=>{ TAB="jogo"; render(); }})))); };
+      h("div",{class:"row",style:"justify-content:center"},torre?h("button",{class:"btn primary",text:"🗼 Subir de novo",onclick:()=>torreComeca(l,torreBase(l))}):null,h("button",{class:"btn"+(torre?"":" primary"),text:"Voltar ao acampamento",onclick:()=>{ TAB="jogo"; render(); }})))); };
   if(venceu){ M.visto["f"+capAnt]=1; save(); rpgDialogo(RPG.host,cap.fim,l,final); } else final();
 }
 /* liga o jogo às respostas do app: toda resposta passa por tally() */

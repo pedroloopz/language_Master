@@ -97,6 +97,24 @@ async def jogo5(pg, nome):
             await pg.wait_for_timeout(200)
     confere(acabou, f"{nome}: a torre vai até o fim")
     confere(await pg.evaluate("rpgM('ja').torre.hist.length===1") and await pg.evaluate("JSON.stringify(S.items)") == antes, f"{nome}: torre registrada, agenda intacta")
+    # v5.1: torre da 5.0 (só rec e hist) abre na 5.1 sem perder nada; cada salão monta os andares; escutas contadas; frase que escapou volta
+    await pg.evaluate("rpgM('ja').torre={rec:7,hist:[{d:TODAY(),n:7,ok:20,no:3}]}; S.rpg.ecoT=321; save()"); eco0 = await pg.evaluate("S.rpg.ecoT"); await pg.reload(); await pg.wait_for_timeout(1500)
+    if await pg.locator("#abre").count(): await pg.click("#abre"); await pg.wait_for_timeout(700)
+    await pg.evaluate("setLang('ja'); selectTab('jogo')"); await pg.wait_for_timeout(300)
+    confere(await pg.evaluate("rpgM('ja').torre.rec===7&&rpgM('ja').torre.hist.length===1&&rpgM('ja').torre.hist[0].ok===20") and await pg.evaluate("S.rpg.ecoT") == eco0, f"{nome}: recorde, subidas e ecos da 5.0 mantidos na 5.1")
+    confere(await pg.evaluate("JSON.stringify(S.items)") == antes, f"{nome}: a torre nova não mexe na fila de revisão")
+    confere("andar 6" in (await pg.locator(".torre .btn.primary").inner_text()).lower(), f"{nome}: torre recomeça do salão já alcançado")
+    for l in ("ja", "de"):
+        r = await pg.evaluate("""(l)=>{ setLang(l); selectTab('jogo'); torreComeca(l,1); const ruim=[]; for(let n=1;n<=40;n++){ const q=torreAndar(l,n); if(n%5===0){ if(q.length!==1||!q[0].hist||!(q[0].hist.perguntas||[]).length) ruim.push('história '+n); } else { if(q.length!==4) ruim.push(n+': '+q.length); q.forEach(e=>{ if(e.ex==='montar'&&(!e.f.bl||e.f.bl.length<3)) ruim.push(n+' montar'); if(e.ex==='fino'&&!temFino(l,e.f)) ruim.push(n+' fino'); (e.f.partes||[e.f.text]).forEach(t=>{ if(!clipFor(t,l)) ruim.push('sem gravação: '+t); }); if(!e.f.pt) ruim.push(n+' sem tradução'); }); } } rpgFim('pausa'); return ruim; }""", l)
+        confere(len([x for x in r if "sem gravação" not in x]) == 0, f"{nome}: 40 andares da torre montados ({l}) {r[:4]}")
+        print(f"     {nome}: frases da torre sem gravação ({l}): {len(r)}", flush=True)
+    confere(await pg.evaluate("(()=>{ setLang('ja'); selectTab('jogo'); torreComeca('ja',21); const V=vozCtl('ja',{text:'はい。'},{limite:2}), b=V.row.querySelector('button'); V.say(); V.say(); const fim=b.disabled; V.livre(); return fim&&!b.disabled; })()"), f"{nome}: salão do silêncio conta 2 escutas e libera depois")
+    confere(await pg.evaluate("(()=>{ const T=torreSt('ja'), n=T.err.length, f=frasesJogo('ja',14,1)[0], e={f,ex:'ent',tipo:'frase'}; RPG.fila=[]; torreErrou(e); const volta=RPG.fila.length===1&&RPG.fila[0].repete&&T.err.length===n+1; torreAcertou({f,reenc:true}); const um=T.err.length===n+1; torreAcertou({f,reenc:true}); return volta&&um&&T.err.length===n&&T.resg===1; })()"), f"{nome}: frase que escapou volta e sai depois de vencida 2 vezes")
+    confere(await pg.evaluate("(()=>{ const r=torreJunta({rec:7,hist:[1]},{rec:4,hist:[1,2],est:{1:3},err:[{t:'a'}]}); return r.rec===7&&r.hist.length===2&&r.est[1]===3&&r.err.length===1; })()"), f"{nome}: dois aparelhos juntam a torre sem perder")
+    for l in ("ja", "de"):
+        for s in range(5):
+            await pg.evaluate(f"(()=>{{ rpgFim('pausa'); setLang('{l}'); selectTab('jogo'); torreComeca('{l}',{s*5+5}); }})()"); await pg.wait_for_timeout(260)
+    await pg.evaluate("rpgFim('pausa')"); await pg.wait_for_timeout(200)
     # forja
     confere(await pg.evaluate("(()=>{ S.rpg.ecoT=(S.rpg.ecoT||0)+500; const a=ecoSaldo(); selectTab('jogo'); document.querySelector('.forja button').click(); return forja('lamina')===1&&ecoSaldo()===a-40; })()"), f"{nome}: forja compra e desconta os ecos")
     confere(await pg.evaluate("window.__rpgErro||null") is None, f"{nome}: jogo novo sem erro na cena {await pg.evaluate('window.__rpgErro||null')}")
