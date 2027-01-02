@@ -137,7 +137,7 @@ async def atualiza(br):
     for k in ("items", "hist", "xp", "catalog", "errs", "journey", "order"):
         confere(novo[k] == velho[k], f"atualização 4.2 → 5.0: {k} idêntico")
     confere(all(novo["rpg"]["m"][l][c] == velho["rpg"]["m"][l][c] for l in ("ja", "de") for c in ("cap", "prog", "luz", "trof", "g", "visto")) and novo["rpg"]["runs"]["ja"] == velho["rpg"]["runs"]["ja"] and novo["rpg"]["musVol"] == 1, "atualização 4.2 → 5.0: capítulo, luz, troféus e expedições mantidos")
-    confere(await pg.evaluate("!!localStorage.getItem('lm2_antes_da_5.0.0')") and novo["appVersion"] == "5.0.0", "atualização 4.2 → 5.0: cópia de segurança do progresso antigo guardada")
+    confere(await pg.evaluate("!!localStorage.getItem('lm2_antes_da_5.1.0')") and novo["appVersion"] == "5.1.0", "atualização 4.2 → 5.1: cópia de segurança do progresso antigo guardada")
     confere(await pg.evaluate("""(()=>{ const a=JSON.parse(JSON.stringify(S)), b=JSON.parse(JSON.stringify(S)); a.rpg.ecoT=300; a.rpg.forja={lamina:2}; b.rpg.ecoT=250; b.rpg.forja={capa:1}; a.rpg.m.ja.torre={rec:4,hist:[]}; b.rpg.m.ja.torre={rec:9,hist:[1]}; const r=juntaProgresso(a,b); return r.rpg.ecoT===300&&r.rpg.forja.lamina===2&&r.rpg.forja.capa===1&&r.rpg.m.ja.torre.rec===9; })()"""), "dois aparelhos: ecos, forja e torre se juntam")
     confere(not erros, f"atualização 4.2 → 5.0: sem erro de JavaScript {erros[:2]}")
     await ctx.close()
