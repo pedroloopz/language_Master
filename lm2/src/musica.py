@@ -1,4 +1,4 @@
-"""Trilha do Jogo (Language Master 2): 8 músicas curtas em loop, tocadas por instrumentos do FluidR3 GM (licença MIT).
+"""Trilha do Jogo e da abertura (Language Master 2): 9 músicas curtas em loop, tocadas por instrumentos do FluidR3 GM (licença MIT).
 
 Melodias: "Sakura Sakura" (tradicional japonesa) na vila japonesa e o Minueto em sol de Christian Petzold (1725, do
 caderno de Anna Magdalena Bach) na vila alemã, ambas em domínio público; o motivo do baixo do chefão alemão é o do
@@ -113,6 +113,26 @@ def bateria(mu, inst, compassos, tempos, golpes, ini=0, vel=70, pan=64):
     for b in range(compassos):
         for t, n, v in golpes:
             mu.toca(inst, [([altura(n)], .5)], ini + b * tempos + t, vel + v, pan)
+
+
+# ---------------------------------------------------------------- abertura do app (melodia e arranjo originais: koto e violão juntos)
+def abertura():
+    mu = Musica(74, 20 * 4, 21)
+    ca, cb, cc = "D A Bm G D G Em A".split(), "Bm F#m G D G D Em A".split(), "G D Em D".split()
+    a = """F#5/1.5 E5/.5 D5/1 A4/1 | E5/3 r/.5 D5/.5 | D5/1 B4/.5 D5/.5 F#5/1.5 E5/.5 | D5/1 B4/3 |
+           A4/.5 D5/.5 F#5/1 A5/1.5 F#5/.5 | G5/1 F#5/.5 E5/.5 D5/2 | E5/1 G5/.5 F#5/.5 E5/1 B4/1 | C#5/1 E5/3"""
+    b = """B5/1.5 A5/.5 F#5/2 | A5/1 F#5/.5 E5/.5 C#5/2 | B4/.5 D5/.5 G5/1 F#5/1 E5/1 | F#5/3 r/1 |
+           B5/1 A5/.5 G5/.5 D5/1 G5/1 | A5/1.5 F#5/.5 D5/2 | E5/1 F#5/.5 G5/.5 B5/1 A5/1 | E5/1.5 D5/.5 E5/1 C#5/1"""
+    c = "D5/4 | F#5/2 A5/2 | G5/1 F#5/1 E5/2 | D5/3 r/1"
+    mu.toca(KOTO, le(a), 0, 76, 56)
+    mu.toca(FLAUTA, le(b), 32, 62, 72, .96)
+    mu.toca(KOTO, le(c), 64, 70, 56)
+    mu.toca(CELESTA, le("r/2 A5/.5 D6/.5 r/1 | r/4") * 4, 0, 32, 88)
+    for cs, t in ((ca, 0), (cb, 32), (cc, 64)):
+        mu.toca(VIOLAO, arpejo(cs, (0, 1, 2, 3, 4, 3, 2, 1), .5), t, 50, 76)
+        mu.toca(CORDAS, colchao(cs, 4), t, 30 if t else 24, 64, .99)
+        mu.toca(CELLO, baixo(cs, 4), t, 42, 64, .98)
+    return mu.grava("abertura", -21)
 
 
 # ---------------------------------------------------------------- japonês
@@ -314,7 +334,7 @@ def de_chefe():
 
 
 if __name__ == "__main__":
-    todas = [ja_vila, ja_luta1, ja_luta2, ja_chefe, de_vila, de_luta1, de_luta2, de_chefe]
+    todas = [abertura, ja_vila, ja_luta1, ja_luta2, ja_chefe, de_vila, de_luta1, de_luta2, de_chefe]
     arq = SAIDA / "loops.json"
     loops = json.loads(arq.read_text()) if arq.exists() else {}
     for f in todas:

@@ -4,3 +4,4 @@ __pycache__/
 *.log
 node_modules/
 novo/
+lm2/src/language-master.html

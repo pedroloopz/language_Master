@@ -7,29 +7,36 @@ const u32=c=>(255<<24|(c[2]|0)<<16|(c[1]|0)<<8|(c[0]|0))>>>0;
 const mixc=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t];
 const hex=c=>"#"+c.map(v=>Math.max(0,Math.min(255,Math.round(v))).toString(16).padStart(2,"0")).join("");
 const mixh=(a,b,t)=>hex(mixc(rgb(a),rgb(b),t));
-const _ramp={}; function rampa(hx){ if(_ramp[hx]) return _ramp[hx]; const c=rgb(hx), S0=[22,12,40], L0=[255,240,200];
-  return _ramp[hx]=[mixc(c,S0,.8),mixc(c,S0,.55),mixc(c,S0,.3),c,mixc(c,L0,.28),mixc(c,L0,.55)].map(u32); }
+/* rampa de 12 tons com matiz: sombra fria (violeta) → cor → luz quente. R[0] = contorno */
+const _ramp={}; function rampa(hx){ if(_ramp[hx]) return _ramp[hx]; const c=rgb(hx), S0=[24,14,58], L0=[255,238,196], R=[mixc(c,[12,6,26],.84)];
+  for(let i=1;i<=11;i++){ const t=(i-6)/5; R.push(t<0?mixc(c,S0,Math.pow(-t,1.15)*.66):mixc(c,L0,Math.pow(t,1.2)*.6)); } return _ramp[hx]=R.map(u32); }
+/* RK = pontos da tela por unidade do desenho. Tudo é descrito em unidades (cena 320×180) e pintado em RK× mais pontos */
+let RK=2;
+const RIM={on:false,r:150,g:186,b:255,f:.5};      // luz de recorte: a lua (ou o sol) contorna quem está na cena
 class Px{
-  constructor(w,hh){ this.w=w; this.h=hh; this.cv=document.createElement("canvas"); this.cv.width=w; this.cv.height=hh; this.x=this.cv.getContext("2d"); this.im=this.x.createImageData(w,hh); this.b=new Uint32Array(this.im.data.buffer); }
+  constructor(w,hh){ this.w=w; this.h=hh; this.W=Math.round(w*RK); this.H=Math.round(hh*RK); this.cv=document.createElement("canvas"); this.cv.width=this.W; this.cv.height=this.H; this.x=this.cv.getContext("2d"); this.im=this.x.createImageData(this.W,this.H); this.b=new Uint32Array(this.im.data.buffer); }
   limpa(){ this.b.fill(0); return this; }
   fim(){ this.x.putImageData(this.im,0,0); return this.cv; }
-  p(X,Y,c){ X=Math.round(X); Y=Math.round(Y); if(X>=0&&Y>=0&&X<this.w&&Y<this.h) this.b[Y*this.w+X]=typeof c==="string"?u32(rgb(c)):c; }
-  r(X,Y,w,hh,c){ c=u32(rgb(c)); X=Math.round(X); Y=Math.round(Y); w=Math.round(w); hh=Math.round(hh); for(let y=Math.max(0,Y);y<Math.min(this.h,Y+hh);y++) for(let x=Math.max(0,X);x<Math.min(this.w,X+w);x++) this.b[y*this.w+x]=c; }
-  /* pinta uma forma: dentro(x,y) devolve [distância com sinal em px, luz -1..1] */
-  forma(x0,y0,x1,y1,f,hx,o){ const R=rampa(hx), W=this.w, chapado=o&&o.chapado, semL=o&&o.sem, bri=(o&&o.luz)||0;
-    x0=Math.max(0,Math.floor(x0)-1); y0=Math.max(0,Math.floor(y0)-1); x1=Math.min(W-1,Math.ceil(x1)+1); y1=Math.min(this.h-1,Math.ceil(y1)+1);
-    for(let y=y0;y<=y1;y++) for(let x=x0;x<=x1;x++){ const q=f(x,y); if(q===null) continue;
-      if(q[0]<=0){ let i=3; if(!chapado){ const v=(q[1]+bri)*1.9+BAY[(y&3)*4+(x&3)]*.8; i=v>1.25?5:v>.45?4:v>-.45?3:v>-1.15?2:1; } this.b[y*W+x]=R[i]; }
-      else if(!semL&&q[0]<=1) this.b[y*W+x]=R[0]; } }
-  ell(cx,cy,rx,ry,hx,o){ const m=Math.min(rx,ry); this.forma(cx-rx,cy-ry,cx+rx,cy+ry,(x,y)=>{ const nx=(x-cx)/rx, ny=(y-cy)/ry, d=Math.sqrt(nx*nx+ny*ny); return d>1+1.6/m?null:[(d-1)*m,-(nx*.5+ny*.8)*d]; },hx,o); }
-  cap(ax,ay,bx,by,r1,r2,hx,o){ const dx=bx-ax, dy=by-ay, L2=dx*dx+dy*dy||1, M=Math.max(r1,r2); this.forma(Math.min(ax,bx)-M,Math.min(ay,by)-M,Math.max(ax,bx)+M,Math.max(ay,by)+M,(x,y)=>{
-      const t=Math.max(0,Math.min(1,((x-ax)*dx+(y-ay)*dy)/L2)), qx=x-ax-dx*t, qy=y-ay-dy*t, r=r1+(r2-r1)*t, d=Math.sqrt(qx*qx+qy*qy); return d>r+1?null:[d-r,-(qx*.5+qy*.8)/(r||1)]; },hx,o); }
-  pol(pts,hx,o){ let a=1e9,b=1e9,c=-1e9,d=-1e9; pts.forEach(([x,y])=>{ a=Math.min(a,x); b=Math.min(b,y); c=Math.max(c,x); d=Math.max(d,y); }); const n=pts.length, H=d-b||1, w=c-a||1;
-    this.forma(a,b,c,d,(x,y)=>{ let ins=false, md=1e9; for(let i=0,j=n-1;i<n;j=i++){ const xi=pts[i][0],yi=pts[i][1],xj=pts[j][0],yj=pts[j][1]; if((yi>y)!==(yj>y)&&x<(xj-xi)*(y-yi)/(yj-yi)+xi) ins=!ins;
-        const ex=xj-xi, ey=yj-yi, t=Math.max(0,Math.min(1,((x-xi)*ex+(y-yi)*ey)/(ex*ex+ey*ey||1))), qx=x-xi-ex*t, qy=y-yi-ey*t; md=Math.min(md,qx*qx+qy*qy); }
-      md=Math.sqrt(md); return ins?[-md,.75-1.3*(y-b)/H-.5*((x-a)/w-.4)]:md>1?null:[md,0]; },hx,o); }
-  cadeia(pts,r1,r2,hx,o){ for(let i=0;i<pts.length-1;i++){ const a=i/(pts.length-1), b=(i+1)/(pts.length-1); this.cap(pts[i][0],pts[i][1],pts[i+1][0],pts[i+1][1],r1+(r2-r1)*a,r1+(r2-r1)*b,hx,o); }
-    for(let i=0;i<pts.length-1;i++){ const a=i/(pts.length-1), b=(i+1)/(pts.length-1); this.cap(pts[i][0],pts[i][1],pts[i+1][0],pts[i+1][1],r1+(r2-r1)*a,r1+(r2-r1)*b,hx,Object.assign({sem:1},o)); } }
+  p(X,Y,c){ this.r(Math.round(X),Math.round(Y),1,1,c); }
+  r(X,Y,w,hh,c){ c=typeof c==="string"?u32(rgb(c)):c; const x0=Math.max(0,Math.round(X*RK)), y0=Math.max(0,Math.round(Y*RK)), x1=Math.min(this.W,Math.round((X+w)*RK)), y1=Math.min(this.H,Math.round((Y+hh)*RK)), W=this.W, b=this.b; for(let y=y0;y<y1;y++) b.fill(c,y*W+x0,Math.max(y*W+x0,y*W+x1)); }
+  /* um ponto de uma forma: d = distância da borda (unidades), l = luz -1..1, rr = quanto a borda olha para a lua */
+  _pt(x,y,d,l,rr,R,chapado,semL){ const i=y*this.W+x, b=this.b;
+    if(d<=0){ let k=6; if(!chapado){ k=Math.round(6+l*4.6+BAY[(y&3)*4+(x&3)]*.9); k=k<1?1:k>11?11:k; } let c=R[k]; if(RIM.on&&!chapado&&rr>.35&&d>-1.15){ const f=Math.min(1,(rr-.35)*2)*RIM.f*(1+d/1.15); c=(255<<24|((c>>16&255)*(1-f)+RIM.b*f)<<16|((c>>8&255)*(1-f)+RIM.g*f)<<8|((c&255)*(1-f)+RIM.r*f))>>>0; } b[i]=c; }
+    else if(!semL&&d<=.85){ const v=b[i]; if(!(v>>>24)) b[i]=R[0]; else { const f=.5+.3*d; b[i]=(255<<24|((v>>16&255)*f|0)<<16|((v>>8&255)*f|0)<<8|((v&255)*f|0))>>>0; } } }   // por cima de outra parte: só uma sombra de contato
+  ell(cx,cy,rx,ry,hx,o){ const R=rampa(hx), ch=o&&o.chapado, sl=o&&o.sem, br=(o&&o.luz)||0, m=Math.min(rx,ry), lim=1+1.1/m, x0=Math.max(0,Math.floor((cx-rx-1)*RK)), x1=Math.min(this.W-1,Math.ceil((cx+rx+2)*RK)), y0=Math.max(0,Math.floor((cy-ry-1)*RK)), y1=Math.min(this.H-1,Math.ceil((cy+ry+2)*RK)), q=(1/RK-1)/2;
+    for(let y=y0;y<=y1;y++){ const ny=(y/RK+q-cy)/ry; for(let x=x0;x<=x1;x++){ const nx=(x/RK+q-cx)/rx, d2=nx*nx+ny*ny; if(d2>lim*lim) continue; const d=Math.sqrt(d2); this._pt(x,y,(d-1)*m,-(nx*.5+ny*.8)*d+br,d>0?(nx*.75-ny*.66)/d:0,R,ch,sl); } } }
+  /* cápsula; so=1 pinta só o contorno (1ª passada das cadeias). Cada linha percorre apenas a faixa da cápsula */
+  cap(ax,ay,bx,by,r1,r2,hx,o){ const R=rampa(hx), ch=o&&o.chapado, sl=o&&o.sem, so=o&&o.so, br=(o&&o.luz)||0, dx=bx-ax, dy=by-ay, L2=dx*dx+dy*dy||1, M=Math.max(r1,r2)+1, q=(1/RK-1)/2, x0=Math.max(0,Math.floor((Math.min(ax,bx)-M)*RK)), x1=Math.min(this.W-1,Math.ceil((Math.max(ax,bx)+M+1)*RK)), y0=Math.max(0,Math.floor((Math.min(ay,by)-M)*RK)), y1=Math.min(this.H-1,Math.ceil((Math.max(ay,by)+M+1)*RK)), W=this.W, B=this.b, ady=Math.abs(dy), ml=M*Math.sqrt(L2), rim=RIM.on&&!ch, dr=r2-r1, c0=R[0];
+    for(let y=y0;y<=y1;y++){ const Y=y/RK+q-ay; let a=x0, b=x1; if(ady>.01){ const m=Y*dx/dy, w=ml/ady; a=Math.max(x0,Math.floor((ax+m-w-q)*RK)); b=Math.min(x1,Math.ceil((ax+m+w-q)*RK)); }
+      for(let x=a;x<=b;x++){ const X=x/RK+q-ax; let t=(X*dx+Y*dy)/L2; t=t<0?0:t>1?1:t; const qx=X-dx*t, qy=Y-dy*t, r=r1+dr*t, d2=qx*qx+qy*qy, r2_=r*r, i=y*W+x;
+        if(d2<=r2_){ if(so) continue; if(rim&&d2>(r-1.15)*(r-1.15)){ const d=Math.sqrt(d2); this._pt(x,y,d-r,-(qx*.5+qy*.8)/(r||1)+br,d>0?(qx*.75-qy*.66)/d:0,R,ch,sl); continue; } let k=6; if(!ch){ k=(6.5+(br-(qx*.5+qy*.8)/(r||1))*4.6+BAY[(y&3)*4+(x&3)]*.9)|0; k=k<1?1:k>11?11:k; } B[i]=R[k]; }
+        else if(!sl&&d2<=(r+.85)*(r+.85)){ const v=B[i]; if(so||!(v>>>24)) B[i]=v>>>24?v:c0; else { const f=.5+.3*(Math.sqrt(d2)-r); B[i]=(255<<24|((v>>16&255)*f|0)<<16|((v>>8&255)*f|0)<<8|((v&255)*f|0))>>>0; } } } } }
+  pol(pts,hx,o){ const R=rampa(hx), ch=o&&o.chapado, sl=o&&o.sem, br=(o&&o.luz)||0, n=pts.length, q=(1/RK-1)/2; let a=1e9,b=1e9,c=-1e9,d=-1e9; for(const [x,y] of pts){ if(x<a) a=x; if(y<b) b=y; if(x>c) c=x; if(y>d) d=y; } const H=d-b||1, w=c-a||1;
+    const x0=Math.max(0,Math.floor((a-1)*RK)), x1=Math.min(this.W-1,Math.ceil((c+2)*RK)), y0=Math.max(0,Math.floor((b-1)*RK)), y1=Math.min(this.H-1,Math.ceil((d+2)*RK));
+    for(let Y=y0;Y<=y1;Y++){ const y=Y/RK+q; for(let X=x0;X<=x1;X++){ const x=X/RK+q; let ins=false, md=1e9, ox=0, oy=0;
+      for(let i=0,j=n-1;i<n;j=i++){ const xi=pts[i][0],yi=pts[i][1],xj=pts[j][0],yj=pts[j][1]; if((yi>y)!==(yj>y)&&x<(xj-xi)*(y-yi)/(yj-yi)+xi) ins=!ins; const ex=xj-xi, ey=yj-yi; let t=((x-xi)*ex+(y-yi)*ey)/(ex*ex+ey*ey||1); t=t<0?0:t>1?1:t; const qx=x-xi-ex*t, qy=y-yi-ey*t, e=qx*qx+qy*qy; if(e<md){ md=e; ox=qx; oy=qy; } }
+      if(!ins&&md>.81) continue; const D=Math.sqrt(md); this._pt(X,Y,ins?-D:D,(ins?.62-1.15*(y-b)/H-.5*((x-a)/w-.4):0)+br,ins&&D>0?(-ox*.75+oy*.66)/D:0,R,ch,sl); } } }
+  cadeia(pts,r1,r2,hx,o){ const n=pts.length-1, o1=Object.assign({},o,{so:1}), o2=Object.assign({},o,{sem:1}); for(let k=(o&&o.sem)?1:0;k<2;k++) for(let i=0;i<n;i++) this.cap(pts[i][0],pts[i][1],pts[i+1][0],pts[i+1][1],r1+(r2-r1)*i/n,r1+(r2-r1)*(i+1)/n,hx,k?o2:o1); }
 }
 const sen=Math.sin, cosn=Math.cos, polar=(x,y,a,r)=>[x+cosn(a)*r,y+sen(a)*r];
 /* olho que pisca */
@@ -120,7 +127,9 @@ const BON={
    const hx=84,hy=40+Y; p.cadeia([[hx+6,hy],[hx+14,hy+12],[hx+13,hy+24+sen(t*2)*2]],5,1.2,"#c9c4d0"); p.cadeia([[hx-4,hy+4],[hx-9,hy+16],[hx-7,hy+24]],3,.8,"#c9c4d0"); p.ell(hx,hy,11,11,c); p.cadeia([[hx-7,hy],[hx-16,hy+3],[hx-20,hy+9]],3.6,1,c); p.ell(hx-14,hy+1,1.2,1.2,"#5a7a3a"); p.pol([[hx-6,hy+9],[hx+1,hy+10],[hx-9,hy+17]],c); olho(p,hx-5,hy-3,"#ffe45a",t,{r:2.4}); olho(p,hx+3,hy-3,"#ffe45a",t,{r:2.2}); p.cap(hx-7,hy+7,hx+2,hy+6,.8+(a?1:0),.8,"#3a1420"); p.p(hx-4,hy+8,"#fff"); p.pol([[hx-22,hy-7],[hx+22,hy-10],[hx+19,hy-13],[hx-18,hy-10]],"#2c2440"); p.pol([[hx-11,hy-10],[hx+12,hy-12],[hx+10,hy-24],[hx+20,hy-32+sen(t*2)*2],[hx+4,hy-31]],"#2c2440"); p.pol([[hx-11,hy-11],[hx+12,hy-13],[hx+11,hy-16],[hx-9,hy-15]],"#e06a9a"); }}
 };
 const BONPX={};
-function boneco(nome,t,s){ const d=BON[nome], k=nome+(s.k||""); const p=BONPX[k]||(BONPX[k]=new Px(d.w,d.h)); p.limpa(); d.f(p,t,s); if(s.tinta){ const c=rgb(s.tinta), q=s.qt==null?1:s.qt; for(let i=0;i<p.b.length;i++){ const v=p.b[i]; if(v>>>24){ p.b[i]=u32(mixc([v&255,v>>8&255,v>>16&255],c,q)); } } } return p.fim(); }
+function boneco(nome,t,s){ const d=BON[nome], k=nome+(s.k||""); const p=BONPX[k]||(BONPX[k]=new Px(d.w,d.h)); const fps=d.boss?11:17, q=Math.floor(t*fps), ch=q+"|"+(s.atk||0).toFixed(2)+(s.anda?1:0)+(s.dor?1:0)+(s.feliz?1:0)+(s.tinta||"")+(s.arma||0)+(s.l||"");
+  if(p.ch===ch){ if(p.lan) s.lan=p.lan; return p.cv; } p.ch=ch; p.limpa(); d.f(p,q/fps,s); p.lan=s.lan;
+  if(s.tinta){ const c=rgb(s.tinta), f=s.qt==null?1:s.qt, b=p.b; for(let i=0;i<b.length;i++){ const v=b[i]; if(v>>>24) b[i]=(255<<24|((v>>16&255)*(1-f)+c[2]*f)<<16|((v>>8&255)*(1-f)+c[1]*f)<<8|((v&255)*(1-f)+c[0]*f))>>>0; } } return p.fim(); }
 /* retrato num canvas próprio (diálogos, acampamento) */
-function retrato(nome,s,o){ o=o||{}; const d=BON[nome], cv=h("canvas",{width:String(o.w||d.w),height:String(o.h||d.h),class:"rpg-ret"}); const x=cv.getContext("2d"); s=Object.assign({k:"ret"+(o.id||"")},s||{}); let ult=0;
-  const lp=now=>{ if(ult&&!cv.isConnected) return; if(now-ult>75){ ult=now; x.clearRect(0,0,cv.width,cv.height); x.drawImage(boneco(nome,now/1000,s),o.x||0,o.y||0); } if(REDUCED()&&ult) return; requestAnimationFrame(lp); }; setTimeout(()=>requestAnimationFrame(lp),0); return cv; }
+function retrato(nome,s,o){ o=o||{}; const d=BON[nome], cv=h("canvas",{width:String((o.w||d.w)*RK),height:String((o.h||d.h)*RK),class:"rpg-ret"}); const x=cv.getContext("2d"); s=Object.assign({k:"ret"+(o.id||"")},s||{}); let ult=0;
+  const lp=now=>{ if(ult&&!cv.isConnected) return; if(now-ult>75){ ult=now; RIM.on=false; x.clearRect(0,0,cv.width,cv.height); x.drawImage(boneco(nome,now/1000,s),(o.x||0)*RK,(o.y||0)*RK); } if(REDUCED()&&ult) return; requestAnimationFrame(lp); }; setTimeout(()=>requestAnimationFrame(lp),0); return cv; }

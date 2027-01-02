@@ -4,8 +4,8 @@
    Se o arquivo não carregar (sem internet na primeira vez), toca a trilha gerada na hora (Web Audio) no lugar. */
 const MUS={on:false,iv:null,faixas:{},atual:null,pede:null,sint:false,modo:"vila",luz:0,combo:0,mudo:false};
 const musNivel=()=>!S.rpg?2:S.rpg.musica===false?0:S.rpg.musVol===1?1:2, musLigada=()=>musNivel()>0;
-const MUS_LOOP={ja_vila:96,ja_luta1:76.8,ja_luta2:81.702128,ja_chefe:61.935484,de_vila:110.769231,de_luta1:76.8,de_luta2:49.655172,de_chefe:60.952381}, MUS_SOBRA=.25;
-const musFaixa=()=>MUS.l+"_"+(MUS.modo==="vila"?"vila":MUS.modo==="chefe"?"chefe":"luta"+(1+((rpgM(MUS.l).cap||0)%2)));
+const MUS_LOOP={abertura:64.864865,ja_vila:96,ja_luta1:76.8,ja_luta2:81.702128,ja_chefe:61.935484,de_vila:110.769231,de_luta1:76.8,de_luta2:49.655172,de_chefe:60.952381}, MUS_SOBRA=.25;
+const musFaixa=()=>MUS.modo==="abertura"?"abertura":MUS.l+"_"+(MUS.modo==="vila"?"vila":MUS.modo==="chefe"?"chefe":"luta"+(1+((rpgM(MUS.l).cap||0)%2)));
 function musToca(){ // troca de faixa com fusão de 1,2 s
   const n=musFaixa(); if(MUS.sint||MUS.pede===n||(MUS.atual&&MUS.atual.n===n)) return; MUS.pede=n;
   (MUS.faixas[n]=MUS.faixas[n]||fetch("audio/m/"+n+".mp3").then(r=>{ if(!r.ok) throw 0; return r.arrayBuffer(); }).then(b=>new Promise((ok,no)=>ACX.decodeAudioData(b,ok,no)))).then(buf=>{
@@ -35,9 +35,9 @@ function musSint(l){ // reserva: a trilha gerada na hora
   MUS.prox=ACX.currentTime+.15; MUS.i=0; MUS.frase=null;
 }
 function musVoz(){ try{ if(window.speechSynthesis&&(speechSynthesis.speaking||speechSynthesis.pending)) return true; }catch(e){} return !!(CLIP&&!CLIP.paused&&!CLIP.ended); }
-function musTique(){ if(!MUS.on) return; if((!RPG.on&&!document.querySelector("canvas.rpg-cv"))||!musLigada()){ musPara(); return; }
-  const t=ACX.currentTime, cheio=({vila:.6,chefe:.52}[MUS.modo]||.45)*(musNivel()===1?.4:1), alvo=document.hidden||MUS.mudo?0:musVoz()?cheio*.2:cheio; MUS.master.gain.setTargetAtTime(alvo,t,alvo?.25:.06);
-  MUS.filtro.frequency.setTargetAtTime(MUS.modo==="vila"?14000:2600+13000*Math.min(1,MUS.luz+MUS.combo*.05),t,.8); if(!MUS.sint){ musToca(); return; }
+function musTique(){ if(!MUS.on) return; if((MUS.modo==="abertura"?!abreToca():!RPG.on&&!document.querySelector("canvas.rpg-cv"))||!musLigada()){ musPara(); return; }
+  const t=ACX.currentTime, cheio=({abertura:.5,vila:.6,chefe:.52}[MUS.modo]||.45)*(musNivel()===1?.4:1), alvo=document.hidden||MUS.mudo?0:musVoz()?cheio*.2:cheio; MUS.master.gain.setTargetAtTime(alvo,t,alvo?.25:.06);
+  MUS.filtro.frequency.setTargetAtTime(MUS.modo==="vila"||MUS.modo==="abertura"?14000:2600+13000*Math.min(1,MUS.luz+MUS.combo*.05),t,.8); if(!MUS.sint){ musToca(); return; }
   const l=MUS.l, bpm=MUS.modo==="chefe"?116:MUS.modo==="vila"?62:88, passo=60/bpm/2, esc=ESC[l][MUS.luz>.6||MUS.modo==="vila"&&MUS.luz>.3?1:0];
   const nota=(g,o)=>MUS.raiz+12*(o||0)+esc[((g%esc.length)+esc.length)%esc.length]+12*Math.floor(g/esc.length); if(MUS.prox<t) MUS.prox=t+.05;
   while(MUS.prox<t+.25){ const i=MUS.i%16, x=MUS.prox+Math.random()*.012; if(!MUS.frase||MUS.i%32===0){ MUS.antiga=MUS.frase; MUS.frase=MUS.antiga&&Math.random()<.35?MUS.antiga:musFrase(); }
@@ -47,7 +47,7 @@ function musTique(){ if(!MUS.on) return; if((!RPG.on&&!document.querySelector("c
 function musPara(){ if(!MUS.on) return; MUS.on=false; clearInterval(MUS.iv); try{ const t=ACX.currentTime; MUS.master.gain.cancelScheduledValues(t); MUS.master.gain.setTargetAtTime(0,t,.2); const f=MUS.fixos.concat(MUS.atual?[MUS.atual.s]:[]), m=MUS.master; MUS.atual=null; MUS.pede=null; setTimeout(()=>{ f.forEach(o=>{ try{ o.stop(); }catch(e){} }); m.disconnect(); },1200); }catch(e){} }
 const MUS_ROT=["🔇 Sem música","🎵 Baixinha","🎵 Música"];
 function musBotao(){ const b=h("button",{class:"btn ghost small",type:"button","aria-label":"Volume da música do jogo",text:MUS_ROT[musNivel()]});
-  b.onclick=()=>{ const n=[2,0,1][musNivel()], st=rpgSt(); st.musica=n>0; st.musVol=n||2; save(); b.textContent=MUS_ROT[n]; if(n) musInicia(L(),RPG.on?MUS.modo:"vila",MUS.clima); else musPara(); }; return b; }
+  b.onclick=()=>{ const n=[2,0,1][musNivel()], st=rpgSt(); st.musica=n>0; st.musVol=n||2; save(); b.textContent=MUS_ROT[n]; if(n) musInicia(L(),RPG.on?MUS.modo:TAB==="hoje"?"abertura":"vila",MUS.clima); else musPara(); }; return b; }
 /* o navegador só libera som depois de um toque; e a música descansa com a tela apagada */
 document.addEventListener("pointerdown",()=>{ if(MUS.on&&ACX&&ACX.state==="suspended") ACX.resume(); },true);
 document.addEventListener("visibilitychange",()=>{ if(!MUS.on||!ACX) return; if(document.hidden) ACX.suspend(); else ACX.resume(); });

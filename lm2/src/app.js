@@ -204,14 +204,14 @@ setInterval(pratMinuto,60000);
 
 /* ---------------- v4.2: o dia em 4 passos ---------------- */
 function passosDoDia(){ const o=L()==="ja"?"de":"ja", out=[];
-  [L(),o].forEach(l=>{ const n=rpgFila(l,"dia").length, venceu=rpgSt().runs[l].some(r=>r.d===TODAY()&&r.modo==="dia"&&r.fim==="vitoria"), nome=l==="ja"?"日本語":"Deutsch";
-    out.push({l,ic:"⚔️",t:"Expedição · "+nome,ok:venceu||!n,d:venceu||!n?"em dia":n+(n>1?" inimigos":" inimigo")+" · ~"+Math.max(1,Math.round(n/2))+" min",vai:()=>{ setLang(l); selectTab("jogo"); rpgComeca(l,"dia"); }},
+  [L(),o].forEach(l=>{ const fl=rpgFila(l,"dia"), n=fl.length, mins=Math.max(1,Math.round((n+1.5*fl.filter(e=>e.tipo==="novo").length+2*Math.ceil(n/6))/2.4)), venceu=rpgSt().runs[l].some(r=>r.d===TODAY()&&r.modo==="dia"&&r.fim==="vitoria"), nome=l==="ja"?"日本語":"Deutsch";
+    out.push({l,ic:"⚔️",t:"Expedição · "+nome,ok:venceu||!n,d:venceu||!n?"em dia":n+(n>1?" inimigos":" inimigo")+" · ~"+mins+" min",vai:()=>{ setLang(l); selectTab("jogo"); rpgComeca(l,"dia"); }},
       {l,ic:"🎧",t:"Escuta · "+nome,ok:dayRec(l).esc>0,d:dayRec(l).esc>0?"feita":"1 trecho · ~10 min",vai:()=>{ setLang(l); selectTab("praticar"); $("#pratEscuta").click(); }}); });
   return out; }
 function passosCard(){ const ps=passosDoDia(), f=ps.filter(p=>p.ok).length, prox=ps.find(p=>!p.ok), s=streak();
   return h("div",{class:"card stack passos",id:"passos"},h("div",{class:"row"},h("h3",{text:prox?"Seu dia em 4 passos":"Dia completo 🏆"}),h("span",{class:"spacer"}),h("span",{class:"chip",text:f+"/4"+(s?" · 🔥 "+s+(s>1?" dias":" dia"):"")})),
     ...ps.map(p=>h("button",{class:"passo"+(p.ok?" done":p===prox?" prox":""),type:"button",onclick:p.vai,disabled:p.ok&&p.ic==="⚔️"},h("span",{class:"mark",text:p.ok?"✓":p.ic}),h("span",{class:"gt",text:p.t}),h("span",{class:"gp",text:p.d}))),
-    prox?h("button",{class:"btn primary wide",text:(f?"Continuar: ":"Começar: ")+prox.t,onclick:prox.vai}):h("p",{class:"small muted",text:"Os dois idiomas estão em dia. Quer mais? A maratona de escuta não tem limite."})); }
+    prox?h("button",{class:"btn primary wide",text:(f?"Continuar: ":"Começar: ")+prox.t,onclick:prox.vai}):h("p",{class:"small muted",text:"Os dois idiomas estão em dia. Quer mais? A Torre dos Ecos, na aba Jogo, não tem limite."})); }
 
 /* ---------------- HOJE ---------------- */
 function metasDoDia(l){ const r=dayRec(l), due=dueList(l).length;
@@ -222,7 +222,7 @@ function goalsCard(){ const l=L(), goals=metasDoDia(l);
 function renderHoje(m){
   const l=L();
   m.append(h("div",{class:"stack hide-running"},h("span",{class:"eyebrow",text:new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"long"})}),
-    h("div",{class:"row"},h("h1",{style:"font-size:1.9rem",text:"Olá, Pedro"}),h("span",{class:"spacer"}),h("button",{class:"btn small",text:"❓ Como jogar",onclick:howToPlay})),nvAvisoBox(),passosCard()));
+    h("div",{class:"row"},h("h1",{style:"font-size:1.9rem",text:"Olá, Pedro"}),h("span",{class:"spacer"}),musBotao(),h("button",{class:"btn small",text:"❓ Como jogar",onclick:howToPlay})),nvAvisoBox(),passosCard()));
   if(!STORAGE_OK) m.append(h("div",{class:"warnbox",text:"Este ambiente não está guardando o seu progresso. Exporte o backup no fim de cada sessão (aba Progresso)."}));
   const pw=h("div",{class:"pomo-wrap"},pomoCard()); m.append(pw);
   const stage=h("div",{id:"stage",class:"stack"}); m.append(stage);
@@ -236,7 +236,7 @@ function renderHoje(m){
   if(typeof retCegoHome==="function"){ const rc=retCegoHome(l); if(rc) m.append(h("div",{class:"hide-running stack"},rc)); }
   m.append(h("div",{class:"hide-running stack"},h("div",{class:"card"},h("span",{class:"eyebrow",text:"Sugestão do professor"}),h("p",{style:"margin-top:6px",text:professor(l)}))));
   if(!document.body.classList.contains("dex")) m.append(h("div",{class:"hide-running stack"},goalsCard(),knowledgeCard(true)));
-  if(!P.running){ const nv=S.lastSeenVersion!==APP_VERSION?h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"🧭 Seu dia em 4 passos, com um botão só. 🔥 O Jogo e a escuta agora contam para a sequência e para as horas. ☁️ Se o backup automático parar, o aviso aparece aqui. 🧹 Progresso dividido em 4 partes. Seu progresso foi mantido."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }})):null; m.append(h("div",{class:"hide-running stack"},nv,mottoCard())); }
+  if(!P.running){ const nv=S.lastSeenVersion!==APP_VERSION?h("div",{class:"card stack"},h("h3",{text:"Novidades da versão "+APP_VERSION}),h("p",{class:"small",text:"⚔️ Jogo redesenhado, com o dobro de detalhe. 🎧 Golpe em cadeia: ouça a frase longa e monte peça por peça. 👁👂✍️ Escolha a postura do ataque. 🗼 Torre dos Ecos: escuta sem fim, na aba Jogo. ⚒️ Forja para gastar os ecos 🔔. 🎵 Abertura com música. Seu progresso foi mantido."}),h("button",{class:"btn small",text:"Ok",onclick:e=>{ S.lastSeenVersion=APP_VERSION; save(); e.target.closest(".card").remove(); }})):null; m.append(h("div",{class:"hide-running stack"},nv,mottoCard())); }
   if(P.running) showBlock();
 }
 
@@ -414,7 +414,7 @@ function importBox(kind){
 /* ---------------- teclado (DeX) ---------------- */
 document.addEventListener("keydown",e=>{
   if(e.target.matches("input,textarea,select")) return;
-  const n=Number(e.key); if(n>=1&&n<=4){ const bs=$$(".opt[data-k]:not(:disabled)"); const b=bs.find(x=>x.dataset.k===e.key); if(b){ b.click(); e.preventDefault(); } return; }
+  const n=Number(e.key); if(n>=1&&n<=9){ const bs=$$(".opt[data-k]:not(:disabled)"); const b=bs.find(x=>x.dataset.k===e.key); if(b){ b.click(); e.preventDefault(); } return; }
   if(e.key===" "||e.key==="r"||e.key==="R"){ if(LAST_AUDIO){ LAST_AUDIO(); e.preventDefault(); } return; }
   if(e.key==="s"||e.key==="S"){ const b=$$("button").find(x=>x.textContent==="Devagar"); b&&b.click(); return; }
   if(e.key==="Enter"){ const bs=$$("#main .btn.primary").filter(x=>!x.disabled&&x.offsetParent); const b=bs[bs.length-1]; if(b){ b.click(); e.preventDefault(); } }
@@ -428,6 +428,6 @@ function boot(){
   $$(".switch").forEach(sw=>["ja","de"].forEach(l=>sw.append(h("button",{type:"button","data-lang":l,"aria-pressed":"false",text:l==="ja"?"日本語":"Deutsch",onclick:()=>{ if(P.running){ toast("Termine ou encerre o pomodoro antes de trocar o idioma."); return; } setLang(l); }}))));
   if(S.loads===1) S.lang=dayLang();
   setLang(S.lang); autoFreeze(); lastRank=rankOf(S.xp||0).lv; save();
-  if(!S.tutorialSeen) setTimeout(howToPlay,500);
+  abreApp(); if(!S.tutorialSeen) setTimeout(howToPlay,500);
 }
 document.addEventListener("DOMContentLoaded",boot);

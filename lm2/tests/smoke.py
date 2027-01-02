@@ -51,14 +51,104 @@ async def conduz(pg, fim, maxk=500, sel="#stage"):
     return False
 
 
+FOTOS = pathlib.Path("/tmp/fotos")
+
+
+async def foto(pg, nome, qual):
+    FOTOS.mkdir(exist_ok=True)
+    await pg.screenshot(path=str(FOTOS / f"{nome}-{qual}.png"))
+
+
+async def jogo5(pg, nome):
+    """v5.0: frases em peças, ecos da palavra nova, posturas, torre, forja e o progresso da 4.2 intacto."""
+    r = await pg.evaluate("""(()=>{ const r={}; for(const l of ['ja','de']){ const p=frasesJogo(l,l==='ja'?20:9,9999,[],true); r[l]=[p.length, p.every(x=>x.bl.length>=3&&(l==='de'||x.bl.join('')===semPont(x.text))), C[l].words.every(v=>{ const s=silabas(v); return !s||s.join('')===(l==='ja'?(v.r||v.w):v.w.replace(/\\s*\\(sich\\)/,'').trim()); })]; } return r; })()""")
+    for l in ("ja", "de"):
+        confere(r[l][0] > 200 and r[l][1] and r[l][2], f"{nome}: {r[l][0]} frases {l} viram peças sem perder nada; sílabas remontam a palavra")
+    # eco da palavra nova: volta 2 vezes, e acertar não mexe na agenda
+    confere(await pg.evaluate("""(()=>{ setLang('ja'); selectTab('jogo'); rpgM('ja').visto.i0=1; rpgComeca('ja','dia'); const v=C.ja.words.find(w=>!S.items[w.id]); introduce(v,1); rpgDepois({v,tipo:'novo'},true); const q=RPG.fila.find(e=>e.tipo==='eco'&&e.v===v&&e.n===1); const a=JSON.stringify(S.items[v.id]); RPG.fase=1; grade(v,true,{rec:true}); RPG.fase=0; const igual=JSON.stringify(S.items[v.id])===a; rpgDepois(q,true); return !!q&&igual&&RPG.fila.some(e=>e.tipo==='eco'&&e.v===v&&e.n===2); })()"""), f"{nome}: palavra nova volta 2 vezes sem mexer na agenda")
+    await pg.evaluate("rpgFim('pausa')"); await pg.wait_for_timeout(500)
+    # postura muda a pergunta na hora
+    confere(await pg.evaluate("""(async()=>{ S.rpg.post='ver'; selectTab('jogo'); rpgComeca('ja','dia'); const v=C.ja.words.find(w=>silabas(w)&&w.ex); const it=ensure(v.id); it.st=4; it.S=3; it.D=5; it.ultRev=addDays(TODAY(),-5); it.due=TODAY(); RPG.fila=[{v,tipo:'rev',volta:true}]; rpgProximo(); const a=RPG.tipo; document.querySelector('[data-post=ouvir]').click(); await new Promise(r=>setTimeout(r,80)); const b=RPG.tipo; S.rpg.post='auto'; return ['sig','rev','lac'].includes(a)&&b==='ouv'; })()"""), f"{nome}: trocar a postura troca a pergunta na hora")
+    await pg.evaluate("rpgFim('pausa')"); await pg.wait_for_timeout(500)
+    # fotos do combate
+    for l, cap, ini in (("ja", 2, "oni"), ("de", 1, "wolf")):
+        await pg.evaluate(f"""(()=>{{ setLang('{l}'); rpgM('{l}').cap={cap}; rpgM('{l}').visto.i{cap}=1; selectTab('jogo'); rpgComeca('{l}','dia'); const f=frasesJogo('{l}','{l}'==='ja'?22:10,1)[0]; RPG.fila.unshift({{v:pseudo('{l}',f.text),tipo:'frase',f}}); rpgProximo(); RPG.cena.entra('{ini}',{{aura:'voz'}}); }})()"""); await pg.wait_for_timeout(1900)
+        for _ in range(2):
+            await pg.evaluate("(()=>{ const a=RPG.cur.f.bl, n=document.querySelectorAll('.tij-posto').length; [...document.querySelectorAll('.tijolo:not([disabled])')].find(b=>b.textContent===a[n]).click(); })()"); await pg.wait_for_timeout(190)
+        await foto(pg, nome, f"3-frase-{l}")
+        confere(await pg.locator(".tij-posto").count() == 2, f"{nome}: peça certa entra na frase ({l})")
+        ms = await pg.evaluate("(()=>{ const t=performance.now(); for(let i=0;i<40;i++) RPG.cena.passo(performance.now()+i*33); return (performance.now()-t)/40; })()")
+        print(f"     {nome}: cena {l} em {ms:.1f} ms por quadro", flush=True)
+        await pg.evaluate("rpgFim('pausa')"); await pg.wait_for_timeout(500)
+    for l, chefe in (("ja", "orochi"), ("de", "lindwurm")):
+        await pg.evaluate(f"(()=>{{ setLang('{l}'); rpgM('{l}').cap={3 if l=='ja' else 0}; selectTab('jogo'); rpgComeca('{l}','dia'); RPG.fila.unshift({{v:C['{l}'].words.find(w=>w.ex),tipo:'rev',chefe:true}}); rpgProximo(); RPG.cena.entra('{chefe}',{{chefe:true}}); }})()"); await pg.wait_for_timeout(2900)
+        await foto(pg, nome, f"4-chefe-{l}"); await pg.evaluate("rpgFim('pausa')"); await pg.wait_for_timeout(500)
+    # torre: sobe respondendo, acaba, guarda o recorde e não toca na fila do FSRS
+    antes = await pg.evaluate("(()=>{ setLang('ja'); selectTab('jogo'); return JSON.stringify(S.items); })()")
+    await foto(pg, nome, "2-vila")
+    await pg.evaluate("document.querySelector('.torre').scrollIntoView()"); await pg.wait_for_timeout(200); await foto(pg, nome, "5-torre")
+    await pg.click('.torre .btn.primary'); await pg.wait_for_timeout(1500)
+    acabou = False
+    for _ in range(600):
+        if await pg.locator('#main h2:has-text("Fim da subida")').count():
+            acabou = True; break
+        try:
+            o = pg.locator("#main .opt:not([disabled]) >> visible=true")
+            if await o.count():
+                await o.first.click(timeout=2000); await pg.wait_for_timeout(50); continue
+            b = pg.locator("#main .btn.primary:not([disabled]) >> visible=true")
+            if await b.count() and "Ouvir" not in (await b.last.inner_text()):
+                await b.last.click(timeout=2000)
+            await pg.wait_for_timeout(120)
+        except Exception:
+            await pg.wait_for_timeout(200)
+    confere(acabou, f"{nome}: a torre vai até o fim"); await foto(pg, nome, "6-fim")
+    confere(await pg.evaluate("rpgM('ja').torre.hist.length===1") and await pg.evaluate("JSON.stringify(S.items)") == antes, f"{nome}: torre registrada, agenda intacta")
+    # forja
+    confere(await pg.evaluate("(()=>{ S.rpg.ecoT=(S.rpg.ecoT||0)+500; const a=ecoSaldo(); selectTab('jogo'); document.querySelector('.forja button').click(); return forja('lamina')===1&&ecoSaldo()===a-40; })()"), f"{nome}: forja compra e desconta os ecos")
+    confere(await pg.evaluate("window.__rpgErro||null") is None, f"{nome}: jogo novo sem erro na cena {await pg.evaluate('window.__rpgErro||null')}")
+
+
+async def atualiza(br):
+    """Progresso salvo pela 4.2 abre na 5.0 sem perder nada."""
+    ctx = await br.new_context(viewport={"width": 390, "height": 844}); await ctx.add_init_script(path=MOCK); pg = await ctx.new_page(); erros = []
+    pg.on("pageerror", lambda e: erros.append(str(e)))
+    await pg.goto(U); await pg.wait_for_timeout(1200)
+    velho = await pg.evaluate("""(()=>{ for(const l of ['ja','de']) C[l].words.slice(0,60).forEach((v,i)=>{ const it=ensure(v.id); it.st=1+i%8; it.ok=i; it.no=i%3; it.lapses=i%4; it.S=1+i; it.D=4+i%5; it.ultRev=addDays(TODAY(),-(i%20)); it.due=addDays(TODAY(),i%15-3); });
+      for(let i=1;i<30;i++) S.hist[addDays(TODAY(),-i)]={ja:{xp:100+i,ok:20,no:3,min:30,pomo:2,rev:15,neu:4,esc:1,sh:10,fala:1},de:{xp:90,ok:18,no:4,min:25,pomo:1,rev:12,neu:9,esc:1,sh:10,fala:1}};
+      S.xp=23456; S.catalog={ja:{N3:{ans:{0:'k',5:'u'},ps:{},chk:{},est:.76}}}; S.errs=[{id:C.ja.words[0].id,lang:'ja',d:TODAY(),erro:'a',certo:'b',ponto:'c',acertos:1}]; S.journey={ja:12,de:7}; S.tutorialSeen=true;
+      S.rpg={runs:{ja:[{d:addDays(TODAY(),-7),k:14,ok:20,no:2,andar:3,min:9,fim:'vitoria',modo:'dia'}],de:[]},m:{ja:{cap:2,ciclo:0,prog:31,luz:140,visto:{i0:1,f0:1,i1:1,f1:1,i2:1},trof:2,g:[40,9]},de:{cap:1,ciclo:0,prog:8,luz:30,visto:{i0:1,f0:1},trof:1,g:[22,6]}},musica:true,musVol:1};
+      S.appVersion='4.2.0'; const o=JSON.parse(JSON.stringify(S)); localStorage.setItem('lm2',JSON.stringify(o)); saveNow=()=>{}; save=()=>{}; clearTimeout(saveT); return o; })()""")
+    await pg.evaluate("window.onpagehide=null"); await pg.evaluate(f"localStorage.setItem('lm2',{json.dumps(json.dumps(velho))})")
+    await pg.add_init_script(f"if(!sessionStorage.x){{ sessionStorage.x=1; localStorage.setItem('lm2',{json.dumps(json.dumps(velho))}); }}")
+    await pg.reload(); await pg.wait_for_timeout(1500); await pg.click("#abre"); await pg.wait_for_timeout(700)
+    novo = await pg.evaluate("(()=>{ selectTab('jogo'); saveNow(); return JSON.parse(localStorage.getItem('lm2')); })()")
+    for k in ("items", "hist", "xp", "catalog", "errs", "journey", "order"):
+        confere(novo[k] == velho[k], f"atualização 4.2 → 5.0: {k} idêntico")
+    confere(all(novo["rpg"]["m"][l][c] == velho["rpg"]["m"][l][c] for l in ("ja", "de") for c in ("cap", "prog", "luz", "trof", "g", "visto")) and novo["rpg"]["runs"]["ja"] == velho["rpg"]["runs"]["ja"] and novo["rpg"]["musVol"] == 1, "atualização 4.2 → 5.0: capítulo, luz, troféus e expedições mantidos")
+    confere(await pg.evaluate("!!localStorage.getItem('lm2_antes_da_5.0.0')") and novo["appVersion"] == "5.0.0", "atualização 4.2 → 5.0: cópia de segurança do progresso antigo guardada")
+    confere(await pg.evaluate("""(()=>{ const a=JSON.parse(JSON.stringify(S)), b=JSON.parse(JSON.stringify(S)); a.rpg.ecoT=300; a.rpg.forja={lamina:2}; b.rpg.ecoT=250; b.rpg.forja={capa:1}; a.rpg.m.ja.torre={rec:4,hist:[]}; b.rpg.m.ja.torre={rec:9,hist:[1]}; const r=juntaProgresso(a,b); return r.rpg.ecoT===300&&r.rpg.forja.lamina===2&&r.rpg.forja.capa===1&&r.rpg.m.ja.torre.rec===9; })()"""), "dois aparelhos: ecos, forja e torre se juntam")
+    confere(not erros, f"atualização 4.2 → 5.0: sem erro de JavaScript {erros[:2]}")
+    await ctx.close()
+
+
 async def tela(br, vp, nome):
-    ctx = await br.new_context(viewport=vp, accept_downloads=True)
+    ctx = await br.new_context(viewport=vp, accept_downloads=True, device_scale_factor=2)
     await ctx.add_init_script(path=MOCK)
     pg = await ctx.new_page()
     erros = []
     pg.on("pageerror", lambda e: erros.append(str(e)))
     await pg.goto(U); await pg.wait_for_timeout(1500)
+    # v5: abertura com música (o som só é liberado pelo toque)
+    confere(await pg.locator("#abre canvas").count() == 1, f"{nome}: tela de abertura aparece")
+    await foto(pg, nome, "1-abertura")
+    await pg.click("#abre"); await pg.wait_for_timeout(1600)
+    confere(await pg.locator("#abre").count() == 0, f"{nome}: um toque fecha a abertura")
+    confere(await pg.evaluate("MUS.on && MUS.modo==='abertura' && !!MUS.atual && MUS.atual.n==='abertura' && ACX.state==='running'"), f"{nome}: música da abertura tocando")
     await pg.click('button:has-text("Bora estudar")')
+    await pg.evaluate("selectTab('praticar')"); await pg.wait_for_timeout(400)
+    confere(await pg.evaluate("!MUS.on"), f"{nome}: a música para ao sair de Hoje")
+    await pg.evaluate("selectTab('hoje')"); await pg.wait_for_timeout(200)
     dados = await pg.evaluate("[Object.keys(EXTRA.ja).length, Object.keys(AUDIO_MAP).length]")
     confere(dados[1] > 1000, f"{nome}: dados/ carregados (exemplos ja {dados[0]}, áudios {dados[1]})")
     for l in ("ja", "de"):
@@ -118,6 +208,7 @@ async def tela(br, vp, nome):
     await pg.evaluate("""(()=>{ RPG.host.innerHTML=''; RPG.host.append(vxMeaning(C.ja.words[0],()=>{},{pre:true})); [...RPG.host.querySelectorAll('.opt')].find(o=>o.textContent!==C.ja.words[0].m).click(); })()"""); await pg.wait_for_timeout(900)
     confere(await pg.evaluate("(()=>{ const b=RPG.host.querySelector('.btn.primary.wide'), r=b.getBoundingClientRect(); return document.elementFromPoint(r.left+r.width/2,r.top+r.height/2)===b; })()"), f"{nome}: botão Continuar à vista no Jogo")
     await pg.evaluate("rpgFim('pausa')"); await pg.wait_for_timeout(100)
+    await jogo5(pg, nome)
     # chefão, abas
     await pg.evaluate("setLang('ja'); TAB='trilha'; trilhaSeg='gram'; render()"); await pg.wait_for_timeout(200)
     await pg.locator('button:has-text("Exame do nível")').first.click()
@@ -181,7 +272,7 @@ async def v41(br):
     pg = await ctx.new_page()
     erros = []
     pg.on("pageerror", lambda e: erros.append(str(e)))
-    await pg.goto(U); await pg.wait_for_timeout(1200)
+    await pg.goto(U); await pg.wait_for_timeout(1200); await pg.evaluate("(()=>{ const a=document.getElementById('abre'); a&&a.click(); })()"); await pg.wait_for_timeout(700)
     await pg.click('button:has-text("Bora estudar")')
     for l in ("ja", "de"):
         await pg.evaluate(f"setLang('{l}'); selectTab('jogo')")
@@ -261,7 +352,7 @@ async def v41(br):
     # v4.2: mudança que não subiu antes de fechar o app sobe na abertura seguinte; falha aparece em Hoje
     await pg.wait_for_timeout(600)
     await pg.evaluate("(()=>{ const c=nvCfg(); c.ult=1; nvPoe(c); })()"); antes = FALSO_GITHUB["puts"]
-    await pg.reload(); await pg.wait_for_timeout(3500)
+    await pg.reload(); await pg.wait_for_timeout(3500); await pg.evaluate("(()=>{ const a=document.getElementById('abre'); a&&a.click(); })()"); await pg.wait_for_timeout(700)
     confere(FALSO_GITHUB["puts"] > antes and await pg.evaluate("!nvCfg().erro&&nvCfg().ult>1"), "o que ficou pendente sobe ao abrir o app")
     await pg.evaluate("(()=>{ const c=nvCfg(); c.tok='vencida'; nvPoe(c); TAB='hoje'; render(); })()")
     await pg.evaluate("nvSalva(true)")
@@ -290,11 +381,14 @@ async def v41(br):
 
 async def main():
     async with async_playwright() as p:
-        br = await p.chromium.launch(args=["--autoplay-policy=no-user-gesture-required", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
-        await v41(br)
-        await tela(br, {"width": 400, "height": 860}, "celular")
-        await tela(br, {"width": 1280, "height": 800}, "DeX")
-        await br.close()
+        # um Chrome por parte, ao mesmo tempo
+        async def parte(f, *a):
+            br = await p.chromium.launch(args=["--autoplay-policy=no-user-gesture-required", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
+            try:
+                await f(br, *a)
+            finally:
+                await br.close()
+        await asyncio.gather(parte(v41), parte(atualiza), parte(tela, {"width": 400, "height": 860}, "celular"), parte(tela, {"width": 1280, "height": 800}, "DeX"))
     print(f"\n{len(falhas)} falha(s)")
     sys.exit(1 if falhas else 0)
 

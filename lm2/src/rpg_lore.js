@@ -87,7 +87,7 @@ de:[
 /* o que cada troféu dá, na ordem dos capítulos (vale para sempre naquele idioma) */
 const TROF=["vida máxima +10","cada golpe inimigo tira 3 a menos","言霊 / Wortmacht já começa em 25%","golpe crítico cura 3","toda expedição começa com escudo"];
 /* a sombra: o seu próprio herói, espelhado */
-BON.sombra={nome:"A Sombra",jp:"霧の主",boss:1,w:92,h:84,f(p,t,s){ BON.heroi.f(p,t*.9,Object.assign({},s,{arma:2,anda:false})); const W=p.w; for(let y=0;y<p.h;y++){ for(let x=0;x<W/2;x++){ const a=y*W+x,b=y*W+W-1-x,v=p.b[a]; p.b[a]=p.b[b]; p.b[b]=v; } for(let x=0;x<W;x++){ const i=y*W+x, v=p.b[i]; if(v>>>24) p.b[i]=u32(mixc([v&255,v>>8&255,v>>16&255],[34,18,62],.72)); } } p.r(W-46,35+sen(t*2.2)*.8,3,2,"#ff5a7a"); for(let i=0;i<8;i++){ const u=(t*.5+i/8)%1; p.ell(W-40+sen(i*2.4+t)*14,72-u*60,2.4*(1-u)+.5,2.4*(1-u)+.5,"#5a3a8a",{sem:1}); } }};
+BON.sombra={nome:"A Sombra",jp:"霧の主",boss:1,w:92,h:84,f(p,t,s){ BON.heroi.f(p,t*.9,Object.assign({},s,{arma:2,anda:false})); const W=p.W; for(let y=0;y<p.H;y++){ for(let x=0;x<W/2;x++){ const a=y*W+x,b=y*W+W-1-x,v=p.b[a]; p.b[a]=p.b[b]; p.b[b]=v; } for(let x=0;x<W;x++){ const i=y*W+x, v=p.b[i]; if(v>>>24) p.b[i]=u32(mixc([v&255,v>>8&255,v>>16&255],[34,18,62],.72)); } } p.r(p.w-46,35+sen(t*2.2)*.8,3,2,"#ff5a7a"); for(let i=0;i<8;i++){ const u=(t*.5+i/8)%1; p.ell(p.w-40+sen(i*2.4+t)*14,72-u*60,2.4*(1-u)+.5,2.4*(1-u)+.5,"#5a3a8a",{sem:1}); } }};
 BON.heroi.nome="Você"; BON.kitsu.nome="Kitsu"; BON.minna.nome="Minna";
 const REINO={
  ja:{nome:"Expedição Yōkai",inimigos:["oni","kappa","karakasa","hitodama","tengu"],chefes:["gasha","kyubi","orochi"],comp:"kitsu",poder:"言霊",vila:"Vila das Palavras",
