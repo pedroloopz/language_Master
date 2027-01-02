@@ -35,11 +35,3 @@ jobs:
           pip install playwright==1.63.0
           python -m playwright install --with-deps chromium
           cd lm2 && (python -m http.server 8766 > /dev/null 2>&1 &) && sleep 2 && python tests/smoke.py
-
-      - name: Fotos das telas
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: fotos
-          path: /tmp/fotos
-          if-no-files-found: ignore

@@ -45,18 +45,14 @@ async def conduz(pg, fim, maxk=500, sel="#stage"):
         else:
             b = pg.locator(f"{sel} .btn.primary:not([disabled]) >> visible=true")
             if await b.count():
-                await b.last.click(); await pg.wait_for_timeout(120)
+                try:
+                    await b.last.click(timeout=2500)   # o botão pode desativar no meio do clique
+                except Exception:
+                    pass
+                await pg.wait_for_timeout(120)
             else:
                 await pg.wait_for_timeout(300)
     return False
-
-
-FOTOS = pathlib.Path("/tmp/fotos")
-
-
-async def foto(pg, nome, qual):
-    FOTOS.mkdir(exist_ok=True)
-    await pg.screenshot(path=str(FOTOS / f"{nome}-{qual}.png"))
 
 
 async def jogo5(pg, nome):
@@ -75,18 +71,15 @@ async def jogo5(pg, nome):
         await pg.evaluate(f"""(()=>{{ setLang('{l}'); rpgM('{l}').cap={cap}; rpgM('{l}').visto.i{cap}=1; selectTab('jogo'); rpgComeca('{l}','dia'); const f=frasesJogo('{l}','{l}'==='ja'?22:10,1)[0]; RPG.fila.unshift({{v:pseudo('{l}',f.text),tipo:'frase',f}}); rpgProximo(); RPG.cena.entra('{ini}',{{aura:'voz'}}); }})()"""); await pg.wait_for_timeout(1900)
         for _ in range(2):
             await pg.evaluate("(()=>{ const a=RPG.cur.f.bl, n=document.querySelectorAll('.tij-posto').length; [...document.querySelectorAll('.tijolo:not([disabled])')].find(b=>b.textContent===a[n]).click(); })()"); await pg.wait_for_timeout(190)
-        await foto(pg, nome, f"3-frase-{l}")
         confere(await pg.locator(".tij-posto").count() == 2, f"{nome}: peça certa entra na frase ({l})")
         ms = await pg.evaluate("(()=>{ const t=performance.now(); for(let i=0;i<40;i++) RPG.cena.passo(performance.now()+i*33); return (performance.now()-t)/40; })()")
         print(f"     {nome}: cena {l} em {ms:.1f} ms por quadro", flush=True)
         await pg.evaluate("rpgFim('pausa')"); await pg.wait_for_timeout(500)
     for l, chefe in (("ja", "orochi"), ("de", "lindwurm")):
         await pg.evaluate(f"(()=>{{ setLang('{l}'); rpgM('{l}').cap={3 if l=='ja' else 0}; selectTab('jogo'); rpgComeca('{l}','dia'); RPG.fila.unshift({{v:C['{l}'].words.find(w=>w.ex),tipo:'rev',chefe:true}}); rpgProximo(); RPG.cena.entra('{chefe}',{{chefe:true}}); }})()"); await pg.wait_for_timeout(2900)
-        await foto(pg, nome, f"4-chefe-{l}"); await pg.evaluate("rpgFim('pausa')"); await pg.wait_for_timeout(500)
     # torre: sobe respondendo, acaba, guarda o recorde e não toca na fila do FSRS
     antes = await pg.evaluate("(()=>{ setLang('ja'); selectTab('jogo'); return JSON.stringify(S.items); })()")
-    await foto(pg, nome, "2-vila")
-    await pg.evaluate("document.querySelector('.torre').scrollIntoView()"); await pg.wait_for_timeout(200); await foto(pg, nome, "5-torre")
+    await pg.evaluate("document.querySelector('.torre').scrollIntoView()"); await pg.wait_for_timeout(200)
     await pg.click('.torre .btn.primary'); await pg.wait_for_timeout(1500)
     acabou = False
     for _ in range(600):
@@ -102,7 +95,7 @@ async def jogo5(pg, nome):
             await pg.wait_for_timeout(120)
         except Exception:
             await pg.wait_for_timeout(200)
-    confere(acabou, f"{nome}: a torre vai até o fim"); await foto(pg, nome, "6-fim")
+    confere(acabou, f"{nome}: a torre vai até o fim")
     confere(await pg.evaluate("rpgM('ja').torre.hist.length===1") and await pg.evaluate("JSON.stringify(S.items)") == antes, f"{nome}: torre registrada, agenda intacta")
     # forja
     confere(await pg.evaluate("(()=>{ S.rpg.ecoT=(S.rpg.ecoT||0)+500; const a=ecoSaldo(); selectTab('jogo'); document.querySelector('.forja button').click(); return forja('lamina')===1&&ecoSaldo()===a-40; })()"), f"{nome}: forja compra e desconta os ecos")
@@ -116,7 +109,7 @@ async def atualiza(br):
     await pg.goto(U); await pg.wait_for_timeout(1200)
     velho = await pg.evaluate("""(()=>{ for(const l of ['ja','de']) C[l].words.slice(0,60).forEach((v,i)=>{ const it=ensure(v.id); it.st=1+i%8; it.ok=i; it.no=i%3; it.lapses=i%4; it.S=1+i; it.D=4+i%5; it.ultRev=addDays(TODAY(),-(i%20)); it.due=addDays(TODAY(),i%15-3); });
       for(let i=1;i<30;i++) S.hist[addDays(TODAY(),-i)]={ja:{xp:100+i,ok:20,no:3,min:30,pomo:2,rev:15,neu:4,esc:1,sh:10,fala:1},de:{xp:90,ok:18,no:4,min:25,pomo:1,rev:12,neu:9,esc:1,sh:10,fala:1}};
-      S.xp=23456; S.catalog={ja:{N3:{ans:{0:'k',5:'u'},ps:{},chk:{},est:.76}}}; S.errs=[{id:C.ja.words[0].id,lang:'ja',d:TODAY(),erro:'a',certo:'b',ponto:'c',acertos:1}]; S.journey={ja:12,de:7}; S.tutorialSeen=true;
+      S.xp=23456; Object.keys(CAT).forEach(k=>{ const c=catState(k); c.ans[0]='k'; c.ans[5]='u'; c.est=.76; }); S.errs=[{id:C.ja.words[0].id,lang:'ja',d:TODAY(),erro:'a',certo:'b',ponto:'c',acertos:1}]; S.journey={ja:12,de:7}; S.tutorialSeen=true;
       S.rpg={runs:{ja:[{d:addDays(TODAY(),-7),k:14,ok:20,no:2,andar:3,min:9,fim:'vitoria',modo:'dia'}],de:[]},m:{ja:{cap:2,ciclo:0,prog:31,luz:140,visto:{i0:1,f0:1,i1:1,f1:1,i2:1},trof:2,g:[40,9]},de:{cap:1,ciclo:0,prog:8,luz:30,visto:{i0:1,f0:1},trof:1,g:[22,6]}},musica:true,musVol:1};
       S.appVersion='4.2.0'; const o=JSON.parse(JSON.stringify(S)); localStorage.setItem('lm2',JSON.stringify(o)); saveNow=()=>{}; save=()=>{}; clearTimeout(saveT); return o; })()""")
     await pg.evaluate("window.onpagehide=null"); await pg.evaluate(f"localStorage.setItem('lm2',{json.dumps(json.dumps(velho))})")
@@ -141,7 +134,6 @@ async def tela(br, vp, nome):
     await pg.goto(U); await pg.wait_for_timeout(1500)
     # v5: abertura com música (o som só é liberado pelo toque)
     confere(await pg.locator("#abre canvas").count() == 1, f"{nome}: tela de abertura aparece")
-    await foto(pg, nome, "1-abertura")
     await pg.click("#abre"); await pg.wait_for_timeout(1600)
     confere(await pg.locator("#abre").count() == 0, f"{nome}: um toque fecha a abertura")
     confere(await pg.evaluate("MUS.on && MUS.modo==='abertura' && !!MUS.atual && MUS.atual.n==='abertura' && ACX.state==='running'"), f"{nome}: música da abertura tocando")
