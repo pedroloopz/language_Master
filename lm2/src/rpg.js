@@ -134,7 +134,7 @@ function rpgComeca(l,modo,andar0){
   RPG.hud=h("div",{class:"rpg-hud"}); RPG.post=torre?null:posturaBarra(); RPG.tag=h("div",{class:"rpg-tag"}); RPG.host=rpgSegue(h("div",{class:"stack rpg-q"})); RPG.trilha=h("div",{class:"rpg-trilha"});
   RPG.view=h("div",{class:"rpg stack"},h("div",{class:"row"},h("button",{class:"btn ghost small",text:"← Sair",onclick:()=>rpgFim("pausa")}),h("span",{class:"spacer"}),RPG.nomeAndar=h("span",{class:"small muted",text:torre?"":cap.nome}),musBotao()),
     h("div",{class:"rpg-fixo stack"},h("div",{class:"rpg-stage"},cv,h("div",{id:"rpgFx",class:"rpg-fx"}),RPG.tag,RPG.trilha),RPG.hud,RPG.post),RPG.host);
-  m.append(RPG.view); RPG.cena=rpgCena(cv,l,{reg:cap.reg,vila:cap.sal,luz:0,nevoa:torre?.45:.75,arma:rpgHeroi().i}); RPG.cena.aoSumir=()=>{ if(RPG.on) rpgFim("saiu",true); musPara(); };
+  m.append(RPG.view); RPG.cena=rpgCena(cv,l,{reg:cap.reg,vila:cap.sal,luz:0,nevoa:torre?.45:.75,arma:rpgHeroi().i}); { const minha=RPG.cena; minha.aoSumir=()=>{ if(RPG.cena!==minha) return; if(RPG.on) rpgFim("saiu",true); musPara(); }; }   // a cena da luta anterior não pode encerrar a nova
   RPG.cena.escudo=RPG.escudo; if(RPG.fan) RPG.cena.fan=RPG.fan.k; MUS.clima=climaDe(cap.reg,cap.sal); MUS.luz=0; MUS.combo=0; MUS.mudo=false; musPara(); setTimeout(()=>{ if(RPG.on) musInicia(l,"luta",MUS.clima); },60);
   rpgHud(); const k="i"+M.cap; if(torre){ torreTopo(); torreAnuncia(); rpgProximo(); } else if(!M.visto[k]&&modo==="dia"){ rpgFx(cap.nome,50,34,"lugar",2600); rpgDialogo(RPG.host,cap.ini,l,()=>{ M.visto[k]=1; save(); rpgProximo(); }); } else { rpgFx(cap.nome,50,34,"lugar",2200); rpgProximo(); }
 }

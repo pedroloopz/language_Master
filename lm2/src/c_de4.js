@@ -255,3 +255,49 @@ DE_TRECHOS.push(
 ["Natürlich beschweren sich einige Autofahrer, weil sie große Umwege fahren müssen.","","Claro que alguns motoristas reclamam, porque têm de fazer grandes desvios."],
 ["Trotzdem fragen sich viele am Ende des Tages, warum es nicht öfter so sein kann.","","Mesmo assim, no fim do dia, muita gente se pergunta por que não pode ser assim mais vezes."]]}
 );
+
+/* ===== v5.2 — ALEMÃO: trechos com frases longas (16 a 21 palavras), para a escuta e a torre ===== */
+DE_TRECHOS.push(
+{id:"de-t-v52-01",lvl:"B1",titulo:"Die letzte Straßenbahn",frases:[
+["Als ich gestern Abend endlich aus dem Büro kam, war die letzte Straßenbahn schon seit zehn Minuten weg.","","Quando finalmente saí do escritório ontem à noite, o último bonde já tinha ido embora havia dez minutos."],
+["Weil es stark regnete und ich keinen Schirm dabeihatte, stellte ich mich unter das Dach einer kleinen Bäckerei.","","Como chovia forte e eu estava sem guarda-chuva, me abriguei sob o telhado de uma pequena padaria."],
+["Nach einer Weile kam der Bäcker heraus und fragte mich, ob ich nicht lieber drinnen warten wollte.","","Depois de um tempo, o padeiro saiu e me perguntou se eu não preferia esperar lá dentro."],
+["Er gab mir einen heißen Kaffee und erzählte, dass er jede Nacht um zwei Uhr mit der Arbeit anfängt.","","Ele me deu um café quente e contou que começa a trabalhar às duas da manhã, toda noite."],
+["Am Ende bin ich zwar zu Fuß nach Hause gegangen, aber selten war ich nach einem langen Tag so gut gelaunt.","","No fim, fui a pé para casa, mas raramente estive de tão bom humor depois de um dia longo."]],
+perguntas:[["Por que ele ficou na padaria?", "Estava chovendo e ele não tinha guarda-chuva", "Queria comprar pão para o jantar", "Tinha combinado de encontrar um amigo ali", "O escritório dele ficava em cima"], ["O que o padeiro contou?", "Que começa a trabalhar às duas da manhã", "Que ia fechar a padaria", "Que também perdeu o bonde", "Que mora longe dali"]]},
+{id:"de-t-v52-02",lvl:"B1",titulo:"Das alte Radio",frases:[
+["Auf dem Flohmarkt habe ich letzten Sonntag ein altes Radio gefunden, das nur fünf Euro kosten sollte.","","No domingo passado, achei no mercado de pulgas um rádio antigo que custava só cinco euros."],
+["Der Verkäufer gab offen zu, dass es seit Jahren nicht mehr funktionierte, aber das Holz gefiel mir sehr.","","O vendedor admitiu abertamente que ele não funcionava havia anos, mas gostei muito da madeira."],
+["Zu Hause habe ich es vorsichtig aufgeschraubt und gemerkt, dass nur ein einziges Kabel locker war.","","Em casa, eu o desparafusei com cuidado e percebi que só um único cabo estava solto."],
+["Als ich es danach einschaltete, lief plötzlich ein Lied, das mein Großvater früher oft gehört hatte.","","Quando o liguei depois disso, de repente tocou uma música que meu avô ouvia muito antigamente."],
+["Seitdem steht das Radio in meiner Küche, und jeden Morgen höre ich damit Nachrichten, während ich Kaffee koche.","","Desde então, o rádio fica na minha cozinha, e toda manhã ouço notícias nele enquanto faço café."]],
+perguntas:[["Qual era o defeito do rádio?", "Um cabo solto", "A antena quebrada", "A madeira estragada", "Faltava uma peça rara"], ["O que tocou quando ele ligou o rádio?", "Uma música que o avô ouvia", "As notícias da manhã", "Um concerto ao vivo", "Só chiado"]]},
+{id:"de-t-v52-03",lvl:"B1",titulo:"Lernen im Schlaf",frases:[
+["Wer am Abend etwas Neues lernt und danach gut schläft, erinnert sich am nächsten Morgen meistens besser daran.","","Quem aprende algo novo à noite e depois dorme bem costuma se lembrar melhor disso na manhã seguinte."],
+["Im Schlaf wiederholt das Gehirn nämlich, was am Tag wichtig war, und verbindet es mit altem Wissen.","","É que, durante o sono, o cérebro repete o que foi importante no dia e liga isso ao que já sabia."],
+["Deshalb bringt es wenig, die ganze Nacht vor einer Prüfung wach zu bleiben und immer weiter zu lesen.","","Por isso, adianta pouco passar acordado a noite inteira antes de uma prova e continuar lendo sem parar."],
+["Besser ist es, jeden Tag ein bisschen zu üben und die schwierigen Wörter nach ein paar Tagen zu wiederholen.","","É melhor praticar um pouco todo dia e repetir as palavras difíceis depois de alguns dias."],
+["Am besten fragt man sich dabei selbst ab, statt den gleichen Text nur noch einmal durchzulesen.","","O melhor é testar a si mesmo, em vez de só ler o mesmo texto mais uma vez."]],
+perguntas:[["O que o cérebro faz durante o sono?", "Repete o que foi importante no dia", "Apaga o que foi aprendido", "Aprende sozinho coisas novas", "Descansa por completo"], ["O que o texto recomenda?", "Testar a si mesmo e repetir depois de alguns dias", "Ler o texto várias vezes seguidas", "Estudar a noite toda antes da prova", "Estudar só de manhã"]]},
+{id:"de-t-v52-04",lvl:"B1",titulo:"Ein Abend in der Oper",frases:[
+["Meine Freundin hatte zwei Karten für die Oper gewonnen, obwohl sie sich eigentlich nie für klassische Musik interessiert hatte.","","Minha namorada tinha ganhado dois ingressos para a ópera, embora na verdade nunca tivesse se interessado por música clássica."],
+["Am Anfang verstanden wir kaum ein Wort, weil die Sänger so laut sangen und das Orchester noch lauter spielte.","","No começo, não entendíamos quase nenhuma palavra, porque os cantores cantavam alto e a orquestra tocava mais alto ainda."],
+["In der Pause erklärte uns ein älterer Herr, worum es in der Geschichte ging und worauf wir achten sollten.","","No intervalo, um senhor mais velho nos explicou do que tratava a história e em que devíamos prestar atenção."],
+["Danach hörten wir ganz anders zu und bemerkten, dass eine bestimmte Melodie immer dann zurückkam, wenn der Held in Gefahr war.","","Depois disso, ouvimos de um jeito bem diferente e notamos que certa melodia sempre voltava quando o herói estava em perigo."],
+["Auf dem Heimweg haben wir sie leise gesummt und beschlossen, nächstes Jahr selbst Karten zu kaufen.","","No caminho para casa, nós a cantarolamos baixinho e decidimos comprar ingressos por conta própria no ano que vem."]],
+perguntas:[["Como eles conseguiram os ingressos?", "A namorada ganhou", "Compraram na internet", "Um senhor deu de presente", "Um colega não pôde ir"], ["Quando a melodia voltava?", "Quando o herói estava em perigo", "No começo de cada cena", "Quando a orquestra parava", "Só no final"]]},
+{id:"de-t-v52-05",lvl:"B1",titulo:"Die Nachbarin im dritten Stock",frases:[
+["Im dritten Stock wohnt eine alte Dame, die jeden Tag um Punkt vier Uhr Klavier spielt.","","No terceiro andar mora uma senhora idosa que toca piano todo dia às quatro em ponto."],
+["Einige Nachbarn haben sich beschwert, weil sie am Nachmittag in Ruhe arbeiten oder ihre Kinder schlafen legen wollen.","","Alguns vizinhos reclamaram, porque à tarde querem trabalhar em paz ou pôr os filhos para dormir."],
+["Als sie eines Tages nicht spielte, machte ich mir Sorgen und klingelte mit einem Stück Kuchen bei ihr.","","Quando um dia ela não tocou, fiquei preocupado e toquei a campainha dela com um pedaço de bolo."],
+["Sie hatte sich die Hand verletzt und war überrascht, dass überhaupt jemand ihre Musik vermisst hatte.","","Ela tinha machucado a mão e ficou surpresa por alguém ter sentido falta da música dela."],
+["Inzwischen spielt sie wieder, und sogar die strengsten Nachbarn öffnen um vier Uhr heimlich ihre Fenster.","","Agora ela voltou a tocar, e até os vizinhos mais rígidos abrem as janelas às quatro, às escondidas."]],
+perguntas:[["Por que alguns vizinhos reclamaram?", "Queriam silêncio à tarde", "Ela tocava de madrugada", "Ela tocava muito mal", "O piano era pesado demais"], ["Por que ela parou de tocar?", "Machucou a mão", "Os vizinhos proibiram", "Vendeu o piano", "Foi viajar"]]},
+{id:"de-t-v52-06",lvl:"B1",titulo:"Freunde finden im Ausland",frases:[
+["Bevor ich nach Deutschland gezogen bin, dachte ich, dass die Sprache das größte Problem sein würde.","","Antes de me mudar para a Alemanha, eu achava que a língua seria o maior problema."],
+["In Wirklichkeit war es viel schwieriger, Freunde zu finden, weil die meisten ihre Kollegen selten nach Hause einladen.","","Na verdade, foi bem mais difícil fazer amigos, porque a maioria raramente convida os colegas para ir à sua casa."],
+["Erst als ich in einen Chor eingetreten bin, habe ich Leute kennengelernt, mit denen ich mich wirklich wohlfühle.","","Só quando entrei em um coral conheci pessoas com quem me sinto bem de verdade."],
+["Dort singe ich jede Woche zwei Stunden lang auf Deutsch und lerne nebenbei Wörter, die in keinem Lehrbuch stehen.","","Lá, canto em alemão duas horas por semana e, de quebra, aprendo palavras que não estão em nenhum livro didático."],
+["Wenn mich heute jemand fragt, was man am Anfang tun soll, sage ich immer: Such dir zuerst eine Gruppe!","","Quando hoje alguém me pergunta o que fazer no começo, sempre digo: procure primeiro um grupo!"]],
+perguntas:[["Qual foi a maior dificuldade na Alemanha?", "Fazer amigos", "Aprender a língua", "Achar trabalho", "Encontrar apartamento"], ["Onde a pessoa conheceu gente?", "Em um coral", "No trabalho", "Em um curso de alemão", "Na vizinhança"]]}
+);
