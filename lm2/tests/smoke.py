@@ -89,7 +89,7 @@ async def jogo5(pg, nome):
             o = pg.locator("#main .opt:not([disabled]) >> visible=true")
             if await o.count():
                 await o.first.click(timeout=2000); await pg.wait_for_timeout(50); continue
-            b = pg.locator("#main .btn.primary:not([disabled]) >> visible=true")
+            b = pg.locator("#main .btn.primary:not([disabled]):not(:has-text('Subir de novo')) >> visible=true")
             if await b.count() and "Ouvir" not in (await b.last.inner_text()):
                 await b.last.click(timeout=2000)
             await pg.wait_for_timeout(120)
@@ -172,10 +172,10 @@ async def tela(br, vp, nome):
             i = pg.locator("#main input[type=text]:not([disabled]) >> visible=true")
             if await i.count():
                 await i.fill("x", timeout=3000); await i.press("Enter"); await pg.wait_for_timeout(80); continue
-            b = pg.locator("#main .btn.primary:not([disabled]) >> visible=true")
+            b = pg.locator("#main .btn.primary:not([disabled]):not(:has-text('ao acampamento')) >> visible=true")
             if await b.count():
                 await b.last.click(timeout=3000); await pg.wait_for_timeout(120)
-            else:
+            else:  # a tela de fim pode surgir entre as duas olhadas: não fechá-la
                 await pg.wait_for_timeout(250)
         except Exception:
             await pg.wait_for_timeout(200)  # a tela mudou no meio do clique: tenta de novo

@@ -360,7 +360,7 @@ body.dex .rpg-post{max-width:min(580px,62vh);width:100%;margin-inline:auto}
 .torre-ic i.on{background:linear-gradient(180deg,#ffe08a,#e8943c);border-color:#a8641a;box-shadow:0 0 10px rgba(255,190,90,.6)}
 .abre{position:fixed;inset:0;z-index:200;background:#0a0e24;color:#f8f1e0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;cursor:pointer;overflow:hidden;transition:opacity .6s,transform .6s;-webkit-tap-highlight-color:transparent}
 .abre.vai{opacity:0;transform:scale(1.06);pointer-events:none}
-.abre-cv{position:absolute;left:0;right:0;bottom:0;width:100%;height:62%;object-fit:cover;object-position:24% 100%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 34%);mask-image:linear-gradient(180deg,transparent 0,#000 34%)}
+.abre-cv{position:absolute;left:0;right:0;bottom:0;width:100%;height:62%;object-fit:cover;object-position:15% 100%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 34%);mask-image:linear-gradient(180deg,transparent 0,#000 34%)}
 .abre::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,30,.72) 0,rgba(8,8,30,.3) 34%,transparent 52%,transparent 72%,rgba(8,8,30,.72) 100%)}
 .abre-tit,.abre-pe{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 20px}
 .abre-tit{padding-top:max(11vh,54px);text-shadow:0 2px 18px rgba(0,0,0,.6)}
@@ -5569,16 +5569,20 @@ const REG={
 };
 /* monta as camadas de uma região: q = 0 noite, 1 manhã (o meio do caminho é uma fundindo na outra); guarda as últimas */
 const CAMC=new Map();
-function camadas(reg,luz,n){ const q=luz>=.5?1:0, k=reg+q+"|"+(n==null?"":n); if(CAMC.has(k)) return CAMC.get(k); if(CAMC.size>3) CAMC.delete(CAMC.keys().next().value);
+function camadas(reg,luz,n){ const g=camadasG(reg,luz,n); let r; do r=g.next(); while(!r.done); return r.value; }
+/* a manhã é montada aos poucos, com a batalha já rodando: um pedaço a cada pausa, para não travar o quadro no celular */
+function camadasAos(reg,luz,n,vivo,cb){ const g=camadasG(reg,luz,n), passo=()=>{ if(!vivo()) return; const r=g.next(); if(r.done) cb(r.value); else setTimeout(passo,45); }; passo(); }
+function* camadasG(reg,luz,n){ const q=luz>=.5?1:0, k=reg+q+"|"+(n==null?"":n); if(CAMC.has(k)) return CAMC.get(k);
   const P0=PAL[reg], c=P0.n.map((x,i)=>mixh(x,P0.d[i],q)), ceu=new Px(320,180), cs=c.slice(0,4).map(rgb);
   const W0=ceu.W; for(let y=0;y<SOLO*RK;y++){ const f=Math.pow(y/RK/(SOLO-8),1.15)*3, i=Math.min(2,Math.floor(f)), r=f-i; for(let x=0;x<W0;x++){ const v=Math.round(r*14+BAY[(y&3)*4+(x&3)])/14; ceu.b[y*W0+x]=u32(mixc(cs[i],cs[Math.min(3,i+1)],Math.max(0,Math.min(1,v)))); } }
   if(q<.7) for(let i=0;i<110;i++){ const x=Math.floor(seeded(i*7.1+reg.length)*320), y=Math.floor(Math.pow(seeded(i*3.3+2),1.4)*96); ceu.p(x,y,u32(mixc(ceu.w?rgb(c[0]):[0,0,0],i%7?[214,208,255]:[255,255,255],(.35+seeded(i)*.65)*(1-q/.7)))); }
-  const cam=[new Px(LT,180),new Px(LT,180),new Px(LT,180),new Px(LT,180)], luzes=[]; REG[reg].f(cam,c,q,luzes,n);
-  const g=cam[3], neve=REG[reg].clima==="neve", GW=g.W; for(let y=Math.round(SOLO*RK);y<g.H;y++) for(let x=0;x<GW;x++){ const d=y/RK-SOLO, ru=seeded(x*3.17+y*7.73); let col=d<1?mixh(c[7],"#ffffff",.18):d<6?c[7]:mixh(c[7],c[8],Math.round(Math.min(1,(d-5)/18+(ru>.7?.14:0))*12)/12); if(d>2&&ru>.985) col=mixh(col,neve?"#ffffff":"#000000",.25); if(!neve&&d<1&&ru>.6) col=c[7]; g.b[y*GW+x]=u32(rgb(col)); }
+  const cam=[new Px(LT,180),new Px(LT,180),new Px(LT,180),new Px(LT,180)], luzes=[]; yield; REG[reg].f(cam,c,q,luzes,n); yield;
+  const g=cam[3], neve=REG[reg].clima==="neve", GW=g.W; for(let y=Math.round(SOLO*RK);y<g.H;y++){ if(y%24===0) yield; for(let x=0;x<GW;x++){ const d=y/RK-SOLO, ru=seeded(x*3.17+y*7.73); let col=d<1?mixh(c[7],"#ffffff",.18):d<6?c[7]:mixh(c[7],c[8],Math.round(Math.min(1,(d-5)/18+(ru>.7?.14:0))*12)/12); if(d>2&&ru>.985) col=mixh(col,neve?"#ffffff":"#000000",.25); if(!neve&&d<1&&ru>.6) col=c[7]; g.b[y*GW+x]=u32(rgb(col)); } }
   if(!neve&&reg!=="osaka"&&reg!=="kyoto") for(let i=0;i<120;i++){ const x=Math.floor(seeded(i*2.3+5)*LT), H=2+Math.floor(seeded(i)*4); g.r(x,SOLO-H,1,H,c[7]); g.r(x+1,SOLO-H+1,1,H-1,c[8]); }
   if(reg==="osaka"||reg==="kyoto") for(let y=SOLO;y<180;y+=8){ g.r(0,y+7,LT,.5,mixh(c[8],"#000000",.3)); g.r(0,y+7.5,LT,.5,mixh(c[7],"#ffffff",.08)); for(let x=((y-SOLO)>>3)%2*12;x<LT;x+=24) g.r(x,y,.5,7,mixh(c[8],"#000000",.3)); }
   [.5,.24].forEach((f0,k)=>{ const P=cam[k], b=P.b, W=P.W, hz=rgb(mixh(c[2],c[3],.45)); for(let y=0;y<SOLO*RK;y++){ const f=f0*Math.pow(y/(SOLO*RK),2.2); if(f<.02) continue; for(let i=y*W,e=i+W;i<e;i++){ const v=b[i]; if(v>>>24) b[i]=(255<<24|((v>>16&255)*(1-f)+hz[2]*f)<<16|((v>>8&255)*(1-f)+hz[1]*f)<<8|((v&255)*(1-f)+hz[0]*f))>>>0; } } });
-  const o={ceu:ceu.fim(),cam:cam.map(x=>x.fim()),luzes,c}; CAMC.set(k,o); return o; }
+  yield; const pr=[]; for(const x of [ceu,...cam]){ pr.push(x.fim()); yield; }
+  const o={ceu:pr[0],cam:pr.slice(1),luzes,c}; if(CAMC.size>3) CAMC.delete(CAMC.keys().next().value); CAMC.set(k,o); return o; }
 /* névoa: textura repetível de ruído suave */
 let _nevoa=null; function texNevoa(){ if(_nevoa) return _nevoa; const cv=document.createElement("canvas"); cv.width=LT; cv.height=90; const X=cv.getContext("2d"), im=X.createImageData(LT,90), b=new Uint32Array(im.data.buffer); const R=(x,y,k)=>seeded(((x%k)+k)%k*12.9+y*78.2+k*3.1); const vn=(x,y,k)=>{ const s=LT/k, X=x/s, Y=y/s*1.8, i=Math.floor(X), j=Math.floor(Y), u=X-i, v=Y-j, a=u*u*(3-2*u), b=v*v*(3-2*v); return (R(i,j,k)*(1-a)+R(i+1,j,k)*a)*(1-b)+(R(i,j+1,k)*(1-a)+R(i+1,j+1,k)*a)*b; };
   for(let y=0;y<90;y++) for(let x=0;x<LT;x++){ let v=vn(x,y,8)*.5+vn(x,y,16)*.3+vn(x,y,40)*.2; v=(v-.34)*2.1*Math.sin(Math.PI*Math.min(1,y/82)); b[y*LT+x]=(Math.max(0,Math.min(1,v))*200<<24|0xf2<<16|0xde<<8|0xd4)>>>0; } X.putImageData(im,0,0); return _nevoa=cv; }
@@ -5600,7 +5604,7 @@ function rpgCena(cv,l,o){
   sc.talho=i=>{ const H=sc.heroi, e=sc.en; if(!e||e.morto) return; const n=performance.now(); H.x=70+(i%2)*14; H.atk=.36; sc.tween(190,p=>{ H.atk=p<.98?.36+p*.6:0; }); clearTimeout(sc.tH); sc.tH=setTimeout(()=>{ sc.tween(260,p=>{ H.x=Math.round(H.x*(1-p)); },()=>{ H.x=0; H.atk=0; }); },900);
     e.flash=n+30; sc.riscos.push({t:n,a:(i*2.399)%6.28,r:26+(i%3)*7,c:["#ffffff","#ffe36a","#9fe8ff","#ffb0d8"][i%4]}); if(!calmo){ sc.para=n+28; sc.shake=n-130; } sc.tween(150,p=>{ e.dx=Math.round(5*Math.sin(Math.PI*p)); }); faisca(e,7+Math.min(10,i),null); somCorte(false); };
   sc.defende=()=>{ const e=sc.en; if(!e||e.morto) return; e.guardaT=performance.now(); };
-  sc.viaja=reg=>{ sc.fade=performance.now(); setTimeout(()=>{ sc.reg=reg; sc.dia=null; sc.luz=0; sc.alvo=0; sc.amb=[]; clima=REG[reg].clima; FR=FRC[clima]||.1; povoa(); setTimeout(()=>{ if(sc.vivo) sc.dia=camadas(reg,1); },1500); },420); };
+  sc.viaja=reg=>{ sc.fade=performance.now(); setTimeout(()=>{ sc.reg=reg; sc.dia=null; sc.luz=0; sc.alvo=0; sc.amb=[]; clima=REG[reg].clima; FR=FRC[clima]||.1; povoa(); setTimeout(()=>camadasAos(reg,1,undefined,()=>sc.vivo&&sc.reg===reg&&!sc.dia,d=>{ sc.dia=d; }),1500); },420); };
   sc.moedas=q=>{ const e=sc.en, [a,b]=e?meio(e):[230,100]; for(let i=0;i<q;i++) sc.parts.push({x:a,y:b,vx:-1-Math.random()*2.4,vy:-2.2-Math.random()*1.6,g:.16,c:i%2?"#ffe08a":"#ffc23a",v:1.2,d:.022,s:2}); };
   function lascas(e){ const [a,b]=meio(e); for(let i=0;i<22;i++){ const an=Math.random()*6.28, v=1+Math.random()*3; sc.parts.push({x:a+cosn(an)*12,y:b+sen(an)*14,vx:cosn(an)*v,vy:sen(an)*v-1.4,g:.2,c:i%2?"#c8d4e8":"#8a98b4",v:1,d:.03,s:i%3?2:3}); } tons([[900,0,.08],[520,.03,.16],[240,.06,.2]],.05,"square"); }
   sc.ataque=()=>{ const e=sc.en; if(!e||e.morto) return; sc.tween(620,p=>{ e.atk=p<.98?Math.max(.001,p):0; if(!BON[e.nome].boss) e.dx=-Math.round(52*Math.sin(Math.PI*p)); },()=>{ e.atk=0; e.dx=0; }); setTimeout(()=>{ const n=performance.now(); sc.heroi.flash=n; if(!calmo){ sc.shake=n; sc.para=n+60; } somImpacto(); },260); };
@@ -5665,7 +5669,7 @@ function rpgCena(cv,l,o){
       else if(clima==="chuva"){ const f=1-sc.luz; a.y+=(6+a.v*3)*dt; a.x-=(1.6+sc.vel*.6)*dt; if(a.y>SOLO+a.f*4){ if(Math.random()<f*.5){ x.fillStyle="rgba(200,220,255,.6)"; x.fillRect(Math.round(a.x)-1,SOLO+Math.round(a.f*4),3,1); } a.y=-8; a.x=Math.random()*380; } x.fillStyle="rgba(170,200,240,"+(.5*f+.04)+")"; x.fillRect(Math.round(a.x),Math.round(a.y),1,6); }
       else { a.x+=(sen(t*.7+a.f*3)*.4-sc.vel*.6)*dt; a.y+=cosn(t*.9+a.f*2)*.25*dt; if(a.x<-3) a.x=322; const on=sen(t*2.4+a.f*7), Y=70+a.y*.5; if(on>0){ x.fillStyle="#f6ff9a"; x.fillRect(Math.round(a.x),Math.round(Y),1,1); if(on>.6&&sc.luz<.7){ x.globalCompositeOperation="lighter"; halo(a.x,Y,6,"#c8e050",.45*on); x.globalCompositeOperation="source-over"; } } } }); }
   function fogueira(t){ const fx=150, y=SOLO+3; x.fillStyle="#4a2e20"; x.fillRect(fx-9,y,18,3); x.fillRect(fx-6,y-2,12,3); for(let i=0;i<16;i++){ const u=(t*1.5+i*.137)%1, w=(1-u)*5.4; x.fillStyle=u<.3?"#fff0a0":u<.6?"#ffb03a":"#e0502a"; x.fillRect(Math.round(fx+sen(i*3.7+t*6)*4*(1-u)-w/2),Math.round(y-2-u*21),Math.ceil(w),3); } if(Math.random()<.1) sc.parts.push({x:fx,y:y-16,vx:(Math.random()-.5)*.6,vy:-.9,g:-.005,c:"#ffb84a",v:1,d:.015,s:1,on:1}); x.globalCompositeOperation="lighter"; halo(fx,y-8,64+sen(t*9)*4,"#ff8a3a",.42*(1-sc.luz*.75)); x.globalCompositeOperation="source-over"; }
-  setTimeout(()=>{ if(sc.vivo&&!sc.dia) sc.dia=camadas(sc.reg,1,sc.vila); },sc.luz>.015?0:1500);
+  setTimeout(()=>{ if(sc.luz>.015){ if(sc.vivo&&!sc.dia) sc.dia=camadas(sc.reg,1,sc.vila); } else { const r=sc.reg; camadasAos(r,1,sc.vila,()=>sc.vivo&&!sc.dia&&sc.reg===r,d=>{ sc.dia=d; }); } },sc.luz>.015?0:1500);
   const loop=now=>{ if(!cv.isConnected){ sc.vivo=false; sc.aoSumir&&sc.aoSumir(); return; } if(!document.hidden&&now-ult>=31){ ult=now; try{ desenha(now); }catch(e){ if(!sc.erro){ sc.erro=String(e&&e.stack||e); window.__rpgErro=sc.erro; } } } requestAnimationFrame(loop); };
   sc.passo=desenha; sc.vivo=true; requestAnimationFrame(loop); return sc;
 }
